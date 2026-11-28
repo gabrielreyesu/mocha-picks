@@ -25,3 +25,14 @@ def test_pregame_does_not_use_the_game_itself():
 def test_p_over_is_monotonic_and_sensible():
     assert p_over(20, 10, 0.05) > p_over(20, 20, 0.05) > p_over(20, 30, 0.05)
     assert 0.4 < p_over(20, 20, 0.05) < 0.6
+
+
+def test_box_without_minutes_is_dropped():
+    from kalshi_nba.jugadores2 import box_rows
+    t = pd.Timestamp("2026-01-01", tz="UTC")
+    pl = lambda pid, team, mins: {"pid": pid, "team_id": team, "name": pid, "dnp": mins == 0, "avail": True, "min": mins, "pts": 0, "reb": 0, "ast": 0}
+    boxes = {"1": {"players": [pl("a", "A", 0), pl("b", "B", 0)]},          # dos equipos, nadie jugó
+             "2": {"players": [pl("a", "A", 30), pl("b", "B", 28)]}}
+    d = box_rows(boxes, {"1": t, "2": t})
+    assert set(d["event_id"]) == {"2"}
+    assert box_rows({"1": boxes["1"]}, {"1": t}).empty

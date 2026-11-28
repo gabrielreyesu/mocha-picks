@@ -31,17 +31,25 @@ def player_games(first_season: int = 2022, box_dir: str = "data/nba/box") -> pd.
     g = g[~g["status"].isin(dead) & (pd.to_datetime(g["kickoff_utc"], utc=True) < pd.Timestamp.now(tz="UTC") - pd.Timedelta(hours=4))]
     boxes = load_boxes(g["event_id"].astype(str), cache_dir=box_dir, workers=8)
     kick = dict(zip(g["event_id"].astype(str), pd.to_datetime(g["kickoff_utc"], utc=True)))
+    return box_rows(boxes, kick)
+
+
+def box_rows(boxes: dict, kick: dict) -> pd.DataFrame:
+    """Filas por jugador. Se descartan los partidos sin ningún jugador con minutos (no jugados o box vacío)."""
     rows = []
     for e, b in boxes.items():
         teams = sorted({p.get("team_id") for p in b.get("players", []) if p.get("team_id")})
         if len(teams) != 2 or e not in kick:
+            continue
+        if not any(not p.get("dnp") and (p.get("min") or 0) > 0 for p in b["players"]):
             continue
         for p in b["players"]:
             opp = teams[1] if p["team_id"] == teams[0] else teams[0]
             rows.append({"event_id": e, "t": kick[e], "team_id": p["team_id"], "opp_id": opp, "pid": p.get("pid"), "name": p.get("name"),
                          "played": bool(not p.get("dnp") and (p.get("min") or 0) > 0), "out": bool(p.get("dnp") and p.get("avail") is False),
                          "min": float(p.get("min") or 0), **{s: (float(p[s]) if p.get(s) is not None else np.nan) for s in STATS}})
-    return pd.DataFrame(rows).sort_values(["t", "event_id"]).reset_index(drop=True)
+    cols = ["event_id", "t", "team_id", "opp_id", "pid", "name", "played", "out", "min", *STATS]
+    return pd.DataFrame(rows, columns=cols).sort_values(["t", "event_id"]).reset_index(drop=True)
 
 
 def pregame(pg: pd.DataFrame) -> pd.DataFrame:

@@ -85,6 +85,14 @@ Kalshi (la brecha pasa de −0,123 a −0,111), pero:
 - no aporta nada al combinarlo con Kalshi.
 
 Las bajas de compañeros (B) ayudan un poco (0,664 → 0,656), en línea con lo esperado (β ≈ 0,6–0,7).
+**Limitación de B:** las bajas salen del box score del propio partido (jugadores marcados como no disponibles). No
+demuestra que esa información estuviera disponible antes del inicio ni a la hora del precio de Kalshi registrado. Es
+solo descriptivo; para usarlo haría falta guardar el informe oficial de lesiones antes de cada partido.
+
+**Revisión de ChatGPT (28/11/2026).** Pidió descartar de forma explícita los box scores sin ningún jugador con minutos
+(partidos no jugados) y dejar clara la limitación de B. Se añadió el filtro (`box_rows`) con su test y se volvió a
+ejecutar: **todos los números son idénticos**, porque esos partidos no tenían picks de Kalshi ni entraban en el
+ajuste.
 **No cambia nada:** se sigue publicando el precio de Kalshi y la proyección antigua queda como dato.
 
 **Lectura.** El problema principal es de calibración, no de la media: Kalshi ofrece sobre todo líneas extremas (las
