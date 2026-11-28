@@ -2112,3 +2112,73 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-11-28,liga,564760,Goles,Más de 2.5,0.5202,modelo,0
 2026-11-28,liga,564760,Goles (línea segura),Más de 1.5,0.7703,modelo,0
 2026-11-28,liga,564760,Ambos anotan,Sí,0.5176,modelo,0
+2026-11-28,liga,558513,Ganador,Frosinone,0.6624,Kalshi + modelo,1
+2026-11-28,liga,558513,Doble oportunidad,Frosinone o empate,0.8485,Kalshi + modelo,1
+2026-11-28,liga,558513,Goles,Más de 2.5,0.5097,modelo,1
+2026-11-28,liga,558513,Goles (línea segura),Más de 1.5,0.7587,modelo,1
+2026-11-28,liga,558513,Ambos anotan,Sí,0.5452,modelo,0
+2026-11-28,liga,401899525,Ganador,Hellas Verona,0.5217,casas + modelo,0
+2026-11-28,liga,401899525,Doble oportunidad,Hellas Verona o empate,0.7778,casas + modelo,1
+2026-11-28,liga,401899525,Goles,Más de 2.5,0.5381,casas + modelo,1
+2026-11-28,liga,401899525,Goles (línea segura),Más de 1.5,0.761,modelo,1
+2026-11-28,liga,401899525,Ambos anotan,Sí,0.551,modelo,1
+2026-11-28,liga,401899527,Ganador,Carrarese,0.5302,casas + modelo,1
+2026-11-28,liga,401899527,Doble oportunidad,Carrarese o empate,0.7976,casas + modelo,1
+2026-11-28,liga,401899527,Goles,Más de 2.5,0.5273,casas + modelo,1
+2026-11-28,liga,401899527,Goles (línea segura),Más de 1.5,0.6812,modelo,1
+2026-11-28,liga,401899527,Ambos anotan,No,0.518,modelo,0
+2026-11-28,liga,401899528,Ganador,Ascoli,0.5721,casas + modelo,1
+2026-11-28,liga,401899528,Doble oportunidad,Ascoli o empate,0.8228,casas + modelo,1
+2026-11-28,liga,401899528,Goles,Menos de 2.5,0.5128,casas + modelo,1
+2026-11-28,liga,401899528,Goles (línea segura),Más de 1.5,0.7429,modelo,1
+2026-11-28,liga,401899528,Ambos anotan,No,0.5071,modelo,1
+2026-11-28,liga,401900875,Ganador,Al Hilal,0.8247,casas + modelo,1
+2026-11-28,liga,401900875,Doble oportunidad,Al Hilal o empate,0.9342,casas + modelo,1
+2026-11-28,liga,401900875,Goles,Más de 2.5,0.6021,modelo,1
+2026-11-28,liga,401900875,Goles (línea segura),Más de 1.5,0.825,modelo,1
+2026-11-28,liga,401900875,Ambos anotan,Sí,0.5693,modelo,1
+2026-11-28,liga,565874,Ganador,Bayern Munich,0.8944,Kalshi + modelo,0
+2026-11-28,liga,565874,Doble oportunidad,Bayern Munich o empate,0.9529,Kalshi + modelo,1
+2026-11-28,liga,565874,Goles,Más de 2.5,0.6208,modelo,0
+2026-11-28,liga,565874,Goles (línea segura),Más de 1.5,0.8265,modelo,0
+2026-11-28,liga,565874,Ambos anotan,Sí,0.5751,modelo,0
+2026-11-28,liga,565868,Ganador,Paderborn,0.4024,Kalshi + modelo,1
+2026-11-28,liga,565868,Doble oportunidad,Paderborn o Schalke 04 (no empate),0.7198,Kalshi + modelo,1
+2026-11-28,liga,565868,Goles,Más de 2.5,0.5718,modelo,1
+2026-11-28,liga,565868,Goles (línea segura),Más de 1.5,0.8097,modelo,1
+2026-11-28,liga,565868,Ambos anotan,Sí,0.5945,modelo,1
+2026-11-28,liga,565867,Ganador,Mainz,0.6637,Kalshi + modelo,1
+2026-11-28,liga,565867,Doble oportunidad,Mainz o empate,0.8617,Kalshi + modelo,1
+2026-11-28,liga,565867,Goles,Más de 2.5,0.5863,modelo,1
+2026-11-28,liga,565867,Goles (línea segura),Más de 1.5,0.8198,modelo,1
+2026-11-28,liga,565867,Ambos anotan,Sí,0.5962,modelo,1
+2026-11-28,liga,560652,Ganador,Leeds,0.6351,Kalshi + modelo,1
+2026-11-28,liga,560652,Doble oportunidad,Leeds o empate,0.8529,Kalshi + modelo,1
+2026-11-28,liga,560652,Goles,Más de 2.5,0.5255,modelo,1
+2026-11-28,liga,560652,Goles (línea segura),Más de 1.5,0.7761,modelo,1
+2026-11-28,liga,560652,Ambos anotan,Sí,0.5073,modelo,0
+2026-11-28,liga,401878331,Ganador,Dundee United,0.5908,casas + modelo,0
+2026-11-28,liga,401878331,Doble oportunidad,Dundee United o empate,0.8051,casas + modelo,0
+2026-11-28,liga,401878331,Goles,Menos de 2.5,0.5238,modelo,0
+2026-11-28,liga,401878331,Goles (línea segura),Más de 1.5,0.7597,modelo,1
+2026-11-28,liga,401878331,Ambos anotan,Sí,0.5326,modelo,1
+2026-11-28,liga,401880130,Ganador,Queens Park Rangers,0.4752,casas + modelo,0
+2026-11-28,liga,401880130,Doble oportunidad,Queens Park Rangers o Sheffield United (no empate),0.7449,casas + modelo,0
+2026-11-28,liga,401880130,Goles,Más de 2.5,0.5151,casas + modelo,0
+2026-11-28,liga,401880130,Goles (línea segura),Más de 1.5,0.7513,modelo,1
+2026-11-28,liga,401880130,Ambos anotan,Sí,0.5482,modelo,1
+2026-11-28,liga,401880132,Ganador,Millwall,0.4672,casas + modelo,0
+2026-11-28,liga,401880132,Doble oportunidad,Millwall o Burnley (no empate),0.763,casas + modelo,1
+2026-11-28,liga,401880132,Goles,Más de 2.5,0.6123,casas + modelo,0
+2026-11-28,liga,401880132,Goles (línea segura),Más de 1.5,0.7924,modelo,0
+2026-11-28,liga,401880132,Ambos anotan,Sí,0.5691,modelo,0
+2026-11-28,liga,401878327,Ganador,St Mirren,0.4153,casas + modelo,0
+2026-11-28,liga,401878327,Doble oportunidad,St Mirren o Kilmarnock (no empate),0.7466,casas + modelo,1
+2026-11-28,liga,401878327,Goles,Más de 2.5,0.6236,casas + modelo,1
+2026-11-28,liga,401878327,Goles (línea segura),Más de 1.5,0.7507,modelo,1
+2026-11-28,liga,401878327,Ambos anotan,Sí,0.5293,modelo,1
+2026-11-28,liga,401878332,Ganador,Aberdeen,0.5024,casas + modelo,1
+2026-11-28,liga,401878332,Doble oportunidad,Aberdeen o Dundee (no empate),0.7514,casas + modelo,1
+2026-11-28,liga,401878332,Goles,Más de 2.5,0.5672,casas + modelo,0
+2026-11-28,liga,401878332,Goles (línea segura),Más de 1.5,0.7823,modelo,1
+2026-11-28,liga,401878332,Ambos anotan,Sí,0.5287,modelo,0
