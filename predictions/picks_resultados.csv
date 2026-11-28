@@ -2523,3 +2523,8 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-11-28,liga,401885385,Goles,Más de 2.5,0.548,casas + modelo,0
 2026-11-28,liga,401885385,Goles (línea segura),Más de 1.5,0.7604,modelo,1
 2026-11-28,liga,401885385,Ambos anotan,Sí,0.533,modelo,1
+2026-11-28,liga,401933723,Ganador,Philadelphia Union,0.6062,casas + modelo,1
+2026-11-28,liga,401933723,Doble oportunidad,Philadelphia Union o empate,0.8149,casas + modelo,1
+2026-11-28,liga,401933723,Goles,Más de 2.5,0.632,modelo,0
+2026-11-28,liga,401933723,Goles (línea segura),Más de 1.5,0.8322,modelo,0
+2026-11-28,liga,401933723,Ambos anotan,Sí,0.6041,modelo,0
