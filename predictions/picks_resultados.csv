@@ -2488,3 +2488,38 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-11-28,liga,401878933,Goles,Más de 2.5,0.5272,casas + modelo,0
 2026-11-28,liga,401878933,Goles (línea segura),Más de 1.5,0.8522,modelo,0
 2026-11-28,liga,401878933,Ambos anotan,Sí,0.5406,modelo,0
+2026-11-28,liga,564762,Ganador,Real Madrid,0.8678,Kalshi + modelo,0
+2026-11-28,liga,564762,Doble oportunidad,Real Madrid o empate,0.9556,Kalshi + modelo,0
+2026-11-28,liga,564762,Goles,Más de 2.5,0.6042,modelo,1
+2026-11-28,liga,564762,Goles (línea segura),Más de 1.5,0.8231,modelo,1
+2026-11-28,liga,564762,Ambos anotan,Sí,0.5084,modelo,1
+2026-11-28,club,401934491,Ganador,Riviera,0.4039,modelo,1
+2026-11-28,club,401934491,Doble oportunidad,Puissalicon Magalas o Riviera (no empate),0.7587,modelo,1
+2026-11-28,club,401934491,Goles,Más de 2.5,0.621,modelo,1
+2026-11-28,club,401934491,Goles (línea segura),Más de 1.5,0.8375,modelo,1
+2026-11-28,club,401934491,Ambos anotan,Sí,0.6451,modelo,1
+2026-11-28,liga,401875530,Ganador,SC Cambuur,0.5526,casas + modelo,0
+2026-11-28,liga,401875530,Doble oportunidad,SC Cambuur o Sparta Rotterdam (no empate),0.7907,casas + modelo,0
+2026-11-28,liga,401875530,Goles,Más de 2.5,0.6796,modelo,1
+2026-11-28,liga,401875530,Goles (línea segura),Más de 1.5,0.8921,modelo,1
+2026-11-28,liga,401875530,Ambos anotan,Sí,0.6735,modelo,1
+2026-11-28,liga,401883100,Ganador,Real Valladolid,0.5626,casas + modelo,1
+2026-11-28,liga,401883100,Doble oportunidad,Real Valladolid o empate,0.7935,casas + modelo,1
+2026-11-28,liga,401883100,Goles,Más de 2.5,0.5505,casas + modelo,1
+2026-11-28,liga,401883100,Goles (línea segura),Más de 1.5,0.7943,modelo,1
+2026-11-28,liga,401883100,Ambos anotan,Sí,0.5748,modelo,1
+2026-11-28,club,401912519,Ganador,Palmeiras,0.4984,casas + modelo,1
+2026-11-28,club,401912519,Doble oportunidad,Palmeiras o empate,0.8096,casas + modelo,1
+2026-11-28,club,401912519,Goles,Menos de 2.5,0.6286,casas + modelo,1
+2026-11-28,club,401912519,Goles (línea segura),Más de 1.5,0.7626,modelo,0
+2026-11-28,club,401912519,Ambos anotan,No,0.5117,modelo,1
+2026-11-28,club,401934485,Ganador,Bressuire,0.3758,modelo,1
+2026-11-28,club,401934485,Doble oportunidad,Bressuire o La Baule-Le Pouliguen (no empate),0.7475,modelo,1
+2026-11-28,club,401934485,Goles,Más de 2.5,0.5728,modelo,0
+2026-11-28,club,401934485,Goles (línea segura),Más de 1.5,0.8071,modelo,0
+2026-11-28,club,401934485,Ambos anotan,Sí,0.6094,modelo,0
+2026-11-28,liga,401885385,Ganador,Vitória de Guimaraes,0.4974,casas + modelo,0
+2026-11-28,liga,401885385,Doble oportunidad,Vitória de Guimaraes o empate,0.7591,casas + modelo,1
+2026-11-28,liga,401885385,Goles,Más de 2.5,0.548,casas + modelo,0
+2026-11-28,liga,401885385,Goles (línea segura),Más de 1.5,0.7604,modelo,1
+2026-11-28,liga,401885385,Ambos anotan,Sí,0.533,modelo,1
