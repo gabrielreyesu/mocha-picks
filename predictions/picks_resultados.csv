@@ -2182,3 +2182,63 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-11-28,liga,401878332,Goles,Más de 2.5,0.5672,casas + modelo,0
 2026-11-28,liga,401878332,Goles (línea segura),Más de 1.5,0.7823,modelo,1
 2026-11-28,liga,401878332,Ambos anotan,Sí,0.5287,modelo,0
+2026-11-28,liga,401880134,Ganador,Derby County,0.4651,casas + modelo,0
+2026-11-28,liga,401880134,Doble oportunidad,Derby County o empate,0.7373,casas + modelo,1
+2026-11-28,liga,401880134,Goles,Menos de 2.5,0.5081,casas + modelo,1
+2026-11-28,liga,401880134,Goles (línea segura),Más de 1.5,0.7331,modelo,0
+2026-11-28,liga,401880134,Ambos anotan,Sí,0.5133,modelo,0
+2026-11-28,liga,401878328,Ganador,Rangers,0.8006,casas + modelo,1
+2026-11-28,liga,401878328,Doble oportunidad,Rangers o empate,0.929,casas + modelo,1
+2026-11-28,liga,401878328,Goles,Más de 2.5,0.5223,modelo,1
+2026-11-28,liga,401878328,Goles (línea segura),Más de 1.5,0.7968,modelo,1
+2026-11-28,liga,401878328,Ambos anotan,Sí,0.5166,modelo,1
+2026-11-28,liga,401880127,Ganador,West Bromwich Albion,0.5836,casas + modelo,1
+2026-11-28,liga,401880127,Doble oportunidad,West Bromwich Albion o empate,0.8172,casas + modelo,1
+2026-11-28,liga,401880127,Goles,Más de 2.5,0.5188,casas + modelo,0
+2026-11-28,liga,401880127,Goles (línea segura),Más de 1.5,0.755,modelo,0
+2026-11-28,liga,401880127,Ambos anotan,No,0.5078,modelo,1
+2026-11-28,liga,401880125,Ganador,Wrexham,0.4615,casas + modelo,1
+2026-11-28,liga,401880125,Doble oportunidad,Wrexham o empate,0.7485,casas + modelo,1
+2026-11-28,liga,401880125,Goles,Menos de 2.5,0.5871,casas + modelo,1
+2026-11-28,liga,401880125,Goles (línea segura),Más de 1.5,0.7182,modelo,0
+2026-11-28,liga,401880125,Ambos anotan,Sí,0.5098,modelo,0
+2026-11-28,liga,401878929,Ganador,KVC Westerlo,0.5628,casas + modelo,0
+2026-11-28,liga,401878929,Doble oportunidad,KVC Westerlo o empate,0.7882,casas + modelo,0
+2026-11-28,liga,401878929,Goles,Más de 2.5,0.5447,casas + modelo,0
+2026-11-28,liga,401878929,Goles (línea segura),Más de 1.5,0.8616,modelo,1
+2026-11-28,liga,401878929,Ambos anotan,Sí,0.6578,modelo,0
+2026-11-28,liga,401880126,Ganador,West Ham United,0.5933,casas + modelo,1
+2026-11-28,liga,401880126,Doble oportunidad,West Ham United o empate,0.8112,casas + modelo,1
+2026-11-28,liga,401880126,Goles,Más de 2.5,0.5572,casas + modelo,0
+2026-11-28,liga,401880126,Goles (línea segura),Más de 1.5,0.7962,modelo,0
+2026-11-28,liga,401880126,Ambos anotan,Sí,0.6051,modelo,0
+2026-11-28,liga,401880136,Ganador,Birmingham City,0.6623,casas + modelo,0
+2026-11-28,liga,401880136,Doble oportunidad,Birmingham City o empate,0.8512,casas + modelo,0
+2026-11-28,liga,401880136,Goles,Más de 2.5,0.6141,casas + modelo,1
+2026-11-28,liga,401880136,Goles (línea segura),Más de 1.5,0.8071,modelo,1
+2026-11-28,liga,401880136,Ambos anotan,Sí,0.578,modelo,1
+2026-11-28,liga,401882296,Ganador,Girona,0.4859,casas + modelo,0
+2026-11-28,liga,401882296,Doble oportunidad,Girona o empate,0.7648,casas + modelo,0
+2026-11-28,liga,401882296,Goles,Menos de 2.5,0.542,casas + modelo,0
+2026-11-28,liga,401882296,Goles (línea segura),Más de 1.5,0.7188,modelo,1
+2026-11-28,liga,401882296,Ambos anotan,Sí,0.5011,modelo,1
+2026-11-28,liga,401882297,Ganador,Albacete,0.4506,casas + modelo,1
+2026-11-28,liga,401882297,Doble oportunidad,Albacete o empate,0.7409,casas + modelo,1
+2026-11-28,liga,401882297,Goles,Menos de 2.5,0.5618,casas + modelo,0
+2026-11-28,liga,401882297,Goles (línea segura),Más de 1.5,0.7553,modelo,1
+2026-11-28,liga,401882297,Ambos anotan,Sí,0.5288,modelo,0
+2026-11-28,liga,401885392,Ganador,Arouca,0.6263,casas + modelo,0
+2026-11-28,liga,401885392,Doble oportunidad,Arouca o empate,0.8471,casas + modelo,1
+2026-11-28,liga,401885392,Goles,Más de 2.5,0.5332,casas + modelo,0
+2026-11-28,liga,401885392,Goles (línea segura),Más de 1.5,0.7523,modelo,0
+2026-11-28,liga,401885392,Ambos anotan,No,0.5137,modelo,1
+2026-11-28,liga,401885388,Ganador,Santa Clara,0.351,casas + modelo,1
+2026-11-28,liga,401885388,Doble oportunidad,Moreirense o Santa Clara (no empate),0.6815,casas + modelo,1
+2026-11-28,liga,401885388,Goles,Menos de 2.5,0.5898,casas + modelo,1
+2026-11-28,liga,401885388,Goles (línea segura),Más de 1.5,0.7095,modelo,1
+2026-11-28,liga,401885388,Ambos anotan,Sí,0.5058,modelo,0
+2026-11-28,liga,401875537,Ganador,Excelsior,0.4446,casas + modelo,1
+2026-11-28,liga,401875537,Doble oportunidad,Excelsior o Telstar (no empate),0.7408,casas + modelo,1
+2026-11-28,liga,401875537,Goles,Más de 2.5,0.5649,casas + modelo,0
+2026-11-28,liga,401875537,Goles (línea segura),Más de 1.5,0.8222,modelo,0
+2026-11-28,liga,401875537,Ambos anotan,Sí,0.6199,modelo,0
