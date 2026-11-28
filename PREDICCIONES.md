@@ -1,4 +1,4 @@
-# Mocha Picks — predicciones actualizadas 28 Nov 2026 12:34 (hora Chicago)
+# Mocha Picks — predicciones actualizadas 28 Nov 2026 12:55 (hora Chicago)
 
 📱 **Versión para el teléfono:** https://gabrielreyesu.github.io/mocha-picks/ (tarjetas, filtros por deporte y día, buscador).
 
@@ -273,9 +273,9 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 
 | Hora (Chicago) | Competición | Partido | Mercado | Pick | Probabilidad | Confianza | Fuente | Kalshi |
 |---|---|---|---|---|---|---|---|---|
-| Sat 28 Nov 13:30 | 2. Bundesliga | VfL Osnabruck vs Hannover 96 | Ganador | Hannover 96 | 46% | Baja | casas + modelo | — |
-| Sat 28 Nov 13:30 | 2. Bundesliga | VfL Osnabruck vs Hannover 96 | Doble oportunidad | VfL Osnabruck o Hannover 96 (no empate) | 73% | Alta | casas + modelo | — |
-| Sat 28 Nov 13:30 | 2. Bundesliga | VfL Osnabruck vs Hannover 96 | Goles | Más de 2.5 | 54% | Baja | casas + modelo | — |
+| Sat 28 Nov 13:30 | 2. Bundesliga | VfL Osnabruck vs Hannover 96 | Ganador | Hannover 96 | 47% | Baja | casas + modelo | — |
+| Sat 28 Nov 13:30 | 2. Bundesliga | VfL Osnabruck vs Hannover 96 | Doble oportunidad | VfL Osnabruck o Hannover 96 (no empate) | 74% | Alta | casas + modelo | — |
+| Sat 28 Nov 13:30 | 2. Bundesliga | VfL Osnabruck vs Hannover 96 | Goles | Más de 2.5 | 55% | Media | casas + modelo | — |
 | Sat 28 Nov 13:30 | 2. Bundesliga | VfL Osnabruck vs Hannover 96 | Goles (línea segura) | Más de 1.5 | 76% | Alta | modelo | — |
 | Sat 28 Nov 13:30 | 2. Bundesliga | VfL Osnabruck vs Hannover 96 | Ambos anotan | Sí | 57% | Media | modelo | — |
 | Sat 28 Nov 13:30 | MLS | Houston Dynamo FC vs San Jose Earthquakes | Ganador | Houston Dynamo FC | 43% | Baja | casas + modelo | — |
@@ -373,8 +373,8 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Sat 28 Nov 14:00 | Copa de Francia | Reipertswiller vs Sundhoffen | Goles | Más de 2.5 | 51% | Baja | modelo | — |
 | Sat 28 Nov 14:00 | Copa de Francia | Reipertswiller vs Sundhoffen | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
 | Sat 28 Nov 14:00 | Copa de Francia | Reipertswiller vs Sundhoffen | Ambos anotan | Sí | 56% | Media | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Vannes OC vs Concarneau | Ganador | Concarneau | 48% | Baja | casas + modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Vannes OC vs Concarneau | Doble oportunidad | Vannes OC o Concarneau (no empate) | 77% | Alta | casas + modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Vannes OC vs Concarneau | Ganador | Concarneau | 45% | Baja | casas + modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Vannes OC vs Concarneau | Doble oportunidad | Vannes OC o Concarneau (no empate) | 76% | Alta | casas + modelo | — |
 | Sat 28 Nov 14:00 | Copa de Francia | Vannes OC vs Concarneau | Goles | Más de 2.5 | 67% | Media | modelo | — |
 | Sat 28 Nov 14:00 | Copa de Francia | Vannes OC vs Concarneau | Goles (línea segura) | Más de 1.5 | 86% | Alta | modelo | — |
 | Sat 28 Nov 14:00 | Copa de Francia | Vannes OC vs Concarneau | Ambos anotan | Sí | 68% | Media | modelo | — |
@@ -493,7 +493,7 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Sat 28 Nov 14:00 | Copa de Francia | Le Poire SV vs Sablé FC | Goles | Más de 2.5 | 64% | Media | modelo | — |
 | Sat 28 Nov 14:00 | Copa de Francia | Le Poire SV vs Sablé FC | Goles (línea segura) | Más de 1.5 | 85% | Alta | modelo | — |
 | Sat 28 Nov 14:00 | Copa de Francia | Le Poire SV vs Sablé FC | Ambos anotan | Sí | 66% | Media | modelo | — |
-| Sat 28 Nov 14:00 | Copa Libertadores | Palmeiras vs Estudiantes de La Plata | Ganador | Palmeiras | 48% | Baja | casas + modelo | — |
+| Sat 28 Nov 14:00 | Copa Libertadores | Palmeiras vs Estudiantes de La Plata | Ganador | Palmeiras | 49% | Baja | casas + modelo | — |
 | Sat 28 Nov 14:00 | Copa Libertadores | Palmeiras vs Estudiantes de La Plata | Doble oportunidad | Palmeiras o empate | 80% | Alta | casas + modelo | — |
 | Sat 28 Nov 14:00 | Copa Libertadores | Palmeiras vs Estudiantes de La Plata | Goles | Menos de 2.5 | 63% | Media | casas + modelo | — |
 | Sat 28 Nov 14:00 | Copa Libertadores | Palmeiras vs Estudiantes de La Plata | Goles (línea segura) | Más de 1.5 | 76% | Alta | modelo | — |
@@ -780,7 +780,7 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Sun 29 Nov 10:15 | Ligue 1 | Toulouse vs Rennes | Goles | Más de 2.5 | 59% | Media | modelo | — |
 | Sun 29 Nov 10:15 | Ligue 1 | Toulouse vs Rennes | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |
 | Sun 29 Nov 10:15 | Ligue 1 | Toulouse vs Rennes | Ambos anotan | Sí | 58% | Media | modelo | — |
-| Sun 29 Nov 10:15 | Serie B | Sampdoria vs Cremonese | Ganador | Cremonese | 36% | Baja | casas + modelo | — |
+| Sun 29 Nov 10:15 | Serie B | Sampdoria vs Cremonese | Ganador | Cremonese | 37% | Baja | casas + modelo | — |
 | Sun 29 Nov 10:15 | Serie B | Sampdoria vs Cremonese | Doble oportunidad | Sampdoria o Cremonese (no empate) | 69% | Media | casas + modelo | — |
 | Sun 29 Nov 10:15 | Serie B | Sampdoria vs Cremonese | Goles | Menos de 2.5 | 54% | Baja | casas + modelo | — |
 | Sun 29 Nov 10:15 | Serie B | Sampdoria vs Cremonese | Goles (línea segura) | Más de 1.5 | 73% | Alta | modelo | — |
@@ -810,7 +810,7 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Sun 29 Nov 11:30 | Liga de Bélgica | Standard Liege vs Club Brugge | Goles | Más de 2.5 | 63% | Media | modelo | — |
 | Sun 29 Nov 11:30 | Liga de Bélgica | Standard Liege vs Club Brugge | Goles (línea segura) | Más de 1.5 | 86% | Alta | modelo | — |
 | Sun 29 Nov 11:30 | Liga de Bélgica | Standard Liege vs Club Brugge | Ambos anotan | Sí | 58% | Media | modelo | — |
-| Sun 29 Nov 11:30 | LaLiga 2 | Cádiz vs Córdoba | Ganador | Córdoba | 46% | Baja | casas + modelo | — |
+| Sun 29 Nov 11:30 | LaLiga 2 | Cádiz vs Córdoba | Ganador | Córdoba | 45% | Baja | casas + modelo | — |
 | Sun 29 Nov 11:30 | LaLiga 2 | Cádiz vs Córdoba | Doble oportunidad | Cádiz o Córdoba (no empate) | 75% | Alta | casas + modelo | — |
 | Sun 29 Nov 11:30 | LaLiga 2 | Cádiz vs Córdoba | Goles | Más de 2.5 | 54% | Baja | modelo | — |
 | Sun 29 Nov 11:30 | LaLiga 2 | Cádiz vs Córdoba | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
@@ -842,13 +842,13 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Sun 29 Nov 12:00 | NFL | New York Giants en Indianapolis Colts | Total de puntos | Más de 41.5 | 50% | Baja | casas | 52¢ |
 | Sun 29 Nov 12:00 | NFL | New York Giants en Indianapolis Colts | Puntos (línea segura) | Menos de 51.5 | 78% | Alta | casas | 78¢ |
 | Sun 29 Nov 12:00 | Liga Portugal | Gil Vicente vs Estoril | Ganador | Gil Vicente | 56% | Media | casas + modelo | — |
-| Sun 29 Nov 12:00 | Liga Portugal | Gil Vicente vs Estoril | Doble oportunidad | Gil Vicente o empate | 80% | Alta | casas + modelo | — |
-| Sun 29 Nov 12:00 | Liga Portugal | Gil Vicente vs Estoril | Goles | Más de 2.5 | 50% | Baja | casas + modelo | — |
+| Sun 29 Nov 12:00 | Liga Portugal | Gil Vicente vs Estoril | Doble oportunidad | Gil Vicente o empate | 81% | Alta | casas + modelo | — |
+| Sun 29 Nov 12:00 | Liga Portugal | Gil Vicente vs Estoril | Goles | Más de 2.5 | 51% | Baja | casas + modelo | — |
 | Sun 29 Nov 12:00 | Liga Portugal | Gil Vicente vs Estoril | Goles (línea segura) | Más de 1.5 | 70% | Alta | modelo | — |
 | Sun 29 Nov 12:00 | Liga Portugal | Gil Vicente vs Estoril | Ambos anotan | No | 55% | Baja | modelo | — |
 | Sun 29 Nov 12:15 | Liga de Bélgica | Union St.-Gilloise vs KAA Gent | Ganador | Union St.-Gilloise | 71% | Alta | casas + modelo | — |
 | Sun 29 Nov 12:15 | Liga de Bélgica | Union St.-Gilloise vs KAA Gent | Doble oportunidad | Union St.-Gilloise o empate | 89% | Alta | casas + modelo | — |
-| Sun 29 Nov 12:15 | Liga de Bélgica | Union St.-Gilloise vs KAA Gent | Goles | Más de 2.5 | 55% | Baja | casas + modelo | — |
+| Sun 29 Nov 12:15 | Liga de Bélgica | Union St.-Gilloise vs KAA Gent | Goles | Más de 2.5 | 54% | Baja | casas + modelo | — |
 | Sun 29 Nov 12:15 | Liga de Bélgica | Union St.-Gilloise vs KAA Gent | Goles (línea segura) | Más de 1.5 | 82% | Alta | modelo | — |
 | Sun 29 Nov 12:15 | Liga de Bélgica | Union St.-Gilloise vs KAA Gent | Ambos anotan | Sí | 51% | Baja | modelo | — |
 | Sun 29 Nov 12:30 | Bundesliga | Dortmund vs Leverkusen | Ganador | Dortmund | 46% | Baja | Kalshi + modelo | 44¢ |
@@ -856,7 +856,7 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Sun 29 Nov 12:30 | Bundesliga | Dortmund vs Leverkusen | Goles | Más de 2.5 | 64% | Media | modelo | — |
 | Sun 29 Nov 12:30 | Bundesliga | Dortmund vs Leverkusen | Goles (línea segura) | Más de 1.5 | 85% | Alta | modelo | — |
 | Sun 29 Nov 12:30 | Bundesliga | Dortmund vs Leverkusen | Ambos anotan | Sí | 61% | Media | modelo | — |
-| Sun 29 Nov 12:30 | Serie B | Arezzo vs Pisa | Ganador | Pisa | 50% | Baja | casas + modelo | — |
+| Sun 29 Nov 12:30 | Serie B | Arezzo vs Pisa | Ganador | Pisa | 51% | Baja | casas + modelo | — |
 | Sun 29 Nov 12:30 | Serie B | Arezzo vs Pisa | Doble oportunidad | Pisa o empate | 77% | Alta | casas + modelo | — |
 | Sun 29 Nov 12:30 | Serie B | Arezzo vs Pisa | Goles | Más de 2.5 | 50% | Baja | casas + modelo | — |
 | Sun 29 Nov 12:30 | Serie B | Arezzo vs Pisa | Goles (línea segura) | Más de 1.5 | 75% | Alta | modelo | — |

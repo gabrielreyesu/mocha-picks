@@ -2257,3 +2257,8 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-11-28,liga,401899524,Goles,Menos de 2.5,0.5538,casas + modelo,1
 2026-11-28,liga,401899524,Goles (línea segura),Más de 1.5,0.7587,modelo,1
 2026-11-28,liga,401899524,Ambos anotan,Sí,0.5478,modelo,1
+2026-11-28,liga,558514,Ganador,Lazio,0.4781,Kalshi + modelo,1
+2026-11-28,liga,558514,Doble oportunidad,Lazio o empate,0.7588,Kalshi + modelo,1
+2026-11-28,liga,558514,Goles,Menos de 2.5,0.5002,modelo,0
+2026-11-28,liga,558514,Goles (línea segura),Más de 1.5,0.7435,modelo,1
+2026-11-28,liga,558514,Ambos anotan,Sí,0.5361,modelo,1
