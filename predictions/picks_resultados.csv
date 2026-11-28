@@ -2242,3 +2242,18 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-11-28,liga,401875537,Goles,Más de 2.5,0.5649,casas + modelo,0
 2026-11-28,liga,401875537,Goles (línea segura),Más de 1.5,0.8222,modelo,0
 2026-11-28,liga,401875537,Ambos anotan,Sí,0.6199,modelo,0
+2026-11-28,liga,401888368,Ganador,Amed SFK,0.4629,casas + modelo,1
+2026-11-28,liga,401888368,Doble oportunidad,Gaziantep FK o Amed SFK (no empate),0.7324,casas + modelo,1
+2026-11-28,liga,401888368,Goles,Menos de 2.5,0.5031,casas + modelo,0
+2026-11-28,liga,401888368,Goles (línea segura),Más de 1.5,0.78,modelo,1
+2026-11-28,liga,401888368,Ambos anotan,Sí,0.5785,modelo,1
+2026-11-28,liga,559612,Ganador,Lens,0.5703,Kalshi + modelo,1
+2026-11-28,liga,559612,Doble oportunidad,Lens o empate,0.8057,Kalshi + modelo,1
+2026-11-28,liga,559612,Goles,Más de 2.5,0.5196,modelo,1
+2026-11-28,liga,559612,Goles (línea segura),Más de 1.5,0.7557,modelo,1
+2026-11-28,liga,559612,Ambos anotan,Sí,0.5355,modelo,1
+2026-11-28,liga,401899524,Ganador,Cesena,0.3749,casas + modelo,0
+2026-11-28,liga,401899524,Doble oportunidad,Vicenza o Cesena (no empate),0.6921,casas + modelo,0
+2026-11-28,liga,401899524,Goles,Menos de 2.5,0.5538,casas + modelo,1
+2026-11-28,liga,401899524,Goles (línea segura),Más de 1.5,0.7587,modelo,1
+2026-11-28,liga,401899524,Ambos anotan,Sí,0.5478,modelo,1
