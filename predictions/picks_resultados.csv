@@ -2107,3 +2107,8 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-11-28,liga,401883101,Goles,Más de 2.5,0.572,casas + modelo,1
 2026-11-28,liga,401883101,Goles (línea segura),Más de 1.5,0.7825,modelo,1
 2026-11-28,liga,401883101,Ambos anotan,Sí,0.5305,modelo,1
+2026-11-28,liga,564760,Ganador,Betis,0.6605,Kalshi + modelo,0
+2026-11-28,liga,564760,Doble oportunidad,Betis o empate,0.8563,Kalshi + modelo,0
+2026-11-28,liga,564760,Goles,Más de 2.5,0.5202,modelo,0
+2026-11-28,liga,564760,Goles (línea segura),Más de 1.5,0.7703,modelo,0
+2026-11-28,liga,564760,Ambos anotan,Sí,0.5176,modelo,0
