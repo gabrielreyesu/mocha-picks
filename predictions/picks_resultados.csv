@@ -2438,3 +2438,18 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-11-28,club,401934483,Goles,Más de 2.5,0.5707,modelo,1
 2026-11-28,club,401934483,Goles (línea segura),Más de 1.5,0.8057,modelo,1
 2026-11-28,club,401934483,Ambos anotan,Sí,0.6077,modelo,1
+2026-11-28,liga,401885039,Ganador,Hannover 96,0.4724,casas + modelo,1
+2026-11-28,liga,401885039,Doble oportunidad,VfL Osnabruck o Hannover 96 (no empate),0.7401,casas + modelo,1
+2026-11-28,liga,401885039,Goles,Más de 2.5,0.554,casas + modelo,0
+2026-11-28,liga,401885039,Goles (línea segura),Más de 1.5,0.7624,modelo,0
+2026-11-28,liga,401885039,Ambos anotan,Sí,0.5715,modelo,0
+2026-11-28,club,401934501,Ganador,AS Etoile Matoury,0.4088,modelo,0
+2026-11-28,club,401934501,Doble oportunidad,AS Etoile Matoury o FC Fleury 91 (no empate),0.7511,modelo,1
+2026-11-28,club,401934501,Goles,Más de 2.5,0.5854,modelo,1
+2026-11-28,club,401934501,Goles (línea segura),Más de 1.5,0.8153,modelo,1
+2026-11-28,club,401934501,Ambos anotan,Sí,0.618,modelo,1
+2026-11-28,club,401934506,Ganador,Concarneau,0.454,casas + modelo,1
+2026-11-28,club,401934506,Doble oportunidad,Vannes OC o Concarneau (no empate),0.7614,casas + modelo,1
+2026-11-28,club,401934506,Goles,Más de 2.5,0.6661,modelo,1
+2026-11-28,club,401934506,Goles (línea segura),Más de 1.5,0.8639,modelo,1
+2026-11-28,club,401934506,Ambos anotan,Sí,0.6798,modelo,1
