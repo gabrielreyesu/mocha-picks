@@ -2062,3 +2062,48 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-11-27,liga,401933725,Goles,Más de 2.5,0.577,casas + modelo,0
 2026-11-27,liga,401933725,Goles (línea segura),Más de 1.5,0.7722,modelo,0
 2026-11-27,liga,401933725,Ambos anotan,Sí,0.5455,modelo,0
+2026-11-28,liga,401885043,Ganador,Kaiserslautern,0.3763,casas + modelo,0
+2026-11-28,liga,401885043,Doble oportunidad,Holstein Kiel o Kaiserslautern (no empate),0.7329,casas + modelo,1
+2026-11-28,liga,401885043,Goles,Más de 2.5,0.5946,casas + modelo,1
+2026-11-28,liga,401885043,Goles (línea segura),Más de 1.5,0.676,modelo,1
+2026-11-28,liga,401885043,Ambos anotan,No,0.5365,modelo,1
+2026-11-28,liga,401885044,Ganador,St. Pauli,0.4172,casas + modelo,0
+2026-11-28,liga,401885044,Doble oportunidad,Dynamo Dresden o St. Pauli (no empate),0.7421,casas + modelo,1
+2026-11-28,liga,401885044,Goles,Más de 2.5,0.576,casas + modelo,1
+2026-11-28,liga,401885044,Goles (línea segura),Más de 1.5,0.7894,modelo,1
+2026-11-28,liga,401885044,Ambos anotan,Sí,0.5555,modelo,1
+2026-11-28,liga,401885046,Ganador,Hertha Berlin,0.7343,casas + modelo,1
+2026-11-28,liga,401885046,Doble oportunidad,Hertha Berlin o empate,0.8924,casas + modelo,1
+2026-11-28,liga,401885046,Goles,Más de 2.5,0.6347,modelo,1
+2026-11-28,liga,401885046,Goles (línea segura),Más de 1.5,0.8468,modelo,1
+2026-11-28,liga,401885046,Ambos anotan,Sí,0.5415,modelo,0
+2026-11-28,liga,401900442,Ganador,Al Nassr,0.8321,casas + modelo,1
+2026-11-28,liga,401900442,Doble oportunidad,Al Nassr o empate,0.9386,casas + modelo,1
+2026-11-28,liga,401900442,Goles,Más de 2.5,0.6318,modelo,0
+2026-11-28,liga,401900442,Goles (línea segura),Más de 1.5,0.8311,modelo,0
+2026-11-28,liga,401900442,Ambos anotan,Sí,0.5407,modelo,0
+2026-11-28,liga,401880131,Ganador,Norwich City,0.5911,casas + modelo,0
+2026-11-28,liga,401880131,Doble oportunidad,Norwich City o empate,0.8092,casas + modelo,1
+2026-11-28,liga,401880131,Goles,Más de 2.5,0.5938,casas + modelo,0
+2026-11-28,liga,401880131,Goles (línea segura),Más de 1.5,0.8042,modelo,1
+2026-11-28,liga,401880131,Ambos anotan,Sí,0.59,modelo,1
+2026-11-28,liga,401880135,Ganador,Blackburn Rovers,0.4967,casas + modelo,1
+2026-11-28,liga,401880135,Doble oportunidad,Blackburn Rovers o empate,0.7561,casas + modelo,1
+2026-11-28,liga,401880135,Goles,Más de 2.5,0.5175,casas + modelo,0
+2026-11-28,liga,401880135,Goles (línea segura),Más de 1.5,0.7607,modelo,0
+2026-11-28,liga,401880135,Ambos anotan,Sí,0.5172,modelo,0
+2026-11-28,liga,401880133,Ganador,Wolverhampton Wanderers,0.6366,casas + modelo,0
+2026-11-28,liga,401880133,Doble oportunidad,Wolverhampton Wanderers o empate,0.8503,casas + modelo,1
+2026-11-28,liga,401880133,Goles,Más de 2.5,0.5327,casas + modelo,0
+2026-11-28,liga,401880133,Goles (línea segura),Más de 1.5,0.7328,modelo,0
+2026-11-28,liga,401880133,Ambos anotan,Sí,0.526,modelo,0
+2026-11-28,liga,401888236,Ganador,Samsunspor,0.5087,casas + modelo,1
+2026-11-28,liga,401888236,Doble oportunidad,Samsunspor o empate,0.7628,casas + modelo,1
+2026-11-28,liga,401888236,Goles,Más de 2.5,0.5236,casas + modelo,1
+2026-11-28,liga,401888236,Goles (línea segura),Más de 1.5,0.7684,modelo,1
+2026-11-28,liga,401888236,Ambos anotan,Sí,0.5693,modelo,1
+2026-11-28,liga,401883101,Ganador,Las Palmas,0.4545,casas + modelo,1
+2026-11-28,liga,401883101,Doble oportunidad,Las Palmas o FC Andorra (no empate),0.7362,casas + modelo,1
+2026-11-28,liga,401883101,Goles,Más de 2.5,0.572,casas + modelo,1
+2026-11-28,liga,401883101,Goles (línea segura),Más de 1.5,0.7825,modelo,1
+2026-11-28,liga,401883101,Ambos anotan,Sí,0.5305,modelo,1
