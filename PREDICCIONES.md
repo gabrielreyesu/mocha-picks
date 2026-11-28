@@ -1,4 +1,4 @@
-# Mocha Picks — predicciones actualizadas 28 Nov 2026 11:51 (hora Chicago)
+# Mocha Picks — predicciones actualizadas 28 Nov 2026 12:34 (hora Chicago)
 
 📱 **Versión para el teléfono:** https://gabrielreyesu.github.io/mocha-picks/ (tarjetas, filtros por deporte y día, buscador).
 
@@ -18,50 +18,50 @@
 | Fecha (hora Chicago) | Partido | Favorito del modelo | Modelo | Kalshi | Polymarket | Casas | Diferencia esperada | Total esperado | Bajas: local / visita |
 |---|---|---|---|---|---|---|---|---|---|
 | Sat 28 Nov 16:00 | Orlando Magic en Washington Wizards | Orlando Magic | 70% | 60% | 60% | 61% | 6.0 pts | 227 pts | 4 / 5 |
-| Sat 28 Nov 17:00 | Brooklyn Nets en Charlotte Hornets | Charlotte Hornets | 71% | 70% | — | 68% | 6.1 pts | 221 pts | 3 / 2 |
-| Sat 28 Nov 19:00 | Indiana Pacers en Chicago Bulls | Chicago Bulls | 61% | 55% | 55% | 55% | 3.0 pts | 236 pts | 2 / 3 |
+| Sat 28 Nov 17:00 | Brooklyn Nets en Charlotte Hornets | Charlotte Hornets | 71% | 71% | — | 70% | 6.1 pts | 221 pts | 3 / 2 |
+| Sat 28 Nov 19:00 | Indiana Pacers en Chicago Bulls | Chicago Bulls | 61% | 50% | 52% | 51% | 3.0 pts | 236 pts | 2 / 3 |
 | Sat 28 Nov 19:00 | Oklahoma City Thunder en Milwaukee Bucks | Oklahoma City Thunder | 84% | 82% | 82% | 82% | 12.5 pts | 228 pts | 1 / 7 |
 | Sat 28 Nov 19:30 | Philadelphia 76ers en Houston Rockets | Houston Rockets | 62% | 82% | 82% | 81% | 3.9 pts | 233 pts | 0 / 3 |
-| Sun 29 Nov 14:30 | Miami Heat en Cleveland Cavaliers | Cleveland Cavaliers | 59% | 52% | 52% | — | 2.6 pts | 243 pts | 2 / 0 |
-| Sun 29 Nov 15:00 | Los Angeles Lakers en Memphis Grizzlies | Los Angeles Lakers | 57% | 59% | 60% | — | 1.6 pts | 237 pts | 6 / 0 |
-| Sun 29 Nov 15:00 | Boston Celtics en San Antonio Spurs | San Antonio Spurs | 66% | 63% | 62% | — | 4.8 pts | 221 pts | 3 / 1 |
+| Sun 29 Nov 14:30 | Miami Heat en Cleveland Cavaliers | Cleveland Cavaliers | 59% | 50% | 52% | — | 2.6 pts | 243 pts | 2 / 0 |
+| Sun 29 Nov 15:00 | Los Angeles Lakers en Memphis Grizzlies | Los Angeles Lakers | 57% | 58% | 60% | — | 1.6 pts | 237 pts | 6 / 0 |
+| Sun 29 Nov 15:00 | Boston Celtics en San Antonio Spurs | San Antonio Spurs | 66% | 62% | 62% | — | 4.8 pts | 221 pts | 3 / 1 |
 | Sun 29 Nov 16:00 | Phoenix Suns en Utah Jazz | Phoenix Suns | 68% | 66% | 66% | — | 5.3 pts | 228 pts | 3 / 1 |
-| Sun 29 Nov 17:00 | Denver Nuggets en Toronto Raptors | Denver Nuggets | 55% | 62% | 62% | — | 1.5 pts | 227 pts | 3 / 0 |
+| Sun 29 Nov 17:00 | Denver Nuggets en Toronto Raptors | Denver Nuggets | 55% | 62% | 60% | — | 1.5 pts | 227 pts | 3 / 0 |
 | Sun 29 Nov 17:00 | New Orleans Pelicans en Portland Trail Blazers | Portland Trail Blazers | 83% | 82% | 82% | — | 11.8 pts | 234 pts | 5 / 3 |
-| Sun 29 Nov 17:00 | Orlando Magic en Detroit Pistons | Detroit Pistons | 68% | 70% | 72% | — | 5.7 pts | 224 pts | 5 / 5 |
+| Sun 29 Nov 17:00 | Orlando Magic en Detroit Pistons | Detroit Pistons | 68% | 70% | 70% | — | 5.7 pts | 224 pts | 5 / 5 |
 | Sun 29 Nov 17:00 | Atlanta Hawks en New York Knicks | New York Knicks | 74% | 70% | 70% | — | 7.6 pts | 223 pts | 4 / 5 |
 | Sun 29 Nov 19:30 | LA Clippers en Golden State Warriors | Golden State Warriors | 63% | 62% | 62% | — | 4.1 pts | 230 pts | 4 / 2 |
-| Sun 29 Nov 20:00 | Minnesota Timberwolves en Sacramento Kings | Minnesota Timberwolves | 80% | 80% | 80% | — | 10.3 pts | 226 pts | 2 / 4 |
+| Sun 29 Nov 20:00 | Minnesota Timberwolves en Sacramento Kings | Minnesota Timberwolves | 80% | 80% | 78% | — | 10.3 pts | 226 pts | 2 / 4 |
 | Mon 30 Nov 18:00 | Washington Wizards en Charlotte Hornets | Charlotte Hornets | 68% | 60% | 60% | — | 5.0 pts | 218 pts | 3 / 4 |
 | Mon 30 Nov 18:00 | Denver Nuggets en Detroit Pistons | Detroit Pistons | 62% | 54% | 55% | — | 3.7 pts | 230 pts | 5 / 0 |
 | Mon 30 Nov 18:30 | Oklahoma City Thunder en Brooklyn Nets | Oklahoma City Thunder | 81% | 75% | 76% | — | 10.5 pts | 231 pts | 2 / 7 |
-| Mon 30 Nov 18:30 | Los Angeles Lakers en Houston Rockets | Houston Rockets | 57% | 65% | 66% | — | 2.1 pts | 235 pts | 0 / 0 |
+| Mon 30 Nov 18:30 | Los Angeles Lakers en Houston Rockets | Houston Rockets | 57% | 66% | 66% | — | 2.1 pts | 235 pts | 0 / 0 |
 | Mon 30 Nov 19:00 | Boston Celtics en Dallas Mavericks | Boston Celtics | 68% | 60% | 60% | — | 5.7 pts | 220 pts | 4 / 1 |
-| Mon 30 Nov 19:00 | San Antonio Spurs en Milwaukee Bucks | San Antonio Spurs | 88% | 84% | 86% | — | 15.2 pts | 228 pts | 1 / 3 |
-| Mon 30 Nov 21:00 | New Orleans Pelicans en Sacramento Kings | Sacramento Kings | 57% | 47% | 48% | — | 2.0 pts | 235 pts | 2 / 3 |
-| Tue 01 Dec 18:00 | Memphis Grizzlies en Philadelphia 76ers | Philadelphia 76ers | 61% | 69% | 67% | — | 2.7 pts | 235 pts | 3 / 6 |
-| Tue 01 Dec 18:00 | Indiana Pacers en Cleveland Cavaliers | Cleveland Cavaliers | 76% | 72% | 73% | — | 8.5 pts | 233 pts | 2 / 3 |
+| Mon 30 Nov 19:00 | San Antonio Spurs en Milwaukee Bucks | San Antonio Spurs | 88% | 84% | 84% | — | 15.2 pts | 228 pts | 1 / 3 |
+| Mon 30 Nov 21:00 | New Orleans Pelicans en Sacramento Kings | Sacramento Kings | 57% | 47% | 46% | — | 2.0 pts | 235 pts | 2 / 3 |
+| Tue 01 Dec 18:00 | Memphis Grizzlies en Philadelphia 76ers | Philadelphia 76ers | 61% | 64% | 66% | — | 2.7 pts | 235 pts | 3 / 6 |
+| Tue 01 Dec 18:00 | Indiana Pacers en Cleveland Cavaliers | Cleveland Cavaliers | 76% | 73% | 74% | — | 8.5 pts | 233 pts | 2 / 3 |
 | Tue 01 Dec 18:30 | Atlanta Hawks en Miami Heat | Miami Heat | 56% | 62% | 61% | — | 1.8 pts | 239 pts | 0 / 5 |
-| Tue 01 Dec 19:00 | New York Knicks en Chicago Bulls | New York Knicks | 77% | 77% | 78% | — | 8.7 pts | 230 pts | 2 / 4 |
-| Tue 01 Dec 19:30 | Toronto Raptors en Houston Rockets | Houston Rockets | 74% | 70% | 68% | — | 7.7 pts | 228 pts | 0 / 3 |
-| Tue 01 Dec 20:00 | LA Clippers en Phoenix Suns | Phoenix Suns | 72% | 73% | 72% | — | 7.3 pts | 233 pts | 1 / 2 |
+| Tue 01 Dec 19:00 | New York Knicks en Chicago Bulls | New York Knicks | 77% | 77% | 76% | — | 8.7 pts | 230 pts | 2 / 4 |
+| Tue 01 Dec 19:30 | Toronto Raptors en Houston Rockets | Houston Rockets | 74% | 72% | 70% | — | 7.7 pts | 228 pts | 0 / 3 |
+| Tue 01 Dec 20:00 | LA Clippers en Phoenix Suns | Phoenix Suns | 72% | 70% | 69% | — | 7.3 pts | 233 pts | 1 / 2 |
 | Tue 01 Dec 21:00 | Utah Jazz en Golden State Warriors | Golden State Warriors | 72% | 70% | 71% | — | 6.9 pts | 223 pts | 4 / 3 |
-| Tue 01 Dec 22:00 | Minnesota Timberwolves en Portland Trail Blazers | Portland Trail Blazers | 52% | 56% | 54% | — | 0.6 pts | 228 pts | 5 / 4 |
+| Tue 01 Dec 22:00 | Minnesota Timberwolves en Portland Trail Blazers | Portland Trail Blazers | 52% | 56% | 53% | — | 0.6 pts | 228 pts | 5 / 4 |
 | Wed 02 Dec 18:00 | Memphis Grizzlies en Detroit Pistons | Detroit Pistons | 70% | — | 70% | — | 5.9 pts | 228 pts | 5 / 6 |
 | Wed 02 Dec 18:00 | Denver Nuggets en Philadelphia 76ers | Philadelphia 76ers | 56% | — | 48% | — | 1.6 pts | 237 pts | 3 / 0 |
 | Wed 02 Dec 18:30 | Charlotte Hornets en Boston Celtics | Boston Celtics | 82% | — | 81% | — | 11.6 pts | 212 pts | 1 / 3 |
 | Wed 02 Dec 19:00 | Brooklyn Nets en Oklahoma City Thunder | Oklahoma City Thunder | 85% | — | 77% | — | 12.8 pts | 230 pts | 7 / 2 |
 | Wed 02 Dec 19:00 | Los Angeles Lakers en New Orleans Pelicans | Los Angeles Lakers | 78% | — | 72% | — | 9.4 pts | 237 pts | 3 / 0 |
-| Wed 02 Dec 19:00 | New York Knicks en Milwaukee Bucks | New York Knicks | 87% | — | 71% | — | 13.7 pts | 222 pts | 1 / 4 |
-| Wed 02 Dec 19:00 | Orlando Magic en Dallas Mavericks | Dallas Mavericks | 58% | 52% | 50% | — | 2.6 pts | 222 pts | 4 / 5 |
+| Wed 02 Dec 19:00 | New York Knicks en Milwaukee Bucks | New York Knicks | 87% | — | 72% | — | 13.7 pts | 222 pts | 1 / 4 |
+| Wed 02 Dec 19:00 | Orlando Magic en Dallas Mavericks | Dallas Mavericks | 58% | 52% | 52% | — | 2.6 pts | 222 pts | 4 / 5 |
 | Wed 02 Dec 20:00 | Sacramento Kings en Phoenix Suns | Phoenix Suns | 83% | — | 74% | — | 11.7 pts | 230 pts | 1 / 2 |
 | Wed 02 Dec 21:30 | Minnesota Timberwolves en LA Clippers | Minnesota Timberwolves | 72% | — | 70% | — | 7.3 pts | 226 pts | 2 / 4 |
 | Thu 03 Dec 18:00 | Indiana Pacers en Atlanta Hawks | Atlanta Hawks | 78% | — | 74% | — | 9.0 pts | 231 pts | 5 / 3 |
 | Thu 03 Dec 18:30 | Washington Wizards en Miami Heat | Miami Heat | 81% | — | 74% | — | 10.7 pts | 236 pts | 0 / 4 |
 | Thu 03 Dec 19:00 | Cleveland Cavaliers en Chicago Bulls | Cleveland Cavaliers | 56% | — | 64% | — | 1.8 pts | 240 pts | 2 / 2 |
-| Thu 03 Dec 19:00 | Toronto Raptors en San Antonio Spurs | San Antonio Spurs | 83% | — | 80% | — | 12.0 pts | 225 pts | 3 / 3 |
+| Thu 03 Dec 19:00 | Toronto Raptors en San Antonio Spurs | San Antonio Spurs | 83% | — | 83% | — | 12.0 pts | 225 pts | 3 / 3 |
 | Thu 03 Dec 21:00 | Utah Jazz en Portland Trail Blazers | Portland Trail Blazers | 84% | — | 72% | — | 11.9 pts | 224 pts | 5 / 3 |
-| Thu 03 Dec 23:00 | Philadelphia 76ers en Atlanta Hawks | Atlanta Hawks | 55% | — | 48% | — | 1.5 pts | 230 pts | 5 / 3 |
+| Thu 03 Dec 23:00 | Philadelphia 76ers en Atlanta Hawks | Atlanta Hawks | 55% | — | 46% | — | 1.5 pts | 230 pts | 5 / 3 |
 | Fri 04 Dec 20:30 | San Antonio Spurs en Dallas Mavericks | San Antonio Spurs | 71% | — | 74% | — | 6.6 pts | 224 pts | 4 / 3 |
 
 ## NFL
@@ -72,13 +72,13 @@
 | Sun 29 Nov 12:00 | New York Giants en Indianapolis Colts | New York Giants | 68% | 70% | 70% | 70% | 4.6 pts | 42 pts | 8 / 2 |
 | Sun 29 Nov 12:00 | Tennessee Titans en Jacksonville Jaguars | Jacksonville Jaguars | 90% | 88% | 88% | 87% | 15.9 pts | 47 pts | 3 / 2 |
 | Sun 29 Nov 12:00 | New York Jets en Miami Dolphins | Miami Dolphins | 60% | 32% | 32% | 31% | 3.3 pts | 42 pts | 5 / 3 |
-| Sun 29 Nov 12:00 | Atlanta Falcons en Minnesota Vikings | Minnesota Vikings | 79% | 76% | 74% | 73% | 9.9 pts | 42 pts | 3 / 5 |
-| Sun 29 Nov 15:05 | New England Patriots en Los Angeles Chargers | New England Patriots | 66% | 58% | 58% | 58% | 4.3 pts | 44 pts | 6 / 5 |
+| Sun 29 Nov 12:00 | Atlanta Falcons en Minnesota Vikings | Minnesota Vikings | 79% | 74% | 74% | 73% | 9.9 pts | 42 pts | 3 / 5 |
+| Sun 29 Nov 15:05 | New England Patriots en Los Angeles Chargers | New England Patriots | 66% | 59% | 60% | 58% | 4.3 pts | 44 pts | 6 / 5 |
 | Sun 29 Nov 15:25 | Washington Commanders en Arizona Cardinals | Washington Commanders | 67% | 74% | 74% | 75% | 4.5 pts | 42 pts | 3 / 2 |
 | Sun 29 Nov 15:25 | Seattle Seahawks en San Francisco 49ers | San Francisco 49ers | 57% | 48% | 48% | 47% | 2.4 pts | 49 pts | 6 / 4 |
 | Sun 29 Nov 19:20 | Las Vegas Raiders en Cleveland Browns | Cleveland Browns | 71% | 68% | 68% | 68% | 6.6 pts | 47 pts | 2 / 5 |
 | Mon 30 Nov 19:15 | Carolina Panthers en Tampa Bay Buccaneers | Tampa Bay Buccaneers | 63% | 60% | 60% | 59% | 4.3 pts | 45 pts | 2 / 4 |
-| Thu 03 Dec 19:15 | Kansas City Chiefs en Los Angeles Rams | Los Angeles Rams | 55% | — | 50% | — | 2.0 pts | 46 pts | 8 / 8 |
+| Thu 03 Dec 19:15 | Kansas City Chiefs en Los Angeles Rams | Los Angeles Rams | 55% | — | 49% | — | 2.0 pts | 46 pts | 8 / 8 |
 
 ## Fútbol: ligas (Premier, La Liga, Serie A, Bundesliga, Ligue 1)
 | Fecha (hora Chicago) | Liga | Partido | Modelo: local / empate / visita | Kalshi: local / empate / visita | Goles: +1.5 / +2.5 / +3.5 | Ambos anotan | Gana por 2+: local / visita | Bajas: local / visita |
@@ -273,16 +273,6 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 
 | Hora (Chicago) | Competición | Partido | Mercado | Pick | Probabilidad | Confianza | Fuente | Kalshi |
 |---|---|---|---|---|---|---|---|---|
-| Sat 28 Nov 12:00 | Liga Portugal | Académico de Viseu vs Alverca | Ganador | Alverca | 35% | Baja | casas + modelo | — |
-| Sat 28 Nov 12:00 | Liga Portugal | Académico de Viseu vs Alverca | Doble oportunidad | Académico de Viseu o Alverca (no empate) | 70% | Alta | casas + modelo | — |
-| Sat 28 Nov 12:00 | Liga Portugal | Académico de Viseu vs Alverca | Goles | Menos de 2.5 | 52% | Baja | casas + modelo | — |
-| Sat 28 Nov 12:00 | Liga Portugal | Académico de Viseu vs Alverca | Goles (línea segura) | Más de 1.5 | 74% | Alta | modelo | — |
-| Sat 28 Nov 12:00 | Liga Portugal | Académico de Viseu vs Alverca | Ambos anotan | Sí | 52% | Baja | modelo | — |
-| Sat 28 Nov 12:30 | Serie B | Palermo vs Benevento | Ganador | Palermo | 54% | Baja | casas + modelo | — |
-| Sat 28 Nov 12:30 | Serie B | Palermo vs Benevento | Doble oportunidad | Palermo o empate | 78% | Alta | casas + modelo | — |
-| Sat 28 Nov 12:30 | Serie B | Palermo vs Benevento | Goles | Más de 2.5 | 52% | Baja | casas + modelo | — |
-| Sat 28 Nov 12:30 | Serie B | Palermo vs Benevento | Goles (línea segura) | Más de 1.5 | 85% | Alta | modelo | — |
-| Sat 28 Nov 12:30 | Serie B | Palermo vs Benevento | Ambos anotan | Sí | 55% | Media | modelo | — |
 | Sat 28 Nov 13:30 | 2. Bundesliga | VfL Osnabruck vs Hannover 96 | Ganador | Hannover 96 | 46% | Baja | casas + modelo | — |
 | Sat 28 Nov 13:30 | 2. Bundesliga | VfL Osnabruck vs Hannover 96 | Doble oportunidad | VfL Osnabruck o Hannover 96 (no empate) | 73% | Alta | casas + modelo | — |
 | Sat 28 Nov 13:30 | 2. Bundesliga | VfL Osnabruck vs Hannover 96 | Goles | Más de 2.5 | 54% | Baja | casas + modelo | — |
@@ -318,46 +308,151 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Sat 28 Nov 13:45 | Ligue 1 | Paris SG vs Lorient | Goles | Menos de 2.5 | 50% | Baja | modelo | — |
 | Sat 28 Nov 13:45 | Ligue 1 | Paris SG vs Lorient | Goles (línea segura) | Más de 1.5 | 75% | Alta | modelo | — |
 | Sat 28 Nov 13:45 | Ligue 1 | Paris SG vs Lorient | Ambos anotan | No | 50% | Baja | modelo | — |
-| Sat 28 Nov 13:45 | Liga de Bélgica | Royal Charleroi SC vs Waasland-Beveren | Ganador | Royal Charleroi SC | 63% | Media | casas + modelo | — |
-| Sat 28 Nov 13:45 | Liga de Bélgica | Royal Charleroi SC vs Waasland-Beveren | Doble oportunidad | Royal Charleroi SC o empate | 84% | Alta | casas + modelo | — |
-| Sat 28 Nov 13:45 | Liga de Bélgica | Royal Charleroi SC vs Waasland-Beveren | Goles | Más de 2.5 | 53% | Baja | casas + modelo | — |
-| Sat 28 Nov 13:45 | Liga de Bélgica | Royal Charleroi SC vs Waasland-Beveren | Goles (línea segura) | Más de 1.5 | 85% | Alta | modelo | — |
-| Sat 28 Nov 13:45 | Liga de Bélgica | Royal Charleroi SC vs Waasland-Beveren | Ambos anotan | Sí | 54% | Baja | modelo | — |
 | Sat 28 Nov 13:45 | Liga de Bélgica | Lommel SK vs Zulte-Waregem | Ganador | Zulte-Waregem | 42% | Baja | casas + modelo | — |
 | Sat 28 Nov 13:45 | Liga de Bélgica | Lommel SK vs Zulte-Waregem | Doble oportunidad | Lommel SK o Zulte-Waregem (no empate) | 74% | Alta | casas + modelo | — |
 | Sat 28 Nov 13:45 | Liga de Bélgica | Lommel SK vs Zulte-Waregem | Goles | Más de 2.5 | 55% | Media | casas + modelo | — |
 | Sat 28 Nov 13:45 | Liga de Bélgica | Lommel SK vs Zulte-Waregem | Goles (línea segura) | Más de 1.5 | 76% | Alta | modelo | — |
 | Sat 28 Nov 13:45 | Liga de Bélgica | Lommel SK vs Zulte-Waregem | Ambos anotan | Sí | 53% | Baja | modelo | — |
+| Sat 28 Nov 13:45 | Liga de Bélgica | Royal Charleroi SC vs Waasland-Beveren | Ganador | Royal Charleroi SC | 63% | Media | casas + modelo | — |
+| Sat 28 Nov 13:45 | Liga de Bélgica | Royal Charleroi SC vs Waasland-Beveren | Doble oportunidad | Royal Charleroi SC o empate | 84% | Alta | casas + modelo | — |
+| Sat 28 Nov 13:45 | Liga de Bélgica | Royal Charleroi SC vs Waasland-Beveren | Goles | Más de 2.5 | 53% | Baja | casas + modelo | — |
+| Sat 28 Nov 13:45 | Liga de Bélgica | Royal Charleroi SC vs Waasland-Beveren | Goles (línea segura) | Más de 1.5 | 85% | Alta | modelo | — |
+| Sat 28 Nov 13:45 | Liga de Bélgica | Royal Charleroi SC vs Waasland-Beveren | Ambos anotan | Sí | 54% | Baja | modelo | — |
 | Sat 28 Nov 14:00 | La Liga | Real Madrid vs Alaves | Ganador | Real Madrid | 87% | Alta | Kalshi + modelo | 84¢ |
 | Sat 28 Nov 14:00 | La Liga | Real Madrid vs Alaves | Doble oportunidad | Real Madrid o empate | 96% | Alta | Kalshi + modelo | — |
 | Sat 28 Nov 14:00 | La Liga | Real Madrid vs Alaves | Goles | Más de 2.5 | 60% | Media | modelo | — |
 | Sat 28 Nov 14:00 | La Liga | Real Madrid vs Alaves | Goles (línea segura) | Más de 1.5 | 82% | Alta | modelo | — |
 | Sat 28 Nov 14:00 | La Liga | Real Madrid vs Alaves | Ambos anotan | Sí | 51% | Baja | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Epinal vs SC Amiens | Ganador | SC Amiens | 49% | Baja | casas + modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Epinal vs SC Amiens | Doble oportunidad | SC Amiens o empate | 75% | Alta | casas + modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Epinal vs SC Amiens | Goles | Más de 2.5 | 57% | Media | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Epinal vs SC Amiens | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Epinal vs SC Amiens | Ambos anotan | Sí | 60% | Media | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Saint-Die Kellermann vs Sochaux | Ganador | Sochaux | 38% | Baja | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Saint-Die Kellermann vs Sochaux | Doble oportunidad | Saint-Die Kellermann o Sochaux (no empate) | 73% | Alta | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Saint-Die Kellermann vs Sochaux | Goles | Menos de 2.5 | 51% | Baja | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Saint-Die Kellermann vs Sochaux | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Saint-Die Kellermann vs Sochaux | Ambos anotan | Sí | 55% | Baja | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | AS Etoile Matoury vs FC Fleury 91 | Ganador | AS Etoile Matoury | 41% | Baja | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | AS Etoile Matoury vs FC Fleury 91 | Doble oportunidad | AS Etoile Matoury o FC Fleury 91 (no empate) | 75% | Alta | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | AS Etoile Matoury vs FC Fleury 91 | Goles | Más de 2.5 | 59% | Media | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | AS Etoile Matoury vs FC Fleury 91 | Goles (línea segura) | Más de 1.5 | 82% | Alta | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | AS Etoile Matoury vs FC Fleury 91 | Ambos anotan | Sí | 62% | Media | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Lannion vs Stade Laval | Ganador | Stade Laval | 45% | Baja | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Lannion vs Stade Laval | Doble oportunidad | Lannion o Stade Laval (no empate) | 75% | Alta | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Lannion vs Stade Laval | Goles | Más de 2.5 | 60% | Media | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Lannion vs Stade Laval | Goles (línea segura) | Más de 1.5 | 82% | Alta | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Lannion vs Stade Laval | Ambos anotan | Sí | 62% | Media | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Pontarlier vs Siroco Les Abymes | Ganador | Pontarlier | 39% | Baja | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Pontarlier vs Siroco Les Abymes | Doble oportunidad | Pontarlier o Siroco Les Abymes (no empate) | 75% | Alta | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Pontarlier vs Siroco Les Abymes | Goles | Más de 2.5 | 57% | Media | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Pontarlier vs Siroco Les Abymes | Goles (línea segura) | Más de 1.5 | 81% | Alta | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Pontarlier vs Siroco Les Abymes | Ambos anotan | Sí | 61% | Media | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Furiani-Agliani vs AS Nancy Lorraine | Ganador | AS Nancy Lorraine | 45% | Baja | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Furiani-Agliani vs AS Nancy Lorraine | Doble oportunidad | Furiani-Agliani o AS Nancy Lorraine (no empate) | 76% | Alta | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Furiani-Agliani vs AS Nancy Lorraine | Goles | Más de 2.5 | 61% | Media | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Furiani-Agliani vs AS Nancy Lorraine | Goles (línea segura) | Más de 1.5 | 83% | Alta | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Furiani-Agliani vs AS Nancy Lorraine | Ambos anotan | Sí | 63% | Media | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Le Pays Du Valois vs Valenciennes | Ganador | Le Pays Du Valois | 40% | Baja | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Le Pays Du Valois vs Valenciennes | Doble oportunidad | Le Pays Du Valois o Valenciennes (no empate) | 74% | Alta | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Le Pays Du Valois vs Valenciennes | Goles | Más de 2.5 | 55% | Media | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Le Pays Du Valois vs Valenciennes | Goles (línea segura) | Más de 1.5 | 79% | Alta | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Le Pays Du Valois vs Valenciennes | Ambos anotan | Sí | 59% | Media | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Racing Chambery vs Anglet Genets | Ganador | Anglet Genets | 38% | Baja | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Racing Chambery vs Anglet Genets | Doble oportunidad | Racing Chambery o Anglet Genets (no empate) | 76% | Alta | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Racing Chambery vs Anglet Genets | Goles | Más de 2.5 | 62% | Media | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Racing Chambery vs Anglet Genets | Goles (línea segura) | Más de 1.5 | 83% | Alta | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Racing Chambery vs Anglet Genets | Ambos anotan | Sí | 64% | Media | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | US Feurs vs Annecy | Ganador | Annecy | 65% | Media | casas + modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | US Feurs vs Annecy | Doble oportunidad | US Feurs o Annecy (no empate) | 83% | Alta | casas + modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | US Feurs vs Annecy | Goles | Más de 2.5 | 59% | Media | casas + modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | US Feurs vs Annecy | Goles (línea segura) | Más de 1.5 | 87% | Alta | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | US Feurs vs Annecy | Ambos anotan | Sí | 67% | Media | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | FC Chambly vs Avranches | Ganador | FC Chambly | 37% | Baja | casas + modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | FC Chambly vs Avranches | Doble oportunidad | FC Chambly o Avranches (no empate) | 73% | Alta | casas + modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | FC Chambly vs Avranches | Goles | Más de 2.5 | 60% | Media | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | FC Chambly vs Avranches | Goles (línea segura) | Más de 1.5 | 83% | Alta | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | FC Chambly vs Avranches | Ambos anotan | Sí | 63% | Media | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Reipertswiller vs Sundhoffen | Ganador | Reipertswiller | 38% | Baja | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Reipertswiller vs Sundhoffen | Doble oportunidad | Reipertswiller o Sundhoffen (no empate) | 73% | Alta | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Reipertswiller vs Sundhoffen | Goles | Más de 2.5 | 51% | Baja | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Reipertswiller vs Sundhoffen | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Reipertswiller vs Sundhoffen | Ambos anotan | Sí | 56% | Media | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Vannes OC vs Concarneau | Ganador | Concarneau | 48% | Baja | casas + modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Vannes OC vs Concarneau | Doble oportunidad | Vannes OC o Concarneau (no empate) | 77% | Alta | casas + modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Vannes OC vs Concarneau | Goles | Más de 2.5 | 67% | Media | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Vannes OC vs Concarneau | Goles (línea segura) | Más de 1.5 | 86% | Alta | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Vannes OC vs Concarneau | Ambos anotan | Sí | 68% | Media | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Olympique Charleville Prix AM vs Stade de Reims | Ganador | Stade de Reims | 68% | Media | casas + modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Olympique Charleville Prix AM vs Stade de Reims | Doble oportunidad | Stade de Reims o empate | 87% | Alta | casas + modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Olympique Charleville Prix AM vs Stade de Reims | Goles | Más de 2.5 | 63% | Media | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Olympique Charleville Prix AM vs Stade de Reims | Goles (línea segura) | Más de 1.5 | 82% | Alta | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Olympique Charleville Prix AM vs Stade de Reims | Ambos anotan | Sí | 61% | Media | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Biesheim vs Racing Besancon | Ganador | Racing Besancon | 37% | Baja | casas + modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Biesheim vs Racing Besancon | Doble oportunidad | Biesheim o Racing Besancon (no empate) | 71% | Alta | casas + modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Biesheim vs Racing Besancon | Goles | Más de 2.5 | 61% | Media | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Biesheim vs Racing Besancon | Goles (línea segura) | Más de 1.5 | 83% | Alta | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Biesheim vs Racing Besancon | Ambos anotan | Sí | 64% | Media | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Loon Plage FC vs Racing Club de France | Ganador | Racing Club de France | 44% | Baja | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Loon Plage FC vs Racing Club de France | Doble oportunidad | Loon Plage FC o Racing Club de France (no empate) | 75% | Alta | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Loon Plage FC vs Racing Club de France | Goles | Más de 2.5 | 59% | Media | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Loon Plage FC vs Racing Club de France | Goles (línea segura) | Más de 1.5 | 82% | Alta | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Loon Plage FC vs Racing Club de France | Ambos anotan | Sí | 62% | Media | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Puissalicon Magalas vs Riviera | Ganador | Riviera | 40% | Baja | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Puissalicon Magalas vs Riviera | Doble oportunidad | Puissalicon Magalas o Riviera (no empate) | 76% | Alta | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Puissalicon Magalas vs Riviera | Goles | Más de 2.5 | 62% | Media | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Puissalicon Magalas vs Riviera | Goles (línea segura) | Más de 1.5 | 84% | Alta | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Puissalicon Magalas vs Riviera | Ambos anotan | Sí | 65% | Media | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Union Cosnoise vs Sedan | Ganador | Sedan | 42% | Baja | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Union Cosnoise vs Sedan | Doble oportunidad | Union Cosnoise o Sedan (no empate) | 75% | Alta | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Union Cosnoise vs Sedan | Goles | Más de 2.5 | 57% | Media | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Union Cosnoise vs Sedan | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Union Cosnoise vs Sedan | Ambos anotan | Sí | 60% | Media | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Castanet vs Pau | Ganador | Pau | 68% | Media | casas + modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Castanet vs Pau | Doble oportunidad | Pau o empate | 87% | Alta | casas + modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Castanet vs Pau | Goles | Más de 2.5 | 56% | Media | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Castanet vs Pau | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Castanet vs Pau | Ambos anotan | Sí | 59% | Media | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Bayonne vs Club Franciscain | Ganador | Bayonne | 39% | Baja | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Bayonne vs Club Franciscain | Doble oportunidad | Bayonne o Club Franciscain (no empate) | 74% | Alta | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Bayonne vs Club Franciscain | Goles | Más de 2.5 | 53% | Baja | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Bayonne vs Club Franciscain | Goles (línea segura) | Más de 1.5 | 78% | Alta | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Bayonne vs Club Franciscain | Ambos anotan | Sí | 58% | Media | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Saint-Pryvé Saint Hilaire vs Selongey | Ganador | Saint-Pryvé Saint Hilaire | 48% | Baja | casas + modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Saint-Pryvé Saint Hilaire vs Selongey | Doble oportunidad | Saint-Pryvé Saint Hilaire o empate | 77% | Alta | casas + modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Saint-Pryvé Saint Hilaire vs Selongey | Goles | Más de 2.5 | 55% | Baja | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Saint-Pryvé Saint Hilaire vs Selongey | Goles (línea segura) | Más de 1.5 | 79% | Alta | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Saint-Pryvé Saint Hilaire vs Selongey | Ambos anotan | Sí | 59% | Media | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | AS Cannes vs Le Puy | Ganador | AS Cannes | 39% | Baja | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | AS Cannes vs Le Puy | Doble oportunidad | AS Cannes o Le Puy (no empate) | 75% | Alta | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | AS Cannes vs Le Puy | Goles | Más de 2.5 | 59% | Media | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | AS Cannes vs Le Puy | Goles (línea segura) | Más de 1.5 | 82% | Alta | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | AS Cannes vs Le Puy | Ambos anotan | Sí | 62% | Media | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Massay vs Orléans | Ganador | Orléans | 42% | Baja | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Massay vs Orléans | Doble oportunidad | Massay o Orléans (no empate) | 75% | Alta | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Massay vs Orléans | Goles | Más de 2.5 | 59% | Media | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Massay vs Orléans | Goles (línea segura) | Más de 1.5 | 82% | Alta | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Massay vs Orléans | Ambos anotan | Sí | 62% | Media | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | FC Limonest vs Hauts Lyonnais | Ganador | Hauts Lyonnais | 37% | Baja | casas + modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | FC Limonest vs Hauts Lyonnais | Doble oportunidad | FC Limonest o Hauts Lyonnais (no empate) | 72% | Alta | casas + modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | FC Limonest vs Hauts Lyonnais | Goles | Más de 2.5 | 52% | Baja | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | FC Limonest vs Hauts Lyonnais | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | FC Limonest vs Hauts Lyonnais | Ambos anotan | Sí | 57% | Media | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | St Paul en Jarez vs Chassieu Declines FC | Ganador | St Paul en Jarez | 41% | Baja | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | St Paul en Jarez vs Chassieu Declines FC | Doble oportunidad | St Paul en Jarez o Chassieu Declines FC (no empate) | 75% | Alta | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | St Paul en Jarez vs Chassieu Declines FC | Goles | Más de 2.5 | 60% | Media | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | St Paul en Jarez vs Chassieu Declines FC | Goles (línea segura) | Más de 1.5 | 82% | Alta | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | St Paul en Jarez vs Chassieu Declines FC | Ambos anotan | Sí | 63% | Media | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Pays de Saint-Omer vs Caen | Ganador | Pays de Saint-Omer | 41% | Baja | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Pays de Saint-Omer vs Caen | Doble oportunidad | Pays de Saint-Omer o Caen (no empate) | 75% | Alta | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Pays de Saint-Omer vs Caen | Goles | Más de 2.5 | 60% | Media | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Pays de Saint-Omer vs Caen | Goles (línea segura) | Más de 1.5 | 83% | Alta | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Pays de Saint-Omer vs Caen | Ambos anotan | Sí | 63% | Media | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Saint-Étienne vs Villefranche | Ganador | Saint-Étienne | 76% | Alta | casas + modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Saint-Étienne vs Villefranche | Doble oportunidad | Saint-Étienne o empate | 91% | Alta | casas + modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Saint-Étienne vs Villefranche | Goles | Más de 2.5 | 61% | Media | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Saint-Étienne vs Villefranche | Goles (línea segura) | Más de 1.5 | 82% | Alta | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Saint-Étienne vs Villefranche | Ambos anotan | Sí | 60% | Media | modelo | — |
 | Sat 28 Nov 14:00 | Copa de Francia | La Tamponnaise vs Angouleme | Ganador | Angouleme | 39% | Baja | modelo | — |
 | Sat 28 Nov 14:00 | Copa de Francia | La Tamponnaise vs Angouleme | Doble oportunidad | La Tamponnaise o Angouleme (no empate) | 75% | Alta | modelo | — |
 | Sat 28 Nov 14:00 | Copa de Francia | La Tamponnaise vs Angouleme | Goles | Más de 2.5 | 59% | Media | modelo | — |
 | Sat 28 Nov 14:00 | Copa de Francia | La Tamponnaise vs Angouleme | Goles (línea segura) | Más de 1.5 | 82% | Alta | modelo | — |
 | Sat 28 Nov 14:00 | Copa de Francia | La Tamponnaise vs Angouleme | Ambos anotan | Sí | 62% | Media | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Talange vs Oberlauterbach | Ganador | Talange | 39% | Baja | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Talange vs Oberlauterbach | Doble oportunidad | Talange o Oberlauterbach (no empate) | 74% | Alta | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Talange vs Oberlauterbach | Goles | Más de 2.5 | 56% | Media | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Talange vs Oberlauterbach | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Talange vs Oberlauterbach | Ambos anotan | Sí | 60% | Media | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Vermelles vs ES Thaon | Ganador | Vermelles | 38% | Baja | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Vermelles vs ES Thaon | Doble oportunidad | Vermelles o ES Thaon (no empate) | 74% | Alta | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Vermelles vs ES Thaon | Goles | Más de 2.5 | 52% | Baja | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Vermelles vs ES Thaon | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Vermelles vs ES Thaon | Ambos anotan | Sí | 57% | Media | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | St-Ouen L'Aumone vs Calais | Ganador | St-Ouen L'Aumone | 38% | Baja | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | St-Ouen L'Aumone vs Calais | Doble oportunidad | St-Ouen L'Aumone o Calais (no empate) | 75% | Alta | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | St-Ouen L'Aumone vs Calais | Goles | Más de 2.5 | 58% | Media | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | St-Ouen L'Aumone vs Calais | Goles (línea segura) | Más de 1.5 | 81% | Alta | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | St-Ouen L'Aumone vs Calais | Ambos anotan | Sí | 61% | Media | modelo | — |
 | Sat 28 Nov 14:00 | Copa de Francia | Rochefort FC vs Stade Bordelais | Ganador | Rochefort FC | 38% | Baja | modelo | — |
 | Sat 28 Nov 14:00 | Copa de Francia | Rochefort FC vs Stade Bordelais | Doble oportunidad | Rochefort FC o Stade Bordelais (no empate) | 75% | Alta | modelo | — |
 | Sat 28 Nov 14:00 | Copa de Francia | Rochefort FC vs Stade Bordelais | Goles | Más de 2.5 | 56% | Media | modelo | — |
@@ -373,16 +468,11 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Sat 28 Nov 14:00 | Copa de Francia | Stade Sotteville vs US Quevilly | Goles | Más de 2.5 | 59% | Media | modelo | — |
 | Sat 28 Nov 14:00 | Copa de Francia | Stade Sotteville vs US Quevilly | Goles (línea segura) | Más de 1.5 | 81% | Alta | modelo | — |
 | Sat 28 Nov 14:00 | Copa de Francia | Stade Sotteville vs US Quevilly | Ambos anotan | Sí | 61% | Media | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Puissalicon Magalas vs Riviera | Ganador | Riviera | 40% | Baja | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Puissalicon Magalas vs Riviera | Doble oportunidad | Puissalicon Magalas o Riviera (no empate) | 76% | Alta | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Puissalicon Magalas vs Riviera | Goles | Más de 2.5 | 62% | Media | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Puissalicon Magalas vs Riviera | Goles (línea segura) | Más de 1.5 | 84% | Alta | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Puissalicon Magalas vs Riviera | Ambos anotan | Sí | 65% | Media | modelo | — |
-| Sat 28 Nov 14:00 | Copa Libertadores | Palmeiras vs Estudiantes de La Plata | Ganador | Palmeiras | 48% | Baja | casas + modelo | — |
-| Sat 28 Nov 14:00 | Copa Libertadores | Palmeiras vs Estudiantes de La Plata | Doble oportunidad | Palmeiras o empate | 80% | Alta | casas + modelo | — |
-| Sat 28 Nov 14:00 | Copa Libertadores | Palmeiras vs Estudiantes de La Plata | Goles | Menos de 2.5 | 63% | Media | casas + modelo | — |
-| Sat 28 Nov 14:00 | Copa Libertadores | Palmeiras vs Estudiantes de La Plata | Goles (línea segura) | Más de 1.5 | 76% | Alta | modelo | — |
-| Sat 28 Nov 14:00 | Copa Libertadores | Palmeiras vs Estudiantes de La Plata | Ambos anotan | No | 51% | Baja | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Nimes vs Grenoble | Ganador | Grenoble | 39% | Baja | casas + modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Nimes vs Grenoble | Doble oportunidad | Nimes o Grenoble (no empate) | 72% | Alta | casas + modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Nimes vs Grenoble | Goles | Menos de 2.5 | 62% | Media | casas + modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Nimes vs Grenoble | Goles (línea segura) | Más de 1.5 | 82% | Alta | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Nimes vs Grenoble | Ambos anotan | Sí | 62% | Media | modelo | — |
 | Sat 28 Nov 14:00 | Copa de Francia | Les Ulis vs ESA Linas-Montlhery | Ganador | ESA Linas-Montlhery | 38% | Baja | modelo | — |
 | Sat 28 Nov 14:00 | Copa de Francia | Les Ulis vs ESA Linas-Montlhery | Doble oportunidad | Les Ulis o ESA Linas-Montlhery (no empate) | 75% | Alta | modelo | — |
 | Sat 28 Nov 14:00 | Copa de Francia | Les Ulis vs ESA Linas-Montlhery | Goles | Más de 2.5 | 57% | Media | modelo | — |
@@ -393,161 +483,6 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Sat 28 Nov 14:00 | Copa de Francia | Tremblay vs Red Star FC 93 | Goles | Más de 2.5 | 56% | Media | modelo | — |
 | Sat 28 Nov 14:00 | Copa de Francia | Tremblay vs Red Star FC 93 | Goles (línea segura) | Más de 1.5 | 81% | Alta | modelo | — |
 | Sat 28 Nov 14:00 | Copa de Francia | Tremblay vs Red Star FC 93 | Ambos anotan | Sí | 59% | Media | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Rives 82 vs Versailles 78 | Ganador | Versailles 78 | 39% | Baja | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Rives 82 vs Versailles 78 | Doble oportunidad | Rives 82 o Versailles 78 (no empate) | 74% | Alta | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Rives 82 vs Versailles 78 | Goles | Más de 2.5 | 56% | Media | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Rives 82 vs Versailles 78 | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Rives 82 vs Versailles 78 | Ambos anotan | Sí | 60% | Media | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Vannes OC vs Concarneau | Ganador | Concarneau | 48% | Baja | casas + modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Vannes OC vs Concarneau | Doble oportunidad | Vannes OC o Concarneau (no empate) | 77% | Alta | casas + modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Vannes OC vs Concarneau | Goles | Más de 2.5 | 67% | Media | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Vannes OC vs Concarneau | Goles (línea segura) | Más de 1.5 | 86% | Alta | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Vannes OC vs Concarneau | Ambos anotan | Sí | 68% | Media | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Reipertswiller vs Sundhoffen | Ganador | Reipertswiller | 38% | Baja | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Reipertswiller vs Sundhoffen | Doble oportunidad | Reipertswiller o Sundhoffen (no empate) | 73% | Alta | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Reipertswiller vs Sundhoffen | Goles | Más de 2.5 | 51% | Baja | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Reipertswiller vs Sundhoffen | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Reipertswiller vs Sundhoffen | Ambos anotan | Sí | 56% | Media | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Biesheim vs Racing Besancon | Ganador | Racing Besancon | 37% | Baja | casas + modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Biesheim vs Racing Besancon | Doble oportunidad | Biesheim o Racing Besancon (no empate) | 71% | Alta | casas + modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Biesheim vs Racing Besancon | Goles | Más de 2.5 | 61% | Media | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Biesheim vs Racing Besancon | Goles (línea segura) | Más de 1.5 | 83% | Alta | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Biesheim vs Racing Besancon | Ambos anotan | Sí | 64% | Media | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Saint-Die Kellermann vs Sochaux | Ganador | Sochaux | 38% | Baja | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Saint-Die Kellermann vs Sochaux | Doble oportunidad | Saint-Die Kellermann o Sochaux (no empate) | 73% | Alta | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Saint-Die Kellermann vs Sochaux | Goles | Menos de 2.5 | 51% | Baja | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Saint-Die Kellermann vs Sochaux | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Saint-Die Kellermann vs Sochaux | Ambos anotan | Sí | 55% | Baja | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Pontarlier vs Siroco Les Abymes | Ganador | Pontarlier | 39% | Baja | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Pontarlier vs Siroco Les Abymes | Doble oportunidad | Pontarlier o Siroco Les Abymes (no empate) | 75% | Alta | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Pontarlier vs Siroco Les Abymes | Goles | Más de 2.5 | 57% | Media | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Pontarlier vs Siroco Les Abymes | Goles (línea segura) | Más de 1.5 | 81% | Alta | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Pontarlier vs Siroco Les Abymes | Ambos anotan | Sí | 61% | Media | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | AS Etoile Matoury vs FC Fleury 91 | Ganador | AS Etoile Matoury | 41% | Baja | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | AS Etoile Matoury vs FC Fleury 91 | Doble oportunidad | AS Etoile Matoury o FC Fleury 91 (no empate) | 75% | Alta | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | AS Etoile Matoury vs FC Fleury 91 | Goles | Más de 2.5 | 59% | Media | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | AS Etoile Matoury vs FC Fleury 91 | Goles (línea segura) | Más de 1.5 | 82% | Alta | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | AS Etoile Matoury vs FC Fleury 91 | Ambos anotan | Sí | 62% | Media | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Le Pays Du Valois vs Valenciennes | Ganador | Le Pays Du Valois | 40% | Baja | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Le Pays Du Valois vs Valenciennes | Doble oportunidad | Le Pays Du Valois o Valenciennes (no empate) | 74% | Alta | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Le Pays Du Valois vs Valenciennes | Goles | Más de 2.5 | 55% | Media | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Le Pays Du Valois vs Valenciennes | Goles (línea segura) | Más de 1.5 | 79% | Alta | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Le Pays Du Valois vs Valenciennes | Ambos anotan | Sí | 59% | Media | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Lannion vs Stade Laval | Ganador | Stade Laval | 45% | Baja | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Lannion vs Stade Laval | Doble oportunidad | Lannion o Stade Laval (no empate) | 75% | Alta | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Lannion vs Stade Laval | Goles | Más de 2.5 | 60% | Media | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Lannion vs Stade Laval | Goles (línea segura) | Más de 1.5 | 82% | Alta | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Lannion vs Stade Laval | Ambos anotan | Sí | 62% | Media | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Furiani-Agliani vs AS Nancy Lorraine | Ganador | AS Nancy Lorraine | 45% | Baja | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Furiani-Agliani vs AS Nancy Lorraine | Doble oportunidad | Furiani-Agliani o AS Nancy Lorraine (no empate) | 76% | Alta | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Furiani-Agliani vs AS Nancy Lorraine | Goles | Más de 2.5 | 61% | Media | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Furiani-Agliani vs AS Nancy Lorraine | Goles (línea segura) | Más de 1.5 | 83% | Alta | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Furiani-Agliani vs AS Nancy Lorraine | Ambos anotan | Sí | 63% | Media | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | FC Chambly vs Avranches | Ganador | FC Chambly | 37% | Baja | casas + modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | FC Chambly vs Avranches | Doble oportunidad | FC Chambly o Avranches (no empate) | 73% | Alta | casas + modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | FC Chambly vs Avranches | Goles | Más de 2.5 | 60% | Media | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | FC Chambly vs Avranches | Goles (línea segura) | Más de 1.5 | 83% | Alta | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | FC Chambly vs Avranches | Ambos anotan | Sí | 63% | Media | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Loon Plage FC vs Racing Club de France | Ganador | Racing Club de France | 44% | Baja | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Loon Plage FC vs Racing Club de France | Doble oportunidad | Loon Plage FC o Racing Club de France (no empate) | 75% | Alta | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Loon Plage FC vs Racing Club de France | Goles | Más de 2.5 | 59% | Media | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Loon Plage FC vs Racing Club de France | Goles (línea segura) | Más de 1.5 | 82% | Alta | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Loon Plage FC vs Racing Club de France | Ambos anotan | Sí | 62% | Media | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Saint-Pierre Milizac vs Stade Pontivy | Ganador | Saint-Pierre Milizac | 45% | Baja | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Saint-Pierre Milizac vs Stade Pontivy | Doble oportunidad | Saint-Pierre Milizac o Stade Pontivy (no empate) | 75% | Alta | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Saint-Pierre Milizac vs Stade Pontivy | Goles | Más de 2.5 | 59% | Media | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Saint-Pierre Milizac vs Stade Pontivy | Goles (línea segura) | Más de 1.5 | 82% | Alta | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Saint-Pierre Milizac vs Stade Pontivy | Ambos anotan | Sí | 61% | Media | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Pays de Saint-Omer vs Caen | Ganador | Pays de Saint-Omer | 41% | Baja | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Pays de Saint-Omer vs Caen | Doble oportunidad | Pays de Saint-Omer o Caen (no empate) | 75% | Alta | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Pays de Saint-Omer vs Caen | Goles | Más de 2.5 | 60% | Media | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Pays de Saint-Omer vs Caen | Goles (línea segura) | Más de 1.5 | 83% | Alta | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Pays de Saint-Omer vs Caen | Ambos anotan | Sí | 63% | Media | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Union Cosnoise vs Sedan | Ganador | Sedan | 42% | Baja | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Union Cosnoise vs Sedan | Doble oportunidad | Union Cosnoise o Sedan (no empate) | 75% | Alta | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Union Cosnoise vs Sedan | Goles | Más de 2.5 | 57% | Media | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Union Cosnoise vs Sedan | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Union Cosnoise vs Sedan | Ambos anotan | Sí | 60% | Media | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Rennes TA vs Rouen | Ganador | Rouen | 38% | Baja | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Rennes TA vs Rouen | Doble oportunidad | Rennes TA o Rouen (no empate) | 75% | Alta | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Rennes TA vs Rouen | Goles | Más de 2.5 | 57% | Media | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Rennes TA vs Rouen | Goles (línea segura) | Más de 1.5 | 81% | Alta | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Rennes TA vs Rouen | Ambos anotan | Sí | 61% | Media | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | US Marseille Endoume vs Frejus | Ganador | US Marseille Endoume | 38% | Baja | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | US Marseille Endoume vs Frejus | Doble oportunidad | US Marseille Endoume o Frejus (no empate) | 74% | Alta | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | US Marseille Endoume vs Frejus | Goles | Más de 2.5 | 56% | Media | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | US Marseille Endoume vs Frejus | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | US Marseille Endoume vs Frejus | Ambos anotan | Sí | 60% | Media | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Nueillaubiers vs Nantes | Ganador | Nueillaubiers | 48% | Baja | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Nueillaubiers vs Nantes | Doble oportunidad | Nueillaubiers o Nantes (no empate) | 76% | Alta | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Nueillaubiers vs Nantes | Goles | Más de 2.5 | 61% | Media | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Nueillaubiers vs Nantes | Goles (línea segura) | Más de 1.5 | 82% | Alta | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Nueillaubiers vs Nantes | Ambos anotan | Sí | 63% | Media | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Avenir Foot Lozere vs Montpellier | Ganador | Montpellier | 54% | Baja | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Avenir Foot Lozere vs Montpellier | Doble oportunidad | Montpellier o empate | 78% | Alta | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Avenir Foot Lozere vs Montpellier | Goles | Más de 2.5 | 56% | Media | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Avenir Foot Lozere vs Montpellier | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Avenir Foot Lozere vs Montpellier | Ambos anotan | Sí | 56% | Media | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Olympique Charleville Prix AM vs Stade de Reims | Ganador | Stade de Reims | 68% | Media | casas + modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Olympique Charleville Prix AM vs Stade de Reims | Doble oportunidad | Stade de Reims o empate | 87% | Alta | casas + modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Olympique Charleville Prix AM vs Stade de Reims | Goles | Más de 2.5 | 63% | Media | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Olympique Charleville Prix AM vs Stade de Reims | Goles (línea segura) | Más de 1.5 | 82% | Alta | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Olympique Charleville Prix AM vs Stade de Reims | Ambos anotan | Sí | 61% | Media | modelo | — |
-| Sat 28 Nov 14:00 | LaLiga 2 | Real Valladolid vs Real Sociedad II | Ganador | Real Valladolid | 57% | Media | casas + modelo | — |
-| Sat 28 Nov 14:00 | LaLiga 2 | Real Valladolid vs Real Sociedad II | Doble oportunidad | Real Valladolid o empate | 80% | Alta | casas + modelo | — |
-| Sat 28 Nov 14:00 | LaLiga 2 | Real Valladolid vs Real Sociedad II | Goles | Más de 2.5 | 55% | Media | casas + modelo | — |
-| Sat 28 Nov 14:00 | LaLiga 2 | Real Valladolid vs Real Sociedad II | Goles (línea segura) | Más de 1.5 | 79% | Alta | modelo | — |
-| Sat 28 Nov 14:00 | LaLiga 2 | Real Valladolid vs Real Sociedad II | Ambos anotan | Sí | 57% | Media | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | AS Cannes vs Le Puy | Ganador | AS Cannes | 39% | Baja | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | AS Cannes vs Le Puy | Doble oportunidad | AS Cannes o Le Puy (no empate) | 75% | Alta | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | AS Cannes vs Le Puy | Goles | Más de 2.5 | 59% | Media | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | AS Cannes vs Le Puy | Goles (línea segura) | Más de 1.5 | 82% | Alta | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | AS Cannes vs Le Puy | Ambos anotan | Sí | 62% | Media | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Bayonne vs Club Franciscain | Ganador | Bayonne | 39% | Baja | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Bayonne vs Club Franciscain | Doble oportunidad | Bayonne o Club Franciscain (no empate) | 74% | Alta | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Bayonne vs Club Franciscain | Goles | Más de 2.5 | 53% | Baja | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Bayonne vs Club Franciscain | Goles (línea segura) | Más de 1.5 | 78% | Alta | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Bayonne vs Club Franciscain | Ambos anotan | Sí | 58% | Media | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Castanet vs Pau | Ganador | Pau | 68% | Media | casas + modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Castanet vs Pau | Doble oportunidad | Pau o empate | 87% | Alta | casas + modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Castanet vs Pau | Goles | Más de 2.5 | 56% | Media | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Castanet vs Pau | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Castanet vs Pau | Ambos anotan | Sí | 59% | Media | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Racing Chambery vs Anglet Genets | Ganador | Anglet Genets | 38% | Baja | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Racing Chambery vs Anglet Genets | Doble oportunidad | Racing Chambery o Anglet Genets (no empate) | 76% | Alta | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Racing Chambery vs Anglet Genets | Goles | Más de 2.5 | 62% | Media | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Racing Chambery vs Anglet Genets | Goles (línea segura) | Más de 1.5 | 83% | Alta | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Racing Chambery vs Anglet Genets | Ambos anotan | Sí | 64% | Media | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Nimes vs Grenoble | Ganador | Grenoble | 39% | Baja | casas + modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Nimes vs Grenoble | Doble oportunidad | Nimes o Grenoble (no empate) | 72% | Alta | casas + modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Nimes vs Grenoble | Goles | Menos de 2.5 | 62% | Media | casas + modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Nimes vs Grenoble | Goles (línea segura) | Más de 1.5 | 82% | Alta | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Nimes vs Grenoble | Ambos anotan | Sí | 62% | Media | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Saint-Pryvé Saint Hilaire vs Selongey | Ganador | Saint-Pryvé Saint Hilaire | 48% | Baja | casas + modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Saint-Pryvé Saint Hilaire vs Selongey | Doble oportunidad | Saint-Pryvé Saint Hilaire o empate | 77% | Alta | casas + modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Saint-Pryvé Saint Hilaire vs Selongey | Goles | Más de 2.5 | 55% | Baja | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Saint-Pryvé Saint Hilaire vs Selongey | Goles (línea segura) | Más de 1.5 | 79% | Alta | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Saint-Pryvé Saint Hilaire vs Selongey | Ambos anotan | Sí | 59% | Media | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Massay vs Orléans | Ganador | Orléans | 42% | Baja | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Massay vs Orléans | Doble oportunidad | Massay o Orléans (no empate) | 75% | Alta | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Massay vs Orléans | Goles | Más de 2.5 | 59% | Media | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Massay vs Orléans | Goles (línea segura) | Más de 1.5 | 82% | Alta | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Massay vs Orléans | Ambos anotan | Sí | 62% | Media | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | St Paul en Jarez vs Chassieu Declines FC | Ganador | St Paul en Jarez | 41% | Baja | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | St Paul en Jarez vs Chassieu Declines FC | Doble oportunidad | St Paul en Jarez o Chassieu Declines FC (no empate) | 75% | Alta | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | St Paul en Jarez vs Chassieu Declines FC | Goles | Más de 2.5 | 60% | Media | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | St Paul en Jarez vs Chassieu Declines FC | Goles (línea segura) | Más de 1.5 | 82% | Alta | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | St Paul en Jarez vs Chassieu Declines FC | Ambos anotan | Sí | 63% | Media | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | FC Limonest vs Hauts Lyonnais | Ganador | Hauts Lyonnais | 37% | Baja | casas + modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | FC Limonest vs Hauts Lyonnais | Doble oportunidad | FC Limonest o Hauts Lyonnais (no empate) | 72% | Alta | casas + modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | FC Limonest vs Hauts Lyonnais | Goles | Más de 2.5 | 52% | Baja | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | FC Limonest vs Hauts Lyonnais | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | FC Limonest vs Hauts Lyonnais | Ambos anotan | Sí | 57% | Media | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Saint-Étienne vs Villefranche | Ganador | Saint-Étienne | 76% | Alta | casas + modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Saint-Étienne vs Villefranche | Doble oportunidad | Saint-Étienne o empate | 91% | Alta | casas + modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Saint-Étienne vs Villefranche | Goles | Más de 2.5 | 61% | Media | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Saint-Étienne vs Villefranche | Goles (línea segura) | Más de 1.5 | 82% | Alta | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Saint-Étienne vs Villefranche | Ambos anotan | Sí | 60% | Media | modelo | — |
 | Sat 28 Nov 14:00 | Copa de Francia | Bourg-Peronnas vs Thionville | Ganador | Thionville | 38% | Baja | casas + modelo | — |
 | Sat 28 Nov 14:00 | Copa de Francia | Bourg-Peronnas vs Thionville | Doble oportunidad | Bourg-Peronnas o Thionville (no empate) | 72% | Alta | casas + modelo | — |
 | Sat 28 Nov 14:00 | Copa de Francia | Bourg-Peronnas vs Thionville | Goles | Menos de 2.5 | 51% | Baja | casas + modelo | — |
@@ -558,26 +493,81 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Sat 28 Nov 14:00 | Copa de Francia | Le Poire SV vs Sablé FC | Goles | Más de 2.5 | 64% | Media | modelo | — |
 | Sat 28 Nov 14:00 | Copa de Francia | Le Poire SV vs Sablé FC | Goles (línea segura) | Más de 1.5 | 85% | Alta | modelo | — |
 | Sat 28 Nov 14:00 | Copa de Francia | Le Poire SV vs Sablé FC | Ambos anotan | Sí | 66% | Media | modelo | — |
-| Sat 28 Nov 14:00 | Eredivisie | SC Cambuur vs Sparta Rotterdam | Ganador | SC Cambuur | 55% | Media | casas + modelo | — |
-| Sat 28 Nov 14:00 | Eredivisie | SC Cambuur vs Sparta Rotterdam | Doble oportunidad | SC Cambuur o Sparta Rotterdam (no empate) | 80% | Alta | casas + modelo | — |
-| Sat 28 Nov 14:00 | Eredivisie | SC Cambuur vs Sparta Rotterdam | Goles | Más de 2.5 | 68% | Media | modelo | — |
-| Sat 28 Nov 14:00 | Eredivisie | SC Cambuur vs Sparta Rotterdam | Goles (línea segura) | Más de 1.5 | 89% | Alta | modelo | — |
-| Sat 28 Nov 14:00 | Eredivisie | SC Cambuur vs Sparta Rotterdam | Ambos anotan | Sí | 67% | Media | modelo | — |
+| Sat 28 Nov 14:00 | Copa Libertadores | Palmeiras vs Estudiantes de La Plata | Ganador | Palmeiras | 48% | Baja | casas + modelo | — |
+| Sat 28 Nov 14:00 | Copa Libertadores | Palmeiras vs Estudiantes de La Plata | Doble oportunidad | Palmeiras o empate | 80% | Alta | casas + modelo | — |
+| Sat 28 Nov 14:00 | Copa Libertadores | Palmeiras vs Estudiantes de La Plata | Goles | Menos de 2.5 | 63% | Media | casas + modelo | — |
+| Sat 28 Nov 14:00 | Copa Libertadores | Palmeiras vs Estudiantes de La Plata | Goles (línea segura) | Más de 1.5 | 76% | Alta | modelo | — |
+| Sat 28 Nov 14:00 | Copa Libertadores | Palmeiras vs Estudiantes de La Plata | Ambos anotan | No | 51% | Baja | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Avenir Foot Lozere vs Montpellier | Ganador | Montpellier | 54% | Baja | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Avenir Foot Lozere vs Montpellier | Doble oportunidad | Montpellier o empate | 78% | Alta | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Avenir Foot Lozere vs Montpellier | Goles | Más de 2.5 | 56% | Media | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Avenir Foot Lozere vs Montpellier | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Avenir Foot Lozere vs Montpellier | Ambos anotan | Sí | 56% | Media | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Epinal vs SC Amiens | Ganador | SC Amiens | 49% | Baja | casas + modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Epinal vs SC Amiens | Doble oportunidad | SC Amiens o empate | 75% | Alta | casas + modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Epinal vs SC Amiens | Goles | Más de 2.5 | 57% | Media | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Epinal vs SC Amiens | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Epinal vs SC Amiens | Ambos anotan | Sí | 60% | Media | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Rives 82 vs Versailles 78 | Ganador | Versailles 78 | 39% | Baja | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Rives 82 vs Versailles 78 | Doble oportunidad | Rives 82 o Versailles 78 (no empate) | 74% | Alta | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Rives 82 vs Versailles 78 | Goles | Más de 2.5 | 56% | Media | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Rives 82 vs Versailles 78 | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Rives 82 vs Versailles 78 | Ambos anotan | Sí | 60% | Media | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | US Marseille Endoume vs Frejus | Ganador | US Marseille Endoume | 38% | Baja | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | US Marseille Endoume vs Frejus | Doble oportunidad | US Marseille Endoume o Frejus (no empate) | 74% | Alta | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | US Marseille Endoume vs Frejus | Goles | Más de 2.5 | 56% | Media | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | US Marseille Endoume vs Frejus | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | US Marseille Endoume vs Frejus | Ambos anotan | Sí | 60% | Media | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | St-Ouen L'Aumone vs Calais | Ganador | St-Ouen L'Aumone | 38% | Baja | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | St-Ouen L'Aumone vs Calais | Doble oportunidad | St-Ouen L'Aumone o Calais (no empate) | 75% | Alta | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | St-Ouen L'Aumone vs Calais | Goles | Más de 2.5 | 58% | Media | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | St-Ouen L'Aumone vs Calais | Goles (línea segura) | Más de 1.5 | 81% | Alta | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | St-Ouen L'Aumone vs Calais | Ambos anotan | Sí | 61% | Media | modelo | — |
 | Sat 28 Nov 14:00 | Copa de Francia | Bressuire vs La Baule-Le Pouliguen | Ganador | Bressuire | 38% | Baja | modelo | — |
 | Sat 28 Nov 14:00 | Copa de Francia | Bressuire vs La Baule-Le Pouliguen | Doble oportunidad | Bressuire o La Baule-Le Pouliguen (no empate) | 75% | Alta | modelo | — |
 | Sat 28 Nov 14:00 | Copa de Francia | Bressuire vs La Baule-Le Pouliguen | Goles | Más de 2.5 | 57% | Media | modelo | — |
 | Sat 28 Nov 14:00 | Copa de Francia | Bressuire vs La Baule-Le Pouliguen | Goles (línea segura) | Más de 1.5 | 81% | Alta | modelo | — |
 | Sat 28 Nov 14:00 | Copa de Francia | Bressuire vs La Baule-Le Pouliguen | Ambos anotan | Sí | 61% | Media | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Rennes TA vs Rouen | Ganador | Rouen | 38% | Baja | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Rennes TA vs Rouen | Doble oportunidad | Rennes TA o Rouen (no empate) | 75% | Alta | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Rennes TA vs Rouen | Goles | Más de 2.5 | 57% | Media | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Rennes TA vs Rouen | Goles (línea segura) | Más de 1.5 | 81% | Alta | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Rennes TA vs Rouen | Ambos anotan | Sí | 61% | Media | modelo | — |
 | Sat 28 Nov 14:00 | Copa de Francia | Montlucon Football vs Clermont Foot | Ganador | Clermont Foot | 38% | Baja | modelo | — |
 | Sat 28 Nov 14:00 | Copa de Francia | Montlucon Football vs Clermont Foot | Doble oportunidad | Montlucon Football o Clermont Foot (no empate) | 74% | Alta | modelo | — |
 | Sat 28 Nov 14:00 | Copa de Francia | Montlucon Football vs Clermont Foot | Goles | Más de 2.5 | 53% | Baja | modelo | — |
 | Sat 28 Nov 14:00 | Copa de Francia | Montlucon Football vs Clermont Foot | Goles (línea segura) | Más de 1.5 | 79% | Alta | modelo | — |
 | Sat 28 Nov 14:00 | Copa de Francia | Montlucon Football vs Clermont Foot | Ambos anotan | Sí | 58% | Media | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | US Feurs vs Annecy | Ganador | Annecy | 65% | Media | casas + modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | US Feurs vs Annecy | Doble oportunidad | US Feurs o Annecy (no empate) | 83% | Alta | casas + modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | US Feurs vs Annecy | Goles | Más de 2.5 | 59% | Media | casas + modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | US Feurs vs Annecy | Goles (línea segura) | Más de 1.5 | 87% | Alta | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | US Feurs vs Annecy | Ambos anotan | Sí | 67% | Media | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Talange vs Oberlauterbach | Ganador | Talange | 39% | Baja | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Talange vs Oberlauterbach | Doble oportunidad | Talange o Oberlauterbach (no empate) | 74% | Alta | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Talange vs Oberlauterbach | Goles | Más de 2.5 | 56% | Media | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Talange vs Oberlauterbach | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Talange vs Oberlauterbach | Ambos anotan | Sí | 60% | Media | modelo | — |
+| Sat 28 Nov 14:00 | LaLiga 2 | Real Valladolid vs Real Sociedad II | Ganador | Real Valladolid | 57% | Media | casas + modelo | — |
+| Sat 28 Nov 14:00 | LaLiga 2 | Real Valladolid vs Real Sociedad II | Doble oportunidad | Real Valladolid o empate | 80% | Alta | casas + modelo | — |
+| Sat 28 Nov 14:00 | LaLiga 2 | Real Valladolid vs Real Sociedad II | Goles | Más de 2.5 | 55% | Media | casas + modelo | — |
+| Sat 28 Nov 14:00 | LaLiga 2 | Real Valladolid vs Real Sociedad II | Goles (línea segura) | Más de 1.5 | 79% | Alta | modelo | — |
+| Sat 28 Nov 14:00 | LaLiga 2 | Real Valladolid vs Real Sociedad II | Ambos anotan | Sí | 57% | Media | modelo | — |
+| Sat 28 Nov 14:00 | Eredivisie | SC Cambuur vs Sparta Rotterdam | Ganador | SC Cambuur | 55% | Media | casas + modelo | — |
+| Sat 28 Nov 14:00 | Eredivisie | SC Cambuur vs Sparta Rotterdam | Doble oportunidad | SC Cambuur o Sparta Rotterdam (no empate) | 80% | Alta | casas + modelo | — |
+| Sat 28 Nov 14:00 | Eredivisie | SC Cambuur vs Sparta Rotterdam | Goles | Más de 2.5 | 68% | Media | modelo | — |
+| Sat 28 Nov 14:00 | Eredivisie | SC Cambuur vs Sparta Rotterdam | Goles (línea segura) | Más de 1.5 | 89% | Alta | modelo | — |
+| Sat 28 Nov 14:00 | Eredivisie | SC Cambuur vs Sparta Rotterdam | Ambos anotan | Sí | 67% | Media | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Vermelles vs ES Thaon | Ganador | Vermelles | 38% | Baja | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Vermelles vs ES Thaon | Doble oportunidad | Vermelles o ES Thaon (no empate) | 74% | Alta | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Vermelles vs ES Thaon | Goles | Más de 2.5 | 52% | Baja | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Vermelles vs ES Thaon | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Vermelles vs ES Thaon | Ambos anotan | Sí | 57% | Media | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Nueillaubiers vs Nantes | Ganador | Nueillaubiers | 48% | Baja | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Nueillaubiers vs Nantes | Doble oportunidad | Nueillaubiers o Nantes (no empate) | 76% | Alta | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Nueillaubiers vs Nantes | Goles | Más de 2.5 | 61% | Media | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Nueillaubiers vs Nantes | Goles (línea segura) | Más de 1.5 | 82% | Alta | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Nueillaubiers vs Nantes | Ambos anotan | Sí | 63% | Media | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Saint-Pierre Milizac vs Stade Pontivy | Ganador | Saint-Pierre Milizac | 45% | Baja | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Saint-Pierre Milizac vs Stade Pontivy | Doble oportunidad | Saint-Pierre Milizac o Stade Pontivy (no empate) | 75% | Alta | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Saint-Pierre Milizac vs Stade Pontivy | Goles | Más de 2.5 | 59% | Media | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Saint-Pierre Milizac vs Stade Pontivy | Goles (línea segura) | Más de 1.5 | 82% | Alta | modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Saint-Pierre Milizac vs Stade Pontivy | Ambos anotan | Sí | 61% | Media | modelo | — |
 | Sat 28 Nov 14:30 | Liga Portugal | Vitória de Guimaraes vs Estrela | Ganador | Vitória de Guimaraes | 54% | Baja | casas + modelo | — |
 | Sat 28 Nov 14:30 | Liga Portugal | Vitória de Guimaraes vs Estrela | Doble oportunidad | Vitória de Guimaraes o empate | 78% | Alta | casas + modelo | — |
 | Sat 28 Nov 14:30 | Liga Portugal | Vitória de Guimaraes vs Estrela | Goles | Más de 2.5 | 60% | Media | casas + modelo | — |
@@ -590,12 +580,12 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Sat 28 Nov 15:30 | MLS | Philadelphia Union vs New England Revolution | Ambos anotan | Sí | 60% | Media | modelo | — |
 | Sat 28 Nov 16:00 | NBA | Orlando Magic en Washington Wizards | Ganador | Orlando Magic | 61% | Media | Kalshi + casas + modelo | 60¢ |
 | Sat 28 Nov 16:00 | NBA | Orlando Magic en Washington Wizards | Hándicap | Orlando Magic gana por más de 3.5 | 50% | Baja | casas | 52¢ |
-| Sat 28 Nov 16:00 | NBA | Orlando Magic en Washington Wizards | Total de puntos | Más de 219.5 | 50% | Baja | casas | 50¢ |
-| Sat 28 Nov 16:00 | NBA | Orlando Magic en Washington Wizards | Puntos (línea segura) | Más de 205.5 | 78% | Alta | casas | 79¢ |
-| Sat 28 Nov 17:00 | NBA | Brooklyn Nets en Charlotte Hornets | Ganador | Charlotte Hornets | 69% | Media | Kalshi + casas + modelo | 70¢ |
-| Sat 28 Nov 17:00 | NBA | Brooklyn Nets en Charlotte Hornets | Hándicap | Charlotte Hornets gana por más de 5.5 | 50% | Baja | casas | 54¢ |
-| Sat 28 Nov 17:00 | NBA | Brooklyn Nets en Charlotte Hornets | Total de puntos | Menos de 213.5 | 52% | Baja | casas | 52¢ |
-| Sat 28 Nov 17:00 | NBA | Brooklyn Nets en Charlotte Hornets | Puntos (línea segura) | Más de 199.5 | 77% | Alta | casas | 80¢ |
+| Sat 28 Nov 16:00 | NBA | Orlando Magic en Washington Wizards | Total de puntos | Menos de 219.5 | 52% | Baja | casas | 54¢ |
+| Sat 28 Nov 16:00 | NBA | Orlando Magic en Washington Wizards | Puntos (línea segura) | Más de 205.5 | 77% | Alta | casas | 78¢ |
+| Sat 28 Nov 17:00 | NBA | Brooklyn Nets en Charlotte Hornets | Ganador | Charlotte Hornets | 70% | Alta | Kalshi + casas + modelo | 71¢ |
+| Sat 28 Nov 17:00 | NBA | Brooklyn Nets en Charlotte Hornets | Hándicap | Charlotte Hornets gana por más de 6.5 | 50% | Baja | casas | 52¢ |
+| Sat 28 Nov 17:00 | NBA | Brooklyn Nets en Charlotte Hornets | Total de puntos | Menos de 213.5 | 52% | Baja | casas | 53¢ |
+| Sat 28 Nov 17:00 | NBA | Brooklyn Nets en Charlotte Hornets | Puntos (línea segura) | Más de 199.5 | 77% | Alta | casas | 78¢ |
 | Sat 28 Nov 17:30 | MLS | TBD Home vs Nashville SC | Ganador | Nashville SC | 50% | Baja | casas + modelo | — |
 | Sat 28 Nov 17:30 | MLS | TBD Home vs Nashville SC | Doble oportunidad | TBD Home o Nashville SC (no empate) | 76% | Alta | casas + modelo | — |
 | Sat 28 Nov 17:30 | MLS | TBD Home vs Nashville SC | Goles | Más de 2.5 | 55% | Media | modelo | — |
@@ -606,23 +596,23 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Sat 28 Nov 18:00 | Brasileirão | Botafogo vs Bahia | Goles | Más de 2.5 | 50% | Baja | modelo | — |
 | Sat 28 Nov 18:00 | Brasileirão | Botafogo vs Bahia | Goles (línea segura) | Más de 1.5 | 72% | Alta | modelo | — |
 | Sat 28 Nov 18:00 | Brasileirão | Botafogo vs Bahia | Ambos anotan | Sí | 56% | Media | modelo | — |
-| Sat 28 Nov 19:00 | NBA | Oklahoma City Thunder en Milwaukee Bucks | Ganador | Oklahoma City Thunder | 83% | Alta | Kalshi + casas + modelo | 82¢ |
-| Sat 28 Nov 19:00 | NBA | Oklahoma City Thunder en Milwaukee Bucks | Hándicap | Oklahoma City Thunder gana por más de 11.5 | 50% | Baja | casas | 52¢ |
-| Sat 28 Nov 19:00 | NBA | Oklahoma City Thunder en Milwaukee Bucks | Hándicap seguro | Oklahoma City Thunder gana por más de 3.5 | 72% | Alta | casas | 76¢ |
+| Sat 28 Nov 19:00 | NBA | Oklahoma City Thunder en Milwaukee Bucks | Ganador | Oklahoma City Thunder | 84% | Alta | Kalshi + casas + modelo | 82¢ |
+| Sat 28 Nov 19:00 | NBA | Oklahoma City Thunder en Milwaukee Bucks | Hándicap | Oklahoma City Thunder gana por más de 12.5 | 50% | Baja | casas | 47¢ |
+| Sat 28 Nov 19:00 | NBA | Oklahoma City Thunder en Milwaukee Bucks | Hándicap seguro | Oklahoma City Thunder gana por más de 3.5 | 75% | Alta | casas | 76¢ |
 | Sat 28 Nov 19:00 | NBA | Oklahoma City Thunder en Milwaukee Bucks | Total de puntos | Más de 228.5 | 50% | Baja | casas | 50¢ |
 | Sat 28 Nov 19:00 | NBA | Oklahoma City Thunder en Milwaukee Bucks | Puntos (línea segura) | Más de 214.5 | 78% | Alta | casas | 78¢ |
-| Sat 28 Nov 19:00 | NBA | Indiana Pacers en Chicago Bulls | Ganador | Chicago Bulls | 54% | Baja | Kalshi + casas + modelo | 55¢ |
-| Sat 28 Nov 19:00 | NBA | Indiana Pacers en Chicago Bulls | Hándicap | Chicago Bulls gana por más de 2.5 | 50% | Baja | casas | 48¢ |
-| Sat 28 Nov 19:00 | NBA | Indiana Pacers en Chicago Bulls | Total de puntos | Menos de 234.5 | 52% | Baja | casas | 54¢ |
-| Sat 28 Nov 19:00 | NBA | Indiana Pacers en Chicago Bulls | Puntos (línea segura) | Más de 220.5 | 77% | Alta | casas | 76¢ |
+| Sat 28 Nov 19:00 | NBA | Indiana Pacers en Chicago Bulls | Ganador | Indiana Pacers | 51% | Baja | Kalshi + casas + modelo | 50¢ |
+| Sat 28 Nov 19:00 | NBA | Indiana Pacers en Chicago Bulls | Hándicap | Chicago Bulls gana por más de 1.5 | 50% | Baja | casas | 48¢ |
+| Sat 28 Nov 19:00 | NBA | Indiana Pacers en Chicago Bulls | Total de puntos | Menos de 232.5 | 52% | Baja | casas | 52¢ |
+| Sat 28 Nov 19:00 | NBA | Indiana Pacers en Chicago Bulls | Puntos (línea segura) | Más de 218.5 | 77% | Alta | casas | 79¢ |
 | Sat 28 Nov 19:00 | Liga MX | Atlas vs Toluca | Ganador | Toluca | 48% | Baja | casas + modelo | — |
 | Sat 28 Nov 19:00 | Liga MX | Atlas vs Toluca | Doble oportunidad | Atlas o Toluca (no empate) | 77% | Alta | casas + modelo | — |
 | Sat 28 Nov 19:00 | Liga MX | Atlas vs Toluca | Goles | Más de 2.5 | 65% | Media | modelo | — |
 | Sat 28 Nov 19:00 | Liga MX | Atlas vs Toluca | Goles (línea segura) | Más de 1.5 | 84% | Alta | modelo | — |
 | Sat 28 Nov 19:00 | Liga MX | Atlas vs Toluca | Ambos anotan | Sí | 66% | Media | modelo | — |
 | Sat 28 Nov 19:30 | NBA | Philadelphia 76ers en Houston Rockets | Ganador | Houston Rockets | 83% | Alta | Kalshi + casas + modelo | 82¢ |
-| Sat 28 Nov 19:30 | NBA | Philadelphia 76ers en Houston Rockets | Hándicap | Houston Rockets gana por más de 13.5 | 50% | Baja | casas | 46¢ |
-| Sat 28 Nov 19:30 | NBA | Philadelphia 76ers en Houston Rockets | Hándicap seguro | Houston Rockets gana por más de 4.5 | 75% | Alta | casas | 73¢ |
+| Sat 28 Nov 19:30 | NBA | Philadelphia 76ers en Houston Rockets | Hándicap | Houston Rockets gana por más de 12.5 | 50% | Baja | casas | 52¢ |
+| Sat 28 Nov 19:30 | NBA | Philadelphia 76ers en Houston Rockets | Hándicap seguro | Houston Rockets gana por más de 4.5 | 72% | Alta | casas | 74¢ |
 | Sat 28 Nov 19:30 | NBA | Philadelphia 76ers en Houston Rockets | Total de puntos | Más de 219.5 | 50% | Baja | casas | 52¢ |
 | Sat 28 Nov 19:30 | NBA | Philadelphia 76ers en Houston Rockets | Puntos (línea segura) | Más de 205.5 | 78% | Alta | casas | 80¢ |
 | Sat 28 Nov 19:30 | MLS | LAFC vs St. Louis CITY SC | Ganador | LAFC | 58% | Media | casas + modelo | — |
@@ -665,26 +655,26 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Sun 29 Nov 06:00 | Championship | Swansea City vs Cardiff City | Goles | Más de 2.5 | 55% | Media | modelo | — |
 | Sun 29 Nov 06:00 | Championship | Swansea City vs Cardiff City | Goles (línea segura) | Más de 1.5 | 82% | Alta | modelo | — |
 | Sun 29 Nov 06:00 | Championship | Swansea City vs Cardiff City | Ambos anotan | Sí | 59% | Media | modelo | — |
-| Sun 29 Nov 06:30 | 2. Bundesliga | TSV Eintracht Braunschweig vs VfL Wolfsburg | Ganador | VfL Wolfsburg | 57% | Media | casas + modelo | — |
-| Sun 29 Nov 06:30 | 2. Bundesliga | TSV Eintracht Braunschweig vs VfL Wolfsburg | Doble oportunidad | TSV Eintracht Braunschweig o VfL Wolfsburg (no empate) | 79% | Alta | casas + modelo | — |
-| Sun 29 Nov 06:30 | 2. Bundesliga | TSV Eintracht Braunschweig vs VfL Wolfsburg | Goles | Más de 2.5 | 64% | Media | modelo | — |
-| Sun 29 Nov 06:30 | 2. Bundesliga | TSV Eintracht Braunschweig vs VfL Wolfsburg | Goles (línea segura) | Más de 1.5 | 84% | Alta | modelo | — |
-| Sun 29 Nov 06:30 | 2. Bundesliga | TSV Eintracht Braunschweig vs VfL Wolfsburg | Ambos anotan | Sí | 65% | Media | modelo | — |
 | Sun 29 Nov 06:30 | 2. Bundesliga | SpVgg Greuther Fürth vs Arminia Bielefeld | Ganador | Arminia Bielefeld | 47% | Baja | casas + modelo | — |
 | Sun 29 Nov 06:30 | 2. Bundesliga | SpVgg Greuther Fürth vs Arminia Bielefeld | Doble oportunidad | SpVgg Greuther Fürth o Arminia Bielefeld (no empate) | 74% | Alta | casas + modelo | — |
 | Sun 29 Nov 06:30 | 2. Bundesliga | SpVgg Greuther Fürth vs Arminia Bielefeld | Goles | Más de 2.5 | 56% | Media | casas + modelo | — |
 | Sun 29 Nov 06:30 | 2. Bundesliga | SpVgg Greuther Fürth vs Arminia Bielefeld | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
 | Sun 29 Nov 06:30 | 2. Bundesliga | SpVgg Greuther Fürth vs Arminia Bielefeld | Ambos anotan | Sí | 57% | Media | modelo | — |
-| Sun 29 Nov 06:30 | Liga de Bélgica | Sint-Truidense vs Racing Genk | Ganador | Sint-Truidense | 40% | Baja | casas + modelo | — |
-| Sun 29 Nov 06:30 | Liga de Bélgica | Sint-Truidense vs Racing Genk | Doble oportunidad | Sint-Truidense o Racing Genk (no empate) | 75% | Alta | casas + modelo | — |
-| Sun 29 Nov 06:30 | Liga de Bélgica | Sint-Truidense vs Racing Genk | Goles | Más de 2.5 | 55% | Baja | modelo | — |
-| Sun 29 Nov 06:30 | Liga de Bélgica | Sint-Truidense vs Racing Genk | Goles (línea segura) | Más de 1.5 | 79% | Alta | modelo | — |
-| Sun 29 Nov 06:30 | Liga de Bélgica | Sint-Truidense vs Racing Genk | Ambos anotan | Sí | 59% | Media | modelo | — |
 | Sun 29 Nov 06:30 | 2. Bundesliga | 1. FC Magdeburg vs Energie Cottbus | Ganador | 1. FC Magdeburg | 65% | Media | casas + modelo | — |
 | Sun 29 Nov 06:30 | 2. Bundesliga | 1. FC Magdeburg vs Energie Cottbus | Doble oportunidad | 1. FC Magdeburg o empate | 83% | Alta | casas + modelo | — |
 | Sun 29 Nov 06:30 | 2. Bundesliga | 1. FC Magdeburg vs Energie Cottbus | Goles | Más de 2.5 | 62% | Media | modelo | — |
 | Sun 29 Nov 06:30 | 2. Bundesliga | 1. FC Magdeburg vs Energie Cottbus | Goles (línea segura) | Más de 1.5 | 84% | Alta | modelo | — |
 | Sun 29 Nov 06:30 | 2. Bundesliga | 1. FC Magdeburg vs Energie Cottbus | Ambos anotan | Sí | 59% | Media | modelo | — |
+| Sun 29 Nov 06:30 | Liga de Bélgica | Sint-Truidense vs Racing Genk | Ganador | Sint-Truidense | 40% | Baja | casas + modelo | — |
+| Sun 29 Nov 06:30 | Liga de Bélgica | Sint-Truidense vs Racing Genk | Doble oportunidad | Sint-Truidense o Racing Genk (no empate) | 75% | Alta | casas + modelo | — |
+| Sun 29 Nov 06:30 | Liga de Bélgica | Sint-Truidense vs Racing Genk | Goles | Más de 2.5 | 55% | Baja | modelo | — |
+| Sun 29 Nov 06:30 | Liga de Bélgica | Sint-Truidense vs Racing Genk | Goles (línea segura) | Más de 1.5 | 79% | Alta | modelo | — |
+| Sun 29 Nov 06:30 | Liga de Bélgica | Sint-Truidense vs Racing Genk | Ambos anotan | Sí | 59% | Media | modelo | — |
+| Sun 29 Nov 06:30 | 2. Bundesliga | TSV Eintracht Braunschweig vs VfL Wolfsburg | Ganador | VfL Wolfsburg | 57% | Media | casas + modelo | — |
+| Sun 29 Nov 06:30 | 2. Bundesliga | TSV Eintracht Braunschweig vs VfL Wolfsburg | Doble oportunidad | TSV Eintracht Braunschweig o VfL Wolfsburg (no empate) | 79% | Alta | casas + modelo | — |
+| Sun 29 Nov 06:30 | 2. Bundesliga | TSV Eintracht Braunschweig vs VfL Wolfsburg | Goles | Más de 2.5 | 64% | Media | modelo | — |
+| Sun 29 Nov 06:30 | 2. Bundesliga | TSV Eintracht Braunschweig vs VfL Wolfsburg | Goles (línea segura) | Más de 1.5 | 84% | Alta | modelo | — |
+| Sun 29 Nov 06:30 | 2. Bundesliga | TSV Eintracht Braunschweig vs VfL Wolfsburg | Ambos anotan | Sí | 65% | Media | modelo | — |
 | Sun 29 Nov 07:00 | La Liga | Valencia vs Osasuna | Ganador | Valencia | 44% | Baja | Kalshi + modelo | 44¢ |
 | Sun 29 Nov 07:00 | La Liga | Valencia vs Osasuna | Doble oportunidad | Valencia o empate | 73% | Alta | Kalshi + modelo | — |
 | Sun 29 Nov 07:00 | La Liga | Valencia vs Osasuna | Goles | Menos de 2.5 | 52% | Baja | modelo | — |
@@ -825,8 +815,8 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Sun 29 Nov 11:30 | LaLiga 2 | Cádiz vs Córdoba | Goles | Más de 2.5 | 54% | Baja | modelo | — |
 | Sun 29 Nov 11:30 | LaLiga 2 | Cádiz vs Córdoba | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
 | Sun 29 Nov 11:30 | LaLiga 2 | Cádiz vs Córdoba | Ambos anotan | Sí | 58% | Media | modelo | — |
-| Sun 29 Nov 12:00 | NFL | Atlanta Falcons en Minnesota Vikings | Ganador | Minnesota Vikings | 72% | Alta | Kalshi + casas + modelo | 76¢ |
-| Sun 29 Nov 12:00 | NFL | Atlanta Falcons en Minnesota Vikings | Hándicap | Atlanta Falcons +7.5 (gana o pierde por menos de 7.5) | 52% | Baja | casas | 55¢ |
+| Sun 29 Nov 12:00 | NFL | Atlanta Falcons en Minnesota Vikings | Ganador | Minnesota Vikings | 71% | Alta | Kalshi + casas + modelo | 74¢ |
+| Sun 29 Nov 12:00 | NFL | Atlanta Falcons en Minnesota Vikings | Hándicap | Atlanta Falcons +7.5 (gana o pierde por menos de 7.5) | 52% | Baja | casas | 56¢ |
 | Sun 29 Nov 12:00 | NFL | Atlanta Falcons en Minnesota Vikings | Total de puntos | Más de 41.5 | 50% | Baja | casas | 50¢ |
 | Sun 29 Nov 12:00 | NFL | Atlanta Falcons en Minnesota Vikings | Puntos (línea segura) | Menos de 51.5 | 78% | Alta | casas | 78¢ |
 | Sun 29 Nov 12:00 | NFL | New York Jets en Miami Dolphins | Ganador | New York Jets | 67% | Media | Kalshi + casas + modelo | 68¢ |
@@ -841,15 +831,15 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Sun 29 Nov 12:00 | NFL | Baltimore Ravens en Houston Texans | Ganador | Houston Texans | 73% | Alta | Kalshi + casas + modelo | 74¢ |
 | Sun 29 Nov 12:00 | NFL | Baltimore Ravens en Houston Texans | Hándicap | Houston Texans gana por más de 6.5 | 50% | Baja | casas | 50¢ |
 | Sun 29 Nov 12:00 | NFL | Baltimore Ravens en Houston Texans | Total de puntos | Más de 47.5 | 50% | Baja | casas | 48¢ |
-| Sun 29 Nov 12:00 | NFL | Baltimore Ravens en Houston Texans | Puntos (línea segura) | Menos de 57.5 | 78% | Alta | casas | 78¢ |
+| Sun 29 Nov 12:00 | NFL | Baltimore Ravens en Houston Texans | Puntos (línea segura) | Menos de 57.5 | 78% | Alta | casas | 77¢ |
 | Sun 29 Nov 12:00 | NFL | New Orleans Saints en Cincinnati Bengals | Ganador | Cincinnati Bengals | 82% | Alta | Kalshi + casas + modelo | 84¢ |
-| Sun 29 Nov 12:00 | NFL | New Orleans Saints en Cincinnati Bengals | Hándicap | Cincinnati Bengals gana por más de 9.5 | 50% | Baja | casas | 52¢ |
+| Sun 29 Nov 12:00 | NFL | New Orleans Saints en Cincinnati Bengals | Hándicap | Cincinnati Bengals gana por más de 9.5 | 50% | Baja | casas | 50¢ |
 | Sun 29 Nov 12:00 | NFL | New Orleans Saints en Cincinnati Bengals | Hándicap seguro | Cincinnati Bengals gana por más de 2.5 | 71% | Alta | casas | 78¢ |
 | Sun 29 Nov 12:00 | NFL | New Orleans Saints en Cincinnati Bengals | Total de puntos | Más de 48.5 | 50% | Baja | casas | 50¢ |
 | Sun 29 Nov 12:00 | NFL | New Orleans Saints en Cincinnati Bengals | Puntos (línea segura) | Más de 39.5 | 76% | Alta | casas | 76¢ |
 | Sun 29 Nov 12:00 | NFL | New York Giants en Indianapolis Colts | Ganador | New York Giants | 73% | Alta | Kalshi + casas + modelo | 70¢ |
-| Sun 29 Nov 12:00 | NFL | New York Giants en Indianapolis Colts | Hándicap | New York Giants gana por más de 5.5 | 50% | Baja | casas | 49¢ |
-| Sun 29 Nov 12:00 | NFL | New York Giants en Indianapolis Colts | Total de puntos | Más de 41.5 | 50% | Baja | casas | 50¢ |
+| Sun 29 Nov 12:00 | NFL | New York Giants en Indianapolis Colts | Hándicap | New York Giants gana por más de 5.5 | 50% | Baja | casas | 50¢ |
+| Sun 29 Nov 12:00 | NFL | New York Giants en Indianapolis Colts | Total de puntos | Más de 41.5 | 50% | Baja | casas | 52¢ |
 | Sun 29 Nov 12:00 | NFL | New York Giants en Indianapolis Colts | Puntos (línea segura) | Menos de 51.5 | 78% | Alta | casas | 78¢ |
 | Sun 29 Nov 12:00 | Liga Portugal | Gil Vicente vs Estoril | Ganador | Gil Vicente | 56% | Media | casas + modelo | — |
 | Sun 29 Nov 12:00 | Liga Portugal | Gil Vicente vs Estoril | Doble oportunidad | Gil Vicente o empate | 80% | Alta | casas + modelo | — |
@@ -871,11 +861,6 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Sun 29 Nov 12:30 | Serie B | Arezzo vs Pisa | Goles | Más de 2.5 | 50% | Baja | casas + modelo | — |
 | Sun 29 Nov 12:30 | Serie B | Arezzo vs Pisa | Goles (línea segura) | Más de 1.5 | 75% | Alta | modelo | — |
 | Sun 29 Nov 12:30 | Serie B | Arezzo vs Pisa | Ambos anotan | Sí | 55% | Media | modelo | — |
-| Sun 29 Nov 13:00 | Eredivisie | NEC Nijmegen vs FC Twente | Ganador | FC Twente | 56% | Media | casas + modelo | — |
-| Sun 29 Nov 13:00 | Eredivisie | NEC Nijmegen vs FC Twente | Doble oportunidad | NEC Nijmegen o FC Twente (no empate) | 79% | Alta | casas + modelo | — |
-| Sun 29 Nov 13:00 | Eredivisie | NEC Nijmegen vs FC Twente | Goles | Más de 2.5 | 60% | Media | modelo | — |
-| Sun 29 Nov 13:00 | Eredivisie | NEC Nijmegen vs FC Twente | Goles (línea segura) | Más de 1.5 | 83% | Alta | modelo | — |
-| Sun 29 Nov 13:00 | Eredivisie | NEC Nijmegen vs FC Twente | Ambos anotan | Sí | 62% | Media | modelo | — |
 | Sun 29 Nov 13:00 | Brasileirão | Vitória vs Santos | Ganador | Santos | 44% | Baja | casas + modelo | — |
 | Sun 29 Nov 13:00 | Brasileirão | Vitória vs Santos | Doble oportunidad | Vitória o Santos (no empate) | 73% | Alta | casas + modelo | — |
 | Sun 29 Nov 13:00 | Brasileirão | Vitória vs Santos | Goles | Más de 2.5 | 53% | Baja | casas + modelo | — |
@@ -886,6 +871,11 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Sun 29 Nov 13:00 | Brasileirão | Coritiba vs Flamengo | Goles | Más de 2.5 | 57% | Media | casas + modelo | — |
 | Sun 29 Nov 13:00 | Brasileirão | Coritiba vs Flamengo | Goles (línea segura) | Más de 1.5 | 78% | Alta | modelo | — |
 | Sun 29 Nov 13:00 | Brasileirão | Coritiba vs Flamengo | Ambos anotan | Sí | 51% | Baja | modelo | — |
+| Sun 29 Nov 13:00 | Eredivisie | NEC Nijmegen vs FC Twente | Ganador | FC Twente | 56% | Media | casas + modelo | — |
+| Sun 29 Nov 13:00 | Eredivisie | NEC Nijmegen vs FC Twente | Doble oportunidad | NEC Nijmegen o FC Twente (no empate) | 79% | Alta | casas + modelo | — |
+| Sun 29 Nov 13:00 | Eredivisie | NEC Nijmegen vs FC Twente | Goles | Más de 2.5 | 60% | Media | modelo | — |
+| Sun 29 Nov 13:00 | Eredivisie | NEC Nijmegen vs FC Twente | Goles (línea segura) | Más de 1.5 | 83% | Alta | modelo | — |
+| Sun 29 Nov 13:00 | Eredivisie | NEC Nijmegen vs FC Twente | Ambos anotan | Sí | 62% | Media | modelo | — |
 | Sun 29 Nov 13:45 | Serie A | Como vs Juventus | Ganador | Como | 44% | Baja | Kalshi + modelo | 43¢ |
 | Sun 29 Nov 13:45 | Serie A | Como vs Juventus | Doble oportunidad | Como o Juventus (no empate) | 73% | Alta | Kalshi + modelo | — |
 | Sun 29 Nov 13:45 | Serie A | Como vs Juventus | Goles | Menos de 2.5 | 52% | Baja | modelo | — |
@@ -921,25 +911,25 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Sun 29 Nov 14:00 | LaLiga 2 | Almería vs Sporting Gijón | Goles | Más de 2.5 | 55% | Media | casas + modelo | — |
 | Sun 29 Nov 14:00 | LaLiga 2 | Almería vs Sporting Gijón | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |
 | Sun 29 Nov 14:00 | LaLiga 2 | Almería vs Sporting Gijón | Ambos anotan | Sí | 55% | Baja | modelo | — |
-| Sun 29 Nov 14:30 | NBA | Miami Heat en Cleveland Cavaliers | Ganador | Cleveland Cavaliers | 51% | Baja | Kalshi + modelo | 52¢ |
+| Sun 29 Nov 14:30 | NBA | Miami Heat en Cleveland Cavaliers | Ganador | Miami Heat | 50% | Baja | Kalshi + modelo | 49¢ |
 | Sun 29 Nov 14:30 | Liga Portugal | FC Porto vs Sporting CP | Ganador | FC Porto | 50% | Baja | casas + modelo | — |
 | Sun 29 Nov 14:30 | Liga Portugal | FC Porto vs Sporting CP | Doble oportunidad | FC Porto o empate | 77% | Alta | casas + modelo | — |
 | Sun 29 Nov 14:30 | Liga Portugal | FC Porto vs Sporting CP | Goles | Más de 2.5 | 51% | Baja | casas + modelo | — |
 | Sun 29 Nov 14:30 | Liga Portugal | FC Porto vs Sporting CP | Goles (línea segura) | Más de 1.5 | 78% | Alta | modelo | — |
 | Sun 29 Nov 14:30 | Liga Portugal | FC Porto vs Sporting CP | Ambos anotan | Sí | 59% | Media | modelo | — |
 | Sun 29 Nov 15:00 | NBA | Los Angeles Lakers en Memphis Grizzlies | Ganador | Los Angeles Lakers | 60% | Media | Kalshi + modelo | 60¢ |
-| Sun 29 Nov 15:00 | NBA | Boston Celtics en San Antonio Spurs | Ganador | San Antonio Spurs | 62% | Media | Kalshi + modelo | 63¢ |
-| Sun 29 Nov 15:05 | NFL | New England Patriots en Los Angeles Chargers | Ganador | New England Patriots | 66% | Media | Kalshi + casas + modelo | 60¢ |
+| Sun 29 Nov 15:00 | NBA | Boston Celtics en San Antonio Spurs | Ganador | San Antonio Spurs | 62% | Media | Kalshi + modelo | 62¢ |
+| Sun 29 Nov 15:05 | NFL | New England Patriots en Los Angeles Chargers | Ganador | New England Patriots | 66% | Media | Kalshi + casas + modelo | 59¢ |
 | Sun 29 Nov 15:05 | NFL | New England Patriots en Los Angeles Chargers | Hándicap | Los Angeles Chargers +3.5 (gana o pierde por menos de 3.5) | 52% | Baja | casas | 56¢ |
-| Sun 29 Nov 15:05 | NFL | New England Patriots en Los Angeles Chargers | Total de puntos | Más de 33.5 | 53% | Baja | casas | 56¢ |
-| Sun 29 Nov 15:05 | NFL | New England Patriots en Los Angeles Chargers | Puntos (línea segura) | Más de 24.5 | 78% | Alta | casas | 82¢ |
+| Sun 29 Nov 15:05 | NFL | New England Patriots en Los Angeles Chargers | Total de puntos | Menos de 36.5 | 53% | Baja | casas | 56¢ |
+| Sun 29 Nov 15:05 | NFL | New England Patriots en Los Angeles Chargers | Puntos (línea segura) | Menos de 45.5 | 78% | Alta | casas | 79¢ |
 | Sun 29 Nov 15:25 | NFL | Washington Commanders en Arizona Cardinals | Ganador | Washington Commanders | 76% | Alta | Kalshi + casas + modelo | 74¢ |
 | Sun 29 Nov 15:25 | NFL | Washington Commanders en Arizona Cardinals | Hándicap | Washington Commanders gana por más de 6.5 | 50% | Baja | casas | 52¢ |
 | Sun 29 Nov 15:25 | NFL | Washington Commanders en Arizona Cardinals | Total de puntos | Más de 41.5 | 50% | Baja | casas | 52¢ |
 | Sun 29 Nov 15:25 | NFL | Washington Commanders en Arizona Cardinals | Puntos (línea segura) | Más de 31.5 | 78% | Alta | casas | 80¢ |
 | Sun 29 Nov 15:25 | NFL | Seattle Seahawks en San Francisco 49ers | Ganador | Seattle Seahawks | 54% | Baja | Kalshi + casas + modelo | 52¢ |
 | Sun 29 Nov 15:25 | NFL | Seattle Seahawks en San Francisco 49ers | Hándicap | Seattle Seahawks gana por más de 1.5 | 50% | Baja | casas | 50¢ |
-| Sun 29 Nov 15:25 | NFL | Seattle Seahawks en San Francisco 49ers | Total de puntos | Menos de 43.5 | 53% | Baja | casas | 55¢ |
+| Sun 29 Nov 15:25 | NFL | Seattle Seahawks en San Francisco 49ers | Total de puntos | Menos de 43.5 | 53% | Baja | casas | 56¢ |
 | Sun 29 Nov 15:25 | NFL | Seattle Seahawks en San Francisco 49ers | Puntos (línea segura) | Menos de 52.5 | 78% | Alta | casas | 78¢ |
 | Sun 29 Nov 15:30 | Brasileirão | Mirassol vs Athletico-PR | Ganador | Mirassol | 47% | Baja | casas + modelo | — |
 | Sun 29 Nov 15:30 | Brasileirão | Mirassol vs Athletico-PR | Doble oportunidad | Mirassol o Athletico-PR (no empate) | 74% | Alta | casas + modelo | — |
@@ -963,9 +953,9 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Sun 29 Nov 16:30 | Brasileirão | Atlético-MG vs Vasco da Gama | Goles (línea segura) | Más de 1.5 | 72% | Alta | modelo | — |
 | Sun 29 Nov 16:30 | Brasileirão | Atlético-MG vs Vasco da Gama | Ambos anotan | Sí | 54% | Baja | modelo | — |
 | Sun 29 Nov 17:00 | NBA | New Orleans Pelicans en Portland Trail Blazers | Ganador | Portland Trail Blazers | 83% | Alta | Kalshi + modelo | 82¢ |
-| Sun 29 Nov 17:00 | NBA | Denver Nuggets en Toronto Raptors | Ganador | Denver Nuggets | 63% | Media | Kalshi + modelo | 62¢ |
-| Sun 29 Nov 17:00 | NBA | Orlando Magic en Detroit Pistons | Ganador | Detroit Pistons | 70% | Media | Kalshi + modelo | 70¢ |
-| Sun 29 Nov 17:00 | NBA | Atlanta Hawks en New York Knicks | Ganador | New York Knicks | 70% | Media | Kalshi + modelo | 70¢ |
+| Sun 29 Nov 17:00 | NBA | Denver Nuggets en Toronto Raptors | Ganador | Denver Nuggets | 63% | Media | Kalshi + modelo | 60¢ |
+| Sun 29 Nov 17:00 | NBA | Orlando Magic en Detroit Pistons | Ganador | Detroit Pistons | 69% | Media | Kalshi + modelo | 70¢ |
+| Sun 29 Nov 17:00 | NBA | Atlanta Hawks en New York Knicks | Ganador | New York Knicks | 69% | Media | Kalshi + modelo | 70¢ |
 | Sun 29 Nov 17:30 | Liga Profesional Argentina | Boca Juniors vs Gimnasia La Plata | Ganador | Boca Juniors | 69% | Media | casas + modelo | — |
 | Sun 29 Nov 17:30 | Liga Profesional Argentina | Boca Juniors vs Gimnasia La Plata | Doble oportunidad | Boca Juniors o empate | 89% | Alta | casas + modelo | — |
 | Sun 29 Nov 17:30 | Liga Profesional Argentina | Boca Juniors vs Gimnasia La Plata | Goles | Menos de 2.5 | 51% | Baja | casas + modelo | — |
@@ -978,10 +968,10 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Sun 29 Nov 19:07 | Liga MX | Guadalajara vs Pachuca | Ambos anotan | Sí | 55% | Baja | modelo | — |
 | Sun 29 Nov 19:20 | NFL | Las Vegas Raiders en Cleveland Browns | Ganador | Cleveland Browns | 67% | Media | Kalshi + casas + modelo | 68¢ |
 | Sun 29 Nov 19:20 | NFL | Las Vegas Raiders en Cleveland Browns | Hándicap | Cleveland Browns gana por más de 4.5 | 50% | Baja | casas | 50¢ |
-| Sun 29 Nov 19:20 | NFL | Las Vegas Raiders en Cleveland Browns | Total de puntos | Más de 38.5 | 50% | Baja | casas | 52¢ |
+| Sun 29 Nov 19:20 | NFL | Las Vegas Raiders en Cleveland Browns | Total de puntos | Más de 38.5 | 50% | Baja | casas | 51¢ |
 | Sun 29 Nov 19:20 | NFL | Las Vegas Raiders en Cleveland Browns | Puntos (línea segura) | Más de 28.5 | 78% | Alta | casas | 82¢ |
 | Sun 29 Nov 19:30 | NBA | LA Clippers en Golden State Warriors | Ganador | Golden State Warriors | 61% | Media | Kalshi + modelo | 62¢ |
-| Sun 29 Nov 20:00 | NBA | Minnesota Timberwolves en Sacramento Kings | Ganador | Minnesota Timberwolves | 81% | Alta | Kalshi + modelo | 81¢ |
+| Sun 29 Nov 20:00 | NBA | Minnesota Timberwolves en Sacramento Kings | Ganador | Minnesota Timberwolves | 81% | Alta | Kalshi + modelo | 80¢ |
 | Sun 29 Nov 21:00 | Liga MX | Cruz Azul vs León | Ganador | Cruz Azul | 65% | Media | casas + modelo | — |
 | Sun 29 Nov 21:00 | Liga MX | Cruz Azul vs León | Doble oportunidad | Cruz Azul o empate | 85% | Alta | casas + modelo | — |
 | Sun 29 Nov 21:00 | Liga MX | Cruz Azul vs León | Goles | Más de 2.5 | 63% | Media | modelo | — |
