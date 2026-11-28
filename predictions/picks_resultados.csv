@@ -2262,3 +2262,38 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-11-28,liga,558514,Goles,Menos de 2.5,0.5002,modelo,0
 2026-11-28,liga,558514,Goles (línea segura),Más de 1.5,0.7435,modelo,1
 2026-11-28,liga,558514,Ambos anotan,Sí,0.5361,modelo,1
+2026-11-28,liga,401878932,Ganador,Cercle Brugge KSV,0.456,casas + modelo,1
+2026-11-28,liga,401878932,Doble oportunidad,Cercle Brugge KSV o KV Mechelen (no empate),0.7325,casas + modelo,1
+2026-11-28,liga,401878932,Goles,Más de 2.5,0.5503,casas + modelo,1
+2026-11-28,liga,401878932,Goles (línea segura),Más de 1.5,0.7771,modelo,1
+2026-11-28,liga,401878932,Ambos anotan,Sí,0.5749,modelo,1
+2026-11-28,liga,560653,Ganador,Aston Villa,0.4962,Kalshi + modelo,0
+2026-11-28,liga,560653,Doble oportunidad,Ipswich o Aston Villa (no empate),0.7627,Kalshi + modelo,0
+2026-11-28,liga,560653,Goles,Más de 2.5,0.5865,modelo,1
+2026-11-28,liga,560653,Goles (línea segura),Más de 1.5,0.7991,modelo,1
+2026-11-28,liga,560653,Ambos anotan,Sí,0.5417,modelo,1
+2026-11-28,liga,401900876,Ganador,Al Ahli,0.7651,casas + modelo,1
+2026-11-28,liga,401900876,Doble oportunidad,Al Ahli o empate,0.9142,casas + modelo,1
+2026-11-28,liga,401900876,Goles,Más de 2.5,0.5766,casas + modelo,1
+2026-11-28,liga,401900876,Goles (línea segura),Más de 1.5,0.8505,modelo,1
+2026-11-28,liga,401900876,Ambos anotan,Sí,0.5358,modelo,1
+2026-11-28,liga,401933737,Ganador,Chicago Fire FC,0.4041,casas + modelo,0
+2026-11-28,liga,401933737,Doble oportunidad,Charlotte FC o Chicago Fire FC (no empate),0.7643,casas + modelo,1
+2026-11-28,liga,401933737,Goles,Más de 2.5,0.6169,modelo,1
+2026-11-28,liga,401933737,Goles (línea segura),Más de 1.5,0.8505,modelo,1
+2026-11-28,liga,401933737,Ambos anotan,Sí,0.6303,modelo,1
+2026-11-28,liga,401883104,Ganador,Eibar,0.5182,casas + modelo,1
+2026-11-28,liga,401883104,Doble oportunidad,Eibar o empate,0.7899,casas + modelo,1
+2026-11-28,liga,401883104,Goles,Menos de 2.5,0.5699,casas + modelo,0
+2026-11-28,liga,401883104,Goles (línea segura),Más de 1.5,0.7793,modelo,1
+2026-11-28,liga,401883104,Ambos anotan,Sí,0.5563,modelo,0
+2026-11-28,liga,401875531,Ganador,PSV Eindhoven,0.8689,casas + modelo,1
+2026-11-28,liga,401875531,Doble oportunidad,PSV Eindhoven o empate,0.9502,casas + modelo,1
+2026-11-28,liga,401875531,Goles,Más de 2.5,0.7354,modelo,1
+2026-11-28,liga,401875531,Goles (línea segura),Más de 1.5,0.9247,modelo,1
+2026-11-28,liga,401875531,Ambos anotan,Sí,0.5808,modelo,0
+2026-11-28,liga,401878329,Ganador,Hibernian,0.3715,casas + modelo,0
+2026-11-28,liga,401878329,Doble oportunidad,Motherwell o Hibernian (no empate),0.734,casas + modelo,1
+2026-11-28,liga,401878329,Goles,Más de 2.5,0.5611,casas + modelo,1
+2026-11-28,liga,401878329,Goles (línea segura),Más de 1.5,0.7531,modelo,1
+2026-11-28,liga,401878329,Ambos anotan,Sí,0.5334,modelo,0
