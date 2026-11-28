@@ -1,4 +1,4 @@
-# Mocha Picks — predicciones actualizadas 28 Nov 2026 09:36 (hora Chicago)
+# Mocha Picks — predicciones actualizadas 28 Nov 2026 09:53 (hora Chicago)
 
 📱 **Versión para el teléfono:** https://gabrielreyesu.github.io/mocha-picks/ (tarjetas, filtros por deporte y día, buscador).
 
@@ -281,7 +281,7 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 |---|---|---|---|---|---|---|---|---|
 | Sat 28 Nov 10:00 | Superliga de Turquía | Gaziantep FK vs Amed SFK | Ganador | Amed SFK | 46% | Baja | casas + modelo | — |
 | Sat 28 Nov 10:00 | Superliga de Turquía | Gaziantep FK vs Amed SFK | Doble oportunidad | Gaziantep FK o Amed SFK (no empate) | 73% | Alta | casas + modelo | — |
-| Sat 28 Nov 10:00 | Superliga de Turquía | Gaziantep FK vs Amed SFK | Goles | Más de 2.5 | 51% | Baja | casas + modelo | — |
+| Sat 28 Nov 10:00 | Superliga de Turquía | Gaziantep FK vs Amed SFK | Goles | Menos de 2.5 | 50% | Baja | casas + modelo | — |
 | Sat 28 Nov 10:00 | Superliga de Turquía | Gaziantep FK vs Amed SFK | Goles (línea segura) | Más de 1.5 | 78% | Alta | modelo | — |
 | Sat 28 Nov 10:00 | Superliga de Turquía | Gaziantep FK vs Amed SFK | Ambos anotan | Sí | 58% | Media | modelo | — |
 | Sat 28 Nov 10:15 | Ligue 1 | Angers vs Lens | Ganador | Lens | 57% | Media | Kalshi + modelo | 55¢ |
@@ -289,9 +289,9 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Sat 28 Nov 10:15 | Ligue 1 | Angers vs Lens | Goles | Más de 2.5 | 52% | Baja | modelo | — |
 | Sat 28 Nov 10:15 | Ligue 1 | Angers vs Lens | Goles (línea segura) | Más de 1.5 | 76% | Alta | modelo | — |
 | Sat 28 Nov 10:15 | Ligue 1 | Angers vs Lens | Ambos anotan | Sí | 54% | Baja | modelo | — |
-| Sat 28 Nov 10:15 | Serie B | Vicenza vs Cesena | Ganador | Cesena | 38% | Baja | casas + modelo | — |
-| Sat 28 Nov 10:15 | Serie B | Vicenza vs Cesena | Doble oportunidad | Vicenza o Cesena (no empate) | 71% | Alta | casas + modelo | — |
-| Sat 28 Nov 10:15 | Serie B | Vicenza vs Cesena | Goles | Menos de 2.5 | 52% | Baja | casas + modelo | — |
+| Sat 28 Nov 10:15 | Serie B | Vicenza vs Cesena | Ganador | Cesena | 37% | Baja | casas + modelo | — |
+| Sat 28 Nov 10:15 | Serie B | Vicenza vs Cesena | Doble oportunidad | Vicenza o Cesena (no empate) | 69% | Media | casas + modelo | — |
+| Sat 28 Nov 10:15 | Serie B | Vicenza vs Cesena | Goles | Menos de 2.5 | 55% | Media | casas + modelo | — |
 | Sat 28 Nov 10:15 | Serie B | Vicenza vs Cesena | Goles (línea segura) | Más de 1.5 | 76% | Alta | modelo | — |
 | Sat 28 Nov 10:15 | Serie B | Vicenza vs Cesena | Ambos anotan | Sí | 55% | Baja | modelo | — |
 | Sat 28 Nov 11:00 | Serie A | Torino vs Lazio | Ganador | Lazio | 48% | Baja | Kalshi + modelo | 45¢ |
@@ -301,9 +301,9 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Sat 28 Nov 11:00 | Serie A | Torino vs Lazio | Ambos anotan | Sí | 54% | Baja | modelo | — |
 | Sat 28 Nov 11:00 | Amistoso | Spain vs Chile | Ganador | Spain | 93% | Alta | modelo | — |
 | Sat 28 Nov 11:00 | Amistoso | Spain vs Chile | Doble oportunidad | Spain o empate | 99% | Alta | modelo | — |
-| Sat 28 Nov 11:15 | Liga de Bélgica | Cercle Brugge KSV vs KV Mechelen | Ganador | Cercle Brugge KSV | 48% | Baja | casas + modelo | — |
-| Sat 28 Nov 11:15 | Liga de Bélgica | Cercle Brugge KSV vs KV Mechelen | Doble oportunidad | Cercle Brugge KSV o KV Mechelen (no empate) | 74% | Alta | casas + modelo | — |
-| Sat 28 Nov 11:15 | Liga de Bélgica | Cercle Brugge KSV vs KV Mechelen | Goles | Más de 2.5 | 55% | Media | casas + modelo | — |
+| Sat 28 Nov 11:15 | Liga de Bélgica | Cercle Brugge KSV vs KV Mechelen | Ganador | Cercle Brugge KSV | 45% | Baja | casas + modelo | — |
+| Sat 28 Nov 11:15 | Liga de Bélgica | Cercle Brugge KSV vs KV Mechelen | Doble oportunidad | Cercle Brugge KSV o KV Mechelen (no empate) | 73% | Alta | casas + modelo | — |
+| Sat 28 Nov 11:15 | Liga de Bélgica | Cercle Brugge KSV vs KV Mechelen | Goles | Más de 2.5 | 51% | Baja | casas + modelo | — |
 | Sat 28 Nov 11:15 | Liga de Bélgica | Cercle Brugge KSV vs KV Mechelen | Goles (línea segura) | Más de 1.5 | 78% | Alta | modelo | — |
 | Sat 28 Nov 11:15 | Liga de Bélgica | Cercle Brugge KSV vs KV Mechelen | Ambos anotan | Sí | 57% | Media | modelo | — |
 | Sat 28 Nov 11:30 | Bundesliga | Stuttgart vs Ein Frankfurt | Ganador | Stuttgart | 59% | Media | Kalshi + modelo | 56¢ |
@@ -333,16 +333,16 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Sat 28 Nov 11:30 | MLS | Charlotte FC vs Chicago Fire FC | Ambos anotan | Sí | 63% | Media | modelo | — |
 | Sat 28 Nov 11:30 | LaLiga 2 | Eibar vs Burgos | Ganador | Eibar | 52% | Baja | casas + modelo | — |
 | Sat 28 Nov 11:30 | LaLiga 2 | Eibar vs Burgos | Doble oportunidad | Eibar o empate | 79% | Alta | casas + modelo | — |
-| Sat 28 Nov 11:30 | LaLiga 2 | Eibar vs Burgos | Goles | Menos de 2.5 | 54% | Baja | casas + modelo | — |
+| Sat 28 Nov 11:30 | LaLiga 2 | Eibar vs Burgos | Goles | Menos de 2.5 | 57% | Media | casas + modelo | — |
 | Sat 28 Nov 11:30 | LaLiga 2 | Eibar vs Burgos | Goles (línea segura) | Más de 1.5 | 78% | Alta | modelo | — |
 | Sat 28 Nov 11:30 | LaLiga 2 | Eibar vs Burgos | Ambos anotan | Sí | 56% | Media | modelo | — |
-| Sat 28 Nov 11:45 | Premiership de Escocia | Motherwell vs Hibernian | Ganador | Hibernian | 38% | Baja | casas + modelo | — |
-| Sat 28 Nov 11:45 | Premiership de Escocia | Motherwell vs Hibernian | Doble oportunidad | Motherwell o Hibernian (no empate) | 74% | Alta | casas + modelo | — |
-| Sat 28 Nov 11:45 | Premiership de Escocia | Motherwell vs Hibernian | Goles | Más de 2.5 | 59% | Media | casas + modelo | — |
+| Sat 28 Nov 11:45 | Premiership de Escocia | Motherwell vs Hibernian | Ganador | Hibernian | 37% | Baja | casas + modelo | — |
+| Sat 28 Nov 11:45 | Premiership de Escocia | Motherwell vs Hibernian | Doble oportunidad | Motherwell o Hibernian (no empate) | 73% | Alta | casas + modelo | — |
+| Sat 28 Nov 11:45 | Premiership de Escocia | Motherwell vs Hibernian | Goles | Más de 2.5 | 57% | Media | casas + modelo | — |
 | Sat 28 Nov 11:45 | Premiership de Escocia | Motherwell vs Hibernian | Goles (línea segura) | Más de 1.5 | 75% | Alta | modelo | — |
 | Sat 28 Nov 11:45 | Premiership de Escocia | Motherwell vs Hibernian | Ambos anotan | Sí | 53% | Baja | modelo | — |
-| Sat 28 Nov 11:45 | Eredivisie | PSV Eindhoven vs Go Ahead Eagles | Ganador | PSV Eindhoven | 85% | Alta | casas + modelo | — |
-| Sat 28 Nov 11:45 | Eredivisie | PSV Eindhoven vs Go Ahead Eagles | Doble oportunidad | PSV Eindhoven o empate | 94% | Alta | casas + modelo | — |
+| Sat 28 Nov 11:45 | Eredivisie | PSV Eindhoven vs Go Ahead Eagles | Ganador | PSV Eindhoven | 87% | Alta | casas + modelo | — |
+| Sat 28 Nov 11:45 | Eredivisie | PSV Eindhoven vs Go Ahead Eagles | Doble oportunidad | PSV Eindhoven o empate | 95% | Alta | casas + modelo | — |
 | Sat 28 Nov 11:45 | Eredivisie | PSV Eindhoven vs Go Ahead Eagles | Goles | Más de 2.5 | 74% | Alta | modelo | — |
 | Sat 28 Nov 11:45 | Eredivisie | PSV Eindhoven vs Go Ahead Eagles | Goles (línea segura) | Más de 1.5 | 92% | Alta | modelo | — |
 | Sat 28 Nov 11:45 | Eredivisie | PSV Eindhoven vs Go Ahead Eagles | Ambos anotan | Sí | 58% | Media | modelo | — |
@@ -351,9 +351,9 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Sat 28 Nov 12:00 | Liga Portugal | Académico de Viseu vs Alverca | Goles | Menos de 2.5 | 51% | Baja | casas + modelo | — |
 | Sat 28 Nov 12:00 | Liga Portugal | Académico de Viseu vs Alverca | Goles (línea segura) | Más de 1.5 | 74% | Alta | modelo | — |
 | Sat 28 Nov 12:00 | Liga Portugal | Académico de Viseu vs Alverca | Ambos anotan | Sí | 52% | Baja | modelo | — |
-| Sat 28 Nov 12:30 | Serie B | Palermo vs Benevento | Ganador | Palermo | 53% | Baja | casas + modelo | — |
+| Sat 28 Nov 12:30 | Serie B | Palermo vs Benevento | Ganador | Palermo | 54% | Baja | casas + modelo | — |
 | Sat 28 Nov 12:30 | Serie B | Palermo vs Benevento | Doble oportunidad | Palermo o empate | 78% | Alta | casas + modelo | — |
-| Sat 28 Nov 12:30 | Serie B | Palermo vs Benevento | Goles | Más de 2.5 | 55% | Media | casas + modelo | — |
+| Sat 28 Nov 12:30 | Serie B | Palermo vs Benevento | Goles | Más de 2.5 | 52% | Baja | casas + modelo | — |
 | Sat 28 Nov 12:30 | Serie B | Palermo vs Benevento | Goles (línea segura) | Más de 1.5 | 85% | Alta | modelo | — |
 | Sat 28 Nov 12:30 | Serie B | Palermo vs Benevento | Ambos anotan | Sí | 55% | Media | modelo | — |
 | Sat 28 Nov 13:30 | MLS | Houston Dynamo FC vs San Jose Earthquakes | Ganador | Houston Dynamo FC | 43% | Baja | casas + modelo | — |
@@ -393,12 +393,12 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Sat 28 Nov 13:45 | Ligue 1 | Paris SG vs Lorient | Ambos anotan | No | 50% | Baja | modelo | — |
 | Sat 28 Nov 13:45 | Liga de Bélgica | Lommel SK vs Zulte-Waregem | Ganador | Zulte-Waregem | 40% | Baja | casas + modelo | — |
 | Sat 28 Nov 13:45 | Liga de Bélgica | Lommel SK vs Zulte-Waregem | Doble oportunidad | Lommel SK o Zulte-Waregem (no empate) | 74% | Alta | casas + modelo | — |
-| Sat 28 Nov 13:45 | Liga de Bélgica | Lommel SK vs Zulte-Waregem | Goles | Más de 2.5 | 59% | Media | casas + modelo | — |
+| Sat 28 Nov 13:45 | Liga de Bélgica | Lommel SK vs Zulte-Waregem | Goles | Más de 2.5 | 57% | Media | casas + modelo | — |
 | Sat 28 Nov 13:45 | Liga de Bélgica | Lommel SK vs Zulte-Waregem | Goles (línea segura) | Más de 1.5 | 76% | Alta | modelo | — |
 | Sat 28 Nov 13:45 | Liga de Bélgica | Lommel SK vs Zulte-Waregem | Ambos anotan | Sí | 53% | Baja | modelo | — |
-| Sat 28 Nov 13:45 | Liga de Bélgica | Royal Charleroi SC vs Waasland-Beveren | Ganador | Royal Charleroi SC | 66% | Media | casas + modelo | — |
-| Sat 28 Nov 13:45 | Liga de Bélgica | Royal Charleroi SC vs Waasland-Beveren | Doble oportunidad | Royal Charleroi SC o empate | 85% | Alta | casas + modelo | — |
-| Sat 28 Nov 13:45 | Liga de Bélgica | Royal Charleroi SC vs Waasland-Beveren | Goles | Más de 2.5 | 56% | Media | casas + modelo | — |
+| Sat 28 Nov 13:45 | Liga de Bélgica | Royal Charleroi SC vs Waasland-Beveren | Ganador | Royal Charleroi SC | 64% | Media | casas + modelo | — |
+| Sat 28 Nov 13:45 | Liga de Bélgica | Royal Charleroi SC vs Waasland-Beveren | Doble oportunidad | Royal Charleroi SC o empate | 84% | Alta | casas + modelo | — |
+| Sat 28 Nov 13:45 | Liga de Bélgica | Royal Charleroi SC vs Waasland-Beveren | Goles | Más de 2.5 | 53% | Baja | casas + modelo | — |
 | Sat 28 Nov 13:45 | Liga de Bélgica | Royal Charleroi SC vs Waasland-Beveren | Goles (línea segura) | Más de 1.5 | 85% | Alta | modelo | — |
 | Sat 28 Nov 13:45 | Liga de Bélgica | Royal Charleroi SC vs Waasland-Beveren | Ambos anotan | Sí | 54% | Baja | modelo | — |
 | Sat 28 Nov 14:00 | La Liga | Real Madrid vs Alaves | Ganador | Real Madrid | 87% | Alta | Kalshi + modelo | 84¢ |
@@ -553,7 +553,7 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Sat 28 Nov 14:00 | Copa Libertadores | Palmeiras vs Estudiantes de La Plata | Ambos anotan | No | 51% | Baja | modelo | — |
 | Sat 28 Nov 14:00 | LaLiga 2 | Real Valladolid vs Real Sociedad II | Ganador | Real Valladolid | 56% | Media | casas + modelo | — |
 | Sat 28 Nov 14:00 | LaLiga 2 | Real Valladolid vs Real Sociedad II | Doble oportunidad | Real Valladolid o empate | 79% | Alta | casas + modelo | — |
-| Sat 28 Nov 14:00 | LaLiga 2 | Real Valladolid vs Real Sociedad II | Goles | Más de 2.5 | 55% | Baja | casas + modelo | — |
+| Sat 28 Nov 14:00 | LaLiga 2 | Real Valladolid vs Real Sociedad II | Goles | Más de 2.5 | 53% | Baja | casas + modelo | — |
 | Sat 28 Nov 14:00 | LaLiga 2 | Real Valladolid vs Real Sociedad II | Goles (línea segura) | Más de 1.5 | 79% | Alta | modelo | — |
 | Sat 28 Nov 14:00 | LaLiga 2 | Real Valladolid vs Real Sociedad II | Ambos anotan | Sí | 57% | Media | modelo | — |
 | Sat 28 Nov 14:00 | Eredivisie | SC Cambuur vs Sparta Rotterdam | Ganador | SC Cambuur | 54% | Baja | casas + modelo | — |
@@ -646,14 +646,14 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Sat 28 Nov 14:00 | Copa de Francia | Racing Chambery vs Anglet Genets | Goles | Más de 2.5 | 62% | Media | modelo | — |
 | Sat 28 Nov 14:00 | Copa de Francia | Racing Chambery vs Anglet Genets | Goles (línea segura) | Más de 1.5 | 83% | Alta | modelo | — |
 | Sat 28 Nov 14:00 | Copa de Francia | Racing Chambery vs Anglet Genets | Ambos anotan | Sí | 64% | Media | modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Nimes vs Grenoble | Ganador | Grenoble | 43% | Baja | casas + modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Nimes vs Grenoble | Doble oportunidad | Nimes o Grenoble (no empate) | 73% | Alta | casas + modelo | — |
-| Sat 28 Nov 14:00 | Copa de Francia | Nimes vs Grenoble | Goles | Menos de 2.5 | 58% | Media | casas + modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Nimes vs Grenoble | Ganador | Grenoble | 39% | Baja | casas + modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Nimes vs Grenoble | Doble oportunidad | Nimes o Grenoble (no empate) | 72% | Alta | casas + modelo | — |
+| Sat 28 Nov 14:00 | Copa de Francia | Nimes vs Grenoble | Goles | Menos de 2.5 | 59% | Media | casas + modelo | — |
 | Sat 28 Nov 14:00 | Copa de Francia | Nimes vs Grenoble | Goles (línea segura) | Más de 1.5 | 82% | Alta | modelo | — |
 | Sat 28 Nov 14:00 | Copa de Francia | Nimes vs Grenoble | Ambos anotan | Sí | 62% | Media | modelo | — |
-| Sat 28 Nov 14:30 | Liga Portugal | Vitória de Guimaraes vs Estrela | Ganador | Vitória de Guimaraes | 56% | Media | casas + modelo | — |
-| Sat 28 Nov 14:30 | Liga Portugal | Vitória de Guimaraes vs Estrela | Doble oportunidad | Vitória de Guimaraes o empate | 80% | Alta | casas + modelo | — |
-| Sat 28 Nov 14:30 | Liga Portugal | Vitória de Guimaraes vs Estrela | Goles | Más de 2.5 | 57% | Media | casas + modelo | — |
+| Sat 28 Nov 14:30 | Liga Portugal | Vitória de Guimaraes vs Estrela | Ganador | Vitória de Guimaraes | 54% | Baja | casas + modelo | — |
+| Sat 28 Nov 14:30 | Liga Portugal | Vitória de Guimaraes vs Estrela | Doble oportunidad | Vitória de Guimaraes o empate | 78% | Alta | casas + modelo | — |
+| Sat 28 Nov 14:30 | Liga Portugal | Vitória de Guimaraes vs Estrela | Goles | Más de 2.5 | 60% | Media | casas + modelo | — |
 | Sat 28 Nov 14:30 | Liga Portugal | Vitória de Guimaraes vs Estrela | Goles (línea segura) | Más de 1.5 | 76% | Alta | modelo | — |
 | Sat 28 Nov 14:30 | Liga Portugal | Vitória de Guimaraes vs Estrela | Ambos anotan | Sí | 53% | Baja | modelo | — |
 | Sat 28 Nov 15:30 | MLS | Philadelphia Union vs New England Revolution | Ganador | Philadelphia Union | 63% | Media | casas + modelo | — |
@@ -703,9 +703,9 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Sat 28 Nov 19:30 | MLS | LAFC vs St. Louis CITY SC | Goles | Más de 2.5 | 61% | Media | casas + modelo | — |
 | Sat 28 Nov 19:30 | MLS | LAFC vs St. Louis CITY SC | Goles (línea segura) | Más de 1.5 | 81% | Alta | modelo | — |
 | Sat 28 Nov 19:30 | MLS | LAFC vs St. Louis CITY SC | Ambos anotan | Sí | 59% | Media | modelo | — |
-| Sat 28 Nov 21:10 | Liga MX | América vs Monterrey | Ganador | América | 48% | Baja | casas + modelo | — |
+| Sat 28 Nov 21:10 | Liga MX | América vs Monterrey | Ganador | América | 49% | Baja | casas + modelo | — |
 | Sat 28 Nov 21:10 | Liga MX | América vs Monterrey | Doble oportunidad | América o empate | 76% | Alta | casas + modelo | — |
-| Sat 28 Nov 21:10 | Liga MX | América vs Monterrey | Goles | Más de 2.5 | 51% | Baja | casas + modelo | — |
+| Sat 28 Nov 21:10 | Liga MX | América vs Monterrey | Goles | Más de 2.5 | 52% | Baja | casas + modelo | — |
 | Sat 28 Nov 21:10 | Liga MX | América vs Monterrey | Goles (línea segura) | Más de 1.5 | 81% | Alta | modelo | — |
 | Sat 28 Nov 21:10 | Liga MX | América vs Monterrey | Ambos anotan | Sí | 61% | Media | modelo | — |
 | Sat 28 Nov 21:30 | MLS | Portland Timbers vs FC Dallas | Ganador | Portland Timbers | 42% | Baja | casas + modelo | — |
@@ -828,12 +828,12 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Sun 29 Nov 08:30 | Bundesliga | Freiburg vs RB Leipzig | Goles | Más de 2.5 | 61% | Media | modelo | — |
 | Sun 29 Nov 08:30 | Bundesliga | Freiburg vs RB Leipzig | Goles (línea segura) | Más de 1.5 | 83% | Alta | modelo | — |
 | Sun 29 Nov 08:30 | Bundesliga | Freiburg vs RB Leipzig | Ambos anotan | Sí | 60% | Media | modelo | — |
-| Sun 29 Nov 09:00 | Premiership de Escocia | Heart of Midlothian vs Celtic | Ganador | Celtic | 54% | Baja | casas + modelo | — |
+| Sun 29 Nov 09:00 | Premiership de Escocia | Heart of Midlothian vs Celtic | Ganador | Celtic | 55% | Baja | casas + modelo | — |
 | Sun 29 Nov 09:00 | Premiership de Escocia | Heart of Midlothian vs Celtic | Doble oportunidad | Heart of Midlothian o Celtic (no empate) | 78% | Alta | casas + modelo | — |
 | Sun 29 Nov 09:00 | Premiership de Escocia | Heart of Midlothian vs Celtic | Goles | Más de 2.5 | 59% | Media | modelo | — |
 | Sun 29 Nov 09:00 | Premiership de Escocia | Heart of Midlothian vs Celtic | Goles (línea segura) | Más de 1.5 | 85% | Alta | modelo | — |
 | Sun 29 Nov 09:00 | Premiership de Escocia | Heart of Midlothian vs Celtic | Ambos anotan | Sí | 62% | Media | modelo | — |
-| Sun 29 Nov 09:00 | Liga de Bélgica | Antwerp vs Anderlecht | Ganador | Anderlecht | 53% | Baja | casas + modelo | — |
+| Sun 29 Nov 09:00 | Liga de Bélgica | Antwerp vs Anderlecht | Ganador | Anderlecht | 54% | Baja | casas + modelo | — |
 | Sun 29 Nov 09:00 | Liga de Bélgica | Antwerp vs Anderlecht | Doble oportunidad | Antwerp o Anderlecht (no empate) | 77% | Alta | casas + modelo | — |
 | Sun 29 Nov 09:00 | Liga de Bélgica | Antwerp vs Anderlecht | Goles | Más de 2.5 | 59% | Media | casas + modelo | — |
 | Sun 29 Nov 09:00 | Liga de Bélgica | Antwerp vs Anderlecht | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |
@@ -843,8 +843,8 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Sun 29 Nov 09:15 | La Liga | La Coruna vs Barcelona | Goles | Más de 2.5 | 58% | Media | modelo | — |
 | Sun 29 Nov 09:15 | La Liga | La Coruna vs Barcelona | Goles (línea segura) | Más de 1.5 | 79% | Alta | modelo | — |
 | Sun 29 Nov 09:15 | La Liga | La Coruna vs Barcelona | Ambos anotan | Sí | 53% | Baja | modelo | — |
-| Sun 29 Nov 09:15 | LaLiga 2 | Mallorca vs Castellón | Ganador | Mallorca | 39% | Baja | casas + modelo | — |
-| Sun 29 Nov 09:15 | LaLiga 2 | Mallorca vs Castellón | Doble oportunidad | Mallorca o Castellón (no empate) | 71% | Alta | casas + modelo | — |
+| Sun 29 Nov 09:15 | LaLiga 2 | Mallorca vs Castellón | Ganador | Mallorca | 38% | Baja | casas + modelo | — |
+| Sun 29 Nov 09:15 | LaLiga 2 | Mallorca vs Castellón | Doble oportunidad | Mallorca o Castellón (no empate) | 72% | Alta | casas + modelo | — |
 | Sun 29 Nov 09:15 | LaLiga 2 | Mallorca vs Castellón | Goles | Más de 2.5 | 53% | Baja | casas + modelo | — |
 | Sun 29 Nov 09:15 | LaLiga 2 | Mallorca vs Castellón | Goles (línea segura) | Más de 1.5 | 72% | Alta | modelo | — |
 | Sun 29 Nov 09:15 | LaLiga 2 | Mallorca vs Castellón | Ambos anotan | Sí | 52% | Baja | modelo | — |
@@ -974,8 +974,8 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Sun 29 Nov 14:00 | La Liga | Sociedad vs Sevilla | Goles | Más de 2.5 | 61% | Media | modelo | — |
 | Sun 29 Nov 14:00 | La Liga | Sociedad vs Sevilla | Goles (línea segura) | Más de 1.5 | 82% | Alta | modelo | — |
 | Sun 29 Nov 14:00 | La Liga | Sociedad vs Sevilla | Ambos anotan | Sí | 59% | Media | modelo | — |
-| Sun 29 Nov 14:00 | Liga Profesional Argentina | Instituto (Córdoba) vs River Plate | Ganador | River Plate | 46% | Baja | casas + modelo | — |
-| Sun 29 Nov 14:00 | Liga Profesional Argentina | Instituto (Córdoba) vs River Plate | Doble oportunidad | River Plate o empate | 76% | Alta | casas + modelo | — |
+| Sun 29 Nov 14:00 | Liga Profesional Argentina | Instituto (Córdoba) vs River Plate | Ganador | River Plate | 47% | Baja | casas + modelo | — |
+| Sun 29 Nov 14:00 | Liga Profesional Argentina | Instituto (Córdoba) vs River Plate | Doble oportunidad | River Plate o empate | 77% | Alta | casas + modelo | — |
 | Sun 29 Nov 14:00 | Liga Profesional Argentina | Instituto (Córdoba) vs River Plate | Goles | Más de 2.5 | 52% | Baja | modelo | — |
 | Sun 29 Nov 14:00 | Liga Profesional Argentina | Instituto (Córdoba) vs River Plate | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
 | Sun 29 Nov 14:00 | Liga Profesional Argentina | Instituto (Córdoba) vs River Plate | Ambos anotan | Sí | 56% | Media | modelo | — |
