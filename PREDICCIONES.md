@@ -1,4 +1,4 @@
-# Mocha Picks — predicciones actualizadas 28 Nov 2026 14:53 (hora Chicago)
+# Mocha Picks — predicciones actualizadas 28 Nov 2026 15:35 (hora Chicago)
 
 📱 **Versión para el teléfono:** https://gabrielreyesu.github.io/mocha-picks/ (tarjetas, filtros por deporte y día, buscador).
 
@@ -17,68 +17,68 @@
 ## NBA
 | Fecha (hora Chicago) | Partido | Favorito del modelo | Modelo | Kalshi | Polymarket | Casas | Diferencia esperada | Total esperado | Bajas: local / visita |
 |---|---|---|---|---|---|---|---|---|---|
-| Sat 28 Nov 16:00 | Orlando Magic en Washington Wizards | Orlando Magic | 70% | 64% | 64% | 64% | 6.0 pts | 227 pts | 4 / 5 |
-| Sat 28 Nov 17:00 | Brooklyn Nets en Charlotte Hornets | Charlotte Hornets | 71% | 71% | — | 70% | 6.1 pts | 221 pts | 3 / 2 |
+| Sat 28 Nov 16:00 | Orlando Magic en Washington Wizards | Orlando Magic | 70% | 66% | 66% | 66% | 6.0 pts | 227 pts | 4 / 5 |
+| Sat 28 Nov 17:00 | Brooklyn Nets en Charlotte Hornets | Charlotte Hornets | 71% | 70% | — | 70% | 6.1 pts | 221 pts | 3 / 2 |
 | Sat 28 Nov 19:00 | Indiana Pacers en Chicago Bulls | Chicago Bulls | 61% | 46% | 45% | 48% | 3.0 pts | 236 pts | 2 / 3 |
-| Sat 28 Nov 19:00 | Oklahoma City Thunder en Milwaukee Bucks | Oklahoma City Thunder | 84% | 86% | 84% | 84% | 12.5 pts | 228 pts | 1 / 7 |
+| Sat 28 Nov 19:00 | Oklahoma City Thunder en Milwaukee Bucks | Oklahoma City Thunder | 84% | 84% | 84% | 84% | 12.5 pts | 228 pts | 1 / 7 |
 | Sat 28 Nov 19:30 | Philadelphia 76ers en Houston Rockets | Houston Rockets | 62% | 82% | 84% | 83% | 3.9 pts | 233 pts | 0 / 3 |
 | Sun 29 Nov 14:30 | Miami Heat en Cleveland Cavaliers | Cleveland Cavaliers | 59% | 50% | 52% | — | 2.6 pts | 243 pts | 2 / 0 |
 | Sun 29 Nov 15:00 | Los Angeles Lakers en Memphis Grizzlies | Los Angeles Lakers | 57% | 58% | 60% | — | 1.6 pts | 237 pts | 6 / 0 |
-| Sun 29 Nov 15:00 | Boston Celtics en San Antonio Spurs | San Antonio Spurs | 66% | 62% | 62% | — | 4.8 pts | 221 pts | 3 / 1 |
+| Sun 29 Nov 15:00 | Boston Celtics en San Antonio Spurs | San Antonio Spurs | 66% | 62% | 64% | — | 4.8 pts | 221 pts | 3 / 1 |
 | Sun 29 Nov 16:00 | Phoenix Suns en Utah Jazz | Phoenix Suns | 68% | 66% | 66% | — | 5.3 pts | 228 pts | 3 / 1 |
 | Sun 29 Nov 17:00 | Denver Nuggets en Toronto Raptors | Denver Nuggets | 55% | 62% | 60% | — | 1.5 pts | 227 pts | 3 / 0 |
 | Sun 29 Nov 17:00 | New Orleans Pelicans en Portland Trail Blazers | Portland Trail Blazers | 83% | 82% | 82% | — | 11.8 pts | 234 pts | 5 / 3 |
-| Sun 29 Nov 17:00 | Orlando Magic en Detroit Pistons | Detroit Pistons | 68% | 70% | 70% | — | 5.7 pts | 224 pts | 5 / 5 |
-| Sun 29 Nov 17:00 | Atlanta Hawks en New York Knicks | New York Knicks | 74% | 70% | 70% | — | 7.6 pts | 223 pts | 4 / 5 |
-| Sun 29 Nov 19:30 | LA Clippers en Golden State Warriors | Golden State Warriors | 63% | 62% | 62% | — | 4.1 pts | 230 pts | 4 / 2 |
+| Sun 29 Nov 17:00 | Orlando Magic en Detroit Pistons | Detroit Pistons | 68% | 70% | 72% | — | 5.7 pts | 224 pts | 5 / 5 |
+| Sun 29 Nov 17:00 | Atlanta Hawks en New York Knicks | New York Knicks | 74% | 66% | 68% | — | 7.6 pts | 223 pts | 4 / 5 |
+| Sun 29 Nov 19:30 | LA Clippers en Golden State Warriors | Golden State Warriors | 63% | 60% | 60% | — | 4.1 pts | 230 pts | 4 / 2 |
 | Sun 29 Nov 20:00 | Minnesota Timberwolves en Sacramento Kings | Minnesota Timberwolves | 80% | 80% | 78% | — | 10.3 pts | 226 pts | 2 / 4 |
 | Mon 30 Nov 18:00 | Washington Wizards en Charlotte Hornets | Charlotte Hornets | 68% | 60% | 60% | — | 5.0 pts | 218 pts | 3 / 4 |
 | Mon 30 Nov 18:00 | Denver Nuggets en Detroit Pistons | Detroit Pistons | 62% | 54% | 55% | — | 3.7 pts | 230 pts | 5 / 0 |
-| Mon 30 Nov 18:30 | Oklahoma City Thunder en Brooklyn Nets | Oklahoma City Thunder | 81% | 75% | 76% | — | 10.5 pts | 231 pts | 2 / 7 |
+| Mon 30 Nov 18:30 | Oklahoma City Thunder en Brooklyn Nets | Oklahoma City Thunder | 81% | 74% | 76% | — | 10.5 pts | 231 pts | 2 / 7 |
 | Mon 30 Nov 18:30 | Los Angeles Lakers en Houston Rockets | Houston Rockets | 57% | 66% | 66% | — | 2.1 pts | 235 pts | 0 / 0 |
-| Mon 30 Nov 19:00 | Boston Celtics en Dallas Mavericks | Boston Celtics | 68% | 60% | 60% | — | 5.7 pts | 220 pts | 4 / 1 |
+| Mon 30 Nov 19:00 | Boston Celtics en Dallas Mavericks | Boston Celtics | 68% | 60% | 61% | — | 5.7 pts | 220 pts | 4 / 1 |
 | Mon 30 Nov 19:00 | San Antonio Spurs en Milwaukee Bucks | San Antonio Spurs | 88% | 84% | 84% | — | 15.2 pts | 228 pts | 1 / 3 |
-| Mon 30 Nov 21:00 | New Orleans Pelicans en Sacramento Kings | Sacramento Kings | 57% | 47% | 46% | — | 2.0 pts | 235 pts | 2 / 3 |
-| Tue 01 Dec 18:00 | Memphis Grizzlies en Philadelphia 76ers | Philadelphia 76ers | 61% | 64% | 66% | — | 2.7 pts | 235 pts | 3 / 6 |
-| Tue 01 Dec 18:00 | Indiana Pacers en Cleveland Cavaliers | Cleveland Cavaliers | 76% | 73% | 74% | — | 8.5 pts | 233 pts | 2 / 3 |
-| Tue 01 Dec 18:30 | Atlanta Hawks en Miami Heat | Miami Heat | 56% | 62% | 61% | — | 1.8 pts | 239 pts | 0 / 5 |
-| Tue 01 Dec 19:00 | New York Knicks en Chicago Bulls | New York Knicks | 77% | 77% | 76% | — | 8.7 pts | 230 pts | 2 / 4 |
+| Mon 30 Nov 21:00 | New Orleans Pelicans en Sacramento Kings | Sacramento Kings | 57% | 46% | 46% | — | 2.0 pts | 235 pts | 2 / 3 |
+| Tue 01 Dec 18:00 | Memphis Grizzlies en Philadelphia 76ers | Philadelphia 76ers | 61% | 64% | 65% | — | 2.7 pts | 235 pts | 3 / 6 |
+| Tue 01 Dec 18:00 | Indiana Pacers en Cleveland Cavaliers | Cleveland Cavaliers | 76% | 70% | 72% | — | 8.5 pts | 233 pts | 2 / 3 |
+| Tue 01 Dec 18:30 | Atlanta Hawks en Miami Heat | Miami Heat | 56% | 62% | 62% | — | 1.8 pts | 239 pts | 0 / 5 |
+| Tue 01 Dec 19:00 | New York Knicks en Chicago Bulls | New York Knicks | 77% | 76% | 78% | — | 8.7 pts | 230 pts | 2 / 4 |
 | Tue 01 Dec 19:30 | Toronto Raptors en Houston Rockets | Houston Rockets | 74% | 72% | 70% | — | 7.7 pts | 228 pts | 0 / 3 |
-| Tue 01 Dec 20:00 | LA Clippers en Phoenix Suns | Phoenix Suns | 72% | 70% | 69% | — | 7.3 pts | 233 pts | 1 / 2 |
-| Tue 01 Dec 21:00 | Utah Jazz en Golden State Warriors | Golden State Warriors | 72% | 70% | 71% | — | 6.9 pts | 223 pts | 4 / 3 |
-| Tue 01 Dec 22:00 | Minnesota Timberwolves en Portland Trail Blazers | Portland Trail Blazers | 52% | 56% | 53% | — | 0.6 pts | 228 pts | 5 / 4 |
+| Tue 01 Dec 20:00 | LA Clippers en Phoenix Suns | Phoenix Suns | 72% | 71% | 70% | — | 7.3 pts | 233 pts | 1 / 2 |
+| Tue 01 Dec 21:00 | Utah Jazz en Golden State Warriors | Golden State Warriors | 72% | 68% | 69% | — | 6.9 pts | 223 pts | 4 / 3 |
+| Tue 01 Dec 22:00 | Minnesota Timberwolves en Portland Trail Blazers | Portland Trail Blazers | 52% | 55% | 53% | — | 0.6 pts | 228 pts | 5 / 4 |
 | Wed 02 Dec 18:00 | Memphis Grizzlies en Detroit Pistons | Detroit Pistons | 70% | — | 70% | — | 5.9 pts | 228 pts | 5 / 6 |
 | Wed 02 Dec 18:00 | Denver Nuggets en Philadelphia 76ers | Philadelphia 76ers | 56% | — | 48% | — | 1.6 pts | 237 pts | 3 / 0 |
 | Wed 02 Dec 18:30 | Charlotte Hornets en Boston Celtics | Boston Celtics | 82% | — | 81% | — | 11.6 pts | 212 pts | 1 / 3 |
 | Wed 02 Dec 19:00 | Brooklyn Nets en Oklahoma City Thunder | Oklahoma City Thunder | 85% | — | 77% | — | 12.8 pts | 230 pts | 7 / 2 |
 | Wed 02 Dec 19:00 | Los Angeles Lakers en New Orleans Pelicans | Los Angeles Lakers | 78% | — | 72% | — | 9.4 pts | 237 pts | 3 / 0 |
 | Wed 02 Dec 19:00 | New York Knicks en Milwaukee Bucks | New York Knicks | 87% | — | 72% | — | 13.7 pts | 222 pts | 1 / 4 |
-| Wed 02 Dec 19:00 | Orlando Magic en Dallas Mavericks | Dallas Mavericks | 58% | 52% | 52% | — | 2.6 pts | 222 pts | 4 / 5 |
+| Wed 02 Dec 19:00 | Orlando Magic en Dallas Mavericks | Dallas Mavericks | 58% | 51% | 49% | — | 2.6 pts | 222 pts | 4 / 5 |
 | Wed 02 Dec 20:00 | Sacramento Kings en Phoenix Suns | Phoenix Suns | 83% | — | 74% | — | 11.7 pts | 230 pts | 1 / 2 |
 | Wed 02 Dec 21:30 | Minnesota Timberwolves en LA Clippers | Minnesota Timberwolves | 72% | — | 70% | — | 7.3 pts | 226 pts | 2 / 4 |
-| Thu 03 Dec 18:00 | Indiana Pacers en Atlanta Hawks | Atlanta Hawks | 78% | — | 74% | — | 9.0 pts | 231 pts | 5 / 3 |
+| Thu 03 Dec 18:00 | Indiana Pacers en Atlanta Hawks | Atlanta Hawks | 78% | — | 73% | — | 9.0 pts | 231 pts | 5 / 3 |
 | Thu 03 Dec 18:30 | Washington Wizards en Miami Heat | Miami Heat | 81% | — | 74% | — | 10.7 pts | 236 pts | 0 / 4 |
 | Thu 03 Dec 19:00 | Cleveland Cavaliers en Chicago Bulls | Cleveland Cavaliers | 56% | — | 64% | — | 1.8 pts | 240 pts | 2 / 2 |
-| Thu 03 Dec 19:00 | Toronto Raptors en San Antonio Spurs | San Antonio Spurs | 83% | — | 83% | — | 12.0 pts | 225 pts | 3 / 3 |
-| Thu 03 Dec 21:00 | Utah Jazz en Portland Trail Blazers | Portland Trail Blazers | 84% | — | 72% | — | 11.9 pts | 224 pts | 5 / 3 |
+| Thu 03 Dec 19:00 | Toronto Raptors en San Antonio Spurs | San Antonio Spurs | 83% | — | 82% | — | 12.0 pts | 225 pts | 3 / 3 |
+| Thu 03 Dec 21:00 | Utah Jazz en Portland Trail Blazers | Portland Trail Blazers | 84% | — | 73% | — | 11.9 pts | 224 pts | 5 / 3 |
 | Thu 03 Dec 23:00 | Philadelphia 76ers en Atlanta Hawks | Atlanta Hawks | 55% | — | 46% | — | 1.5 pts | 230 pts | 5 / 3 |
 | Fri 04 Dec 20:30 | San Antonio Spurs en Dallas Mavericks | San Antonio Spurs | 71% | — | 74% | — | 6.6 pts | 224 pts | 4 / 3 |
 
 ## NFL
 | Fecha (hora Chicago) | Partido | Favorito del modelo | Modelo | Kalshi | Polymarket | Casas | Diferencia esperada | Total esperado | Bajas: local / visita |
 |---|---|---|---|---|---|---|---|---|---|
-| Sun 29 Nov 12:00 | New Orleans Saints en Cincinnati Bengals | Cincinnati Bengals | 81% | 84% | 82% | 81% | 10.8 pts | 49 pts | 4 / 1 |
-| Sun 29 Nov 12:00 | Baltimore Ravens en Houston Texans | Houston Texans | 69% | 74% | 74% | 74% | 7.0 pts | 47 pts | 4 / 3 |
+| Sun 29 Nov 12:00 | New Orleans Saints en Cincinnati Bengals | Cincinnati Bengals | 81% | 84% | 82% | 82% | 10.8 pts | 49 pts | 4 / 1 |
+| Sun 29 Nov 12:00 | Baltimore Ravens en Houston Texans | Houston Texans | 69% | 74% | 74% | 73% | 7.0 pts | 47 pts | 4 / 3 |
 | Sun 29 Nov 12:00 | New York Giants en Indianapolis Colts | New York Giants | 68% | 70% | 70% | 70% | 4.6 pts | 42 pts | 8 / 2 |
 | Sun 29 Nov 12:00 | Tennessee Titans en Jacksonville Jaguars | Jacksonville Jaguars | 90% | 88% | 88% | 87% | 15.9 pts | 47 pts | 3 / 2 |
 | Sun 29 Nov 12:00 | New York Jets en Miami Dolphins | Miami Dolphins | 60% | 32% | 32% | 31% | 3.3 pts | 42 pts | 5 / 3 |
 | Sun 29 Nov 12:00 | Atlanta Falcons en Minnesota Vikings | Minnesota Vikings | 79% | 74% | 74% | 73% | 9.9 pts | 42 pts | 3 / 5 |
-| Sun 29 Nov 15:05 | New England Patriots en Los Angeles Chargers | New England Patriots | 66% | 59% | 60% | 58% | 4.3 pts | 44 pts | 6 / 5 |
-| Sun 29 Nov 15:25 | Washington Commanders en Arizona Cardinals | Washington Commanders | 67% | 74% | 74% | 75% | 4.5 pts | 42 pts | 3 / 2 |
-| Sun 29 Nov 15:25 | Seattle Seahawks en San Francisco 49ers | San Francisco 49ers | 57% | 48% | 48% | 47% | 2.4 pts | 49 pts | 6 / 4 |
+| Sun 29 Nov 15:05 | New England Patriots en Los Angeles Chargers | New England Patriots | 66% | 60% | 60% | 58% | 4.3 pts | 44 pts | 6 / 5 |
+| Sun 29 Nov 15:25 | Washington Commanders en Arizona Cardinals | Washington Commanders | 67% | 74% | 74% | 74% | 4.5 pts | 42 pts | 3 / 2 |
+| Sun 29 Nov 15:25 | Seattle Seahawks en San Francisco 49ers | San Francisco 49ers | 57% | 48% | 48% | 48% | 2.4 pts | 49 pts | 6 / 4 |
 | Sun 29 Nov 19:20 | Las Vegas Raiders en Cleveland Browns | Cleveland Browns | 71% | 68% | 68% | 68% | 6.6 pts | 47 pts | 2 / 5 |
 | Mon 30 Nov 19:15 | Carolina Panthers en Tampa Bay Buccaneers | Tampa Bay Buccaneers | 63% | 60% | 60% | 59% | 4.3 pts | 45 pts | 2 / 4 |
-| Thu 03 Dec 19:15 | Kansas City Chiefs en Los Angeles Rams | Los Angeles Rams | 55% | — | 49% | — | 2.0 pts | 46 pts | 8 / 8 |
+| Thu 03 Dec 19:15 | Kansas City Chiefs en Los Angeles Rams | Los Angeles Rams | 55% | — | 48% | — | 2.0 pts | 46 pts | 8 / 8 |
 
 ## Fútbol: ligas (Premier, La Liga, Serie A, Bundesliga, Ligue 1)
 | Fecha (hora Chicago) | Liga | Partido | Modelo: local / empate / visita | Kalshi: local / empate / visita | Goles: +1.5 / +2.5 / +3.5 | Ambos anotan | Gana por 2+: local / visita | Bajas: local / visita |
@@ -267,16 +267,11 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 
 | Hora (Chicago) | Competición | Partido | Mercado | Pick | Probabilidad | Confianza | Fuente | Kalshi |
 |---|---|---|---|---|---|---|---|---|
-| Sat 28 Nov 15:30 | MLS | Philadelphia Union vs New England Revolution | Ganador | Philadelphia Union | 61% | Media | casas + modelo | — |
-| Sat 28 Nov 15:30 | MLS | Philadelphia Union vs New England Revolution | Doble oportunidad | Philadelphia Union o empate | 81% | Alta | casas + modelo | — |
-| Sat 28 Nov 15:30 | MLS | Philadelphia Union vs New England Revolution | Goles | Más de 2.5 | 63% | Media | modelo | — |
-| Sat 28 Nov 15:30 | MLS | Philadelphia Union vs New England Revolution | Goles (línea segura) | Más de 1.5 | 83% | Alta | modelo | — |
-| Sat 28 Nov 15:30 | MLS | Philadelphia Union vs New England Revolution | Ambos anotan | Sí | 60% | Media | modelo | — |
-| Sat 28 Nov 16:00 | NBA | Orlando Magic en Washington Wizards | Ganador | Orlando Magic | 65% | Media | Kalshi + casas + modelo | 64¢ |
-| Sat 28 Nov 16:00 | NBA | Orlando Magic en Washington Wizards | Hándicap | Orlando Magic gana por más de 5.5 | 50% | Baja | casas | 48¢ |
-| Sat 28 Nov 16:00 | NBA | Orlando Magic en Washington Wizards | Total de puntos | Más de 217.5 | 50% | Baja | casas | 50¢ |
-| Sat 28 Nov 16:00 | NBA | Orlando Magic en Washington Wizards | Puntos (línea segura) | Más de 203.5 | 78% | Alta | casas | 80¢ |
-| Sat 28 Nov 17:00 | NBA | Brooklyn Nets en Charlotte Hornets | Ganador | Charlotte Hornets | 70% | Alta | Kalshi + casas + modelo | 71¢ |
+| Sat 28 Nov 16:00 | NBA | Orlando Magic en Washington Wizards | Ganador | Orlando Magic | 68% | Media | Kalshi + casas + modelo | 66¢ |
+| Sat 28 Nov 16:00 | NBA | Orlando Magic en Washington Wizards | Hándicap | Orlando Magic gana por más de 6.5 | 50% | Baja | casas | 48¢ |
+| Sat 28 Nov 16:00 | NBA | Orlando Magic en Washington Wizards | Total de puntos | Más de 217.5 | 50% | Baja | casas | 54¢ |
+| Sat 28 Nov 16:00 | NBA | Orlando Magic en Washington Wizards | Puntos (línea segura) | Más de 203.5 | 78% | Alta | casas | 82¢ |
+| Sat 28 Nov 17:00 | NBA | Brooklyn Nets en Charlotte Hornets | Ganador | Charlotte Hornets | 70% | Alta | Kalshi + casas + modelo | 70¢ |
 | Sat 28 Nov 17:00 | NBA | Brooklyn Nets en Charlotte Hornets | Hándicap | Charlotte Hornets gana por más de 6.5 | 50% | Baja | casas | 52¢ |
 | Sat 28 Nov 17:00 | NBA | Brooklyn Nets en Charlotte Hornets | Total de puntos | Menos de 213.5 | 52% | Baja | casas | 53¢ |
 | Sat 28 Nov 17:00 | NBA | Brooklyn Nets en Charlotte Hornets | Puntos (línea segura) | Más de 199.5 | 77% | Alta | casas | 78¢ |
@@ -293,7 +288,7 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Sat 28 Nov 19:00 | NBA | Oklahoma City Thunder en Milwaukee Bucks | Ganador | Oklahoma City Thunder | 86% | Alta | Kalshi + casas + modelo | 86¢ |
 | Sat 28 Nov 19:00 | NBA | Oklahoma City Thunder en Milwaukee Bucks | Hándicap | Oklahoma City Thunder gana por más de 12.5 | 50% | Baja | casas | 52¢ |
 | Sat 28 Nov 19:00 | NBA | Oklahoma City Thunder en Milwaukee Bucks | Hándicap seguro | Oklahoma City Thunder gana por más de 3.5 | 75% | Alta | casas | 78¢ |
-| Sat 28 Nov 19:00 | NBA | Oklahoma City Thunder en Milwaukee Bucks | Total de puntos | Más de 222.5 | 50% | Baja | casas | 51¢ |
+| Sat 28 Nov 19:00 | NBA | Oklahoma City Thunder en Milwaukee Bucks | Total de puntos | Más de 222.5 | 50% | Baja | casas | 50¢ |
 | Sat 28 Nov 19:00 | NBA | Oklahoma City Thunder en Milwaukee Bucks | Puntos (línea segura) | Más de 208.5 | 78% | Alta | casas | 80¢ |
 | Sat 28 Nov 19:00 | NBA | Indiana Pacers en Chicago Bulls | Ganador | Indiana Pacers | 55% | Baja | Kalshi + casas + modelo | 54¢ |
 | Sat 28 Nov 19:00 | NBA | Indiana Pacers en Chicago Bulls | Hándicap | Indiana Pacers gana por más de 1.5 | 50% | Baja | casas | 50¢ |
@@ -510,7 +505,7 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Sun 29 Nov 11:30 | Liga de Bélgica | Standard Liege vs Club Brugge | Goles (línea segura) | Más de 1.5 | 86% | Alta | modelo | — |
 | Sun 29 Nov 11:30 | Liga de Bélgica | Standard Liege vs Club Brugge | Ambos anotan | Sí | 58% | Media | modelo | — |
 | Sun 29 Nov 12:00 | NFL | Atlanta Falcons en Minnesota Vikings | Ganador | Minnesota Vikings | 71% | Alta | Kalshi + casas + modelo | 74¢ |
-| Sun 29 Nov 12:00 | NFL | Atlanta Falcons en Minnesota Vikings | Hándicap | Atlanta Falcons +7.5 (gana o pierde por menos de 7.5) | 52% | Baja | casas | 56¢ |
+| Sun 29 Nov 12:00 | NFL | Atlanta Falcons en Minnesota Vikings | Hándicap | Atlanta Falcons +7.5 (gana o pierde por menos de 7.5) | 52% | Baja | casas | 55¢ |
 | Sun 29 Nov 12:00 | NFL | Atlanta Falcons en Minnesota Vikings | Total de puntos | Más de 41.5 | 50% | Baja | casas | 50¢ |
 | Sun 29 Nov 12:00 | NFL | Atlanta Falcons en Minnesota Vikings | Puntos (línea segura) | Menos de 51.5 | 78% | Alta | casas | 78¢ |
 | Sun 29 Nov 12:00 | NFL | New York Jets en Miami Dolphins | Ganador | New York Jets | 67% | Media | Kalshi + casas + modelo | 68¢ |
@@ -532,7 +527,7 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Sun 29 Nov 12:00 | NFL | New Orleans Saints en Cincinnati Bengals | Total de puntos | Más de 48.5 | 50% | Baja | casas | 50¢ |
 | Sun 29 Nov 12:00 | NFL | New Orleans Saints en Cincinnati Bengals | Puntos (línea segura) | Más de 39.5 | 76% | Alta | casas | 76¢ |
 | Sun 29 Nov 12:00 | NFL | New York Giants en Indianapolis Colts | Ganador | New York Giants | 73% | Alta | Kalshi + casas + modelo | 70¢ |
-| Sun 29 Nov 12:00 | NFL | New York Giants en Indianapolis Colts | Hándicap | New York Giants gana por más de 5.5 | 50% | Baja | casas | 50¢ |
+| Sun 29 Nov 12:00 | NFL | New York Giants en Indianapolis Colts | Hándicap | New York Giants gana por más de 5.5 | 50% | Baja | casas | 48¢ |
 | Sun 29 Nov 12:00 | NFL | New York Giants en Indianapolis Colts | Total de puntos | Más de 41.5 | 50% | Baja | casas | 52¢ |
 | Sun 29 Nov 12:00 | NFL | New York Giants en Indianapolis Colts | Puntos (línea segura) | Menos de 51.5 | 78% | Alta | casas | 78¢ |
 | Sun 29 Nov 12:00 | Liga Portugal | Gil Vicente vs Estoril | Ganador | Gil Vicente | 56% | Media | casas + modelo | — |
@@ -613,18 +608,18 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Sun 29 Nov 14:30 | Liga Portugal | FC Porto vs Sporting CP | Ambos anotan | Sí | 59% | Media | modelo | — |
 | Sun 29 Nov 15:00 | NBA | Los Angeles Lakers en Memphis Grizzlies | Ganador | Los Angeles Lakers | 60% | Media | Kalshi + modelo | 60¢ |
 | Sun 29 Nov 15:00 | NBA | Boston Celtics en San Antonio Spurs | Ganador | San Antonio Spurs | 62% | Media | Kalshi + modelo | 62¢ |
-| Sun 29 Nov 15:05 | NFL | New England Patriots en Los Angeles Chargers | Ganador | New England Patriots | 66% | Media | Kalshi + casas + modelo | 59¢ |
+| Sun 29 Nov 15:05 | NFL | New England Patriots en Los Angeles Chargers | Ganador | New England Patriots | 67% | Media | Kalshi + casas + modelo | 60¢ |
 | Sun 29 Nov 15:05 | NFL | New England Patriots en Los Angeles Chargers | Hándicap | Los Angeles Chargers +3.5 (gana o pierde por menos de 3.5) | 52% | Baja | casas | 56¢ |
 | Sun 29 Nov 15:05 | NFL | New England Patriots en Los Angeles Chargers | Total de puntos | Menos de 36.5 | 53% | Baja | casas | 56¢ |
 | Sun 29 Nov 15:05 | NFL | New England Patriots en Los Angeles Chargers | Puntos (línea segura) | Menos de 45.5 | 78% | Alta | casas | 79¢ |
 | Sun 29 Nov 15:25 | NFL | Washington Commanders en Arizona Cardinals | Ganador | Washington Commanders | 76% | Alta | Kalshi + casas + modelo | 74¢ |
-| Sun 29 Nov 15:25 | NFL | Washington Commanders en Arizona Cardinals | Hándicap | Washington Commanders gana por más de 6.5 | 50% | Baja | casas | 52¢ |
+| Sun 29 Nov 15:25 | NFL | Washington Commanders en Arizona Cardinals | Hándicap | Washington Commanders gana por más de 6.5 | 50% | Baja | casas | 50¢ |
 | Sun 29 Nov 15:25 | NFL | Washington Commanders en Arizona Cardinals | Total de puntos | Más de 41.5 | 50% | Baja | casas | 52¢ |
 | Sun 29 Nov 15:25 | NFL | Washington Commanders en Arizona Cardinals | Puntos (línea segura) | Más de 31.5 | 78% | Alta | casas | 80¢ |
 | Sun 29 Nov 15:25 | NFL | Seattle Seahawks en San Francisco 49ers | Ganador | Seattle Seahawks | 54% | Baja | Kalshi + casas + modelo | 52¢ |
-| Sun 29 Nov 15:25 | NFL | Seattle Seahawks en San Francisco 49ers | Hándicap | Seattle Seahawks gana por más de 1.5 | 50% | Baja | casas | 50¢ |
-| Sun 29 Nov 15:25 | NFL | Seattle Seahawks en San Francisco 49ers | Total de puntos | Menos de 43.5 | 53% | Baja | casas | 56¢ |
-| Sun 29 Nov 15:25 | NFL | Seattle Seahawks en San Francisco 49ers | Puntos (línea segura) | Menos de 52.5 | 78% | Alta | casas | 78¢ |
+| Sun 29 Nov 15:25 | NFL | Seattle Seahawks en San Francisco 49ers | Hándicap | Seattle Seahawks gana por más de 1.5 | 50% | Baja | casas | 48¢ |
+| Sun 29 Nov 15:25 | NFL | Seattle Seahawks en San Francisco 49ers | Total de puntos | Más de 40.5 | 53% | Baja | casas | 55¢ |
+| Sun 29 Nov 15:25 | NFL | Seattle Seahawks en San Francisco 49ers | Puntos (línea segura) | Más de 31.5 | 78% | Alta | casas | 80¢ |
 | Sun 29 Nov 15:30 | Brasileirão | Mirassol vs Athletico-PR | Ganador | Mirassol | 47% | Baja | casas + modelo | — |
 | Sun 29 Nov 15:30 | Brasileirão | Mirassol vs Athletico-PR | Doble oportunidad | Mirassol o Athletico-PR (no empate) | 74% | Alta | casas + modelo | — |
 | Sun 29 Nov 15:30 | Brasileirão | Mirassol vs Athletico-PR | Goles | Más de 2.5 | 55% | Baja | casas + modelo | — |
@@ -640,16 +635,16 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Sun 29 Nov 15:30 | Brasileirão | Corinthians vs Grêmio | Goles | Más de 2.5 | 51% | Baja | casas + modelo | — |
 | Sun 29 Nov 15:30 | Brasileirão | Corinthians vs Grêmio | Goles (línea segura) | Más de 1.5 | 73% | Alta | modelo | — |
 | Sun 29 Nov 15:30 | Brasileirão | Corinthians vs Grêmio | Ambos anotan | Sí | 52% | Baja | modelo | — |
-| Sun 29 Nov 16:00 | NBA | Phoenix Suns en Utah Jazz | Ganador | Phoenix Suns | 67% | Media | Kalshi + modelo | 66¢ |
+| Sun 29 Nov 16:00 | NBA | Phoenix Suns en Utah Jazz | Ganador | Phoenix Suns | 68% | Media | Kalshi + modelo | 66¢ |
 | Sun 29 Nov 16:30 | Brasileirão | Atlético-MG vs Vasco da Gama | Ganador | Vasco da Gama | 36% | Baja | casas + modelo | — |
 | Sun 29 Nov 16:30 | Brasileirão | Atlético-MG vs Vasco da Gama | Doble oportunidad | Atlético-MG o Vasco da Gama (no empate) | 72% | Alta | casas + modelo | — |
 | Sun 29 Nov 16:30 | Brasileirão | Atlético-MG vs Vasco da Gama | Goles | Más de 2.5 | 56% | Media | casas + modelo | — |
 | Sun 29 Nov 16:30 | Brasileirão | Atlético-MG vs Vasco da Gama | Goles (línea segura) | Más de 1.5 | 72% | Alta | modelo | — |
 | Sun 29 Nov 16:30 | Brasileirão | Atlético-MG vs Vasco da Gama | Ambos anotan | Sí | 54% | Baja | modelo | — |
-| Sun 29 Nov 17:00 | NBA | New Orleans Pelicans en Portland Trail Blazers | Ganador | Portland Trail Blazers | 83% | Alta | Kalshi + modelo | 82¢ |
+| Sun 29 Nov 17:00 | NBA | New Orleans Pelicans en Portland Trail Blazers | Ganador | Portland Trail Blazers | 81% | Alta | Kalshi + modelo | 82¢ |
 | Sun 29 Nov 17:00 | NBA | Denver Nuggets en Toronto Raptors | Ganador | Denver Nuggets | 63% | Media | Kalshi + modelo | 60¢ |
 | Sun 29 Nov 17:00 | NBA | Orlando Magic en Detroit Pistons | Ganador | Detroit Pistons | 69% | Media | Kalshi + modelo | 70¢ |
-| Sun 29 Nov 17:00 | NBA | Atlanta Hawks en New York Knicks | Ganador | New York Knicks | 69% | Media | Kalshi + modelo | 70¢ |
+| Sun 29 Nov 17:00 | NBA | Atlanta Hawks en New York Knicks | Ganador | New York Knicks | 66% | Media | Kalshi + modelo | 66¢ |
 | Sun 29 Nov 17:30 | Liga Profesional Argentina | Boca Juniors vs Gimnasia La Plata | Ganador | Boca Juniors | 69% | Media | casas + modelo | — |
 | Sun 29 Nov 17:30 | Liga Profesional Argentina | Boca Juniors vs Gimnasia La Plata | Doble oportunidad | Boca Juniors o empate | 89% | Alta | casas + modelo | — |
 | Sun 29 Nov 17:30 | Liga Profesional Argentina | Boca Juniors vs Gimnasia La Plata | Goles | Menos de 2.5 | 51% | Baja | casas + modelo | — |
@@ -662,9 +657,9 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Sun 29 Nov 19:07 | Liga MX | Guadalajara vs Pachuca | Ambos anotan | Sí | 55% | Baja | modelo | — |
 | Sun 29 Nov 19:20 | NFL | Las Vegas Raiders en Cleveland Browns | Ganador | Cleveland Browns | 67% | Media | Kalshi + casas + modelo | 68¢ |
 | Sun 29 Nov 19:20 | NFL | Las Vegas Raiders en Cleveland Browns | Hándicap | Cleveland Browns gana por más de 4.5 | 50% | Baja | casas | 50¢ |
-| Sun 29 Nov 19:20 | NFL | Las Vegas Raiders en Cleveland Browns | Total de puntos | Más de 38.5 | 50% | Baja | casas | 51¢ |
+| Sun 29 Nov 19:20 | NFL | Las Vegas Raiders en Cleveland Browns | Total de puntos | Más de 38.5 | 50% | Baja | casas | 50¢ |
 | Sun 29 Nov 19:20 | NFL | Las Vegas Raiders en Cleveland Browns | Puntos (línea segura) | Más de 28.5 | 78% | Alta | casas | 82¢ |
-| Sun 29 Nov 19:30 | NBA | LA Clippers en Golden State Warriors | Ganador | Golden State Warriors | 61% | Media | Kalshi + modelo | 62¢ |
+| Sun 29 Nov 19:30 | NBA | LA Clippers en Golden State Warriors | Ganador | Golden State Warriors | 59% | Media | Kalshi + modelo | 60¢ |
 | Sun 29 Nov 20:00 | NBA | Minnesota Timberwolves en Sacramento Kings | Ganador | Minnesota Timberwolves | 81% | Alta | Kalshi + modelo | 80¢ |
 | Sun 29 Nov 21:00 | Liga MX | Cruz Azul vs León | Ganador | Cruz Azul | 65% | Media | casas + modelo | — |
 | Sun 29 Nov 21:00 | Liga MX | Cruz Azul vs León | Doble oportunidad | Cruz Azul o empate | 85% | Alta | casas + modelo | — |
