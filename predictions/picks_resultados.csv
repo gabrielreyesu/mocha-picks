@@ -2453,3 +2453,38 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-11-28,club,401934506,Goles,Más de 2.5,0.6661,modelo,1
 2026-11-28,club,401934506,Goles (línea segura),Más de 1.5,0.8639,modelo,1
 2026-11-28,club,401934506,Ambos anotan,Sí,0.6798,modelo,1
+2026-11-28,liga,401933724,Ganador,Houston Dynamo FC,0.428,casas + modelo,1
+2026-11-28,liga,401933724,Doble oportunidad,Houston Dynamo FC o San Jose Earthquakes (no empate),0.7304,casas + modelo,1
+2026-11-28,liga,401933724,Goles,Más de 2.5,0.5419,casas + modelo,1
+2026-11-28,liga,401933724,Goles (línea segura),Más de 1.5,0.7612,modelo,1
+2026-11-28,liga,401933724,Ambos anotan,Sí,0.5374,modelo,1
+2026-11-28,liga,559613,Ganador,Strasbourg,0.4275,Kalshi + modelo,1
+2026-11-28,liga,559613,Doble oportunidad,Le Havre o Strasbourg (no empate),0.7525,Kalshi + modelo,1
+2026-11-28,liga,559613,Goles,Más de 2.5,0.5207,modelo,1
+2026-11-28,liga,559613,Goles (línea segura),Más de 1.5,0.7601,modelo,1
+2026-11-28,liga,559613,Ambos anotan,Sí,0.549,modelo,1
+2026-11-28,liga,559617,Ganador,Lille,0.5326,Kalshi + modelo,0
+2026-11-28,liga,559617,Doble oportunidad,Lille o empate,0.7977,Kalshi + modelo,0
+2026-11-28,liga,559617,Goles,Menos de 2.5,0.5086,modelo,0
+2026-11-28,liga,559617,Goles (línea segura),Más de 1.5,0.7379,modelo,1
+2026-11-28,liga,559617,Ambos anotan,Sí,0.5298,modelo,1
+2026-11-28,liga,559620,Ganador,Nice,0.5904,Kalshi + modelo,1
+2026-11-28,liga,559620,Doble oportunidad,Nice o empate,0.8269,Kalshi + modelo,1
+2026-11-28,liga,559620,Goles,Más de 2.5,0.5665,modelo,1
+2026-11-28,liga,559620,Goles (línea segura),Más de 1.5,0.7956,modelo,1
+2026-11-28,liga,559620,Ambos anotan,Sí,0.5599,modelo,1
+2026-11-28,liga,558518,Ganador,Inter,0.7987,Kalshi + modelo,1
+2026-11-28,liga,558518,Doble oportunidad,Inter o empate,0.9368,Kalshi + modelo,1
+2026-11-28,liga,558518,Goles,Más de 2.5,0.5677,modelo,1
+2026-11-28,liga,558518,Goles (línea segura),Más de 1.5,0.8024,modelo,1
+2026-11-28,liga,558518,Ambos anotan,Sí,0.5241,modelo,0
+2026-11-28,liga,401878931,Ganador,Zulte-Waregem,0.4216,casas + modelo,1
+2026-11-28,liga,401878931,Doble oportunidad,Lommel SK o Zulte-Waregem (no empate),0.7379,casas + modelo,1
+2026-11-28,liga,401878931,Goles,Más de 2.5,0.5546,casas + modelo,0
+2026-11-28,liga,401878931,Goles (línea segura),Más de 1.5,0.7641,modelo,0
+2026-11-28,liga,401878931,Ambos anotan,Sí,0.5294,modelo,0
+2026-11-28,liga,401878933,Ganador,Royal Charleroi SC,0.6334,casas + modelo,0
+2026-11-28,liga,401878933,Doble oportunidad,Royal Charleroi SC o empate,0.8395,casas + modelo,1
+2026-11-28,liga,401878933,Goles,Más de 2.5,0.5272,casas + modelo,0
+2026-11-28,liga,401878933,Goles (línea segura),Más de 1.5,0.8522,modelo,0
+2026-11-28,liga,401878933,Ambos anotan,Sí,0.5406,modelo,0

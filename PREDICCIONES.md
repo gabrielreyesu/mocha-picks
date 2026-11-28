@@ -1,4 +1,4 @@
-# Mocha Picks — predicciones actualizadas 28 Nov 2026 15:35 (hora Chicago)
+# Mocha Picks — predicciones actualizadas 28 Nov 2026 15:50 (hora Chicago)
 
 📱 **Versión para el teléfono:** https://gabrielreyesu.github.io/mocha-picks/ (tarjetas, filtros por deporte y día, buscador).
 
@@ -277,7 +277,7 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Sat 28 Nov 17:00 | NBA | Brooklyn Nets en Charlotte Hornets | Puntos (línea segura) | Más de 199.5 | 77% | Alta | casas | 78¢ |
 | Sat 28 Nov 17:30 | MLS | TBD Home vs Nashville SC | Ganador | Nashville SC | 50% | Baja | casas + modelo | — |
 | Sat 28 Nov 17:30 | MLS | TBD Home vs Nashville SC | Doble oportunidad | TBD Home o Nashville SC (no empate) | 76% | Alta | casas + modelo | — |
-| Sat 28 Nov 17:30 | MLS | TBD Home vs Nashville SC | Goles | Más de 2.5 | 55% | Media | modelo | — |
+| Sat 28 Nov 17:30 | MLS | TBD Home vs Nashville SC | Goles | Más de 2.5 | 62% | Media | casas + modelo | — |
 | Sat 28 Nov 17:30 | MLS | TBD Home vs Nashville SC | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
 | Sat 28 Nov 17:30 | MLS | TBD Home vs Nashville SC | Ambos anotan | Sí | 51% | Baja | modelo | — |
 | Sat 28 Nov 18:00 | Brasileirão | Botafogo vs Bahia | Ganador | Botafogo | 45% | Baja | casas + modelo | — |
@@ -294,8 +294,8 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Sat 28 Nov 19:00 | NBA | Indiana Pacers en Chicago Bulls | Hándicap | Indiana Pacers gana por más de 1.5 | 50% | Baja | casas | 50¢ |
 | Sat 28 Nov 19:00 | NBA | Indiana Pacers en Chicago Bulls | Total de puntos | Menos de 232.5 | 52% | Baja | casas | 53¢ |
 | Sat 28 Nov 19:00 | NBA | Indiana Pacers en Chicago Bulls | Puntos (línea segura) | Más de 218.5 | 77% | Alta | casas | 78¢ |
-| Sat 28 Nov 19:00 | Liga MX | Atlas vs Toluca | Ganador | Toluca | 47% | Baja | casas + modelo | — |
-| Sat 28 Nov 19:00 | Liga MX | Atlas vs Toluca | Doble oportunidad | Atlas o Toluca (no empate) | 77% | Alta | casas + modelo | — |
+| Sat 28 Nov 19:00 | Liga MX | Atlas vs Toluca | Ganador | Toluca | 48% | Baja | casas + modelo | — |
+| Sat 28 Nov 19:00 | Liga MX | Atlas vs Toluca | Doble oportunidad | Atlas o Toluca (no empate) | 76% | Alta | casas + modelo | — |
 | Sat 28 Nov 19:00 | Liga MX | Atlas vs Toluca | Goles | Más de 2.5 | 65% | Media | modelo | — |
 | Sat 28 Nov 19:00 | Liga MX | Atlas vs Toluca | Goles (línea segura) | Más de 1.5 | 84% | Alta | modelo | — |
 | Sat 28 Nov 19:00 | Liga MX | Atlas vs Toluca | Ambos anotan | Sí | 66% | Media | modelo | — |
@@ -304,9 +304,9 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Sat 28 Nov 19:30 | NBA | Philadelphia 76ers en Houston Rockets | Hándicap seguro | Houston Rockets gana por más de 4.5 | 75% | Alta | casas | 76¢ |
 | Sat 28 Nov 19:30 | NBA | Philadelphia 76ers en Houston Rockets | Total de puntos | Más de 219.5 | 50% | Baja | casas | 52¢ |
 | Sat 28 Nov 19:30 | NBA | Philadelphia 76ers en Houston Rockets | Puntos (línea segura) | Más de 205.5 | 78% | Alta | casas | 81¢ |
-| Sat 28 Nov 19:30 | MLS | LAFC vs St. Louis CITY SC | Ganador | LAFC | 58% | Media | casas + modelo | — |
+| Sat 28 Nov 19:30 | MLS | LAFC vs St. Louis CITY SC | Ganador | LAFC | 59% | Media | casas + modelo | — |
 | Sat 28 Nov 19:30 | MLS | LAFC vs St. Louis CITY SC | Doble oportunidad | LAFC o empate | 80% | Alta | casas + modelo | — |
-| Sat 28 Nov 19:30 | MLS | LAFC vs St. Louis CITY SC | Goles | Más de 2.5 | 61% | Media | casas + modelo | — |
+| Sat 28 Nov 19:30 | MLS | LAFC vs St. Louis CITY SC | Goles | Más de 2.5 | 62% | Media | casas + modelo | — |
 | Sat 28 Nov 19:30 | MLS | LAFC vs St. Louis CITY SC | Goles (línea segura) | Más de 1.5 | 81% | Alta | modelo | — |
 | Sat 28 Nov 19:30 | MLS | LAFC vs St. Louis CITY SC | Ambos anotan | Sí | 59% | Media | modelo | — |
 | Sat 28 Nov 21:10 | Liga MX | América vs Monterrey | Ganador | América | 51% | Baja | casas + modelo | — |
@@ -546,8 +546,8 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Sun 29 Nov 12:30 | Bundesliga | Dortmund vs Leverkusen | Goles (línea segura) | Más de 1.5 | 85% | Alta | modelo | — |
 | Sun 29 Nov 12:30 | Bundesliga | Dortmund vs Leverkusen | Ambos anotan | Sí | 61% | Media | modelo | — |
 | Sun 29 Nov 12:30 | Serie B | Arezzo vs Pisa | Ganador | Pisa | 51% | Baja | casas + modelo | — |
-| Sun 29 Nov 12:30 | Serie B | Arezzo vs Pisa | Doble oportunidad | Pisa o empate | 77% | Alta | casas + modelo | — |
-| Sun 29 Nov 12:30 | Serie B | Arezzo vs Pisa | Goles | Más de 2.5 | 50% | Baja | casas + modelo | — |
+| Sun 29 Nov 12:30 | Serie B | Arezzo vs Pisa | Doble oportunidad | Pisa o empate | 78% | Alta | casas + modelo | — |
+| Sun 29 Nov 12:30 | Serie B | Arezzo vs Pisa | Goles | Menos de 2.5 | 50% | Baja | casas + modelo | — |
 | Sun 29 Nov 12:30 | Serie B | Arezzo vs Pisa | Goles (línea segura) | Más de 1.5 | 75% | Alta | modelo | — |
 | Sun 29 Nov 12:30 | Serie B | Arezzo vs Pisa | Ambos anotan | Sí | 55% | Media | modelo | — |
 | Sun 29 Nov 13:00 | Brasileirão | Vitória vs Santos | Ganador | Santos | 44% | Baja | casas + modelo | — |
@@ -590,9 +590,9 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Sun 29 Nov 14:00 | Liga Profesional Argentina | Rosario Central vs Barracas Central | Goles | Menos de 2.5 | 57% | Media | casas + modelo | — |
 | Sun 29 Nov 14:00 | Liga Profesional Argentina | Rosario Central vs Barracas Central | Goles (línea segura) | Más de 1.5 | 76% | Alta | modelo | — |
 | Sun 29 Nov 14:00 | Liga Profesional Argentina | Rosario Central vs Barracas Central | Ambos anotan | Sí | 50% | Baja | modelo | — |
-| Sun 29 Nov 14:00 | Liga Profesional Argentina | Vélez Sarsfield vs Independiente | Ganador | Vélez Sarsfield | 46% | Baja | casas + modelo | — |
+| Sun 29 Nov 14:00 | Liga Profesional Argentina | Vélez Sarsfield vs Independiente | Ganador | Vélez Sarsfield | 45% | Baja | casas + modelo | — |
 | Sun 29 Nov 14:00 | Liga Profesional Argentina | Vélez Sarsfield vs Independiente | Doble oportunidad | Vélez Sarsfield o empate | 75% | Alta | casas + modelo | — |
-| Sun 29 Nov 14:00 | Liga Profesional Argentina | Vélez Sarsfield vs Independiente | Goles | Menos de 2.5 | 58% | Media | casas + modelo | — |
+| Sun 29 Nov 14:00 | Liga Profesional Argentina | Vélez Sarsfield vs Independiente | Goles | Menos de 2.5 | 59% | Media | casas + modelo | — |
 | Sun 29 Nov 14:00 | Liga Profesional Argentina | Vélez Sarsfield vs Independiente | Goles (línea segura) | Más de 1.5 | 74% | Alta | modelo | — |
 | Sun 29 Nov 14:00 | Liga Profesional Argentina | Vélez Sarsfield vs Independiente | Ambos anotan | Sí | 52% | Baja | modelo | — |
 | Sun 29 Nov 14:00 | LaLiga 2 | Almería vs Sporting Gijón | Ganador | Almería | 65% | Media | casas + modelo | — |
@@ -620,8 +620,8 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Sun 29 Nov 15:25 | NFL | Seattle Seahawks en San Francisco 49ers | Hándicap | Seattle Seahawks gana por más de 1.5 | 50% | Baja | casas | 48¢ |
 | Sun 29 Nov 15:25 | NFL | Seattle Seahawks en San Francisco 49ers | Total de puntos | Más de 40.5 | 53% | Baja | casas | 55¢ |
 | Sun 29 Nov 15:25 | NFL | Seattle Seahawks en San Francisco 49ers | Puntos (línea segura) | Más de 31.5 | 78% | Alta | casas | 80¢ |
-| Sun 29 Nov 15:30 | Brasileirão | Mirassol vs Athletico-PR | Ganador | Mirassol | 47% | Baja | casas + modelo | — |
-| Sun 29 Nov 15:30 | Brasileirão | Mirassol vs Athletico-PR | Doble oportunidad | Mirassol o Athletico-PR (no empate) | 74% | Alta | casas + modelo | — |
+| Sun 29 Nov 15:30 | Brasileirão | Mirassol vs Athletico-PR | Ganador | Mirassol | 50% | Baja | casas + modelo | — |
+| Sun 29 Nov 15:30 | Brasileirão | Mirassol vs Athletico-PR | Doble oportunidad | Mirassol o empate | 76% | Alta | casas + modelo | — |
 | Sun 29 Nov 15:30 | Brasileirão | Mirassol vs Athletico-PR | Goles | Más de 2.5 | 55% | Baja | casas + modelo | — |
 | Sun 29 Nov 15:30 | Brasileirão | Mirassol vs Athletico-PR | Goles (línea segura) | Más de 1.5 | 76% | Alta | modelo | — |
 | Sun 29 Nov 15:30 | Brasileirão | Mirassol vs Athletico-PR | Ambos anotan | Sí | 55% | Media | modelo | — |
@@ -630,9 +630,9 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Sun 29 Nov 15:30 | Brasileirão | Internacional vs Red Bull Bragantino | Goles | Más de 2.5 | 57% | Media | casas + modelo | — |
 | Sun 29 Nov 15:30 | Brasileirão | Internacional vs Red Bull Bragantino | Goles (línea segura) | Más de 1.5 | 76% | Alta | modelo | — |
 | Sun 29 Nov 15:30 | Brasileirão | Internacional vs Red Bull Bragantino | Ambos anotan | Sí | 53% | Baja | modelo | — |
-| Sun 29 Nov 15:30 | Brasileirão | Corinthians vs Grêmio | Ganador | Corinthians | 58% | Media | casas + modelo | — |
+| Sun 29 Nov 15:30 | Brasileirão | Corinthians vs Grêmio | Ganador | Corinthians | 59% | Media | casas + modelo | — |
 | Sun 29 Nov 15:30 | Brasileirão | Corinthians vs Grêmio | Doble oportunidad | Corinthians o empate | 82% | Alta | casas + modelo | — |
-| Sun 29 Nov 15:30 | Brasileirão | Corinthians vs Grêmio | Goles | Más de 2.5 | 51% | Baja | casas + modelo | — |
+| Sun 29 Nov 15:30 | Brasileirão | Corinthians vs Grêmio | Goles | Más de 2.5 | 52% | Baja | casas + modelo | — |
 | Sun 29 Nov 15:30 | Brasileirão | Corinthians vs Grêmio | Goles (línea segura) | Más de 1.5 | 73% | Alta | modelo | — |
 | Sun 29 Nov 15:30 | Brasileirão | Corinthians vs Grêmio | Ambos anotan | Sí | 52% | Baja | modelo | — |
 | Sun 29 Nov 16:00 | NBA | Phoenix Suns en Utah Jazz | Ganador | Phoenix Suns | 68% | Media | Kalshi + modelo | 66¢ |
