@@ -2297,3 +2297,144 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-11-28,liga,401878329,Goles,Más de 2.5,0.5611,casas + modelo,1
 2026-11-28,liga,401878329,Goles (línea segura),Más de 1.5,0.7531,modelo,1
 2026-11-28,liga,401878329,Ambos anotan,Sí,0.5334,modelo,0
+2026-11-28,liga,401885393,Ganador,Alverca,0.3546,casas + modelo,1
+2026-11-28,liga,401885393,Doble oportunidad,Académico de Viseu o Alverca (no empate),0.7018,casas + modelo,1
+2026-11-28,liga,401885393,Goles,Menos de 2.5,0.5218,casas + modelo,0
+2026-11-28,liga,401885393,Goles (línea segura),Más de 1.5,0.7356,modelo,1
+2026-11-28,liga,401885393,Ambos anotan,Sí,0.5152,modelo,1
+2026-11-28,liga,401899522,Ganador,Palermo,0.5382,casas + modelo,1
+2026-11-28,liga,401899522,Doble oportunidad,Palermo o empate,0.7823,casas + modelo,1
+2026-11-28,liga,401899522,Goles,Más de 2.5,0.5232,casas + modelo,1
+2026-11-28,liga,401899522,Goles (línea segura),Más de 1.5,0.8482,modelo,1
+2026-11-28,liga,401899522,Ambos anotan,Sí,0.5504,modelo,0
+2026-11-28,club,401934502,Ganador,Pontarlier,0.3853,modelo,1
+2026-11-28,club,401934502,Doble oportunidad,Pontarlier o Siroco Les Abymes (no empate),0.7471,modelo,1
+2026-11-28,club,401934502,Goles,Más de 2.5,0.5711,modelo,1
+2026-11-28,club,401934502,Goles (línea segura),Más de 1.5,0.8061,modelo,1
+2026-11-28,club,401934502,Ambos anotan,Sí,0.6081,modelo,1
+2026-11-28,club,401934505,Ganador,Reipertswiller,0.3779,modelo,1
+2026-11-28,club,401934505,Doble oportunidad,Reipertswiller o Sundhoffen (no empate),0.7337,modelo,1
+2026-11-28,club,401934505,Goles,Más de 2.5,0.5134,modelo,1
+2026-11-28,club,401934505,Goles (línea segura),Más de 1.5,0.7661,modelo,1
+2026-11-28,club,401934505,Ambos anotan,Sí,0.5638,modelo,1
+2026-11-28,club,401934508,Ganador,Chateaubriant,0.4077,modelo,0
+2026-11-28,club,401934508,Doble oportunidad,La Roche-sur-Yon o Chateaubriant (no empate),0.7554,modelo,0
+2026-11-28,club,401934511,Ganador,Bayonne,0.3921,modelo,1
+2026-11-28,club,401934511,Doble oportunidad,Bayonne o Club Franciscain (no empate),0.7386,modelo,1
+2026-11-28,club,401934511,Goles,Más de 2.5,0.5328,modelo,0
+2026-11-28,club,401934511,Goles (línea segura),Más de 1.5,0.7801,modelo,1
+2026-11-28,club,401934511,Ambos anotan,Sí,0.5785,modelo,0
+2026-11-28,club,401934478,Ganador,Stade de Reims,0.6782,casas + modelo,1
+2026-11-28,club,401934478,Doble oportunidad,Stade de Reims o empate,0.8706,casas + modelo,1
+2026-11-28,club,401934478,Goles,Más de 2.5,0.629,modelo,0
+2026-11-28,club,401934478,Goles (línea segura),Más de 1.5,0.823,modelo,1
+2026-11-28,club,401934478,Ambos anotan,Sí,0.6075,modelo,0
+2026-11-28,club,401934507,Ganador,Stade Laval,0.4483,modelo,0
+2026-11-28,club,401934507,Doble oportunidad,Lannion o Stade Laval (no empate),0.7546,modelo,0
+2026-11-28,club,401934516,Ganador,Orléans,0.4174,modelo,1
+2026-11-28,club,401934516,Doble oportunidad,Massay o Orléans (no empate),0.7526,modelo,1
+2026-11-28,club,401934516,Goles,Más de 2.5,0.591,modelo,1
+2026-11-28,club,401934516,Goles (línea segura),Más de 1.5,0.8185,modelo,1
+2026-11-28,club,401934516,Ambos anotan,Sí,0.621,modelo,0
+2026-11-28,club,401934515,Ganador,Saint-Pryvé Saint Hilaire,0.4797,casas + modelo,1
+2026-11-28,club,401934515,Doble oportunidad,Saint-Pryvé Saint Hilaire o empate,0.7659,casas + modelo,1
+2026-11-28,club,401934515,Goles,Más de 2.5,0.547,modelo,1
+2026-11-28,club,401934515,Goles (línea segura),Más de 1.5,0.7897,modelo,1
+2026-11-28,club,401934515,Ambos anotan,Sí,0.5896,modelo,0
+2026-11-28,club,401934512,Ganador,Pau,0.6807,casas + modelo,0
+2026-11-28,club,401934512,Doble oportunidad,Pau o empate,0.8707,casas + modelo,1
+2026-11-28,club,401934499,Ganador,AS Nancy Lorraine,0.4499,modelo,1
+2026-11-28,club,401934499,Doble oportunidad,Furiani-Agliani o AS Nancy Lorraine (no empate),0.7591,modelo,1
+2026-11-28,club,401934499,Goles,Más de 2.5,0.6073,modelo,0
+2026-11-28,club,401934499,Goles (línea segura),Más de 1.5,0.8304,modelo,1
+2026-11-28,club,401934499,Ambos anotan,Sí,0.6311,modelo,0
+2026-11-28,club,401934493,Ganador,Red Star FC 93,0.8471,casas + modelo,1
+2026-11-28,club,401934493,Doble oportunidad,Red Star FC 93 o empate,0.9485,casas + modelo,1
+2026-11-28,club,401934493,Goles,Más de 2.5,0.5556,modelo,0
+2026-11-28,club,401934493,Goles (línea segura),Más de 1.5,0.8069,modelo,0
+2026-11-28,club,401934493,Ambos anotan,Sí,0.5896,modelo,0
+2026-11-28,club,401934496,Ganador,Racing Club de France,0.4363,modelo,1
+2026-11-28,club,401934496,Doble oportunidad,Loon Plage FC o Racing Club de France (no empate),0.7539,modelo,1
+2026-11-28,club,401934496,Goles,Más de 2.5,0.591,modelo,1
+2026-11-28,club,401934496,Goles (línea segura),Más de 1.5,0.8187,modelo,1
+2026-11-28,club,401934496,Ambos anotan,Sí,0.6188,modelo,1
+2026-11-28,club,401934494,Ganador,Sedan,0.4185,modelo,0
+2026-11-28,club,401934494,Doble oportunidad,Union Cosnoise o Sedan (no empate),0.7479,modelo,1
+2026-11-28,club,401934494,Goles,Más de 2.5,0.5689,modelo,1
+2026-11-28,club,401934494,Goles (línea segura),Más de 1.5,0.8044,modelo,1
+2026-11-28,club,401934494,Ambos anotan,Sí,0.6038,modelo,1
+2026-11-28,club,401934498,Ganador,US Quevilly,0.4681,modelo,1
+2026-11-28,club,401934498,Doble oportunidad,Stade Sotteville o US Quevilly (no empate),0.7557,modelo,1
+2026-11-28,club,401934498,Goles,Más de 2.5,0.5851,modelo,1
+2026-11-28,club,401934498,Goles (línea segura),Más de 1.5,0.8145,modelo,1
+2026-11-28,club,401934498,Ambos anotan,Sí,0.6086,modelo,1
+2026-11-28,club,401934518,Ganador,Annecy,0.6522,casas + modelo,1
+2026-11-28,club,401934518,Doble oportunidad,US Feurs o Annecy (no empate),0.8324,casas + modelo,1
+2026-11-28,club,401934518,Goles,Más de 2.5,0.5857,casas + modelo,1
+2026-11-28,club,401934518,Goles (línea segura),Más de 1.5,0.8724,modelo,1
+2026-11-28,club,401934518,Ambos anotan,Sí,0.6675,modelo,1
+2026-11-28,club,401934520,Ganador,Saint-Étienne,0.7647,casas + modelo,1
+2026-11-28,club,401934520,Doble oportunidad,Saint-Étienne o empate,0.9097,casas + modelo,1
+2026-11-28,club,401934520,Goles,Más de 2.5,0.6119,modelo,1
+2026-11-28,club,401934520,Goles (línea segura),Más de 1.5,0.823,modelo,1
+2026-11-28,club,401934520,Ambos anotan,Sí,0.6046,modelo,0
+2026-11-28,club,401934535,Ganador,Thionville,0.382,casas + modelo,0
+2026-11-28,club,401934535,Doble oportunidad,Bourg-Peronnas o Thionville (no empate),0.7196,casas + modelo,1
+2026-11-28,club,401934535,Goles,Menos de 2.5,0.5126,casas + modelo,0
+2026-11-28,club,401934535,Goles (línea segura),Más de 1.5,0.8423,modelo,1
+2026-11-28,club,401934535,Ambos anotan,Sí,0.6506,modelo,0
+2026-11-28,club,401934536,Ganador,Sablé FC,0.4157,modelo,1
+2026-11-28,club,401934536,Doble oportunidad,Le Poire SV o Sablé FC (no empate),0.7629,modelo,1
+2026-11-28,club,401934536,Goles,Más de 2.5,0.6387,modelo,1
+2026-11-28,club,401934536,Goles (línea segura),Más de 1.5,0.848,modelo,1
+2026-11-28,club,401934536,Ambos anotan,Sí,0.6579,modelo,1
+2026-11-28,club,401934497,Ganador,FC Chambly,0.3711,casas + modelo,1
+2026-11-28,club,401934497,Doble oportunidad,FC Chambly o Avranches (no empate),0.7334,casas + modelo,1
+2026-11-28,club,401934497,Goles,Más de 2.5,0.6017,modelo,0
+2026-11-28,club,401934497,Goles (línea segura),Más de 1.5,0.8259,modelo,0
+2026-11-28,club,401934497,Ambos anotan,Sí,0.6283,modelo,0
+2026-11-28,club,401934484,Ganador,Clermont Foot,0.3768,modelo,1
+2026-11-28,club,401934484,Doble oportunidad,Montlucon Football o Clermont Foot (no empate),0.7407,modelo,1
+2026-11-28,club,401934484,Goles,Más de 2.5,0.5336,modelo,0
+2026-11-28,club,401934484,Goles (línea segura),Más de 1.5,0.7871,modelo,1
+2026-11-28,club,401934484,Ambos anotan,Sí,0.579,modelo,0
+2026-11-28,club,401934480,Ganador,SC Amiens,0.4907,casas + modelo,0
+2026-11-28,club,401934480,Doble oportunidad,SC Amiens o empate,0.7523,casas + modelo,0
+2026-11-28,club,401934480,Goles,Más de 2.5,0.569,modelo,0
+2026-11-28,club,401934480,Goles (línea segura),Más de 1.5,0.8042,modelo,1
+2026-11-28,club,401934480,Ambos anotan,Sí,0.598,modelo,0
+2026-11-28,club,401934487,Ganador,Versailles 78,0.3904,modelo,1
+2026-11-28,club,401934487,Doble oportunidad,Rives 82 o Versailles 78 (no empate),0.7447,modelo,1
+2026-11-28,club,401934487,Goles,Más de 2.5,0.5598,modelo,0
+2026-11-28,club,401934487,Goles (línea segura),Más de 1.5,0.7985,modelo,0
+2026-11-28,club,401934487,Ambos anotan,Sí,0.599,modelo,0
+2026-11-28,club,401934477,Ganador,St-Ouen L'Aumone,0.376,modelo,1
+2026-11-28,club,401934477,Doble oportunidad,St-Ouen L'Aumone o Calais (no empate),0.7481,modelo,1
+2026-11-28,club,401934477,Goles,Más de 2.5,0.5758,modelo,1
+2026-11-28,club,401934477,Goles (línea segura),Más de 1.5,0.8089,modelo,1
+2026-11-28,club,401934477,Ambos anotan,Sí,0.6117,modelo,1
+2026-11-28,club,401934490,Ganador,Montpellier,0.5434,modelo,1
+2026-11-28,club,401934490,Doble oportunidad,Montpellier o empate,0.7808,modelo,1
+2026-11-28,club,401934490,Goles,Más de 2.5,0.5642,modelo,1
+2026-11-28,club,401934490,Goles (línea segura),Más de 1.5,0.7965,modelo,1
+2026-11-28,club,401934490,Ambos anotan,Sí,0.5626,modelo,1
+2026-11-28,club,401934514,Ganador,Grenoble,0.3879,casas + modelo,0
+2026-11-28,club,401934514,Doble oportunidad,Nimes o Grenoble (no empate),0.7174,casas + modelo,1
+2026-11-28,club,401934514,Goles,Menos de 2.5,0.6184,casas + modelo,1
+2026-11-28,club,401934514,Goles (línea segura),Más de 1.5,0.8172,modelo,0
+2026-11-28,club,401934514,Ambos anotan,Sí,0.6178,modelo,0
+2026-11-28,club,401934479,Ganador,Vermelles,0.379,modelo,0
+2026-11-28,club,401934479,Doble oportunidad,Vermelles o ES Thaon (no empate),0.7355,modelo,1
+2026-11-28,club,401934479,Goles,Más de 2.5,0.5211,modelo,0
+2026-11-28,club,401934479,Goles (línea segura),Más de 1.5,0.7716,modelo,1
+2026-11-28,club,401934479,Ambos anotan,Sí,0.5698,modelo,0
+2026-11-28,club,401934482,Ganador,Saint-Pierre Milizac,0.4455,modelo,1
+2026-11-28,club,401934482,Doble oportunidad,Saint-Pierre Milizac o Stade Pontivy (no empate),0.7537,modelo,1
+2026-11-28,club,401934482,Goles,Más de 2.5,0.5864,modelo,1
+2026-11-28,club,401934482,Goles (línea segura),Más de 1.5,0.8158,modelo,1
+2026-11-28,club,401934482,Ambos anotan,Sí,0.6148,modelo,1
+2026-11-28,club,401934483,Ganador,Rouen,0.3803,modelo,1
+2026-11-28,club,401934483,Doble oportunidad,Rennes TA o Rouen (no empate),0.747,modelo,1
+2026-11-28,club,401934483,Goles,Más de 2.5,0.5707,modelo,1
+2026-11-28,club,401934483,Goles (línea segura),Más de 1.5,0.8057,modelo,1
+2026-11-28,club,401934483,Ambos anotan,Sí,0.6077,modelo,1
