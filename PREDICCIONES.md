@@ -1,4 +1,4 @@
-# Mocha Picks — predicciones actualizadas 29 Nov 2026 09:35 (hora Chicago)
+# Mocha Picks — predicciones actualizadas 29 Nov 2026 09:52 (hora Chicago)
 
 📱 **Versión para el teléfono:** https://gabrielreyesu.github.io/mocha-picks/ (tarjetas, filtros por deporte y día, buscador).
 
@@ -272,12 +272,7 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 
 | Hora (Chicago) | Competición | Partido | Mercado | Pick | Probabilidad | Confianza | Fuente | Kalshi |
 |---|---|---|---|---|---|---|---|---|
-| Sun 29 Nov 09:45 | Eredivisie | PEC Zwolle vs AZ Alkmaar | Ganador | AZ Alkmaar | 69% | Media | casas + modelo | — |
-| Sun 29 Nov 09:45 | Eredivisie | PEC Zwolle vs AZ Alkmaar | Doble oportunidad | AZ Alkmaar o empate | 87% | Alta | casas + modelo | — |
-| Sun 29 Nov 09:45 | Eredivisie | PEC Zwolle vs AZ Alkmaar | Goles | Más de 2.5 | 52% | Baja | modelo | — |
-| Sun 29 Nov 09:45 | Eredivisie | PEC Zwolle vs AZ Alkmaar | Goles (línea segura) | Más de 1.5 | 81% | Alta | modelo | — |
-| Sun 29 Nov 09:45 | Eredivisie | PEC Zwolle vs AZ Alkmaar | Ambos anotan | Sí | 55% | Media | modelo | — |
-| Sun 29 Nov 10:00 | Superliga de Turquía | Fenerbahce vs Erzurum BB | Ganador | Fenerbahce | 84% | Alta | casas + modelo | — |
+| Sun 29 Nov 10:00 | Superliga de Turquía | Fenerbahce vs Erzurum BB | Ganador | Fenerbahce | 83% | Alta | casas + modelo | — |
 | Sun 29 Nov 10:00 | Superliga de Turquía | Fenerbahce vs Erzurum BB | Doble oportunidad | Fenerbahce o empate | 95% | Alta | casas + modelo | — |
 | Sun 29 Nov 10:00 | Superliga de Turquía | Fenerbahce vs Erzurum BB | Goles | Más de 2.5 | 66% | Media | modelo | — |
 | Sun 29 Nov 10:00 | Superliga de Turquía | Fenerbahce vs Erzurum BB | Goles (línea segura) | Más de 1.5 | 88% | Alta | modelo | — |
@@ -363,8 +358,8 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Sun 29 Nov 12:30 | Bundesliga | Dortmund vs Leverkusen | Goles | Más de 2.5 | 64% | Media | modelo | — |
 | Sun 29 Nov 12:30 | Bundesliga | Dortmund vs Leverkusen | Goles (línea segura) | Más de 1.5 | 85% | Alta | modelo | — |
 | Sun 29 Nov 12:30 | Bundesliga | Dortmund vs Leverkusen | Ambos anotan | Sí | 61% | Media | modelo | — |
-| Sun 29 Nov 12:30 | Serie B | Arezzo vs Pisa | Ganador | Pisa | 51% | Baja | casas + modelo | — |
-| Sun 29 Nov 12:30 | Serie B | Arezzo vs Pisa | Doble oportunidad | Pisa o empate | 78% | Alta | casas + modelo | — |
+| Sun 29 Nov 12:30 | Serie B | Arezzo vs Pisa | Ganador | Pisa | 52% | Baja | casas + modelo | — |
+| Sun 29 Nov 12:30 | Serie B | Arezzo vs Pisa | Doble oportunidad | Pisa o empate | 79% | Alta | casas + modelo | — |
 | Sun 29 Nov 12:30 | Serie B | Arezzo vs Pisa | Goles | Menos de 2.5 | 50% | Baja | casas + modelo | — |
 | Sun 29 Nov 12:30 | Serie B | Arezzo vs Pisa | Goles (línea segura) | Más de 1.5 | 75% | Alta | modelo | — |
 | Sun 29 Nov 12:30 | Serie B | Arezzo vs Pisa | Ambos anotan | Sí | 55% | Media | modelo | — |
@@ -380,7 +375,7 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Sun 29 Nov 13:00 | Brasileirão | Vitória vs Santos | Ambos anotan | Sí | 55% | Baja | modelo | — |
 | Sun 29 Nov 13:00 | Brasileirão | Coritiba vs Flamengo | Ganador | Flamengo | 66% | Media | casas + modelo | — |
 | Sun 29 Nov 13:00 | Brasileirão | Coritiba vs Flamengo | Doble oportunidad | Flamengo o empate | 86% | Alta | casas + modelo | — |
-| Sun 29 Nov 13:00 | Brasileirão | Coritiba vs Flamengo | Goles | Más de 2.5 | 53% | Baja | casas + modelo | — |
+| Sun 29 Nov 13:00 | Brasileirão | Coritiba vs Flamengo | Goles | Más de 2.5 | 52% | Baja | casas + modelo | — |
 | Sun 29 Nov 13:00 | Brasileirão | Coritiba vs Flamengo | Goles (línea segura) | Más de 1.5 | 78% | Alta | modelo | — |
 | Sun 29 Nov 13:00 | Brasileirão | Coritiba vs Flamengo | Ambos anotan | Sí | 51% | Baja | modelo | — |
 | Sun 29 Nov 13:45 | Ligue 1 | Lyon vs Monaco | Ganador | Lyon | 43% | Baja | Kalshi + modelo | 42¢ |
@@ -422,9 +417,9 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Sun 29 Nov 14:30 | NBA | Miami Heat en Cleveland Cavaliers | Hándicap | Miami Heat gana por más de 1.5 | 50% | Baja | casas | 48¢ |
 | Sun 29 Nov 14:30 | NBA | Miami Heat en Cleveland Cavaliers | Total de puntos | Más de 240.5 | 50% | Baja | casas | 48¢ |
 | Sun 29 Nov 14:30 | NBA | Miami Heat en Cleveland Cavaliers | Puntos (línea segura) | Más de 226.5 | 78% | Alta | casas | 76¢ |
-| Sun 29 Nov 14:30 | Liga Portugal | FC Porto vs Sporting CP | Ganador | FC Porto | 50% | Baja | casas + modelo | — |
-| Sun 29 Nov 14:30 | Liga Portugal | FC Porto vs Sporting CP | Doble oportunidad | FC Porto o empate | 77% | Alta | casas + modelo | — |
-| Sun 29 Nov 14:30 | Liga Portugal | FC Porto vs Sporting CP | Goles | Más de 2.5 | 51% | Baja | casas + modelo | — |
+| Sun 29 Nov 14:30 | Liga Portugal | FC Porto vs Sporting CP | Ganador | FC Porto | 51% | Baja | casas + modelo | — |
+| Sun 29 Nov 14:30 | Liga Portugal | FC Porto vs Sporting CP | Doble oportunidad | FC Porto o empate | 78% | Alta | casas + modelo | — |
+| Sun 29 Nov 14:30 | Liga Portugal | FC Porto vs Sporting CP | Goles | Más de 2.5 | 52% | Baja | casas + modelo | — |
 | Sun 29 Nov 14:30 | Liga Portugal | FC Porto vs Sporting CP | Goles (línea segura) | Más de 1.5 | 78% | Alta | modelo | — |
 | Sun 29 Nov 14:30 | Liga Portugal | FC Porto vs Sporting CP | Ambos anotan | Sí | 59% | Media | modelo | — |
 | Sun 29 Nov 15:00 | NBA | Boston Celtics en San Antonio Spurs | Ganador | San Antonio Spurs | 64% | Media | Kalshi + casas + modelo | 64¢ |
@@ -453,8 +448,8 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Sun 29 Nov 15:30 | Brasileirão | Mirassol vs Athletico-PR | Goles (línea segura) | Más de 1.5 | 76% | Alta | modelo | — |
 | Sun 29 Nov 15:30 | Brasileirão | Mirassol vs Athletico-PR | Ambos anotan | Sí | 55% | Media | modelo | — |
 | Sun 29 Nov 15:30 | Brasileirão | Corinthians vs Grêmio | Ganador | Corinthians | 58% | Media | casas + modelo | — |
-| Sun 29 Nov 15:30 | Brasileirão | Corinthians vs Grêmio | Doble oportunidad | Corinthians o empate | 82% | Alta | casas + modelo | — |
-| Sun 29 Nov 15:30 | Brasileirão | Corinthians vs Grêmio | Goles | Más de 2.5 | 53% | Baja | casas + modelo | — |
+| Sun 29 Nov 15:30 | Brasileirão | Corinthians vs Grêmio | Doble oportunidad | Corinthians o empate | 83% | Alta | casas + modelo | — |
+| Sun 29 Nov 15:30 | Brasileirão | Corinthians vs Grêmio | Goles | Menos de 2.5 | 54% | Baja | casas + modelo | — |
 | Sun 29 Nov 15:30 | Brasileirão | Corinthians vs Grêmio | Goles (línea segura) | Más de 1.5 | 73% | Alta | modelo | — |
 | Sun 29 Nov 15:30 | Brasileirão | Corinthians vs Grêmio | Ambos anotan | Sí | 52% | Baja | modelo | — |
 | Sun 29 Nov 15:30 | Brasileirão | Internacional vs Red Bull Bragantino | Ganador | Internacional | 48% | Baja | casas + modelo | — |
@@ -468,7 +463,7 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Sun 29 Nov 16:00 | NBA | Phoenix Suns en Utah Jazz | Puntos (línea segura) | Más de 209.5 | 77% | Alta | casas | 78¢ |
 | Sun 29 Nov 16:30 | Brasileirão | Atlético-MG vs Vasco da Gama | Ganador | Atlético-MG | 41% | Baja | casas + modelo | — |
 | Sun 29 Nov 16:30 | Brasileirão | Atlético-MG vs Vasco da Gama | Doble oportunidad | Atlético-MG o Vasco da Gama (no empate) | 73% | Alta | casas + modelo | — |
-| Sun 29 Nov 16:30 | Brasileirão | Atlético-MG vs Vasco da Gama | Goles | Más de 2.5 | 56% | Media | casas + modelo | — |
+| Sun 29 Nov 16:30 | Brasileirão | Atlético-MG vs Vasco da Gama | Goles | Más de 2.5 | 55% | Baja | casas + modelo | — |
 | Sun 29 Nov 16:30 | Brasileirão | Atlético-MG vs Vasco da Gama | Goles (línea segura) | Más de 1.5 | 72% | Alta | modelo | — |
 | Sun 29 Nov 16:30 | Brasileirão | Atlético-MG vs Vasco da Gama | Ambos anotan | Sí | 54% | Baja | modelo | — |
 | Sun 29 Nov 17:00 | NBA | Orlando Magic en Detroit Pistons | Ganador | Detroit Pistons | 64% | Media | Kalshi + casas + modelo | 64¢ |
@@ -488,9 +483,9 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Sun 29 Nov 17:00 | NBA | Denver Nuggets en Toronto Raptors | Hándicap | Denver Nuggets gana por más de 2.5 | 50% | Baja | casas | 52¢ |
 | Sun 29 Nov 17:00 | NBA | Denver Nuggets en Toronto Raptors | Total de puntos | Más de 223.5 | 50% | Baja | casas | 50¢ |
 | Sun 29 Nov 17:00 | NBA | Denver Nuggets en Toronto Raptors | Puntos (línea segura) | Más de 209.5 | 78% | Alta | casas | 78¢ |
-| Sun 29 Nov 17:30 | Liga Profesional Argentina | Boca Juniors vs Gimnasia La Plata | Ganador | Boca Juniors | 70% | Media | casas + modelo | — |
-| Sun 29 Nov 17:30 | Liga Profesional Argentina | Boca Juniors vs Gimnasia La Plata | Doble oportunidad | Boca Juniors o empate | 89% | Alta | casas + modelo | — |
-| Sun 29 Nov 17:30 | Liga Profesional Argentina | Boca Juniors vs Gimnasia La Plata | Goles | Más de 2.5 | 51% | Baja | casas + modelo | — |
+| Sun 29 Nov 17:30 | Liga Profesional Argentina | Boca Juniors vs Gimnasia La Plata | Ganador | Boca Juniors | 69% | Media | casas + modelo | — |
+| Sun 29 Nov 17:30 | Liga Profesional Argentina | Boca Juniors vs Gimnasia La Plata | Doble oportunidad | Boca Juniors o empate | 88% | Alta | casas + modelo | — |
+| Sun 29 Nov 17:30 | Liga Profesional Argentina | Boca Juniors vs Gimnasia La Plata | Goles | Más de 2.5 | 54% | Baja | casas + modelo | — |
 | Sun 29 Nov 17:30 | Liga Profesional Argentina | Boca Juniors vs Gimnasia La Plata | Goles (línea segura) | Más de 1.5 | 78% | Alta | modelo | — |
 | Sun 29 Nov 17:30 | Liga Profesional Argentina | Boca Juniors vs Gimnasia La Plata | Ambos anotan | Sí | 52% | Baja | modelo | — |
 | Sun 29 Nov 19:07 | Liga MX | Guadalajara vs Pachuca | Ganador | Guadalajara | 58% | Media | casas + modelo | — |

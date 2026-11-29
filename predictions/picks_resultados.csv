@@ -2642,3 +2642,8 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-11-29,liga,401875534,Goles,Más de 2.5,0.5669,modelo,1
 2026-11-29,liga,401875534,Goles (línea segura),Más de 1.5,0.8035,modelo,1
 2026-11-29,liga,401875534,Ambos anotan,Sí,0.6041,modelo,1
+2026-11-29,liga,401875535,Ganador,Feyenoord Rotterdam,0.4377,casas + modelo,0
+2026-11-29,liga,401875535,Doble oportunidad,Feyenoord Rotterdam o Ajax Amsterdam (no empate),0.777,casas + modelo,0
+2026-11-29,liga,401875535,Goles,Más de 2.5,0.691,modelo,0
+2026-11-29,liga,401875535,Goles (línea segura),Más de 1.5,0.8607,modelo,1
+2026-11-29,liga,401875535,Ambos anotan,Sí,0.6989,modelo,1
