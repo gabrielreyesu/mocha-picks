@@ -2752,3 +2752,18 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-11-29,liga,401885390,Goles,Más de 2.5,0.5338,casas + modelo,1
 2026-11-29,liga,401885390,Goles (línea segura),Más de 1.5,0.7049,modelo,1
 2026-11-29,liga,401885390,Ambos anotan,No,0.5469,modelo,0
+2026-11-29,liga,401878925,Ganador,Union St.-Gilloise,0.7187,casas + modelo,1
+2026-11-29,liga,401878925,Doble oportunidad,Union St.-Gilloise o empate,0.8957,casas + modelo,1
+2026-11-29,liga,401878925,Goles,Más de 2.5,0.5151,casas + modelo,1
+2026-11-29,liga,401878925,Goles (línea segura),Más de 1.5,0.8175,modelo,1
+2026-11-29,liga,401878925,Ambos anotan,Sí,0.5129,modelo,1
+2026-11-29,liga,565872,Ganador,Dortmund,0.4649,Kalshi + modelo,0
+2026-11-29,liga,565872,Doble oportunidad,Dortmund o Leverkusen (no empate),0.7649,Kalshi + modelo,1
+2026-11-29,liga,565872,Goles,Más de 2.5,0.6382,modelo,1
+2026-11-29,liga,565872,Goles (línea segura),Más de 1.5,0.8488,modelo,1
+2026-11-29,liga,565872,Ambos anotan,Sí,0.6057,modelo,1
+2026-11-29,liga,401899529,Ganador,Pisa,0.5349,casas + modelo,0
+2026-11-29,liga,401899529,Doble oportunidad,Pisa o empate,0.7963,casas + modelo,0
+2026-11-29,liga,401899529,Goles,Más de 2.5,0.5033,casas + modelo,0
+2026-11-29,liga,401899529,Goles (línea segura),Más de 1.5,0.7528,modelo,0
+2026-11-29,liga,401899529,Ambos anotan,Sí,0.55,modelo,0
