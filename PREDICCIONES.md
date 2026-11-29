@@ -1,4 +1,4 @@
-# Mocha Picks — predicciones actualizadas 29 Nov 2026 06:31 (hora Chicago)
+# Mocha Picks — predicciones actualizadas 29 Nov 2026 07:46 (hora Chicago)
 
 📱 **Versión para el teléfono:** https://gabrielreyesu.github.io/mocha-picks/ (tarjetas, filtros por deporte y día, buscador).
 
@@ -80,13 +80,12 @@
 ## Fútbol: ligas (Premier, La Liga, Serie A, Bundesliga, Ligue 1)
 | Fecha (hora Chicago) | Liga | Partido | Modelo: local / empate / visita | Kalshi: local / empate / visita | Goles: +1.5 / +2.5 / +3.5 | Ambos anotan | Gana por 2+: local / visita | Bajas: local / visita |
 |---|---|---|---|---|---|---|---|---|
-| Sun 29 Nov 07:00 | La Liga | Valencia vs Osasuna | 46% / 29% / 25% | 44% / 29% / 28% | 74% / 48% / 26% | 54% | 17% / 13% | Sin datos de bajas |
 | Sun 29 Nov 08:00 | Ligue 1 | Auxerre vs Marseille | 27% / 27% / 47% | 24% / 24% / 52% | 73% / 48% / 26% | 52% | 13% / 19% | Sin datos de bajas |
 | Sun 29 Nov 08:00 | Serie A | Sassuolo vs Napoli | 22% / 25% / 53% | 21% / 22% / 56% | 77% / 54% / 30% | 57% | 11% / 23% | Sin datos de bajas |
 | Sun 29 Nov 08:05 | Premier League | Fulham vs Bournemouth | 35% / 26% / 39% | 37% / 26% / 37% | 81% / 59% / 36% | 57% | 24% / 14% | Sin datos de bajas |
+| Sun 29 Nov 08:05 | Premier League | Brighton vs Newcastle | 60% / 23% / 17% | 62% / 22% / 18% | 79% / 54% / 32% | 51% | 38% / 6% | Sin datos de bajas |
 | Sun 29 Nov 08:05 | Premier League | Sunderland vs Tottenham | 40% / 29% / 31% | 29% / 29% / 42% | 71% / 46% / 24% | 49% | 17% / 15% | Sin datos de bajas |
 | Sun 29 Nov 08:05 | Premier League | Crystal Palace vs Hull | 44% / 28% / 28% | 52% / 24% / 22% | 73% / 47% / 25% | 48% | 28% / 8% | Sin datos de bajas |
-| Sun 29 Nov 08:05 | Premier League | Brighton vs Newcastle | 60% / 23% / 17% | 62% / 22% / 18% | 79% / 54% / 32% | 51% | 38% / 6% | Sin datos de bajas |
 | Sun 29 Nov 08:30 | Bundesliga | Freiburg vs RB Leipzig | 41% / 27% / 32% | 38% / 24% / 39% | 83% / 61% / 39% | 60% | 29% / 12% | Sin datos de bajas |
 | Sun 29 Nov 09:15 | La Liga | La Coruna vs Barcelona | 11% / 19% / 71% | 10% / 16% / 74% | 79% / 58% / 34% | 53% | 4% / 40% | Sin datos de bajas |
 | Sun 29 Nov 10:15 | Ligue 1 | Toulouse vs Rennes | 38% / 27% / 35% | 46% / 46% / 46% | 80% / 59% / 36% | 58% | 21% / 15% | Sin datos de bajas |
@@ -114,40 +113,40 @@
 | Wed 02 Dec 14:30 | La Liga | Barcelona vs Ath Madrid | 68% / 19% / 12% | 52% / 48% / 52% | 81% / 58% / 35% | 52% | 45% / 3% | Sin datos de bajas |
 | Thu 03 Dec 14:00 | Premier League | Tottenham vs Fulham | 38% / 28% / 35% | 7% / 51% / 6% | 74% / 49% / 27% | 52% | 16% / 18% | Sin datos de bajas |
 | Fri 04 Dec 13:30 | Bundesliga | Bayern Munich vs Paderborn | 86% / 10% / 4% | 49% / 50% / 49% | 88% / 70% / 50% | 54% | 63% / 2% | Sin datos de bajas |
-| Fri 04 Dec 13:45 | Serie A | Bologna vs Roma | 24% / 24% / 52% | 48% / 48% / 47% | 75% / 51% / 28% | 53% | 6% / 31% | Sin datos de bajas |
 | Fri 04 Dec 13:45 | Ligue 1 | Toulouse vs Paris SG | 19% / 23% / 58% | 49% / 50% / 48% | 75% / 51% / 29% | 53% | 8% / 30% | Sin datos de bajas |
+| Fri 04 Dec 13:45 | Serie A | Bologna vs Roma | 24% / 24% / 52% | 48% / 48% / 47% | 75% / 51% / 28% | 53% | 6% / 31% | Sin datos de bajas |
 | Fri 04 Dec 14:00 | La Liga | Alaves vs Espanol | 47% / 28% / 25% | 48% / 48% / 46% | 75% / 50% / 27% | 55% | 18% / 13% | Sin datos de bajas |
 | Sat 05 Dec 06:30 | Premier League | Chelsea vs Liverpool | 35% / 26% / 39% | 50% / 50% / 50% | 82% / 61% / 38% | 58% | 19% / 19% | Sin datos de bajas |
 | Sat 05 Dec 07:00 | La Liga | Santander vs La Coruna | 56% / 25% / 19% | 50% / 50% / 49% | 79% / 56% / 33% | 55% | 33% / 6% | Sin datos de bajas |
 | Sat 05 Dec 08:00 | Serie A | Monza vs Como | 11% / 17% / 72% | 50% / 50% / 50% | 75% / 52% / 28% | 51% | 4% / 39% | Sin datos de bajas |
-| Sat 05 Dec 08:30 | Bundesliga | RB Leipzig vs Mainz | 63% / 21% / 15% | 48% / 48% / 48% | 87% / 68% / 47% | 61% | 41% / 7% | Sin datos de bajas |
-| Sat 05 Dec 08:30 | Bundesliga | Freiburg vs Hoffenheim | 52% / 25% / 23% | 48% / 48% / 48% | 85% / 65% / 44% | 62% | 33% / 10% | Sin datos de bajas |
 | Sat 05 Dec 08:30 | Bundesliga | Augsburg vs FC Koln | 51% / 26% / 22% | 47% / 48% / 48% | 82% / 58% / 36% | 59% | 29% / 11% | Sin datos de bajas |
-| Sat 05 Dec 08:30 | Bundesliga | Union Berlin vs Hamburg | 42% / 28% / 30% | 47% / 48% / 48% | 80% / 56% / 34% | 58% | 27% / 11% | Sin datos de bajas |
+| Sat 05 Dec 08:30 | Bundesliga | Freiburg vs Hoffenheim | 52% / 25% / 23% | 48% / 48% / 48% | 85% / 65% / 44% | 62% | 33% / 10% | Sin datos de bajas |
+| Sat 05 Dec 08:30 | Bundesliga | RB Leipzig vs Mainz | 63% / 21% / 15% | 48% / 48% / 48% | 87% / 68% / 47% | 61% | 41% / 7% | Sin datos de bajas |
 | Sat 05 Dec 08:30 | Bundesliga | Leverkusen vs M'gladbach | 71% / 18% / 11% | 47% / 47% / 48% | 86% / 65% / 43% | 57% | 47% / 5% | Sin datos de bajas |
-| Sat 05 Dec 09:00 | Premier League | Bournemouth vs Hull | 65% / 21% / 14% | 50% / 50% / 50% | 76% / 51% / 29% | 46% | 43% / 3% | Sin datos de bajas |
-| Sat 05 Dec 09:00 | Premier League | Leeds vs Ipswich | 60% / 23% / 17% | 50% / 50% / 50% | 82% / 59% / 37% | 55% | 35% / 8% | Sin datos de bajas |
+| Sat 05 Dec 08:30 | Bundesliga | Union Berlin vs Hamburg | 42% / 28% / 30% | 47% / 48% / 48% | 80% / 56% / 34% | 58% | 27% / 11% | Sin datos de bajas |
 | Sat 05 Dec 09:00 | Premier League | Man United vs Coventry | 58% / 23% / 20% | 50% / 50% / 50% | 83% / 61% / 39% | 55% | 39% / 7% | Sin datos de bajas |
+| Sat 05 Dec 09:00 | Premier League | Leeds vs Ipswich | 60% / 23% / 17% | 50% / 50% / 50% | 82% / 59% / 37% | 55% | 35% / 8% | Sin datos de bajas |
+| Sat 05 Dec 09:00 | Premier League | Bournemouth vs Hull | 65% / 21% / 14% | 50% / 50% / 50% | 76% / 51% / 29% | 46% | 43% / 3% | Sin datos de bajas |
 | Sat 05 Dec 09:00 | Premier League | Aston Villa vs Crystal Palace | 62% / 23% / 16% | 50% / 50% / 50% | 79% / 55% / 33% | 53% | 34% / 8% | Sin datos de bajas |
 | Sat 05 Dec 09:15 | La Liga | Vallecano vs Levante | 54% / 27% / 19% | 50% / 50% / 50% | 73% / 46% / 25% | 49% | 31% / 5% | Sin datos de bajas |
 | Sat 05 Dec 10:15 | Ligue 1 | Lille vs Auxerre | 66% / 22% / 12% | 48% / 48% / 47% | 77% / 52% / 30% | 53% | 32% / 7% | Sin datos de bajas |
 | Sat 05 Dec 11:00 | Serie A | Frosinone vs Inter | 14% / 21% / 65% | 50% / 50% / 50% | 79% / 57% / 33% | 56% | 7% / 31% | Sin datos de bajas |
+| Sat 05 Dec 11:30 | Premier League | Nott'm Forest vs Brighton | 28% / 27% / 46% | 50% / 50% / 50% | 72% / 47% / 25% | 50% | 14% / 18% | Sin datos de bajas |
 | Sat 05 Dec 11:30 | La Liga | Villarreal vs Sociedad | 52% / 26% / 22% | 50% / 50% / 50% | 81% / 60% / 36% | 58% | 29% / 8% | Sin datos de bajas |
 | Sat 05 Dec 11:30 | Bundesliga | Ein Frankfurt vs Werder Bremen | 45% / 28% / 27% | 48% / 48% / 48% | 81% / 57% / 35% | 59% | 24% / 14% | Sin datos de bajas |
-| Sat 05 Dec 11:30 | Premier League | Nott'm Forest vs Brighton | 28% / 27% / 46% | 50% / 50% / 50% | 72% / 47% / 25% | 50% | 14% / 18% | Sin datos de bajas |
+| Sat 05 Dec 13:45 | Serie A | Napoli vs Lecce | 63% / 24% / 13% | 50% / 50% / 50% | 75% / 49% / 26% | 51% | 29% / 6% | Sin datos de bajas |
 | Sat 05 Dec 13:45 | Ligue 1 | Monaco vs Angers | 67% / 21% / 12% | 48% / 48% / 48% | 78% / 54% / 31% | 52% | 36% / 6% | Sin datos de bajas |
 | Sat 05 Dec 13:45 | Ligue 1 | Lens vs Le Havre | 70% / 20% / 10% | 48% / 48% / 48% | 78% / 53% / 31% | 50% | 41% / 4% | Sin datos de bajas |
 | Sat 05 Dec 13:45 | Ligue 1 | Strasbourg vs Lorient | 44% / 28% / 28% | 48% / 48% / 48% | 75% / 50% / 28% | 53% | 22% / 11% | Sin datos de bajas |
 | Sat 05 Dec 13:45 | Ligue 1 | Paris FC vs Le Mans | 57% / 25% / 18% | 47% / 48% / 48% | 79% / 56% / 34% | 56% | 29% / 9% | Sin datos de bajas |
-| Sat 05 Dec 13:45 | Serie A | Napoli vs Lecce | 63% / 24% / 13% | 50% / 50% / 50% | 75% / 49% / 26% | 51% | 29% / 6% | Sin datos de bajas |
 | Sat 05 Dec 14:00 | La Liga | Barcelona vs Celta | 76% / 18% / 6% | 54% / 50% / 50% | 75% / 49% / 27% | 49% | 37% / 4% | Sin datos de bajas |
 | Sat 05 Dec 14:00 | Premier League | Brentford vs Man City | 30% / 26% / 44% | 50% / 50% / 50% | 79% / 55% / 32% | 55% | 20% / 16% | Sin datos de bajas |
 | Sun 06 Dec 05:30 | Serie A | Genoa vs Torino | 41% / 29% / 30% | 50% / 50% / 50% | 75% / 50% / 27% | 54% | 21% / 11% | Sin datos de bajas |
 | Sun 06 Dec 07:00 | La Liga | Osasuna vs Elche | 46% / 28% / 25% | 50% / 50% / 49% | 75% / 50% / 27% | 54% | 22% / 10% | Sin datos de bajas |
 | Sun 06 Dec 08:00 | Ligue 1 | Troyes vs Lyon | 19% / 23% / 58% | 50% / 50% / 50% | 72% / 48% / 26% | 51% | 8% / 27% | Sin datos de bajas |
 | Sun 06 Dec 08:00 | Serie A | Lazio vs Atalanta | 51% / 27% / 21% | 82% / 50% / 50% | 76% / 52% / 28% | 56% | 17% / 15% | Sin datos de bajas |
-| Sun 06 Dec 08:00 | Premier League | Newcastle vs Sunderland | 51% / 25% / 25% | 50% / 50% / 50% | 82% / 61% / 39% | 57% | 30% / 10% | Sin datos de bajas |
 | Sun 06 Dec 08:00 | Premier League | Everton vs Fulham | 46% / 27% / 26% | 50% / 50% / 50% | 75% / 50% / 28% | 52% | 21% / 14% | Sin datos de bajas |
+| Sun 06 Dec 08:00 | Premier League | Newcastle vs Sunderland | 51% / 25% / 25% | 50% / 50% / 50% | 82% / 61% / 39% | 57% | 30% / 10% | Sin datos de bajas |
 | Sun 06 Dec 08:30 | Bundesliga | Schalke 04 vs Dortmund | 13% / 19% / 68% | 49% / 50% / 49% | 79% / 55% / 33% | 54% | 5% / 42% | Sin datos de bajas |
 | Sun 06 Dec 09:15 | La Liga | Ath Bilbao vs Real Madrid | 20% / 25% / 56% | 50% / 49% / 86% | 71% / 45% / 23% | 51% | 9% / 22% | Sin datos de bajas |
 | Sun 06 Dec 10:15 | Ligue 1 | Rennes vs Brest | 54% / 25% / 21% | 50% / 50% / 50% | 79% / 56% / 33% | 54% | 34% / 7% | Sin datos de bajas |
@@ -281,31 +280,6 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 
 | Hora (Chicago) | Competición | Partido | Mercado | Pick | Probabilidad | Confianza | Fuente | Kalshi |
 |---|---|---|---|---|---|---|---|---|
-| Sun 29 Nov 07:00 | La Liga | Valencia vs Osasuna | Ganador | Valencia | 44% | Baja | Kalshi + modelo | 44¢ |
-| Sun 29 Nov 07:00 | La Liga | Valencia vs Osasuna | Doble oportunidad | Valencia o empate | 73% | Alta | Kalshi + modelo | — |
-| Sun 29 Nov 07:00 | La Liga | Valencia vs Osasuna | Goles | Menos de 2.5 | 52% | Baja | modelo | — |
-| Sun 29 Nov 07:00 | La Liga | Valencia vs Osasuna | Goles (línea segura) | Más de 1.5 | 74% | Alta | modelo | — |
-| Sun 29 Nov 07:00 | La Liga | Valencia vs Osasuna | Ambos anotan | Sí | 54% | Baja | modelo | — |
-| Sun 29 Nov 07:00 | LaLiga 2 | Granada vs Ceuta | Ganador | Granada | 62% | Media | casas + modelo | — |
-| Sun 29 Nov 07:00 | LaLiga 2 | Granada vs Ceuta | Doble oportunidad | Granada o empate | 83% | Alta | casas + modelo | — |
-| Sun 29 Nov 07:00 | LaLiga 2 | Granada vs Ceuta | Goles | Más de 2.5 | 56% | Media | casas + modelo | — |
-| Sun 29 Nov 07:00 | LaLiga 2 | Granada vs Ceuta | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |
-| Sun 29 Nov 07:00 | LaLiga 2 | Granada vs Ceuta | Ambos anotan | Sí | 52% | Baja | modelo | — |
-| Sun 29 Nov 07:00 | Superliga de Turquía | Eyupspor vs Istanbul Basaksehir | Ganador | Istanbul Basaksehir | 78% | Alta | casas + modelo | — |
-| Sun 29 Nov 07:00 | Superliga de Turquía | Eyupspor vs Istanbul Basaksehir | Doble oportunidad | Istanbul Basaksehir o empate | 92% | Alta | casas + modelo | — |
-| Sun 29 Nov 07:00 | Superliga de Turquía | Eyupspor vs Istanbul Basaksehir | Goles | Más de 2.5 | 57% | Media | modelo | — |
-| Sun 29 Nov 07:00 | Superliga de Turquía | Eyupspor vs Istanbul Basaksehir | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |
-| Sun 29 Nov 07:00 | Superliga de Turquía | Eyupspor vs Istanbul Basaksehir | Ambos anotan | Sí | 55% | Baja | modelo | — |
-| Sun 29 Nov 07:30 | Eredivisie | Fortuna Sittard vs Heerenveen | Ganador | Heerenveen | 53% | Baja | casas + modelo | — |
-| Sun 29 Nov 07:30 | Eredivisie | Fortuna Sittard vs Heerenveen | Doble oportunidad | Fortuna Sittard o Heerenveen (no empate) | 77% | Alta | casas + modelo | — |
-| Sun 29 Nov 07:30 | Eredivisie | Fortuna Sittard vs Heerenveen | Goles | Más de 2.5 | 57% | Media | modelo | — |
-| Sun 29 Nov 07:30 | Eredivisie | Fortuna Sittard vs Heerenveen | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |
-| Sun 29 Nov 07:30 | Eredivisie | Fortuna Sittard vs Heerenveen | Ambos anotan | Sí | 60% | Media | modelo | — |
-| Sun 29 Nov 07:30 | Eredivisie | Feyenoord Rotterdam vs Ajax Amsterdam | Ganador | Feyenoord Rotterdam | 44% | Baja | casas + modelo | — |
-| Sun 29 Nov 07:30 | Eredivisie | Feyenoord Rotterdam vs Ajax Amsterdam | Doble oportunidad | Feyenoord Rotterdam o Ajax Amsterdam (no empate) | 78% | Alta | casas + modelo | — |
-| Sun 29 Nov 07:30 | Eredivisie | Feyenoord Rotterdam vs Ajax Amsterdam | Goles | Más de 2.5 | 69% | Media | modelo | — |
-| Sun 29 Nov 07:30 | Eredivisie | Feyenoord Rotterdam vs Ajax Amsterdam | Goles (línea segura) | Más de 1.5 | 86% | Alta | modelo | — |
-| Sun 29 Nov 07:30 | Eredivisie | Feyenoord Rotterdam vs Ajax Amsterdam | Ambos anotan | Sí | 70% | Media | modelo | — |
 | Sun 29 Nov 08:00 | Serie A | Sassuolo vs Napoli | Ganador | Napoli | 58% | Media | Kalshi + modelo | 56¢ |
 | Sun 29 Nov 08:00 | Serie A | Sassuolo vs Napoli | Doble oportunidad | Napoli o empate | 80% | Alta | Kalshi + modelo | — |
 | Sun 29 Nov 08:00 | Serie A | Sassuolo vs Napoli | Goles | Más de 2.5 | 54% | Baja | modelo | — |
@@ -316,9 +290,9 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Sun 29 Nov 08:00 | Ligue 1 | Auxerre vs Marseille | Goles | Menos de 2.5 | 52% | Baja | modelo | — |
 | Sun 29 Nov 08:00 | Ligue 1 | Auxerre vs Marseille | Goles (línea segura) | Más de 1.5 | 73% | Alta | modelo | — |
 | Sun 29 Nov 08:00 | Ligue 1 | Auxerre vs Marseille | Ambos anotan | Sí | 52% | Baja | modelo | — |
-| Sun 29 Nov 08:00 | Serie B | Modena vs Padova | Ganador | Modena | 70% | Media | casas + modelo | — |
-| Sun 29 Nov 08:00 | Serie B | Modena vs Padova | Doble oportunidad | Modena o empate | 88% | Alta | casas + modelo | — |
-| Sun 29 Nov 08:00 | Serie B | Modena vs Padova | Goles | Más de 2.5 | 58% | Media | casas + modelo | — |
+| Sun 29 Nov 08:00 | Serie B | Modena vs Padova | Ganador | Modena | 66% | Media | casas + modelo | — |
+| Sun 29 Nov 08:00 | Serie B | Modena vs Padova | Doble oportunidad | Modena o empate | 87% | Alta | casas + modelo | — |
+| Sun 29 Nov 08:00 | Serie B | Modena vs Padova | Goles | Más de 2.5 | 56% | Media | casas + modelo | — |
 | Sun 29 Nov 08:00 | Serie B | Modena vs Padova | Goles (línea segura) | Más de 1.5 | 76% | Alta | modelo | — |
 | Sun 29 Nov 08:00 | Serie B | Modena vs Padova | Ambos anotan | Sí | 51% | Baja | modelo | — |
 | Sun 29 Nov 08:00 | Serie B | Sudtirol vs Mantova | Ganador | Mantova | 39% | Baja | casas + modelo | — |
@@ -378,7 +352,7 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Sun 29 Nov 09:45 | Eredivisie | PEC Zwolle vs AZ Alkmaar | Ambos anotan | Sí | 55% | Media | modelo | — |
 | Sun 29 Nov 10:00 | Superliga de Turquía | Fenerbahce vs Erzurum BB | Ganador | Fenerbahce | 83% | Alta | casas + modelo | — |
 | Sun 29 Nov 10:00 | Superliga de Turquía | Fenerbahce vs Erzurum BB | Doble oportunidad | Fenerbahce o empate | 95% | Alta | casas + modelo | — |
-| Sun 29 Nov 10:00 | Superliga de Turquía | Fenerbahce vs Erzurum BB | Goles | Más de 2.5 | 59% | Media | casas + modelo | — |
+| Sun 29 Nov 10:00 | Superliga de Turquía | Fenerbahce vs Erzurum BB | Goles | Más de 2.5 | 66% | Media | modelo | — |
 | Sun 29 Nov 10:00 | Superliga de Turquía | Fenerbahce vs Erzurum BB | Goles (línea segura) | Más de 1.5 | 88% | Alta | modelo | — |
 | Sun 29 Nov 10:00 | Superliga de Turquía | Fenerbahce vs Erzurum BB | Ambos anotan | Sí | 52% | Baja | modelo | — |
 | Sun 29 Nov 10:15 | Ligue 1 | Toulouse vs Rennes | Ganador | Toulouse | 39% | Baja | modelo | 46¢ |
@@ -474,11 +448,11 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Sun 29 Nov 13:00 | Brasileirão | Vitória vs Santos | Ambos anotan | Sí | 55% | Baja | modelo | — |
 | Sun 29 Nov 13:00 | Brasileirão | Coritiba vs Flamengo | Ganador | Flamengo | 66% | Media | casas + modelo | — |
 | Sun 29 Nov 13:00 | Brasileirão | Coritiba vs Flamengo | Doble oportunidad | Flamengo o empate | 86% | Alta | casas + modelo | — |
-| Sun 29 Nov 13:00 | Brasileirão | Coritiba vs Flamengo | Goles | Más de 2.5 | 52% | Baja | casas + modelo | — |
+| Sun 29 Nov 13:00 | Brasileirão | Coritiba vs Flamengo | Goles | Más de 2.5 | 53% | Baja | casas + modelo | — |
 | Sun 29 Nov 13:00 | Brasileirão | Coritiba vs Flamengo | Goles (línea segura) | Más de 1.5 | 78% | Alta | modelo | — |
 | Sun 29 Nov 13:00 | Brasileirão | Coritiba vs Flamengo | Ambos anotan | Sí | 51% | Baja | modelo | — |
-| Sun 29 Nov 13:00 | Eredivisie | NEC Nijmegen vs FC Twente | Ganador | FC Twente | 56% | Media | casas + modelo | — |
-| Sun 29 Nov 13:00 | Eredivisie | NEC Nijmegen vs FC Twente | Doble oportunidad | NEC Nijmegen o FC Twente (no empate) | 79% | Alta | casas + modelo | — |
+| Sun 29 Nov 13:00 | Eredivisie | NEC Nijmegen vs FC Twente | Ganador | FC Twente | 54% | Baja | casas + modelo | — |
+| Sun 29 Nov 13:00 | Eredivisie | NEC Nijmegen vs FC Twente | Doble oportunidad | NEC Nijmegen o FC Twente (no empate) | 78% | Alta | casas + modelo | — |
 | Sun 29 Nov 13:00 | Eredivisie | NEC Nijmegen vs FC Twente | Goles | Más de 2.5 | 60% | Media | modelo | — |
 | Sun 29 Nov 13:00 | Eredivisie | NEC Nijmegen vs FC Twente | Goles (línea segura) | Más de 1.5 | 83% | Alta | modelo | — |
 | Sun 29 Nov 13:00 | Eredivisie | NEC Nijmegen vs FC Twente | Ambos anotan | Sí | 62% | Media | modelo | — |
@@ -514,7 +488,7 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Sun 29 Nov 14:00 | Liga Profesional Argentina | Vélez Sarsfield vs Independiente | Ambos anotan | Sí | 52% | Baja | modelo | — |
 | Sun 29 Nov 14:00 | LaLiga 2 | Almería vs Sporting Gijón | Ganador | Almería | 64% | Media | casas + modelo | — |
 | Sun 29 Nov 14:00 | LaLiga 2 | Almería vs Sporting Gijón | Doble oportunidad | Almería o empate | 85% | Alta | casas + modelo | — |
-| Sun 29 Nov 14:00 | LaLiga 2 | Almería vs Sporting Gijón | Goles | Más de 2.5 | 59% | Media | casas + modelo | — |
+| Sun 29 Nov 14:00 | LaLiga 2 | Almería vs Sporting Gijón | Goles | Más de 2.5 | 57% | Media | casas + modelo | — |
 | Sun 29 Nov 14:00 | LaLiga 2 | Almería vs Sporting Gijón | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |
 | Sun 29 Nov 14:00 | LaLiga 2 | Almería vs Sporting Gijón | Ambos anotan | Sí | 55% | Baja | modelo | — |
 | Sun 29 Nov 14:30 | NBA | Miami Heat en Cleveland Cavaliers | Ganador | Cleveland Cavaliers | 51% | Baja | Kalshi + casas + modelo | 50¢ |
@@ -663,4 +637,10 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Mon 30 Nov 18:00 | NBA | Washington Wizards en Charlotte Hornets | Ganador | Charlotte Hornets | 58% | Media | Kalshi + modelo | 58¢ |
 | Mon 30 Nov 18:30 | NBA | Los Angeles Lakers en Houston Rockets | Ganador | Houston Rockets | 64% | Media | Kalshi + modelo | 64¢ |
 | Mon 30 Nov 18:30 | NBA | Oklahoma City Thunder en Brooklyn Nets | Ganador | Oklahoma City Thunder | 72% | Alta | Kalshi + modelo | 74¢ |
+| Mon 30 Nov 19:00 | NBA | Boston Celtics en Dallas Mavericks | Ganador | Boston Celtics | 61% | Media | Kalshi + modelo | 61¢ |
+| Mon 30 Nov 19:00 | NBA | San Antonio Spurs en Milwaukee Bucks | Ganador | San Antonio Spurs | 89% | Alta | Kalshi + modelo | 88¢ |
+| Mon 30 Nov 19:15 | NFL | Carolina Panthers en Tampa Bay Buccaneers | Ganador | Tampa Bay Buccaneers | 59% | Media | Kalshi + casas + modelo | 60¢ |
+| Mon 30 Nov 19:15 | NFL | Carolina Panthers en Tampa Bay Buccaneers | Hándicap | Carolina Panthers +3.5 (gana o pierde por menos de 3.5) | 52% | Baja | casas | 55¢ |
+| Mon 30 Nov 19:15 | NFL | Carolina Panthers en Tampa Bay Buccaneers | Total de puntos | Más de 43.5 | 50% | Baja | casas | 51¢ |
+| Mon 30 Nov 19:15 | NFL | Carolina Panthers en Tampa Bay Buccaneers | Puntos (línea segura) | Más de 34.5 | 76% | Alta | casas | 78¢ |
 

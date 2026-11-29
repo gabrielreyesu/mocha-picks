@@ -2582,3 +2582,13 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-11-29,liga,401888367,Goles,Menos de 2.5,0.5114,casas + modelo,1
 2026-11-29,liga,401888367,Goles (línea segura),Más de 1.5,0.7845,modelo,0
 2026-11-29,liga,401888367,Ambos anotan,Sí,0.5559,modelo,0
+2026-11-29,liga,401875538,Ganador,FC Utrecht,0.422,casas + modelo,1
+2026-11-29,liga,401875538,Doble oportunidad,ADO Den Haag o FC Utrecht (no empate),0.7628,casas + modelo,1
+2026-11-29,liga,401875538,Goles,Más de 2.5,0.6252,modelo,1
+2026-11-29,liga,401875538,Goles (línea segura),Más de 1.5,0.8491,modelo,1
+2026-11-29,liga,401875538,Ambos anotan,Sí,0.6472,modelo,1
+2026-11-29,liga,558517,Ganador,Fiorentina,0.4548,Kalshi + modelo,0
+2026-11-29,liga,558517,Doble oportunidad,Udinese o Fiorentina (no empate),0.7379,Kalshi + modelo,1
+2026-11-29,liga,558517,Goles,Más de 2.5,0.5094,modelo,0
+2026-11-29,liga,558517,Goles (línea segura),Más de 1.5,0.7533,modelo,0
+2026-11-29,liga,558517,Ambos anotan,Sí,0.5515,modelo,0
