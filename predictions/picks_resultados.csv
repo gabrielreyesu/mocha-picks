@@ -2697,3 +2697,18 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-11-29,liga,401878330,Goles,Más de 2.5,0.5881,modelo,1
 2026-11-29,liga,401878330,Goles (línea segura),Más de 1.5,0.8542,modelo,1
 2026-11-29,liga,401878330,Ambos anotan,Sí,0.6192,modelo,1
+2026-11-29,liga,401878928,Ganador,Anderlecht,0.6248,casas + modelo,1
+2026-11-29,liga,401878928,Doble oportunidad,Anderlecht o empate,0.8304,casas + modelo,1
+2026-11-29,liga,401878928,Goles,Más de 2.5,0.6101,casas + modelo,0
+2026-11-29,liga,401878928,Goles (línea segura),Más de 1.5,0.8019,modelo,0
+2026-11-29,liga,401878928,Ambos anotan,Sí,0.5707,modelo,0
+2026-11-29,liga,401882295,Ganador,Castellón,0.3903,casas + modelo,0
+2026-11-29,liga,401882295,Doble oportunidad,Mallorca o Castellón (no empate),0.7149,casas + modelo,0
+2026-11-29,liga,401882295,Goles,Menos de 2.5,0.5072,casas + modelo,1
+2026-11-29,liga,401882295,Goles (línea segura),Más de 1.5,0.72,modelo,0
+2026-11-29,liga,401882295,Ambos anotan,Sí,0.523,modelo,0
+2026-11-29,liga,401875532,Ganador,AZ Alkmaar,0.6914,casas + modelo,0
+2026-11-29,liga,401875532,Doble oportunidad,AZ Alkmaar o empate,0.8676,casas + modelo,1
+2026-11-29,liga,401875532,Goles,Más de 2.5,0.5184,modelo,0
+2026-11-29,liga,401875532,Goles (línea segura),Más de 1.5,0.8112,modelo,1
+2026-11-29,liga,401875532,Ambos anotan,Sí,0.5543,modelo,1
