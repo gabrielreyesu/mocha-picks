@@ -1,4 +1,4 @@
-# Mocha Picks — predicciones actualizadas 29 Nov 2026 15:52 (hora Chicago)
+# Mocha Picks — predicciones actualizadas 29 Nov 2026 16:52 (hora Chicago)
 
 📱 **Versión para el teléfono:** https://gabrielreyesu.github.io/mocha-picks/ (tarjetas, filtros por deporte y día, buscador).
 
@@ -17,7 +17,6 @@
 ## NBA
 | Fecha (hora Chicago) | Partido | Favorito del modelo | Modelo | Kalshi | Polymarket | Casas | Diferencia esperada | Total esperado | Bajas: local / visita |
 |---|---|---|---|---|---|---|---|---|---|
-| Sun 29 Nov 16:00 | Phoenix Suns en Utah Jazz | Phoenix Suns | 68% | 64% | 62% | 63% | 5.3 pts | 228 pts | 2 / 1 |
 | Sun 29 Nov 17:00 | Orlando Magic en Detroit Pistons | Detroit Pistons | 68% | 62% | 62% | 62% | 5.7 pts | 224 pts | 5 / 6 |
 | Sun 29 Nov 17:00 | Atlanta Hawks en New York Knicks | New York Knicks | 74% | 66% | 66% | 66% | 7.6 pts | 223 pts | 4 / 5 |
 | Sun 29 Nov 17:00 | New Orleans Pelicans en Portland Trail Blazers | Portland Trail Blazers | 83% | 82% | 82% | 81% | 11.8 pts | 234 pts | 4 / 2 |
@@ -263,15 +262,6 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 
 | Hora (Chicago) | Competición | Partido | Mercado | Pick | Probabilidad | Confianza | Fuente | Kalshi |
 |---|---|---|---|---|---|---|---|---|
-| Sun 29 Nov 16:00 | NBA | Phoenix Suns en Utah Jazz | Ganador | Phoenix Suns | 65% | Media | Kalshi + casas + modelo | 64¢ |
-| Sun 29 Nov 16:00 | NBA | Phoenix Suns en Utah Jazz | Hándicap | Phoenix Suns gana por más de 4.5 | 50% | Baja | casas | 52¢ |
-| Sun 29 Nov 16:00 | NBA | Phoenix Suns en Utah Jazz | Total de puntos | Más de 221.5 | 50% | Baja | casas | 52¢ |
-| Sun 29 Nov 16:00 | NBA | Phoenix Suns en Utah Jazz | Puntos (línea segura) | Más de 207.5 | 78% | Alta | casas | 80¢ |
-| Sun 29 Nov 16:30 | Brasileirão | Atlético-MG vs Vasco da Gama | Ganador | Atlético-MG | 40% | Baja | casas + modelo | — |
-| Sun 29 Nov 16:30 | Brasileirão | Atlético-MG vs Vasco da Gama | Doble oportunidad | Atlético-MG o Vasco da Gama (no empate) | 72% | Alta | casas + modelo | — |
-| Sun 29 Nov 16:30 | Brasileirão | Atlético-MG vs Vasco da Gama | Goles | Más de 2.5 | 54% | Baja | casas + modelo | — |
-| Sun 29 Nov 16:30 | Brasileirão | Atlético-MG vs Vasco da Gama | Goles (línea segura) | Más de 1.5 | 72% | Alta | modelo | — |
-| Sun 29 Nov 16:30 | Brasileirão | Atlético-MG vs Vasco da Gama | Ambos anotan | Sí | 54% | Baja | modelo | — |
 | Sun 29 Nov 17:00 | NBA | Orlando Magic en Detroit Pistons | Ganador | Detroit Pistons | 61% | Media | Kalshi + casas + modelo | 62¢ |
 | Sun 29 Nov 17:00 | NBA | Orlando Magic en Detroit Pistons | Hándicap | Detroit Pistons gana por más de 3.5 | 50% | Baja | casas | 52¢ |
 | Sun 29 Nov 17:00 | NBA | Orlando Magic en Detroit Pistons | Total de puntos | Menos de 207.5 | 52% | Baja | casas | 56¢ |
@@ -294,14 +284,14 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Sun 29 Nov 17:30 | Liga Profesional Argentina | Boca Juniors vs Gimnasia La Plata | Goles | Más de 2.5 | 57% | Media | casas + modelo | — |
 | Sun 29 Nov 17:30 | Liga Profesional Argentina | Boca Juniors vs Gimnasia La Plata | Goles (línea segura) | Más de 1.5 | 78% | Alta | modelo | — |
 | Sun 29 Nov 17:30 | Liga Profesional Argentina | Boca Juniors vs Gimnasia La Plata | Ambos anotan | Sí | 52% | Baja | modelo | — |
-| Sun 29 Nov 19:07 | Liga MX | Guadalajara vs Pachuca | Ganador | Guadalajara | 58% | Media | casas + modelo | — |
-| Sun 29 Nov 19:07 | Liga MX | Guadalajara vs Pachuca | Doble oportunidad | Guadalajara o empate | 81% | Alta | casas + modelo | — |
-| Sun 29 Nov 19:07 | Liga MX | Guadalajara vs Pachuca | Goles | Más de 2.5 | 55% | Baja | casas + modelo | — |
+| Sun 29 Nov 19:07 | Liga MX | Guadalajara vs Pachuca | Ganador | Guadalajara | 59% | Media | casas + modelo | — |
+| Sun 29 Nov 19:07 | Liga MX | Guadalajara vs Pachuca | Doble oportunidad | Guadalajara o empate | 82% | Alta | casas + modelo | — |
+| Sun 29 Nov 19:07 | Liga MX | Guadalajara vs Pachuca | Goles | Más de 2.5 | 54% | Baja | casas + modelo | — |
 | Sun 29 Nov 19:07 | Liga MX | Guadalajara vs Pachuca | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
 | Sun 29 Nov 19:07 | Liga MX | Guadalajara vs Pachuca | Ambos anotan | Sí | 55% | Baja | modelo | — |
 | Sun 29 Nov 19:20 | NFL | Las Vegas Raiders en Cleveland Browns | Ganador | Cleveland Browns | 69% | Media | Kalshi + casas + modelo | — |
 | Sun 29 Nov 19:20 | NFL | Las Vegas Raiders en Cleveland Browns | Hándicap | Las Vegas Raiders +6.5 (gana o pierde por menos de 6.5) | 52% | Baja | casas | 52¢ |
-| Sun 29 Nov 19:20 | NFL | Las Vegas Raiders en Cleveland Browns | Total de puntos | Más de 37.5 | 50% | Baja | casas | 50¢ |
+| Sun 29 Nov 19:20 | NFL | Las Vegas Raiders en Cleveland Browns | Total de puntos | Más de 37.5 | 50% | Baja | casas | 48¢ |
 | Sun 29 Nov 19:20 | NFL | Las Vegas Raiders en Cleveland Browns | Puntos (línea segura) | Más de 28.5 | 76% | Alta | casas | 80¢ |
 | Sun 29 Nov 19:30 | NBA | LA Clippers en Golden State Warriors | Ganador | Golden State Warriors | 58% | Media | Kalshi + casas + modelo | 58¢ |
 | Sun 29 Nov 19:30 | NBA | LA Clippers en Golden State Warriors | Hándicap | Golden State Warriors gana por más de 3.5 | 50% | Baja | casas | 48¢ |
