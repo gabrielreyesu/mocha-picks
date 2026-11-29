@@ -1525,3 +1525,13 @@ snapshot_utc,event_id,kickoff_utc,home,away,p_base,p_lineup,lineup_gs,abs_gs,out
 2026-11-29T01:57:08.056358+00:00,401910057,2026-11-29T23:00Z,Toronto Raptors,Denver Nuggets,0.48829,0.46554,3.406,-7.422,RJ Barrett,,1,1263.0
 2026-11-29T01:57:08.056358+00:00,401910059,2026-11-30T01:30Z,Golden State Warriors,LA Clippers,0.64534,0.63006,-1.597,1.163,Stephen Curry,,5,1413.0
 2026-11-29T01:57:08.056358+00:00,401910060,2026-11-30T02:00Z,Sacramento Kings,Minnesota Timberwolves,0.19137,0.21932,1.533,-6.383,,Jaylen Clark; LaMelo Ball,4,1443.0
+2026-11-29T03:41:37.845116+00:00,401910054,2026-11-29T20:30Z,Cleveland Cavaliers,Miami Heat,0.52713,0.51186,-1.088,-2.418,Evan Mobley,,1,1008.0
+2026-11-29T03:41:37.845116+00:00,401910051,2026-11-29T21:00Z,Memphis Grizzlies,Los Angeles Lakers,0.47456,0.44366,-1.686,-4.009,GG Jackson; Cameron Boozer; Jerami Grant,,2,1038.0
+2026-11-29T03:41:37.845116+00:00,401910052,2026-11-29T21:00Z,San Antonio Spurs,Boston Celtics,0.65975,0.70002,0.518,7.486,,Mitchell Robinson,2,1038.0
+2026-11-29T03:41:37.845116+00:00,401910053,2026-11-29T22:00Z,Utah Jazz,Phoenix Suns,0.32488,0.33773,0.832,-4.656,,,3,1098.0
+2026-11-29T03:41:37.845116+00:00,401910055,2026-11-29T23:00Z,Detroit Pistons,Orlando Magic,0.78042,0.73034,-2.602,-1.372,Duncan Robinson; Taurean Prince; Ebuka Okorie; Cade Cunningham,,5,1158.0
+2026-11-29T03:41:37.845116+00:00,401910056,2026-11-29T23:00Z,New York Knicks,Atlanta Hawks,0.6919,0.67798,0.124,1.284,Miles McBride; Andre Drummond; Jordan Clarkson; OG Anunoby,CJ McCollum; Asa Newell; Jock Landale,2,1158.0
+2026-11-29T03:41:37.845116+00:00,401910058,2026-11-29T23:00Z,Portland Trail Blazers,New Orleans Pelicans,0.84942,0.81199,-1.225,2.036,Chris Youngblood; Yang Hansen; Ja Morant; Damian Lillard,Dejounte Murray; Bennedict Mathurin,2,1158.0
+2026-11-29T03:41:37.845116+00:00,401910057,2026-11-29T23:00Z,Toronto Raptors,Denver Nuggets,0.48831,0.46535,3.406,-7.422,RJ Barrett,,1,1158.0
+2026-11-29T03:41:37.845116+00:00,401910059,2026-11-30T01:30Z,Golden State Warriors,LA Clippers,0.6452,0.62994,-1.597,1.163,Stephen Curry,,5,1308.0
+2026-11-29T03:41:37.845116+00:00,401910060,2026-11-30T02:00Z,Sacramento Kings,Minnesota Timberwolves,0.19148,0.21946,1.535,-6.383,,Jaylen Clark; LaMelo Ball,4,1338.0
