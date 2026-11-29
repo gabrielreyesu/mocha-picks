@@ -2712,3 +2712,18 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-11-29,liga,401875532,Goles,Más de 2.5,0.5184,modelo,0
 2026-11-29,liga,401875532,Goles (línea segura),Más de 1.5,0.8112,modelo,1
 2026-11-29,liga,401875532,Ambos anotan,Sí,0.5543,modelo,1
+2026-11-29,liga,401888238,Ganador,Fenerbahce,0.833,casas + modelo,1
+2026-11-29,liga,401888238,Doble oportunidad,Fenerbahce o empate,0.9485,casas + modelo,1
+2026-11-29,liga,401888238,Goles,Más de 2.5,0.6631,modelo,1
+2026-11-29,liga,401888238,Goles (línea segura),Más de 1.5,0.8785,modelo,1
+2026-11-29,liga,401888238,Ambos anotan,Sí,0.5206,modelo,0
+2026-11-29,liga,401899521,Ganador,Cremonese,0.3811,casas + modelo,1
+2026-11-29,liga,401899521,Doble oportunidad,Cremonese o empate,0.693,casas + modelo,1
+2026-11-29,liga,401899521,Goles,Menos de 2.5,0.5448,casas + modelo,0
+2026-11-29,liga,401899521,Goles (línea segura),Más de 1.5,0.7258,modelo,1
+2026-11-29,liga,401899521,Ambos anotan,Sí,0.5108,modelo,1
+2026-11-29,liga,565871,Ganador,Hoffenheim,0.6107,Kalshi + modelo,0
+2026-11-29,liga,565871,Doble oportunidad,Hoffenheim o Augsburg (no empate),0.8082,Kalshi + modelo,1
+2026-11-29,liga,565871,Goles,Más de 2.5,0.6648,modelo,1
+2026-11-29,liga,565871,Goles (línea segura),Más de 1.5,0.8629,modelo,1
+2026-11-29,liga,565871,Ambos anotan,Sí,0.5979,modelo,0
