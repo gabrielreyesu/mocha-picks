@@ -2546,3 +2546,27 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-11-28,liga,401841336,Goles,Más de 2.5,0.626,casas + modelo,1
 2026-11-28,liga,401841336,Goles (línea segura),Más de 1.5,0.7241,modelo,1
 2026-11-28,liga,401841336,Ambos anotan,Sí,0.5573,modelo,1
+2026-11-28,nba,401910049,Ganador,Oklahoma City Thunder,0.855,Kalshi + casas + modelo,0
+2026-11-28,nba,401910049,Hándicap,Oklahoma City Thunder gana por más de 12.5,0.5,casas,0
+2026-11-28,nba,401910049,Hándicap seguro,Oklahoma City Thunder gana por más de 3.5,0.7491,casas,0
+2026-11-28,nba,401910049,Total de puntos,Más de 222.5,0.5,casas,1
+2026-11-28,nba,401910049,Puntos (línea segura),Más de 208.5,0.7829,casas,1
+2026-11-28,nba,401910048,Ganador,Indiana Pacers,0.5756,Kalshi + casas + modelo,0
+2026-11-28,nba,401910048,Hándicap,Indiana Pacers gana por más de 2.5,0.5,casas,0
+2026-11-28,nba,401910048,Total de puntos,Más de 230.5,0.5,casas,0
+2026-11-28,nba,401910048,Puntos (línea segura),Más de 216.5,0.7829,casas,0
+2026-11-28,liga,401931997,Ganador,Toluca,0.4766,casas + modelo,0
+2026-11-28,liga,401931997,Doble oportunidad,Atlas o Toluca (no empate),0.7643,casas + modelo,0
+2026-11-28,liga,401931997,Goles,Más de 2.5,0.6536,modelo,1
+2026-11-28,liga,401931997,Goles (línea segura),Más de 1.5,0.8446,modelo,1
+2026-11-28,liga,401931997,Ambos anotan,Sí,0.6587,modelo,1
+2026-11-28,nba,401910050,Ganador,Houston Rockets,0.838,Kalshi + casas + modelo,1
+2026-11-28,nba,401910050,Hándicap,Houston Rockets gana por más de 13.5,0.5,casas,1
+2026-11-28,nba,401910050,Hándicap seguro,Houston Rockets gana por más de 4.5,0.7491,casas,1
+2026-11-28,nba,401910050,Total de puntos,Menos de 221.5,0.5223,casas,0
+2026-11-28,nba,401910050,Puntos (línea segura),Más de 207.5,0.7662,casas,1
+2026-11-28,liga,401933726,Ganador,LAFC,0.5923,casas + modelo,1
+2026-11-28,liga,401933726,Doble oportunidad,LAFC o empate,0.8059,casas + modelo,1
+2026-11-28,liga,401933726,Goles,Más de 2.5,0.6136,casas + modelo,1
+2026-11-28,liga,401933726,Goles (línea segura),Más de 1.5,0.8146,modelo,1
+2026-11-28,liga,401933726,Ambos anotan,Sí,0.593,modelo,1
