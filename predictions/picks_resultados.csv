@@ -2647,3 +2647,53 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-11-29,liga,401875535,Goles,Más de 2.5,0.691,modelo,0
 2026-11-29,liga,401875535,Goles (línea segura),Más de 1.5,0.8607,modelo,1
 2026-11-29,liga,401875535,Ambos anotan,Sí,0.6989,modelo,1
+2026-11-29,liga,558509,Ganador,Napoli,0.5828,Kalshi + modelo,0
+2026-11-29,liga,558509,Doble oportunidad,Napoli o empate,0.802,Kalshi + modelo,1
+2026-11-29,liga,558509,Goles,Más de 2.5,0.5435,modelo,0
+2026-11-29,liga,558509,Goles (línea segura),Más de 1.5,0.7748,modelo,0
+2026-11-29,liga,558509,Ambos anotan,Sí,0.5659,modelo,0
+2026-11-29,liga,559619,Ganador,Marseille,0.528,Kalshi + modelo,1
+2026-11-29,liga,559619,Doble oportunidad,Marseille o empate,0.7643,Kalshi + modelo,1
+2026-11-29,liga,559619,Goles,Menos de 2.5,0.5223,modelo,1
+2026-11-29,liga,559619,Goles (línea segura),Más de 1.5,0.7285,modelo,1
+2026-11-29,liga,559619,Ambos anotan,Sí,0.5239,modelo,0
+2026-11-29,liga,401899520,Ganador,Mantova,0.3867,casas + modelo,1
+2026-11-29,liga,401899520,Doble oportunidad,Sudtirol o Mantova (no empate),0.6977,casas + modelo,1
+2026-11-29,liga,401899520,Goles,Más de 2.5,0.5306,casas + modelo,0
+2026-11-29,liga,401899520,Goles (línea segura),Más de 1.5,0.7313,modelo,1
+2026-11-29,liga,401899520,Ambos anotan,Sí,0.5146,modelo,0
+2026-11-29,liga,401899523,Ganador,Modena,0.6619,casas + modelo,1
+2026-11-29,liga,401899523,Doble oportunidad,Modena o empate,0.8651,casas + modelo,1
+2026-11-29,liga,401899523,Goles,Más de 2.5,0.561,casas + modelo,1
+2026-11-29,liga,401899523,Goles (línea segura),Más de 1.5,0.7568,modelo,1
+2026-11-29,liga,401899523,Ambos anotan,Sí,0.5125,modelo,0
+2026-11-29,liga,560660,Ganador,Tottenham,0.4234,Kalshi + modelo,1
+2026-11-29,liga,560660,Doble oportunidad,Sunderland o Tottenham (no empate),0.7132,Kalshi + modelo,1
+2026-11-29,liga,560660,Goles,Menos de 2.5,0.5429,modelo,1
+2026-11-29,liga,560660,Goles (línea segura),Más de 1.5,0.7129,modelo,1
+2026-11-29,liga,560660,Ambos anotan,No,0.5086,modelo,1
+2026-11-29,liga,560659,Ganador,Brighton,0.6346,Kalshi + modelo,0
+2026-11-29,liga,560659,Doble oportunidad,Brighton o empate,0.84,Kalshi + modelo,0
+2026-11-29,liga,560659,Goles,Más de 2.5,0.5405,modelo,0
+2026-11-29,liga,560659,Goles (línea segura),Más de 1.5,0.7865,modelo,0
+2026-11-29,liga,560659,Ambos anotan,Sí,0.5125,modelo,0
+2026-11-29,liga,560657,Ganador,Bournemouth,0.3706,Kalshi + modelo,1
+2026-11-29,liga,560657,Doble oportunidad,Fulham o Bournemouth (no empate),0.7382,Kalshi + modelo,1
+2026-11-29,liga,560657,Goles,Más de 2.5,0.5866,modelo,1
+2026-11-29,liga,560657,Goles (línea segura),Más de 1.5,0.8093,modelo,1
+2026-11-29,liga,560657,Ambos anotan,Sí,0.569,modelo,1
+2026-11-29,liga,560661,Ganador,Crystal Palace,0.5357,Kalshi + modelo,0
+2026-11-29,liga,560661,Doble oportunidad,Crystal Palace o empate,0.7805,Kalshi + modelo,0
+2026-11-29,liga,560661,Goles,Menos de 2.5,0.5278,modelo,0
+2026-11-29,liga,560661,Goles (línea segura),Más de 1.5,0.7315,modelo,1
+2026-11-29,liga,560661,Ambos anotan,No,0.5175,modelo,0
+2026-11-29,liga,565873,Ganador,RB Leipzig,0.3902,Kalshi + modelo,0
+2026-11-29,liga,565873,Doble oportunidad,Freiburg o RB Leipzig (no empate),0.7675,Kalshi + modelo,0
+2026-11-29,liga,565873,Goles,Más de 2.5,0.6072,modelo,1
+2026-11-29,liga,565873,Goles (línea segura),Más de 1.5,0.8319,modelo,1
+2026-11-29,liga,565873,Ambos anotan,Sí,0.602,modelo,1
+2026-11-29,liga,401878330,Ganador,Celtic,0.5268,casas + modelo,0
+2026-11-29,liga,401878330,Doble oportunidad,Heart of Midlothian o Celtic (no empate),0.7794,casas + modelo,1
+2026-11-29,liga,401878330,Goles,Más de 2.5,0.5881,modelo,1
+2026-11-29,liga,401878330,Goles (línea segura),Más de 1.5,0.8542,modelo,1
+2026-11-29,liga,401878330,Ambos anotan,Sí,0.6192,modelo,1

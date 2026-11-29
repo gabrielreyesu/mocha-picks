@@ -1,22 +1,19 @@
 liga,kickoff_utc,partido,resultado,p_modelo,ask,ventaja_bruta,volumen_evento
-La Liga,2026-11-29T15:15:00+00:00,La Coruna - Barcelona,Empate,0.1803,0.08,0.1003,3228930.7199999997
-Bundesliga,2026-11-29T18:30:00+00:00,Dortmund - Leverkusen,Dortmund,0.5596,0.47,0.0896,37212.12
-La Liga,2026-11-29T15:15:00+00:00,La Coruna - Barcelona,La Coruna,0.0988,0.03,0.0688,3228930.7199999997
-Premier League,2026-11-29T16:30:00+00:00,Arsenal - Man City,Arsenal,0.5345,0.47,0.0645,550349.96
-La Liga,2026-11-29T20:00:00+00:00,Sociedad - Sevilla,Sociedad,0.5231,0.46,0.0631,21521.92
-Serie A,2026-11-29T17:00:00+00:00,Roma - Monza,Roma,0.8697,0.81,0.0597,85167.03
-Ligue 1,2026-11-29T19:45:00+00:00,Lyon - Monaco,Lyon,0.4888,0.43,0.0588,5302.11
-Ligue 1,2026-11-29T16:15:00+00:00,Toulouse - Rennes,Rennes,0.3425,0.31,0.0325,21475.280000000002
-La Liga,2026-11-30T20:00:00+00:00,Espanol - Getafe,Getafe,0.25,0.22,0.03,5951.77
-La Liga,2026-11-30T20:00:00+00:00,Espanol - Getafe,Empate,0.3274,0.3,0.0274,5951.77
-Serie A,2026-11-29T19:45:00+00:00,Como - Juventus,Juventus,0.2516,0.23,0.0216,60678.2
-Serie A,2026-11-30T19:45:00+00:00,Cagliari - Milan,Cagliari,0.2097,0.19,0.0197,6814.17
-Serie A,2026-11-30T17:30:00+00:00,Lecce - Atalanta,Lecce,0.2423,0.23,0.0123,1670.7
-Ligue 1,2026-11-29T16:15:00+00:00,Toulouse - Rennes,Empate,0.2721,0.26,0.0121,21475.280000000002
-Serie A,2026-11-29T19:45:00+00:00,Como - Juventus,Empate,0.2914,0.28,0.0114,60678.2
-Bundesliga,2026-11-29T16:30:00+00:00,Hoffenheim - Augsburg,Hoffenheim,0.5413,0.53,0.0113,6911.22
-Bundesliga,2026-11-29T16:30:00+00:00,Hoffenheim - Augsburg,Empate,0.229,0.22,0.009,6911.22
-La Liga,2026-11-29T17:30:00+00:00,Celta - Villarreal,Celta,0.3888,0.38,0.0088,46991.45
-Serie A,2026-11-30T17:30:00+00:00,Lecce - Atalanta,Empate,0.2561,0.25,0.0061,1670.7
-Serie A,2026-11-30T19:45:00+00:00,Cagliari - Milan,Empate,0.2522,0.25,0.0022,6814.17
-Bundesliga,2026-11-29T18:30:00+00:00,Dortmund - Leverkusen,Empate,0.2417,0.24,0.0017,37212.12
+Ligue 1,2026-11-29T16:15:00+00:00,Toulouse - Rennes,Rennes,0.3425,0.04,0.3025,219793.64
+La Liga,2026-11-29T15:15:00+00:00,La Coruna - Barcelona,Empate,0.1803,0.01,0.1703,4394079.08
+Ligue 1,2026-11-29T16:15:00+00:00,Toulouse - Rennes,Empate,0.2721,0.11,0.1621,219793.64
+Bundesliga,2026-11-29T18:30:00+00:00,Dortmund - Leverkusen,Dortmund,0.5596,0.47,0.0896,55221.31
+La Liga,2026-11-29T15:15:00+00:00,La Coruna - Barcelona,La Coruna,0.0988,0.01,0.0888,4394079.08
+Serie A,2026-11-29T17:00:00+00:00,Roma - Monza,Roma,0.8697,0.8,0.0697,153733.77
+La Liga,2026-11-29T20:00:00+00:00,Sociedad - Sevilla,Sociedad,0.5231,0.46,0.0631,29701.2
+Ligue 1,2026-11-29T19:45:00+00:00,Lyon - Monaco,Lyon,0.4888,0.43,0.0588,7736.040000000001
+La Liga,2026-11-30T20:00:00+00:00,Espanol - Getafe,Getafe,0.25,0.22,0.03,6167.46
+La Liga,2026-11-30T20:00:00+00:00,Espanol - Getafe,Empate,0.3274,0.3,0.0274,6167.46
+Serie A,2026-11-29T19:45:00+00:00,Como - Juventus,Juventus,0.2516,0.23,0.0216,80184.7
+Serie A,2026-11-30T19:45:00+00:00,Cagliari - Milan,Cagliari,0.2097,0.19,0.0197,7144.5
+Serie A,2026-11-30T17:30:00+00:00,Lecce - Atalanta,Lecce,0.2423,0.23,0.0123,1762.63
+Serie A,2026-11-29T19:45:00+00:00,Como - Juventus,Empate,0.2914,0.28,0.0114,80184.7
+La Liga,2026-11-29T17:30:00+00:00,Celta - Villarreal,Celta,0.3888,0.38,0.0088,92131.46
+Serie A,2026-11-30T17:30:00+00:00,Lecce - Atalanta,Empate,0.2561,0.25,0.0061,1762.63
+Serie A,2026-11-30T19:45:00+00:00,Cagliari - Milan,Empate,0.2522,0.25,0.0022,7144.5
+Bundesliga,2026-11-29T18:30:00+00:00,Dortmund - Leverkusen,Empate,0.2417,0.24,0.0017,55221.31
