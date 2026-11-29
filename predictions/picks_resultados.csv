@@ -2577,3 +2577,8 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-11-28,liga,401931996,Ambos anotan,Sí,0.612,modelo,0
 2026-11-28,liga,401933721,Ganador,Portland Timbers,0.3903,casas + modelo,0
 2026-11-28,liga,401933721,Doble oportunidad,Portland Timbers o FC Dallas (no empate),0.7519,casas + modelo,0
+2026-11-29,liga,401888367,Ganador,Çorum FK,0.4509,casas + modelo,0
+2026-11-29,liga,401888367,Doble oportunidad,Çorum FK o Kocaelispor (no empate),0.727,casas + modelo,1
+2026-11-29,liga,401888367,Goles,Menos de 2.5,0.5114,casas + modelo,1
+2026-11-29,liga,401888367,Goles (línea segura),Más de 1.5,0.7845,modelo,0
+2026-11-29,liga,401888367,Ambos anotan,Sí,0.5559,modelo,0
