@@ -2727,3 +2727,8 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-11-29,liga,565871,Goles,Más de 2.5,0.6648,modelo,1
 2026-11-29,liga,565871,Goles (línea segura),Más de 1.5,0.8629,modelo,1
 2026-11-29,liga,565871,Ambos anotan,Sí,0.5979,modelo,0
+2026-11-29,liga,558512,Ganador,Roma,0.8166,Kalshi + modelo,1
+2026-11-29,liga,558512,Doble oportunidad,Roma o empate,0.9351,Kalshi + modelo,1
+2026-11-29,liga,558512,Goles,Más de 2.5,0.6457,modelo,1
+2026-11-29,liga,558512,Goles (línea segura),Más de 1.5,0.8487,modelo,1
+2026-11-29,liga,558512,Ambos anotan,No,0.5345,modelo,1
