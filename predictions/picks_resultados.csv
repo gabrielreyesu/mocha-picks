@@ -2528,3 +2528,7 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-11-28,liga,401933723,Goles,Más de 2.5,0.632,modelo,0
 2026-11-28,liga,401933723,Goles (línea segura),Más de 1.5,0.8322,modelo,0
 2026-11-28,liga,401933723,Ambos anotan,Sí,0.6041,modelo,0
+2026-11-28,nba,401910046,Ganador,Orlando Magic,0.6805,Kalshi + casas + modelo,1
+2026-11-28,nba,401910046,Hándicap,Orlando Magic gana por más de 6.5,0.5,casas,1
+2026-11-28,nba,401910046,Total de puntos,Más de 217.5,0.5,casas,0
+2026-11-28,nba,401910046,Puntos (línea segura),Más de 203.5,0.7829,casas,1
