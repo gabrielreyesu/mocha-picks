@@ -2772,3 +2772,44 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-11-29,liga,401875533,Goles,Más de 2.5,0.599,modelo,0
 2026-11-29,liga,401875533,Goles (línea segura),Más de 1.5,0.8319,modelo,0
 2026-11-29,liga,401875533,Ambos anotan,Sí,0.6214,modelo,0
+2026-11-29,nfl,401873087,Ganador,Cincinnati Bengals,0.7987,Kalshi + casas + modelo,1
+2026-11-29,nfl,401873087,Hándicap,Cincinnati Bengals gana por más de 9.5,0.5,casas,1
+2026-11-29,nfl,401873087,Hándicap seguro,Cincinnati Bengals gana por más de 2.5,0.7092,casas,1
+2026-11-29,nfl,401873087,Total de puntos,Menos de 48.5,0.5307,casas,1
+2026-11-29,nfl,401873087,Puntos (línea segura),Menos de 57.5,0.7791,casas,1
+2026-11-29,nfl,401873085,Ganador,Houston Texans,0.7248,Kalshi + casas + modelo,1
+2026-11-29,nfl,401873085,Hándicap,Houston Texans gana por más de 6.5,0.5,casas,0
+2026-11-29,nfl,401873085,Total de puntos,Más de 47.5,0.5,casas,1
+2026-11-29,nfl,401873085,Puntos (línea segura),Menos de 57.5,0.7791,casas,1
+2026-11-29,nfl,401873088,Ganador,New York Giants,0.692,Kalshi + casas + modelo,1
+2026-11-29,nfl,401873088,Hándicap,New York Giants gana por más de 4.5,0.5,casas,0
+2026-11-29,nfl,401873088,Total de puntos,Más de 41.5,0.5,casas,1
+2026-11-29,nfl,401873088,Puntos (línea segura),Menos de 51.5,0.7791,casas,0
+2026-11-29,nfl,401873090,Ganador,Jacksonville Jaguars,0.8843,Kalshi + casas + modelo,1
+2026-11-29,nfl,401873090,Hándicap,Jacksonville Jaguars gana por más de 13.5,0.5,casas,1
+2026-11-29,nfl,401873090,Hándicap seguro,Jacksonville Jaguars gana por más de 6.5,0.7092,casas,1
+2026-11-29,nfl,401873090,Total de puntos,Más de 47.5,0.5,casas,1
+2026-11-29,nfl,401873090,Puntos (línea segura),Más de 38.5,0.7556,casas,1
+2026-11-29,nfl,401873089,Ganador,New York Jets,0.7011,Kalshi + casas + modelo,1
+2026-11-29,nfl,401873089,Hándicap,New York Jets gana por más de 6.5,0.5,casas,1
+2026-11-29,nfl,401873089,Total de puntos,Más de 39.5,0.5,casas,0
+2026-11-29,nfl,401873089,Puntos (línea segura),Más de 29.5,0.7791,casas,1
+2026-11-29,nfl,401873084,Ganador,Minnesota Vikings,0.7146,Kalshi + casas + modelo,1
+2026-11-29,nfl,401873084,Hándicap,Minnesota Vikings gana por más de 6.5,0.5,casas,1
+2026-11-29,nfl,401873084,Total de puntos,Más de 41.5,0.5,casas,1
+2026-11-29,nfl,401873084,Puntos (línea segura),Menos de 51.5,0.7791,casas,1
+2026-11-29,liga,401841332,Ganador,Santos,0.446,casas + modelo,1
+2026-11-29,liga,401841332,Doble oportunidad,Vitória o Santos (no empate),0.7405,casas + modelo,1
+2026-11-29,liga,401841332,Goles,Más de 2.5,0.5614,casas + modelo,1
+2026-11-29,liga,401841332,Goles (línea segura),Más de 1.5,0.766,modelo,1
+2026-11-29,liga,401841332,Ambos anotan,Sí,0.5455,modelo,1
+2026-11-29,liga,401841333,Ganador,Flamengo,0.62,casas + modelo,0
+2026-11-29,liga,401841333,Doble oportunidad,Flamengo o empate,0.8404,casas + modelo,1
+2026-11-29,liga,401841333,Goles,Menos de 2.5,0.5142,casas + modelo,0
+2026-11-29,liga,401841333,Goles (línea segura),Más de 1.5,0.7787,modelo,1
+2026-11-29,liga,401841333,Ambos anotan,Sí,0.509,modelo,1
+2026-11-29,liga,558511,Ganador,Como,0.4372,Kalshi + modelo,1
+2026-11-29,liga,558511,Doble oportunidad,Como o Juventus (no empate),0.7304,Kalshi + modelo,1
+2026-11-29,liga,558511,Goles,Menos de 2.5,0.5189,modelo,0
+2026-11-29,liga,558511,Goles (línea segura),Más de 1.5,0.736,modelo,1
+2026-11-29,liga,558511,Ambos anotan,Sí,0.5261,modelo,0
