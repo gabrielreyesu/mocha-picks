@@ -1,4 +1,4 @@
-# Mocha Picks — predicciones actualizadas 29 Nov 2026 02:16 (hora Chicago)
+# Mocha Picks — predicciones actualizadas 29 Nov 2026 03:31 (hora Chicago)
 
 📱 **Versión para el teléfono:** https://gabrielreyesu.github.io/mocha-picks/ (tarjetas, filtros por deporte y día, buscador).
 
@@ -303,13 +303,13 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Sun 29 Nov 06:00 | Premier League | Everton vs Liverpool | Goles | Más de 2.5 | 59% | Media | modelo | — |
 | Sun 29 Nov 06:00 | Premier League | Everton vs Liverpool | Goles (línea segura) | Más de 1.5 | 81% | Alta | modelo | — |
 | Sun 29 Nov 06:00 | Premier League | Everton vs Liverpool | Ambos anotan | Sí | 57% | Media | modelo | — |
-| Sun 29 Nov 06:00 | Championship | Swansea City vs Cardiff City | Ganador | Swansea City | 46% | Baja | casas + modelo | — |
+| Sun 29 Nov 06:00 | Championship | Swansea City vs Cardiff City | Ganador | Swansea City | 47% | Baja | casas + modelo | — |
 | Sun 29 Nov 06:00 | Championship | Swansea City vs Cardiff City | Doble oportunidad | Swansea City o Cardiff City (no empate) | 77% | Alta | casas + modelo | — |
 | Sun 29 Nov 06:00 | Championship | Swansea City vs Cardiff City | Goles | Más de 2.5 | 55% | Media | modelo | — |
 | Sun 29 Nov 06:00 | Championship | Swansea City vs Cardiff City | Goles (línea segura) | Más de 1.5 | 82% | Alta | modelo | — |
 | Sun 29 Nov 06:00 | Championship | Swansea City vs Cardiff City | Ambos anotan | Sí | 59% | Media | modelo | — |
-| Sun 29 Nov 06:30 | Liga de Bélgica | Sint-Truidense vs Racing Genk | Ganador | Sint-Truidense | 38% | Baja | casas + modelo | — |
-| Sun 29 Nov 06:30 | Liga de Bélgica | Sint-Truidense vs Racing Genk | Doble oportunidad | Sint-Truidense o Racing Genk (no empate) | 74% | Alta | casas + modelo | — |
+| Sun 29 Nov 06:30 | Liga de Bélgica | Sint-Truidense vs Racing Genk | Ganador | Racing Genk | 38% | Baja | casas + modelo | — |
+| Sun 29 Nov 06:30 | Liga de Bélgica | Sint-Truidense vs Racing Genk | Doble oportunidad | Sint-Truidense o Racing Genk (no empate) | 75% | Alta | casas + modelo | — |
 | Sun 29 Nov 06:30 | Liga de Bélgica | Sint-Truidense vs Racing Genk | Goles | Más de 2.5 | 62% | Media | casas + modelo | — |
 | Sun 29 Nov 06:30 | Liga de Bélgica | Sint-Truidense vs Racing Genk | Goles (línea segura) | Más de 1.5 | 79% | Alta | modelo | — |
 | Sun 29 Nov 06:30 | Liga de Bélgica | Sint-Truidense vs Racing Genk | Ambos anotan | Sí | 59% | Media | modelo | — |
@@ -338,12 +338,12 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Sun 29 Nov 07:00 | LaLiga 2 | Granada vs Ceuta | Goles | Más de 2.5 | 55% | Baja | casas + modelo | — |
 | Sun 29 Nov 07:00 | LaLiga 2 | Granada vs Ceuta | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |
 | Sun 29 Nov 07:00 | LaLiga 2 | Granada vs Ceuta | Ambos anotan | Sí | 52% | Baja | modelo | — |
-| Sun 29 Nov 07:00 | Superliga de Turquía | Eyupspor vs Istanbul Basaksehir | Ganador | Istanbul Basaksehir | 74% | Alta | casas + modelo | — |
+| Sun 29 Nov 07:00 | Superliga de Turquía | Eyupspor vs Istanbul Basaksehir | Ganador | Istanbul Basaksehir | 75% | Alta | casas + modelo | — |
 | Sun 29 Nov 07:00 | Superliga de Turquía | Eyupspor vs Istanbul Basaksehir | Doble oportunidad | Istanbul Basaksehir o empate | 90% | Alta | casas + modelo | — |
-| Sun 29 Nov 07:00 | Superliga de Turquía | Eyupspor vs Istanbul Basaksehir | Goles | Más de 2.5 | 61% | Media | casas + modelo | — |
+| Sun 29 Nov 07:00 | Superliga de Turquía | Eyupspor vs Istanbul Basaksehir | Goles | Más de 2.5 | 57% | Media | modelo | — |
 | Sun 29 Nov 07:00 | Superliga de Turquía | Eyupspor vs Istanbul Basaksehir | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |
 | Sun 29 Nov 07:00 | Superliga de Turquía | Eyupspor vs Istanbul Basaksehir | Ambos anotan | Sí | 55% | Baja | modelo | — |
-| Sun 29 Nov 07:30 | Eredivisie | Fortuna Sittard vs Heerenveen | Ganador | Heerenveen | 53% | Baja | casas + modelo | — |
+| Sun 29 Nov 07:30 | Eredivisie | Fortuna Sittard vs Heerenveen | Ganador | Heerenveen | 54% | Baja | casas + modelo | — |
 | Sun 29 Nov 07:30 | Eredivisie | Fortuna Sittard vs Heerenveen | Doble oportunidad | Fortuna Sittard o Heerenveen (no empate) | 77% | Alta | casas + modelo | — |
 | Sun 29 Nov 07:30 | Eredivisie | Fortuna Sittard vs Heerenveen | Goles | Más de 2.5 | 57% | Media | modelo | — |
 | Sun 29 Nov 07:30 | Eredivisie | Fortuna Sittard vs Heerenveen | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |
@@ -398,14 +398,14 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Sun 29 Nov 08:30 | Bundesliga | Freiburg vs RB Leipzig | Goles | Más de 2.5 | 61% | Media | modelo | — |
 | Sun 29 Nov 08:30 | Bundesliga | Freiburg vs RB Leipzig | Goles (línea segura) | Más de 1.5 | 83% | Alta | modelo | — |
 | Sun 29 Nov 08:30 | Bundesliga | Freiburg vs RB Leipzig | Ambos anotan | Sí | 60% | Media | modelo | — |
-| Sun 29 Nov 09:00 | Premiership de Escocia | Heart of Midlothian vs Celtic | Ganador | Celtic | 56% | Media | casas + modelo | — |
-| Sun 29 Nov 09:00 | Premiership de Escocia | Heart of Midlothian vs Celtic | Doble oportunidad | Heart of Midlothian o Celtic (no empate) | 79% | Alta | casas + modelo | — |
+| Sun 29 Nov 09:00 | Premiership de Escocia | Heart of Midlothian vs Celtic | Ganador | Celtic | 54% | Baja | casas + modelo | — |
+| Sun 29 Nov 09:00 | Premiership de Escocia | Heart of Midlothian vs Celtic | Doble oportunidad | Heart of Midlothian o Celtic (no empate) | 78% | Alta | casas + modelo | — |
 | Sun 29 Nov 09:00 | Premiership de Escocia | Heart of Midlothian vs Celtic | Goles | Más de 2.5 | 59% | Media | modelo | — |
 | Sun 29 Nov 09:00 | Premiership de Escocia | Heart of Midlothian vs Celtic | Goles (línea segura) | Más de 1.5 | 85% | Alta | modelo | — |
 | Sun 29 Nov 09:00 | Premiership de Escocia | Heart of Midlothian vs Celtic | Ambos anotan | Sí | 62% | Media | modelo | — |
-| Sun 29 Nov 09:00 | Liga de Bélgica | Antwerp vs Anderlecht | Ganador | Anderlecht | 59% | Media | casas + modelo | — |
-| Sun 29 Nov 09:00 | Liga de Bélgica | Antwerp vs Anderlecht | Doble oportunidad | Anderlecht o empate | 81% | Alta | casas + modelo | — |
-| Sun 29 Nov 09:00 | Liga de Bélgica | Antwerp vs Anderlecht | Goles | Más de 2.5 | 60% | Media | casas + modelo | — |
+| Sun 29 Nov 09:00 | Liga de Bélgica | Antwerp vs Anderlecht | Ganador | Anderlecht | 56% | Media | casas + modelo | — |
+| Sun 29 Nov 09:00 | Liga de Bélgica | Antwerp vs Anderlecht | Doble oportunidad | Anderlecht o empate | 79% | Alta | casas + modelo | — |
+| Sun 29 Nov 09:00 | Liga de Bélgica | Antwerp vs Anderlecht | Goles | Más de 2.5 | 59% | Media | casas + modelo | — |
 | Sun 29 Nov 09:00 | Liga de Bélgica | Antwerp vs Anderlecht | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |
 | Sun 29 Nov 09:00 | Liga de Bélgica | Antwerp vs Anderlecht | Ambos anotan | Sí | 57% | Media | modelo | — |
 | Sun 29 Nov 09:15 | La Liga | La Coruna vs Barcelona | Ganador | Barcelona | 76% | Alta | Kalshi + modelo | 74¢ |
@@ -414,8 +414,8 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Sun 29 Nov 09:15 | La Liga | La Coruna vs Barcelona | Goles (línea segura) | Más de 1.5 | 79% | Alta | modelo | — |
 | Sun 29 Nov 09:15 | La Liga | La Coruna vs Barcelona | Ambos anotan | Sí | 53% | Baja | modelo | — |
 | Sun 29 Nov 09:15 | LaLiga 2 | Mallorca vs Castellón | Ganador | Castellón | 36% | Baja | casas + modelo | — |
-| Sun 29 Nov 09:15 | LaLiga 2 | Mallorca vs Castellón | Doble oportunidad | Mallorca o Castellón (no empate) | 72% | Alta | casas + modelo | — |
-| Sun 29 Nov 09:15 | LaLiga 2 | Mallorca vs Castellón | Goles | Más de 2.5 | 52% | Baja | casas + modelo | — |
+| Sun 29 Nov 09:15 | LaLiga 2 | Mallorca vs Castellón | Doble oportunidad | Mallorca o Castellón (no empate) | 71% | Alta | casas + modelo | — |
+| Sun 29 Nov 09:15 | LaLiga 2 | Mallorca vs Castellón | Goles | Menos de 2.5 | 51% | Baja | casas + modelo | — |
 | Sun 29 Nov 09:15 | LaLiga 2 | Mallorca vs Castellón | Goles (línea segura) | Más de 1.5 | 72% | Alta | modelo | — |
 | Sun 29 Nov 09:15 | LaLiga 2 | Mallorca vs Castellón | Ambos anotan | Sí | 52% | Baja | modelo | — |
 | Sun 29 Nov 09:45 | Eredivisie | PEC Zwolle vs AZ Alkmaar | Ganador | AZ Alkmaar | 69% | Media | casas + modelo | — |
@@ -423,9 +423,9 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Sun 29 Nov 09:45 | Eredivisie | PEC Zwolle vs AZ Alkmaar | Goles | Más de 2.5 | 52% | Baja | modelo | — |
 | Sun 29 Nov 09:45 | Eredivisie | PEC Zwolle vs AZ Alkmaar | Goles (línea segura) | Más de 1.5 | 81% | Alta | modelo | — |
 | Sun 29 Nov 09:45 | Eredivisie | PEC Zwolle vs AZ Alkmaar | Ambos anotan | Sí | 55% | Media | modelo | — |
-| Sun 29 Nov 10:00 | Superliga de Turquía | Fenerbahce vs Erzurum BB | Ganador | Fenerbahce | 85% | Alta | casas + modelo | — |
+| Sun 29 Nov 10:00 | Superliga de Turquía | Fenerbahce vs Erzurum BB | Ganador | Fenerbahce | 83% | Alta | casas + modelo | — |
 | Sun 29 Nov 10:00 | Superliga de Turquía | Fenerbahce vs Erzurum BB | Doble oportunidad | Fenerbahce o empate | 95% | Alta | casas + modelo | — |
-| Sun 29 Nov 10:00 | Superliga de Turquía | Fenerbahce vs Erzurum BB | Goles | Más de 2.5 | 60% | Media | casas + modelo | — |
+| Sun 29 Nov 10:00 | Superliga de Turquía | Fenerbahce vs Erzurum BB | Goles | Más de 2.5 | 59% | Media | casas + modelo | — |
 | Sun 29 Nov 10:00 | Superliga de Turquía | Fenerbahce vs Erzurum BB | Goles (línea segura) | Más de 1.5 | 88% | Alta | modelo | — |
 | Sun 29 Nov 10:00 | Superliga de Turquía | Fenerbahce vs Erzurum BB | Ambos anotan | Sí | 52% | Baja | modelo | — |
 | Sun 29 Nov 10:15 | Ligue 1 | Toulouse vs Rennes | Ganador | Toulouse | 39% | Baja | modelo | 46¢ |
@@ -460,11 +460,11 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Sun 29 Nov 11:30 | La Liga | Celta vs Villarreal | Ambos anotan | Sí | 56% | Media | modelo | — |
 | Sun 29 Nov 11:30 | LaLiga 2 | Cádiz vs Córdoba | Ganador | Córdoba | 45% | Baja | casas + modelo | — |
 | Sun 29 Nov 11:30 | LaLiga 2 | Cádiz vs Córdoba | Doble oportunidad | Cádiz o Córdoba (no empate) | 74% | Alta | casas + modelo | — |
-| Sun 29 Nov 11:30 | LaLiga 2 | Cádiz vs Córdoba | Goles | Más de 2.5 | 59% | Media | casas + modelo | — |
+| Sun 29 Nov 11:30 | LaLiga 2 | Cádiz vs Córdoba | Goles | Más de 2.5 | 58% | Media | casas + modelo | — |
 | Sun 29 Nov 11:30 | LaLiga 2 | Cádiz vs Córdoba | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
 | Sun 29 Nov 11:30 | LaLiga 2 | Cádiz vs Córdoba | Ambos anotan | Sí | 58% | Media | modelo | — |
-| Sun 29 Nov 11:30 | Liga de Bélgica | Standard Liege vs Club Brugge | Ganador | Club Brugge | 71% | Alta | casas + modelo | — |
-| Sun 29 Nov 11:30 | Liga de Bélgica | Standard Liege vs Club Brugge | Doble oportunidad | Club Brugge o empate | 87% | Alta | casas + modelo | — |
+| Sun 29 Nov 11:30 | Liga de Bélgica | Standard Liege vs Club Brugge | Ganador | Club Brugge | 72% | Alta | casas + modelo | — |
+| Sun 29 Nov 11:30 | Liga de Bélgica | Standard Liege vs Club Brugge | Doble oportunidad | Club Brugge o empate | 88% | Alta | casas + modelo | — |
 | Sun 29 Nov 11:30 | Liga de Bélgica | Standard Liege vs Club Brugge | Goles | Más de 2.5 | 63% | Media | modelo | — |
 | Sun 29 Nov 11:30 | Liga de Bélgica | Standard Liege vs Club Brugge | Goles (línea segura) | Más de 1.5 | 86% | Alta | modelo | — |
 | Sun 29 Nov 11:30 | Liga de Bélgica | Standard Liege vs Club Brugge | Ambos anotan | Sí | 58% | Media | modelo | — |
@@ -494,14 +494,14 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Sun 29 Nov 12:00 | NFL | Atlanta Falcons en Minnesota Vikings | Hándicap | Minnesota Vikings gana por más de 6.5 | 50% | Baja | casas | 50¢ |
 | Sun 29 Nov 12:00 | NFL | Atlanta Falcons en Minnesota Vikings | Total de puntos | Más de 41.5 | 50% | Baja | casas | 50¢ |
 | Sun 29 Nov 12:00 | NFL | Atlanta Falcons en Minnesota Vikings | Puntos (línea segura) | Menos de 51.5 | 78% | Alta | casas | 78¢ |
-| Sun 29 Nov 12:00 | Liga Portugal | Gil Vicente vs Estoril | Ganador | Gil Vicente | 58% | Media | casas + modelo | — |
+| Sun 29 Nov 12:00 | Liga Portugal | Gil Vicente vs Estoril | Ganador | Gil Vicente | 59% | Media | casas + modelo | — |
 | Sun 29 Nov 12:00 | Liga Portugal | Gil Vicente vs Estoril | Doble oportunidad | Gil Vicente o empate | 82% | Alta | casas + modelo | — |
 | Sun 29 Nov 12:00 | Liga Portugal | Gil Vicente vs Estoril | Goles | Más de 2.5 | 52% | Baja | casas + modelo | — |
 | Sun 29 Nov 12:00 | Liga Portugal | Gil Vicente vs Estoril | Goles (línea segura) | Más de 1.5 | 70% | Alta | modelo | — |
 | Sun 29 Nov 12:00 | Liga Portugal | Gil Vicente vs Estoril | Ambos anotan | No | 55% | Baja | modelo | — |
 | Sun 29 Nov 12:15 | Liga de Bélgica | Union St.-Gilloise vs KAA Gent | Ganador | Union St.-Gilloise | 71% | Alta | casas + modelo | — |
 | Sun 29 Nov 12:15 | Liga de Bélgica | Union St.-Gilloise vs KAA Gent | Doble oportunidad | Union St.-Gilloise o empate | 90% | Alta | casas + modelo | — |
-| Sun 29 Nov 12:15 | Liga de Bélgica | Union St.-Gilloise vs KAA Gent | Goles | Más de 2.5 | 54% | Baja | casas + modelo | — |
+| Sun 29 Nov 12:15 | Liga de Bélgica | Union St.-Gilloise vs KAA Gent | Goles | Más de 2.5 | 52% | Baja | casas + modelo | — |
 | Sun 29 Nov 12:15 | Liga de Bélgica | Union St.-Gilloise vs KAA Gent | Goles (línea segura) | Más de 1.5 | 82% | Alta | modelo | — |
 | Sun 29 Nov 12:15 | Liga de Bélgica | Union St.-Gilloise vs KAA Gent | Ambos anotan | Sí | 51% | Baja | modelo | — |
 | Sun 29 Nov 12:30 | Bundesliga | Dortmund vs Leverkusen | Ganador | Dortmund | 46% | Baja | Kalshi + modelo | 44¢ |
@@ -524,8 +524,8 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Sun 29 Nov 13:00 | Brasileirão | Coritiba vs Flamengo | Goles | Más de 2.5 | 53% | Baja | casas + modelo | — |
 | Sun 29 Nov 13:00 | Brasileirão | Coritiba vs Flamengo | Goles (línea segura) | Más de 1.5 | 78% | Alta | modelo | — |
 | Sun 29 Nov 13:00 | Brasileirão | Coritiba vs Flamengo | Ambos anotan | Sí | 51% | Baja | modelo | — |
-| Sun 29 Nov 13:00 | Eredivisie | NEC Nijmegen vs FC Twente | Ganador | FC Twente | 59% | Media | casas + modelo | — |
-| Sun 29 Nov 13:00 | Eredivisie | NEC Nijmegen vs FC Twente | Doble oportunidad | NEC Nijmegen o FC Twente (no empate) | 80% | Alta | casas + modelo | — |
+| Sun 29 Nov 13:00 | Eredivisie | NEC Nijmegen vs FC Twente | Ganador | FC Twente | 56% | Media | casas + modelo | — |
+| Sun 29 Nov 13:00 | Eredivisie | NEC Nijmegen vs FC Twente | Doble oportunidad | NEC Nijmegen o FC Twente (no empate) | 79% | Alta | casas + modelo | — |
 | Sun 29 Nov 13:00 | Eredivisie | NEC Nijmegen vs FC Twente | Goles | Más de 2.5 | 60% | Media | modelo | — |
 | Sun 29 Nov 13:00 | Eredivisie | NEC Nijmegen vs FC Twente | Goles (línea segura) | Más de 1.5 | 83% | Alta | modelo | — |
 | Sun 29 Nov 13:00 | Eredivisie | NEC Nijmegen vs FC Twente | Ambos anotan | Sí | 62% | Media | modelo | — |
@@ -559,9 +559,9 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Sun 29 Nov 14:00 | Liga Profesional Argentina | Vélez Sarsfield vs Independiente | Goles | Menos de 2.5 | 57% | Media | casas + modelo | — |
 | Sun 29 Nov 14:00 | Liga Profesional Argentina | Vélez Sarsfield vs Independiente | Goles (línea segura) | Más de 1.5 | 74% | Alta | modelo | — |
 | Sun 29 Nov 14:00 | Liga Profesional Argentina | Vélez Sarsfield vs Independiente | Ambos anotan | Sí | 52% | Baja | modelo | — |
-| Sun 29 Nov 14:00 | LaLiga 2 | Almería vs Sporting Gijón | Ganador | Almería | 65% | Media | casas + modelo | — |
+| Sun 29 Nov 14:00 | LaLiga 2 | Almería vs Sporting Gijón | Ganador | Almería | 64% | Media | casas + modelo | — |
 | Sun 29 Nov 14:00 | LaLiga 2 | Almería vs Sporting Gijón | Doble oportunidad | Almería o empate | 85% | Alta | casas + modelo | — |
-| Sun 29 Nov 14:00 | LaLiga 2 | Almería vs Sporting Gijón | Goles | Más de 2.5 | 57% | Media | casas + modelo | — |
+| Sun 29 Nov 14:00 | LaLiga 2 | Almería vs Sporting Gijón | Goles | Más de 2.5 | 59% | Media | casas + modelo | — |
 | Sun 29 Nov 14:00 | LaLiga 2 | Almería vs Sporting Gijón | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |
 | Sun 29 Nov 14:00 | LaLiga 2 | Almería vs Sporting Gijón | Ambos anotan | Sí | 55% | Baja | modelo | — |
 | Sun 29 Nov 14:30 | NBA | Miami Heat en Cleveland Cavaliers | Ganador | Cleveland Cavaliers | 51% | Baja | Kalshi + casas + modelo | 50¢ |
@@ -595,7 +595,7 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Sun 29 Nov 15:25 | NFL | Seattle Seahawks en San Francisco 49ers | Puntos (línea segura) | Más de 31.5 | 78% | Alta | casas | 80¢ |
 | Sun 29 Nov 15:30 | Brasileirão | Mirassol vs Athletico-PR | Ganador | Mirassol | 49% | Baja | casas + modelo | — |
 | Sun 29 Nov 15:30 | Brasileirão | Mirassol vs Athletico-PR | Doble oportunidad | Mirassol o empate | 77% | Alta | casas + modelo | — |
-| Sun 29 Nov 15:30 | Brasileirão | Mirassol vs Athletico-PR | Goles | Menos de 2.5 | 55% | Baja | casas + modelo | — |
+| Sun 29 Nov 15:30 | Brasileirão | Mirassol vs Athletico-PR | Goles | Menos de 2.5 | 53% | Baja | casas + modelo | — |
 | Sun 29 Nov 15:30 | Brasileirão | Mirassol vs Athletico-PR | Goles (línea segura) | Más de 1.5 | 76% | Alta | modelo | — |
 | Sun 29 Nov 15:30 | Brasileirão | Mirassol vs Athletico-PR | Ambos anotan | Sí | 55% | Media | modelo | — |
 | Sun 29 Nov 15:30 | Brasileirão | Internacional vs Red Bull Bragantino | Ganador | Internacional | 47% | Baja | casas + modelo | — |
