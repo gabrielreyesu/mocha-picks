@@ -2823,3 +2823,15 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-11-29,liga,401883106,Goles,Más de 2.5,0.5493,casas + modelo,0
 2026-11-29,liga,401883106,Goles (línea segura),Más de 1.5,0.8011,modelo,0
 2026-11-29,liga,401883106,Ambos anotan,Sí,0.5452,modelo,0
+2026-11-29,liga,564764,Ganador,Sociedad,0.4479,Kalshi + modelo,0
+2026-11-29,liga,564764,Doble oportunidad,Sociedad o Sevilla (no empate),0.7435,Kalshi + modelo,1
+2026-11-29,liga,564764,Goles,Más de 2.5,0.6121,modelo,1
+2026-11-29,liga,564764,Goles (línea segura),Más de 1.5,0.8201,modelo,1
+2026-11-29,liga,564764,Ambos anotan,Sí,0.5861,modelo,1
+2026-11-29,liga,401936373,Ganador,Rosario Central,0.6696,casas + modelo,0
+2026-11-29,liga,401936373,Doble oportunidad,Rosario Central o empate,0.8861,casas + modelo,1
+2026-11-29,liga,401885387,Ganador,FC Porto,0.4976,casas + modelo,1
+2026-11-29,liga,401885387,Doble oportunidad,FC Porto o empate,0.7764,casas + modelo,1
+2026-11-29,liga,401885387,Goles,Menos de 2.5,0.5024,casas + modelo,1
+2026-11-29,liga,401885387,Goles (línea segura),Más de 1.5,0.7845,modelo,1
+2026-11-29,liga,401885387,Ambos anotan,Sí,0.5875,modelo,0
