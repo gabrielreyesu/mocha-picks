@@ -2570,3 +2570,10 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-11-28,liga,401933726,Goles,Más de 2.5,0.6136,casas + modelo,1
 2026-11-28,liga,401933726,Goles (línea segura),Más de 1.5,0.8146,modelo,1
 2026-11-28,liga,401933726,Ambos anotan,Sí,0.593,modelo,1
+2026-11-28,liga,401931996,Ganador,América,0.4796,casas + modelo,0
+2026-11-28,liga,401931996,Doble oportunidad,América o empate,0.7446,casas + modelo,0
+2026-11-28,liga,401931996,Goles,Más de 2.5,0.5206,casas + modelo,0
+2026-11-28,liga,401931996,Goles (línea segura),Más de 1.5,0.8133,modelo,1
+2026-11-28,liga,401931996,Ambos anotan,Sí,0.612,modelo,0
+2026-11-28,liga,401933721,Ganador,Portland Timbers,0.3903,casas + modelo,0
+2026-11-28,liga,401933721,Doble oportunidad,Portland Timbers o FC Dallas (no empate),0.7519,casas + modelo,0
