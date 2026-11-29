@@ -755,3 +755,8 @@ snapshot_utc,event_id,kickoff_utc,home,away,p_base,p_lineup,qb_home,qb_away,qb_h
 2026-11-29T17:27:48.448414+00:00,401873091,2026-11-29T21:25Z,San Francisco 49ers,Seattle Seahawks,0.5367,0.39061,4241464,3912547,Mac Jones,Sam Darnold,1,0,-1.977,1,237.0
 2026-11-29T17:27:48.448414+00:00,401873086,2026-11-30T01:20Z,Cleveland Browns,Las Vegas Raiders,0.71337,0.79278,3122840,4837248,Deshaun Watson,Fernando Mendoza,0,1,1.677,1,472.0
 2026-11-29T17:27:48.448414+00:00,401873094,2026-12-01T01:15Z,Tampa Bay Buccaneers,Carolina Panthers,0.62966,0.63167,3052587,4685720,Baker Mayfield,Bryce Young,0,0,0.0,1,1907.0
+2026-11-29T19:37:16.103107+00:00,401873093,2026-11-29T21:05Z,Los Angeles Chargers,New England Patriots,0.27639,0.38067,4429020,4240391,DJ Uiagalelei,Tommy DeVito,1,1,1.298,1,88.0
+2026-11-29T19:37:16.103107+00:00,401873092,2026-11-29T21:25Z,Arizona Cardinals,Washington Commanders,0.38794,0.30795,11394,4426348,Josh Johnson,Jayden Daniels,1,0,-0.788,1,108.0
+2026-11-29T19:37:16.103107+00:00,401873091,2026-11-29T21:25Z,San Francisco 49ers,Seattle Seahawks,0.5367,0.39061,4241464,3912547,Mac Jones,Sam Darnold,1,0,-1.977,1,108.0
+2026-11-29T19:37:16.103107+00:00,401873086,2026-11-30T01:20Z,Cleveland Browns,Las Vegas Raiders,0.71337,0.79278,3122840,4837248,Deshaun Watson,Fernando Mendoza,0,1,1.677,1,343.0
+2026-11-29T19:37:16.103107+00:00,401873094,2026-12-01T01:15Z,Tampa Bay Buccaneers,Carolina Panthers,0.62966,0.63167,3052587,4685720,Baker Mayfield,Bryce Young,0,0,0.0,1,1778.0
