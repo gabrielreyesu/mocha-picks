@@ -1,4 +1,4 @@
-# Mocha Picks — predicciones actualizadas 29 Nov 2026 15:39 (hora Chicago)
+# Mocha Picks — predicciones actualizadas 29 Nov 2026 15:52 (hora Chicago)
 
 📱 **Versión para el teléfono:** https://gabrielreyesu.github.io/mocha-picks/ (tarjetas, filtros por deporte y día, buscador).
 
@@ -289,9 +289,9 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Sun 29 Nov 17:00 | NBA | Denver Nuggets en Toronto Raptors | Hándicap | Denver Nuggets gana por más de 2.5 | 50% | Baja | casas | 50¢ |
 | Sun 29 Nov 17:00 | NBA | Denver Nuggets en Toronto Raptors | Total de puntos | Menos de 225.5 | 52% | Baja | casas | 54¢ |
 | Sun 29 Nov 17:00 | NBA | Denver Nuggets en Toronto Raptors | Puntos (línea segura) | Más de 211.5 | 77% | Alta | casas | 76¢ |
-| Sun 29 Nov 17:30 | Liga Profesional Argentina | Boca Juniors vs Gimnasia La Plata | Ganador | Boca Juniors | 72% | Alta | casas + modelo | — |
+| Sun 29 Nov 17:30 | Liga Profesional Argentina | Boca Juniors vs Gimnasia La Plata | Ganador | Boca Juniors | 73% | Alta | casas + modelo | — |
 | Sun 29 Nov 17:30 | Liga Profesional Argentina | Boca Juniors vs Gimnasia La Plata | Doble oportunidad | Boca Juniors o empate | 90% | Alta | casas + modelo | — |
-| Sun 29 Nov 17:30 | Liga Profesional Argentina | Boca Juniors vs Gimnasia La Plata | Goles | Más de 2.5 | 55% | Media | casas + modelo | — |
+| Sun 29 Nov 17:30 | Liga Profesional Argentina | Boca Juniors vs Gimnasia La Plata | Goles | Más de 2.5 | 57% | Media | casas + modelo | — |
 | Sun 29 Nov 17:30 | Liga Profesional Argentina | Boca Juniors vs Gimnasia La Plata | Goles (línea segura) | Más de 1.5 | 78% | Alta | modelo | — |
 | Sun 29 Nov 17:30 | Liga Profesional Argentina | Boca Juniors vs Gimnasia La Plata | Ambos anotan | Sí | 52% | Baja | modelo | — |
 | Sun 29 Nov 19:07 | Liga MX | Guadalajara vs Pachuca | Ganador | Guadalajara | 58% | Media | casas + modelo | — |
@@ -312,9 +312,9 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Sun 29 Nov 20:00 | NBA | Minnesota Timberwolves en Sacramento Kings | Hándicap seguro | Minnesota Timberwolves gana por más de 1.5 | 72% | Alta | casas | 74¢ |
 | Sun 29 Nov 20:00 | NBA | Minnesota Timberwolves en Sacramento Kings | Total de puntos | Menos de 220.5 | 52% | Baja | casas | 50¢ |
 | Sun 29 Nov 20:00 | NBA | Minnesota Timberwolves en Sacramento Kings | Puntos (línea segura) | Más de 206.5 | 77% | Alta | casas | 78¢ |
-| Sun 29 Nov 21:00 | Liga MX | Cruz Azul vs León | Ganador | Cruz Azul | 61% | Media | casas + modelo | — |
-| Sun 29 Nov 21:00 | Liga MX | Cruz Azul vs León | Doble oportunidad | Cruz Azul o empate | 81% | Alta | casas + modelo | — |
-| Sun 29 Nov 21:00 | Liga MX | Cruz Azul vs León | Goles | Más de 2.5 | 59% | Media | casas + modelo | — |
+| Sun 29 Nov 21:00 | Liga MX | Cruz Azul vs León | Ganador | Cruz Azul | 59% | Media | casas + modelo | — |
+| Sun 29 Nov 21:00 | Liga MX | Cruz Azul vs León | Doble oportunidad | Cruz Azul o empate | 80% | Alta | casas + modelo | — |
+| Sun 29 Nov 21:00 | Liga MX | Cruz Azul vs León | Goles | Más de 2.5 | 54% | Baja | casas + modelo | — |
 | Sun 29 Nov 21:00 | Liga MX | Cruz Azul vs León | Goles (línea segura) | Más de 1.5 | 86% | Alta | modelo | — |
 | Sun 29 Nov 21:00 | Liga MX | Cruz Azul vs León | Ambos anotan | Sí | 58% | Media | modelo | — |
 | Mon 30 Nov 10:00 | Superliga de Turquía | Goztepe vs Trabzonspor | Ganador | Trabzonspor | 51% | Baja | casas + modelo | — |
@@ -353,7 +353,7 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Mon 30 Nov 14:00 | La Liga | Espanol vs Getafe | Goles (línea segura) | Más de 1.5 | 64% | Media | modelo | — |
 | Mon 30 Nov 14:00 | La Liga | Espanol vs Getafe | Ambos anotan | No | 55% | Media | modelo | — |
 | Mon 30 Nov 14:15 | Liga Portugal | Casa Pia vs Braga | Ganador | Braga | 69% | Media | casas + modelo | — |
-| Mon 30 Nov 14:15 | Liga Portugal | Casa Pia vs Braga | Doble oportunidad | Braga o empate | 89% | Alta | casas + modelo | — |
+| Mon 30 Nov 14:15 | Liga Portugal | Casa Pia vs Braga | Doble oportunidad | Braga o empate | 90% | Alta | casas + modelo | — |
 | Mon 30 Nov 14:15 | Liga Portugal | Casa Pia vs Braga | Goles | Más de 2.5 | 50% | Baja | casas + modelo | — |
 | Mon 30 Nov 14:15 | Liga Portugal | Casa Pia vs Braga | Goles (línea segura) | Más de 1.5 | 70% | Alta | modelo | — |
 | Mon 30 Nov 14:15 | Liga Portugal | Casa Pia vs Braga | Ambos anotan | No | 53% | Baja | modelo | — |
