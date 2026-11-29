@@ -2632,3 +2632,13 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-11-29,liga,401888242,Goles,Más de 2.5,0.5697,modelo,1
 2026-11-29,liga,401888242,Goles (línea segura),Más de 1.5,0.7992,modelo,1
 2026-11-29,liga,401888242,Ambos anotan,Sí,0.5459,modelo,1
+2026-11-29,liga,401883103,Ganador,Granada,0.6243,casas + modelo,1
+2026-11-29,liga,401883103,Doble oportunidad,Granada o empate,0.8338,casas + modelo,1
+2026-11-29,liga,401883103,Goles,Más de 2.5,0.5586,casas + modelo,1
+2026-11-29,liga,401883103,Goles (línea segura),Más de 1.5,0.8034,modelo,1
+2026-11-29,liga,401883103,Ambos anotan,Sí,0.5207,modelo,1
+2026-11-29,liga,401875534,Ganador,Heerenveen,0.5251,casas + modelo,1
+2026-11-29,liga,401875534,Doble oportunidad,Fortuna Sittard o Heerenveen (no empate),0.768,casas + modelo,1
+2026-11-29,liga,401875534,Goles,Más de 2.5,0.5669,modelo,1
+2026-11-29,liga,401875534,Goles (línea segura),Más de 1.5,0.8035,modelo,1
+2026-11-29,liga,401875534,Ambos anotan,Sí,0.6041,modelo,1
