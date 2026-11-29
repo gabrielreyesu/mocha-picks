@@ -2835,3 +2835,30 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-11-29,liga,401885387,Goles,Menos de 2.5,0.5024,casas + modelo,1
 2026-11-29,liga,401885387,Goles (línea segura),Más de 1.5,0.7845,modelo,1
 2026-11-29,liga,401885387,Ambos anotan,Sí,0.5875,modelo,0
+2026-11-29,nba,401910054,Ganador,Cleveland Cavaliers,0.5091,Kalshi + casas + modelo,0
+2026-11-29,nba,401910054,Hándicap,Cleveland Cavaliers gana por más de 1.5,0.5,casas,0
+2026-11-29,nba,401910054,Total de puntos,Menos de 242.5,0.5223,casas,0
+2026-11-29,nba,401910054,Puntos (línea segura),Más de 228.5,0.7662,casas,1
+2026-11-29,nba,401910052,Ganador,San Antonio Spurs,0.6092,Kalshi + casas + modelo,1
+2026-11-29,nba,401910052,Hándicap,San Antonio Spurs gana por más de 3.5,0.5,casas,1
+2026-11-29,nba,401910052,Total de puntos,Menos de 216.5,0.5223,casas,0
+2026-11-29,nba,401910052,Puntos (línea segura),Más de 202.5,0.7662,casas,1
+2026-11-29,nba,401910051,Ganador,Los Angeles Lakers,0.669,Kalshi + casas + modelo,1
+2026-11-29,nba,401910051,Hándicap,Los Angeles Lakers gana por más de 4.5,0.5,casas,1
+2026-11-29,nba,401910051,Total de puntos,Menos de 230.5,0.5223,casas,1
+2026-11-29,nba,401910051,Puntos (línea segura),Más de 216.5,0.7662,casas,0
+2026-11-29,liga,401841334,Ganador,Corinthians,0.5786,casas + modelo,1
+2026-11-29,liga,401841334,Doble oportunidad,Corinthians o empate,0.83,casas + modelo,1
+2026-11-29,liga,401841334,Goles,Menos de 2.5,0.5581,casas + modelo,0
+2026-11-29,liga,401841334,Goles (línea segura),Más de 1.5,0.7293,modelo,1
+2026-11-29,liga,401841334,Ambos anotan,Sí,0.5182,modelo,1
+2026-11-29,liga,401841330,Ganador,Mirassol,0.4745,casas + modelo,1
+2026-11-29,liga,401841330,Doble oportunidad,Mirassol o empate,0.7462,casas + modelo,1
+2026-11-29,liga,401841330,Goles,Menos de 2.5,0.5289,casas + modelo,0
+2026-11-29,liga,401841330,Goles (línea segura),Más de 1.5,0.7632,modelo,1
+2026-11-29,liga,401841330,Ambos anotan,Sí,0.5517,modelo,0
+2026-11-29,liga,401841331,Ganador,Internacional,0.454,casas + modelo,1
+2026-11-29,liga,401841331,Doble oportunidad,Internacional o Red Bull Bragantino (no empate),0.7458,casas + modelo,1
+2026-11-29,liga,401841331,Goles,Más de 2.5,0.6018,casas + modelo,0
+2026-11-29,liga,401841331,Goles (línea segura),Más de 1.5,0.7649,modelo,0
+2026-11-29,liga,401841331,Ambos anotan,Sí,0.531,modelo,0
