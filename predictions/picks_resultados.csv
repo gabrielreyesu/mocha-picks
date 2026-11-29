@@ -2732,3 +2732,23 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-11-29,liga,558512,Goles,Más de 2.5,0.6457,modelo,1
 2026-11-29,liga,558512,Goles (línea segura),Más de 1.5,0.8487,modelo,1
 2026-11-29,liga,558512,Ambos anotan,No,0.5345,modelo,1
+2026-11-29,liga,564758,Ganador,Villarreal,0.3701,Kalshi + modelo,1
+2026-11-29,liga,564758,Doble oportunidad,Celta o Villarreal (no empate),0.7252,Kalshi + modelo,1
+2026-11-29,liga,564758,Goles,Más de 2.5,0.5123,modelo,1
+2026-11-29,liga,564758,Goles (línea segura),Más de 1.5,0.7571,modelo,1
+2026-11-29,liga,564758,Ambos anotan,Sí,0.556,modelo,1
+2026-11-29,liga,401878927,Ganador,Club Brugge,0.7045,casas + modelo,0
+2026-11-29,liga,401878927,Doble oportunidad,Club Brugge o empate,0.8715,casas + modelo,0
+2026-11-29,liga,401878927,Goles,Más de 2.5,0.6269,modelo,1
+2026-11-29,liga,401878927,Goles (línea segura),Más de 1.5,0.8631,modelo,1
+2026-11-29,liga,401878927,Ambos anotan,Sí,0.5833,modelo,1
+2026-11-29,liga,401883105,Ganador,Córdoba,0.4776,casas + modelo,1
+2026-11-29,liga,401883105,Doble oportunidad,Cádiz o Córdoba (no empate),0.7533,casas + modelo,1
+2026-11-29,liga,401883105,Goles,Más de 2.5,0.6111,casas + modelo,1
+2026-11-29,liga,401883105,Goles (línea segura),Más de 1.5,0.7731,modelo,1
+2026-11-29,liga,401883105,Ambos anotan,Sí,0.5821,modelo,1
+2026-11-29,liga,401885390,Ganador,Gil Vicente,0.5691,casas + modelo,1
+2026-11-29,liga,401885390,Doble oportunidad,Gil Vicente o empate,0.8118,casas + modelo,1
+2026-11-29,liga,401885390,Goles,Más de 2.5,0.5338,casas + modelo,1
+2026-11-29,liga,401885390,Goles (línea segura),Más de 1.5,0.7049,modelo,1
+2026-11-29,liga,401885390,Ambos anotan,No,0.5469,modelo,0
