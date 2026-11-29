@@ -1,12 +1,10 @@
 liga,kickoff_utc,partido,resultado,p_modelo,ask,ventaja_bruta,volumen_evento
-La Liga,2026-11-29T17:30:00+00:00,Celta - Villarreal,Celta,0.3888,0.21,0.1788,407970.76999999996
-Bundesliga,2026-11-29T18:30:00+00:00,Dortmund - Leverkusen,Dortmund,0.5596,0.47,0.0896,90017.78
-Ligue 1,2026-11-29T19:45:00+00:00,Lyon - Monaco,Lyon,0.4888,0.42,0.0688,85846.0
-La Liga,2026-11-29T20:00:00+00:00,Sociedad - Sevilla,Sociedad,0.5231,0.46,0.0631,45737.020000000004
-La Liga,2026-11-30T20:00:00+00:00,Espanol - Getafe,Getafe,0.25,0.22,0.03,6921.9
-La Liga,2026-11-30T20:00:00+00:00,Espanol - Getafe,Empate,0.3274,0.3,0.0274,6921.9
-La Liga,2026-11-29T17:30:00+00:00,Celta - Villarreal,Empate,0.2845,0.26,0.0245,407970.76999999996
-Serie A,2026-11-30T19:45:00+00:00,Cagliari - Milan,Cagliari,0.2097,0.19,0.0197,8562.91
-Serie A,2026-11-30T17:30:00+00:00,Lecce - Atalanta,Lecce,0.2423,0.23,0.0123,17230.78
-Serie A,2026-11-29T19:45:00+00:00,Como - Juventus,Juventus,0.2516,0.24,0.0116,140562.41
-Serie A,2026-11-29T19:45:00+00:00,Como - Juventus,Empate,0.2914,0.28,0.0114,140562.41
+La Liga,2026-11-29T20:00:00+00:00,Sociedad - Sevilla,Sociedad,0.5231,0.45,0.0731,75630.45999999999
+Ligue 1,2026-11-29T19:45:00+00:00,Lyon - Monaco,Lyon,0.4888,0.43,0.0588,101570.91
+La Liga,2026-11-30T20:00:00+00:00,Espanol - Getafe,Getafe,0.25,0.22,0.03,7860.07
+La Liga,2026-11-30T20:00:00+00:00,Espanol - Getafe,Empate,0.3274,0.3,0.0274,7860.07
+Serie A,2026-11-29T19:45:00+00:00,Como - Juventus,Juventus,0.2516,0.23,0.0216,231119.53
+Serie A,2026-11-30T19:45:00+00:00,Cagliari - Milan,Cagliari,0.2097,0.19,0.0197,9024.19
+Serie A,2026-11-30T17:30:00+00:00,Lecce - Atalanta,Lecce,0.2423,0.23,0.0123,18058.47
+Serie A,2026-11-29T19:45:00+00:00,Como - Juventus,Empate,0.2914,0.28,0.0114,231119.53
+Serie A,2026-11-30T17:30:00+00:00,Lecce - Atalanta,Empate,0.2561,0.25,0.0061,18058.47
