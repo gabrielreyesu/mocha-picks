@@ -2767,3 +2767,8 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-11-29,liga,401899529,Goles,Más de 2.5,0.5033,casas + modelo,0
 2026-11-29,liga,401899529,Goles (línea segura),Más de 1.5,0.7528,modelo,0
 2026-11-29,liga,401899529,Ambos anotan,Sí,0.55,modelo,0
+2026-11-29,liga,401875533,Ganador,FC Twente,0.5225,casas + modelo,1
+2026-11-29,liga,401875533,Doble oportunidad,NEC Nijmegen o FC Twente (no empate),0.784,casas + modelo,1
+2026-11-29,liga,401875533,Goles,Más de 2.5,0.599,modelo,0
+2026-11-29,liga,401875533,Goles (línea segura),Más de 1.5,0.8319,modelo,0
+2026-11-29,liga,401875533,Ambos anotan,Sí,0.6214,modelo,0
