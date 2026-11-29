@@ -1,4 +1,4 @@
-# Mocha Picks — predicciones actualizadas 29 Nov 2026 03:31 (hora Chicago)
+# Mocha Picks — predicciones actualizadas 29 Nov 2026 04:33 (hora Chicago)
 
 📱 **Versión para el teléfono:** https://gabrielreyesu.github.io/mocha-picks/ (tarjetas, filtros por deporte y día, buscador).
 
@@ -283,11 +283,6 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 
 | Hora (Chicago) | Competición | Partido | Mercado | Pick | Probabilidad | Confianza | Fuente | Kalshi |
 |---|---|---|---|---|---|---|---|---|
-| Sun 29 Nov 04:30 | Superliga de Turquía | Çorum FK vs Kocaelispor | Ganador | Çorum FK | 45% | Baja | casas + modelo | — |
-| Sun 29 Nov 04:30 | Superliga de Turquía | Çorum FK vs Kocaelispor | Doble oportunidad | Çorum FK o Kocaelispor (no empate) | 73% | Alta | casas + modelo | — |
-| Sun 29 Nov 04:30 | Superliga de Turquía | Çorum FK vs Kocaelispor | Goles | Menos de 2.5 | 51% | Baja | casas + modelo | — |
-| Sun 29 Nov 04:30 | Superliga de Turquía | Çorum FK vs Kocaelispor | Goles (línea segura) | Más de 1.5 | 78% | Alta | modelo | — |
-| Sun 29 Nov 04:30 | Superliga de Turquía | Çorum FK vs Kocaelispor | Ambos anotan | Sí | 56% | Media | modelo | — |
 | Sun 29 Nov 05:15 | Eredivisie | ADO Den Haag vs FC Utrecht | Ganador | FC Utrecht | 42% | Baja | casas + modelo | — |
 | Sun 29 Nov 05:15 | Eredivisie | ADO Den Haag vs FC Utrecht | Doble oportunidad | ADO Den Haag o FC Utrecht (no empate) | 76% | Alta | casas + modelo | — |
 | Sun 29 Nov 05:15 | Eredivisie | ADO Den Haag vs FC Utrecht | Goles | Más de 2.5 | 63% | Media | modelo | — |
@@ -318,13 +313,13 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Sun 29 Nov 06:30 | 2. Bundesliga | SpVgg Greuther Fürth vs Arminia Bielefeld | Goles | Más de 2.5 | 53% | Baja | casas + modelo | — |
 | Sun 29 Nov 06:30 | 2. Bundesliga | SpVgg Greuther Fürth vs Arminia Bielefeld | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
 | Sun 29 Nov 06:30 | 2. Bundesliga | SpVgg Greuther Fürth vs Arminia Bielefeld | Ambos anotan | Sí | 57% | Media | modelo | — |
-| Sun 29 Nov 06:30 | 2. Bundesliga | TSV Eintracht Braunschweig vs VfL Wolfsburg | Ganador | VfL Wolfsburg | 57% | Media | casas + modelo | — |
-| Sun 29 Nov 06:30 | 2. Bundesliga | TSV Eintracht Braunschweig vs VfL Wolfsburg | Doble oportunidad | TSV Eintracht Braunschweig o VfL Wolfsburg (no empate) | 79% | Alta | casas + modelo | — |
+| Sun 29 Nov 06:30 | 2. Bundesliga | TSV Eintracht Braunschweig vs VfL Wolfsburg | Ganador | VfL Wolfsburg | 59% | Media | casas + modelo | — |
+| Sun 29 Nov 06:30 | 2. Bundesliga | TSV Eintracht Braunschweig vs VfL Wolfsburg | Doble oportunidad | VfL Wolfsburg o empate | 80% | Alta | casas + modelo | — |
 | Sun 29 Nov 06:30 | 2. Bundesliga | TSV Eintracht Braunschweig vs VfL Wolfsburg | Goles | Más de 2.5 | 64% | Media | modelo | — |
 | Sun 29 Nov 06:30 | 2. Bundesliga | TSV Eintracht Braunschweig vs VfL Wolfsburg | Goles (línea segura) | Más de 1.5 | 84% | Alta | modelo | — |
 | Sun 29 Nov 06:30 | 2. Bundesliga | TSV Eintracht Braunschweig vs VfL Wolfsburg | Ambos anotan | Sí | 65% | Media | modelo | — |
-| Sun 29 Nov 06:30 | 2. Bundesliga | 1. FC Magdeburg vs Energie Cottbus | Ganador | 1. FC Magdeburg | 67% | Media | casas + modelo | — |
-| Sun 29 Nov 06:30 | 2. Bundesliga | 1. FC Magdeburg vs Energie Cottbus | Doble oportunidad | 1. FC Magdeburg o empate | 85% | Alta | casas + modelo | — |
+| Sun 29 Nov 06:30 | 2. Bundesliga | 1. FC Magdeburg vs Energie Cottbus | Ganador | 1. FC Magdeburg | 68% | Media | casas + modelo | — |
+| Sun 29 Nov 06:30 | 2. Bundesliga | 1. FC Magdeburg vs Energie Cottbus | Doble oportunidad | 1. FC Magdeburg o empate | 86% | Alta | casas + modelo | — |
 | Sun 29 Nov 06:30 | 2. Bundesliga | 1. FC Magdeburg vs Energie Cottbus | Goles | Más de 2.5 | 62% | Media | modelo | — |
 | Sun 29 Nov 06:30 | 2. Bundesliga | 1. FC Magdeburg vs Energie Cottbus | Goles (línea segura) | Más de 1.5 | 84% | Alta | modelo | — |
 | Sun 29 Nov 06:30 | 2. Bundesliga | 1. FC Magdeburg vs Energie Cottbus | Ambos anotan | Sí | 59% | Media | modelo | — |
@@ -335,11 +330,11 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Sun 29 Nov 07:00 | La Liga | Valencia vs Osasuna | Ambos anotan | Sí | 54% | Baja | modelo | — |
 | Sun 29 Nov 07:00 | LaLiga 2 | Granada vs Ceuta | Ganador | Granada | 62% | Media | casas + modelo | — |
 | Sun 29 Nov 07:00 | LaLiga 2 | Granada vs Ceuta | Doble oportunidad | Granada o empate | 83% | Alta | casas + modelo | — |
-| Sun 29 Nov 07:00 | LaLiga 2 | Granada vs Ceuta | Goles | Más de 2.5 | 55% | Baja | casas + modelo | — |
+| Sun 29 Nov 07:00 | LaLiga 2 | Granada vs Ceuta | Goles | Más de 2.5 | 56% | Media | casas + modelo | — |
 | Sun 29 Nov 07:00 | LaLiga 2 | Granada vs Ceuta | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |
 | Sun 29 Nov 07:00 | LaLiga 2 | Granada vs Ceuta | Ambos anotan | Sí | 52% | Baja | modelo | — |
-| Sun 29 Nov 07:00 | Superliga de Turquía | Eyupspor vs Istanbul Basaksehir | Ganador | Istanbul Basaksehir | 75% | Alta | casas + modelo | — |
-| Sun 29 Nov 07:00 | Superliga de Turquía | Eyupspor vs Istanbul Basaksehir | Doble oportunidad | Istanbul Basaksehir o empate | 90% | Alta | casas + modelo | — |
+| Sun 29 Nov 07:00 | Superliga de Turquía | Eyupspor vs Istanbul Basaksehir | Ganador | Istanbul Basaksehir | 76% | Alta | casas + modelo | — |
+| Sun 29 Nov 07:00 | Superliga de Turquía | Eyupspor vs Istanbul Basaksehir | Doble oportunidad | Istanbul Basaksehir o empate | 91% | Alta | casas + modelo | — |
 | Sun 29 Nov 07:00 | Superliga de Turquía | Eyupspor vs Istanbul Basaksehir | Goles | Más de 2.5 | 57% | Media | modelo | — |
 | Sun 29 Nov 07:00 | Superliga de Turquía | Eyupspor vs Istanbul Basaksehir | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |
 | Sun 29 Nov 07:00 | Superliga de Turquía | Eyupspor vs Istanbul Basaksehir | Ambos anotan | Sí | 55% | Baja | modelo | — |
@@ -405,7 +400,7 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Sun 29 Nov 09:00 | Premiership de Escocia | Heart of Midlothian vs Celtic | Ambos anotan | Sí | 62% | Media | modelo | — |
 | Sun 29 Nov 09:00 | Liga de Bélgica | Antwerp vs Anderlecht | Ganador | Anderlecht | 56% | Media | casas + modelo | — |
 | Sun 29 Nov 09:00 | Liga de Bélgica | Antwerp vs Anderlecht | Doble oportunidad | Anderlecht o empate | 79% | Alta | casas + modelo | — |
-| Sun 29 Nov 09:00 | Liga de Bélgica | Antwerp vs Anderlecht | Goles | Más de 2.5 | 59% | Media | casas + modelo | — |
+| Sun 29 Nov 09:00 | Liga de Bélgica | Antwerp vs Anderlecht | Goles | Más de 2.5 | 60% | Media | casas + modelo | — |
 | Sun 29 Nov 09:00 | Liga de Bélgica | Antwerp vs Anderlecht | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |
 | Sun 29 Nov 09:00 | Liga de Bélgica | Antwerp vs Anderlecht | Ambos anotan | Sí | 57% | Media | modelo | — |
 | Sun 29 Nov 09:15 | La Liga | La Coruna vs Barcelona | Ganador | Barcelona | 76% | Alta | Kalshi + modelo | 74¢ |
@@ -413,7 +408,7 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Sun 29 Nov 09:15 | La Liga | La Coruna vs Barcelona | Goles | Más de 2.5 | 58% | Media | modelo | — |
 | Sun 29 Nov 09:15 | La Liga | La Coruna vs Barcelona | Goles (línea segura) | Más de 1.5 | 79% | Alta | modelo | — |
 | Sun 29 Nov 09:15 | La Liga | La Coruna vs Barcelona | Ambos anotan | Sí | 53% | Baja | modelo | — |
-| Sun 29 Nov 09:15 | LaLiga 2 | Mallorca vs Castellón | Ganador | Castellón | 36% | Baja | casas + modelo | — |
+| Sun 29 Nov 09:15 | LaLiga 2 | Mallorca vs Castellón | Ganador | Castellón | 37% | Baja | casas + modelo | — |
 | Sun 29 Nov 09:15 | LaLiga 2 | Mallorca vs Castellón | Doble oportunidad | Mallorca o Castellón (no empate) | 71% | Alta | casas + modelo | — |
 | Sun 29 Nov 09:15 | LaLiga 2 | Mallorca vs Castellón | Goles | Menos de 2.5 | 51% | Baja | casas + modelo | — |
 | Sun 29 Nov 09:15 | LaLiga 2 | Mallorca vs Castellón | Goles (línea segura) | Más de 1.5 | 72% | Alta | modelo | — |
@@ -434,7 +429,7 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Sun 29 Nov 10:15 | Ligue 1 | Toulouse vs Rennes | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |
 | Sun 29 Nov 10:15 | Ligue 1 | Toulouse vs Rennes | Ambos anotan | Sí | 58% | Media | modelo | — |
 | Sun 29 Nov 10:15 | Serie B | Sampdoria vs Cremonese | Ganador | Cremonese | 39% | Baja | casas + modelo | — |
-| Sun 29 Nov 10:15 | Serie B | Sampdoria vs Cremonese | Doble oportunidad | Sampdoria o Cremonese (no empate) | 69% | Media | casas + modelo | — |
+| Sun 29 Nov 10:15 | Serie B | Sampdoria vs Cremonese | Doble oportunidad | Cremonese o empate | 70% | Media | casas + modelo | — |
 | Sun 29 Nov 10:15 | Serie B | Sampdoria vs Cremonese | Goles | Menos de 2.5 | 54% | Baja | casas + modelo | — |
 | Sun 29 Nov 10:15 | Serie B | Sampdoria vs Cremonese | Goles (línea segura) | Más de 1.5 | 73% | Alta | modelo | — |
 | Sun 29 Nov 10:15 | Serie B | Sampdoria vs Cremonese | Ambos anotan | Sí | 51% | Baja | modelo | — |
@@ -495,13 +490,13 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Sun 29 Nov 12:00 | NFL | Atlanta Falcons en Minnesota Vikings | Total de puntos | Más de 41.5 | 50% | Baja | casas | 50¢ |
 | Sun 29 Nov 12:00 | NFL | Atlanta Falcons en Minnesota Vikings | Puntos (línea segura) | Menos de 51.5 | 78% | Alta | casas | 78¢ |
 | Sun 29 Nov 12:00 | Liga Portugal | Gil Vicente vs Estoril | Ganador | Gil Vicente | 59% | Media | casas + modelo | — |
-| Sun 29 Nov 12:00 | Liga Portugal | Gil Vicente vs Estoril | Doble oportunidad | Gil Vicente o empate | 82% | Alta | casas + modelo | — |
-| Sun 29 Nov 12:00 | Liga Portugal | Gil Vicente vs Estoril | Goles | Más de 2.5 | 52% | Baja | casas + modelo | — |
+| Sun 29 Nov 12:00 | Liga Portugal | Gil Vicente vs Estoril | Doble oportunidad | Gil Vicente o empate | 83% | Alta | casas + modelo | — |
+| Sun 29 Nov 12:00 | Liga Portugal | Gil Vicente vs Estoril | Goles | Más de 2.5 | 54% | Baja | casas + modelo | — |
 | Sun 29 Nov 12:00 | Liga Portugal | Gil Vicente vs Estoril | Goles (línea segura) | Más de 1.5 | 70% | Alta | modelo | — |
 | Sun 29 Nov 12:00 | Liga Portugal | Gil Vicente vs Estoril | Ambos anotan | No | 55% | Baja | modelo | — |
 | Sun 29 Nov 12:15 | Liga de Bélgica | Union St.-Gilloise vs KAA Gent | Ganador | Union St.-Gilloise | 71% | Alta | casas + modelo | — |
 | Sun 29 Nov 12:15 | Liga de Bélgica | Union St.-Gilloise vs KAA Gent | Doble oportunidad | Union St.-Gilloise o empate | 90% | Alta | casas + modelo | — |
-| Sun 29 Nov 12:15 | Liga de Bélgica | Union St.-Gilloise vs KAA Gent | Goles | Más de 2.5 | 52% | Baja | casas + modelo | — |
+| Sun 29 Nov 12:15 | Liga de Bélgica | Union St.-Gilloise vs KAA Gent | Goles | Más de 2.5 | 53% | Baja | casas + modelo | — |
 | Sun 29 Nov 12:15 | Liga de Bélgica | Union St.-Gilloise vs KAA Gent | Goles (línea segura) | Más de 1.5 | 82% | Alta | modelo | — |
 | Sun 29 Nov 12:15 | Liga de Bélgica | Union St.-Gilloise vs KAA Gent | Ambos anotan | Sí | 51% | Baja | modelo | — |
 | Sun 29 Nov 12:30 | Bundesliga | Dortmund vs Leverkusen | Ganador | Dortmund | 46% | Baja | Kalshi + modelo | 44¢ |
@@ -546,7 +541,7 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Sun 29 Nov 14:00 | La Liga | Sociedad vs Sevilla | Ambos anotan | Sí | 59% | Media | modelo | — |
 | Sun 29 Nov 14:00 | Liga Profesional Argentina | Rosario Central vs Barracas Central | Ganador | Rosario Central | 68% | Media | casas + modelo | — |
 | Sun 29 Nov 14:00 | Liga Profesional Argentina | Rosario Central vs Barracas Central | Doble oportunidad | Rosario Central o empate | 89% | Alta | casas + modelo | — |
-| Sun 29 Nov 14:00 | Liga Profesional Argentina | Rosario Central vs Barracas Central | Goles | Menos de 2.5 | 53% | Baja | casas + modelo | — |
+| Sun 29 Nov 14:00 | Liga Profesional Argentina | Rosario Central vs Barracas Central | Goles | Menos de 2.5 | 55% | Baja | casas + modelo | — |
 | Sun 29 Nov 14:00 | Liga Profesional Argentina | Rosario Central vs Barracas Central | Goles (línea segura) | Más de 1.5 | 76% | Alta | modelo | — |
 | Sun 29 Nov 14:00 | Liga Profesional Argentina | Rosario Central vs Barracas Central | Ambos anotan | Sí | 50% | Baja | modelo | — |
 | Sun 29 Nov 14:00 | Liga Profesional Argentina | Instituto (Córdoba) vs River Plate | Ganador | River Plate | 49% | Baja | casas + modelo | — |
