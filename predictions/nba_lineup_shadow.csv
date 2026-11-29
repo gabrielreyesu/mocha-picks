@@ -1598,3 +1598,12 @@ snapshot_utc,event_id,kickoff_utc,home,away,p_base,p_lineup,lineup_gs,abs_gs,out
 2026-11-29T22:29:33.324932+00:00,401910065,2026-12-01T01:00Z,Dallas Mavericks,Boston Celtics,0.37671,0.42691,0.436,1.451,Tobi Lawal,Mitchell Robinson,3,1590.0
 2026-11-29T22:29:33.324932+00:00,401910066,2026-12-01T01:00Z,Milwaukee Bucks,San Antonio Spurs,0.13347,0.13165,-1.196,-11.937,,,2,1590.0
 2026-11-29T22:29:33.324932+00:00,401910067,2026-12-01T03:00Z,Sacramento Kings,New Orleans Pelicans,0.50776,0.49549,1.871,-4.002,Zach LaVine,Dejounte Murray; Zion Williamson; Bennedict Mathurin,2,1710.0
+2026-11-29T23:28:32.094122+00:00,401910059,2026-11-30T01:30Z,Golden State Warriors,LA Clippers,0.64515,0.62216,-2.167,0.593,Stephen Curry,Yanic Konan Niederhauser,5,121.0
+2026-11-29T23:28:32.094122+00:00,401910060,2026-11-30T02:00Z,Sacramento Kings,Minnesota Timberwolves,0.19123,0.20222,-0.237,-8.155,Zach LaVine,LaMelo Ball; Jaylen Clark,4,151.0
+2026-11-29T23:28:32.094122+00:00,401910061,2026-12-01T00:00Z,Charlotte Hornets,Washington Wizards,0.66719,0.5956,0.088,-6.86,Dennis Schroder; Kon Knueppel,Felix Okpara,4,1471.0
+2026-11-29T23:28:32.094122+00:00,401910062,2026-12-01T00:00Z,Detroit Pistons,Denver Nuggets,0.66967,0.56582,-1.371,-9.875,Cade Cunningham; Ebuka Okorie; Duncan Robinson; Taurean Prince,,1,1471.0
+2026-11-29T23:28:32.094122+00:00,401910063,2026-12-01T00:30Z,Brooklyn Nets,Oklahoma City Thunder,0.23202,0.21972,-2.608,-8.268,Moritz Wagner; Nolan Traore,Nikola Topic; Jaylin Williams; Aday Mara,4,1501.0
+2026-11-29T23:28:32.094122+00:00,401910064,2026-12-01T00:30Z,Houston Rockets,Los Angeles Lakers,0.67623,0.65846,-2.132,1.265,Steven Adams,,0,1501.0
+2026-11-29T23:28:32.094122+00:00,401910065,2026-12-01T01:00Z,Dallas Mavericks,Boston Celtics,0.48352,0.52764,0.313,2.284,Tobi Lawal,Mitchell Robinson,3,1531.0
+2026-11-29T23:28:32.094122+00:00,401910066,2026-12-01T01:00Z,Milwaukee Bucks,San Antonio Spurs,0.17349,0.16728,-0.93,-12.13,Myles Turner,,2,1531.0
+2026-11-29T23:28:32.094122+00:00,401910067,2026-12-01T03:00Z,Sacramento Kings,New Orleans Pelicans,0.50733,0.49508,1.871,-4.002,Zach LaVine,Bennedict Mathurin; Zion Williamson; Dejounte Murray,2,1651.0
