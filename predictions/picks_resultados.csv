@@ -2592,3 +2592,43 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-11-29,liga,558517,Goles,Más de 2.5,0.5094,modelo,0
 2026-11-29,liga,558517,Goles (línea segura),Más de 1.5,0.7533,modelo,0
 2026-11-29,liga,558517,Ambos anotan,Sí,0.5515,modelo,0
+2026-11-29,liga,560656,Ganador,Liverpool,0.4781,Kalshi + modelo,0
+2026-11-29,liga,560656,Doble oportunidad,Everton o Liverpool (no empate),0.7452,Kalshi + modelo,0
+2026-11-29,liga,560656,Goles,Más de 2.5,0.5896,modelo,0
+2026-11-29,liga,560656,Goles (línea segura),Más de 1.5,0.8067,modelo,1
+2026-11-29,liga,560656,Ambos anotan,Sí,0.5717,modelo,1
+2026-11-29,liga,401880128,Ganador,Swansea City,0.4644,casas + modelo,1
+2026-11-29,liga,401880128,Doble oportunidad,Swansea City o Cardiff City (no empate),0.759,casas + modelo,1
+2026-11-29,liga,401880128,Goles,Más de 2.5,0.6145,casas + modelo,1
+2026-11-29,liga,401880128,Goles (línea segura),Más de 1.5,0.8162,modelo,1
+2026-11-29,liga,401880128,Ambos anotan,Sí,0.5886,modelo,0
+2026-11-29,liga,401878926,Ganador,Sint-Truidense,0.3944,casas + modelo,0
+2026-11-29,liga,401878926,Doble oportunidad,Sint-Truidense o Racing Genk (no empate),0.7496,casas + modelo,0
+2026-11-29,liga,401878926,Goles,Más de 2.5,0.6061,casas + modelo,1
+2026-11-29,liga,401878926,Goles (línea segura),Más de 1.5,0.788,modelo,1
+2026-11-29,liga,401878926,Ambos anotan,Sí,0.5878,modelo,1
+2026-11-29,liga,401885040,Ganador,Arminia Bielefeld,0.4423,casas + modelo,0
+2026-11-29,liga,401885040,Doble oportunidad,SpVgg Greuther Fürth o Arminia Bielefeld (no empate),0.7223,casas + modelo,0
+2026-11-29,liga,401885040,Goles,Menos de 2.5,0.5313,casas + modelo,1
+2026-11-29,liga,401885040,Goles (línea segura),Más de 1.5,0.7738,modelo,0
+2026-11-29,liga,401885040,Ambos anotan,Sí,0.5668,modelo,0
+2026-11-29,liga,401885041,Ganador,VfL Wolfsburg,0.6105,casas + modelo,0
+2026-11-29,liga,401885041,Doble oportunidad,VfL Wolfsburg o empate,0.8104,casas + modelo,1
+2026-11-29,liga,401885041,Goles,Más de 2.5,0.6355,modelo,0
+2026-11-29,liga,401885041,Goles (línea segura),Más de 1.5,0.8386,modelo,1
+2026-11-29,liga,401885041,Ambos anotan,Sí,0.6464,modelo,1
+2026-11-29,liga,401885042,Ganador,1. FC Magdeburg,0.7229,casas + modelo,1
+2026-11-29,liga,401885042,Doble oportunidad,1. FC Magdeburg o empate,0.8803,casas + modelo,1
+2026-11-29,liga,401885042,Goles,Más de 2.5,0.6246,modelo,1
+2026-11-29,liga,401885042,Goles (línea segura),Más de 1.5,0.8406,modelo,1
+2026-11-29,liga,401885042,Ambos anotan,Sí,0.5928,modelo,1
+2026-11-29,liga,564761,Ganador,Valencia,0.4425,Kalshi + modelo,0
+2026-11-29,liga,564761,Doble oportunidad,Valencia o empate,0.7274,Kalshi + modelo,1
+2026-11-29,liga,564761,Goles,Menos de 2.5,0.5174,modelo,1
+2026-11-29,liga,564761,Goles (línea segura),Más de 1.5,0.7367,modelo,1
+2026-11-29,liga,564761,Ambos anotan,Sí,0.5385,modelo,1
+2026-11-29,liga,401888242,Ganador,Istanbul Basaksehir,0.7795,casas + modelo,1
+2026-11-29,liga,401888242,Doble oportunidad,Istanbul Basaksehir o empate,0.9169,casas + modelo,1
+2026-11-29,liga,401888242,Goles,Más de 2.5,0.5697,modelo,1
+2026-11-29,liga,401888242,Goles (línea segura),Más de 1.5,0.7992,modelo,1
+2026-11-29,liga,401888242,Ambos anotan,Sí,0.5459,modelo,1
