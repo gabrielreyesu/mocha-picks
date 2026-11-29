@@ -1,4 +1,4 @@
-# Mocha Picks — predicciones actualizadas 28 Nov 2026 19:12 (hora Chicago)
+# Mocha Picks — predicciones actualizadas 28 Nov 2026 20:35 (hora Chicago)
 
 📱 **Versión para el teléfono:** https://gabrielreyesu.github.io/mocha-picks/ (tarjetas, filtros por deporte y día, buscador).
 
@@ -17,7 +17,6 @@
 ## NBA
 | Fecha (hora Chicago) | Partido | Favorito del modelo | Modelo | Kalshi | Polymarket | Casas | Diferencia esperada | Total esperado | Bajas: local / visita |
 |---|---|---|---|---|---|---|---|---|---|
-| Sat 28 Nov 19:30 | Philadelphia 76ers en Houston Rockets | Houston Rockets | 62% | 82% | 82% | 83% | 3.9 pts | 233 pts | 1 / 6 |
 | Sun 29 Nov 14:30 | Miami Heat en Cleveland Cavaliers | Cleveland Cavaliers | 59% | 53% | 52% | 53% | 2.6 pts | 243 pts | 2 / 0 |
 | Sun 29 Nov 15:00 | Los Angeles Lakers en Memphis Grizzlies | Los Angeles Lakers | 57% | 60% | 62% | 62% | 1.6 pts | 237 pts | 5 / 0 |
 | Sun 29 Nov 15:00 | Boston Celtics en San Antonio Spurs | San Antonio Spurs | 66% | 64% | 64% | 64% | 4.8 pts | 221 pts | 2 / 1 |
@@ -264,19 +263,9 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 
 | Hora (Chicago) | Competición | Partido | Mercado | Pick | Probabilidad | Confianza | Fuente | Kalshi |
 |---|---|---|---|---|---|---|---|---|
-| Sat 28 Nov 19:30 | NBA | Philadelphia 76ers en Houston Rockets | Ganador | Houston Rockets | 84% | Alta | Kalshi + casas + modelo | 82¢ |
-| Sat 28 Nov 19:30 | NBA | Philadelphia 76ers en Houston Rockets | Hándicap | Houston Rockets gana por más de 13.5 | 50% | Baja | casas | 50¢ |
-| Sat 28 Nov 19:30 | NBA | Philadelphia 76ers en Houston Rockets | Hándicap seguro | Houston Rockets gana por más de 4.5 | 75% | Alta | casas | 76¢ |
-| Sat 28 Nov 19:30 | NBA | Philadelphia 76ers en Houston Rockets | Total de puntos | Menos de 221.5 | 52% | Baja | casas | 50¢ |
-| Sat 28 Nov 19:30 | NBA | Philadelphia 76ers en Houston Rockets | Puntos (línea segura) | Más de 207.5 | 77% | Alta | casas | 78¢ |
-| Sat 28 Nov 19:30 | MLS | LAFC vs St. Louis CITY SC | Ganador | LAFC | 59% | Media | casas + modelo | — |
-| Sat 28 Nov 19:30 | MLS | LAFC vs St. Louis CITY SC | Doble oportunidad | LAFC o empate | 81% | Alta | casas + modelo | — |
-| Sat 28 Nov 19:30 | MLS | LAFC vs St. Louis CITY SC | Goles | Más de 2.5 | 61% | Media | casas + modelo | — |
-| Sat 28 Nov 19:30 | MLS | LAFC vs St. Louis CITY SC | Goles (línea segura) | Más de 1.5 | 81% | Alta | modelo | — |
-| Sat 28 Nov 19:30 | MLS | LAFC vs St. Louis CITY SC | Ambos anotan | Sí | 59% | Media | modelo | — |
-| Sat 28 Nov 21:10 | Liga MX | América vs Monterrey | Ganador | América | 50% | Baja | casas + modelo | — |
-| Sat 28 Nov 21:10 | Liga MX | América vs Monterrey | Doble oportunidad | América o empate | 76% | Alta | casas + modelo | — |
-| Sat 28 Nov 21:10 | Liga MX | América vs Monterrey | Goles | Más de 2.5 | 53% | Baja | casas + modelo | — |
+| Sat 28 Nov 21:10 | Liga MX | América vs Monterrey | Ganador | América | 48% | Baja | casas + modelo | — |
+| Sat 28 Nov 21:10 | Liga MX | América vs Monterrey | Doble oportunidad | América o empate | 74% | Alta | casas + modelo | — |
+| Sat 28 Nov 21:10 | Liga MX | América vs Monterrey | Goles | Más de 2.5 | 52% | Baja | casas + modelo | — |
 | Sat 28 Nov 21:10 | Liga MX | América vs Monterrey | Goles (línea segura) | Más de 1.5 | 81% | Alta | modelo | — |
 | Sat 28 Nov 21:10 | Liga MX | América vs Monterrey | Ambos anotan | Sí | 61% | Media | modelo | — |
 | Sat 28 Nov 21:30 | MLS | Portland Timbers vs FC Dallas | Ganador | Portland Timbers | 39% | Baja | casas + modelo | — |
@@ -404,8 +393,8 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Sun 29 Nov 09:00 | Liga de Bélgica | Antwerp vs Anderlecht | Goles | Más de 2.5 | 59% | Media | casas + modelo | — |
 | Sun 29 Nov 09:00 | Liga de Bélgica | Antwerp vs Anderlecht | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |
 | Sun 29 Nov 09:00 | Liga de Bélgica | Antwerp vs Anderlecht | Ambos anotan | Sí | 57% | Media | modelo | — |
-| Sun 29 Nov 09:00 | Premiership de Escocia | Heart of Midlothian vs Celtic | Ganador | Celtic | 55% | Baja | casas + modelo | — |
-| Sun 29 Nov 09:00 | Premiership de Escocia | Heart of Midlothian vs Celtic | Doble oportunidad | Heart of Midlothian o Celtic (no empate) | 78% | Alta | casas + modelo | — |
+| Sun 29 Nov 09:00 | Premiership de Escocia | Heart of Midlothian vs Celtic | Ganador | Celtic | 56% | Media | casas + modelo | — |
+| Sun 29 Nov 09:00 | Premiership de Escocia | Heart of Midlothian vs Celtic | Doble oportunidad | Heart of Midlothian o Celtic (no empate) | 79% | Alta | casas + modelo | — |
 | Sun 29 Nov 09:00 | Premiership de Escocia | Heart of Midlothian vs Celtic | Goles | Más de 2.5 | 59% | Media | modelo | — |
 | Sun 29 Nov 09:00 | Premiership de Escocia | Heart of Midlothian vs Celtic | Goles (línea segura) | Más de 1.5 | 85% | Alta | modelo | — |
 | Sun 29 Nov 09:00 | Premiership de Escocia | Heart of Midlothian vs Celtic | Ambos anotan | Sí | 62% | Media | modelo | — |
@@ -552,7 +541,7 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Sun 29 Nov 14:00 | Liga Profesional Argentina | Instituto (Córdoba) vs River Plate | Ambos anotan | Sí | 56% | Media | modelo | — |
 | Sun 29 Nov 14:00 | Liga Profesional Argentina | Rosario Central vs Barracas Central | Ganador | Rosario Central | 68% | Media | casas + modelo | — |
 | Sun 29 Nov 14:00 | Liga Profesional Argentina | Rosario Central vs Barracas Central | Doble oportunidad | Rosario Central o empate | 89% | Alta | casas + modelo | — |
-| Sun 29 Nov 14:00 | Liga Profesional Argentina | Rosario Central vs Barracas Central | Goles | Menos de 2.5 | 57% | Media | casas + modelo | — |
+| Sun 29 Nov 14:00 | Liga Profesional Argentina | Rosario Central vs Barracas Central | Goles | Menos de 2.5 | 56% | Media | casas + modelo | — |
 | Sun 29 Nov 14:00 | Liga Profesional Argentina | Rosario Central vs Barracas Central | Goles (línea segura) | Más de 1.5 | 76% | Alta | modelo | — |
 | Sun 29 Nov 14:00 | Liga Profesional Argentina | Rosario Central vs Barracas Central | Ambos anotan | Sí | 50% | Baja | modelo | — |
 | Sun 29 Nov 14:00 | Liga Profesional Argentina | Vélez Sarsfield vs Independiente | Ganador | Vélez Sarsfield | 45% | Baja | casas + modelo | — |
@@ -606,7 +595,7 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Sun 29 Nov 15:30 | Brasileirão | Corinthians vs Grêmio | Ambos anotan | Sí | 52% | Baja | modelo | — |
 | Sun 29 Nov 15:30 | Brasileirão | Internacional vs Red Bull Bragantino | Ganador | Internacional | 45% | Baja | casas + modelo | — |
 | Sun 29 Nov 15:30 | Brasileirão | Internacional vs Red Bull Bragantino | Doble oportunidad | Internacional o Red Bull Bragantino (no empate) | 74% | Alta | casas + modelo | — |
-| Sun 29 Nov 15:30 | Brasileirão | Internacional vs Red Bull Bragantino | Goles | Más de 2.5 | 57% | Media | casas + modelo | — |
+| Sun 29 Nov 15:30 | Brasileirão | Internacional vs Red Bull Bragantino | Goles | Más de 2.5 | 58% | Media | casas + modelo | — |
 | Sun 29 Nov 15:30 | Brasileirão | Internacional vs Red Bull Bragantino | Goles (línea segura) | Más de 1.5 | 76% | Alta | modelo | — |
 | Sun 29 Nov 15:30 | Brasileirão | Internacional vs Red Bull Bragantino | Ambos anotan | Sí | 53% | Baja | modelo | — |
 | Sun 29 Nov 16:00 | NBA | Phoenix Suns en Utah Jazz | Ganador | Phoenix Suns | 68% | Media | Kalshi + modelo | 66¢ |

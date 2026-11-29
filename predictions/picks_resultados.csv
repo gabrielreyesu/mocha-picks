@@ -2532,3 +2532,17 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-11-28,nba,401910046,Hándicap,Orlando Magic gana por más de 6.5,0.5,casas,1
 2026-11-28,nba,401910046,Total de puntos,Más de 217.5,0.5,casas,0
 2026-11-28,nba,401910046,Puntos (línea segura),Más de 203.5,0.7829,casas,1
+2026-11-28,nba,401910047,Ganador,Charlotte Hornets,0.7041,Kalshi + casas + modelo,0
+2026-11-28,nba,401910047,Hándicap,Charlotte Hornets gana por más de 6.5,0.5,casas,0
+2026-11-28,nba,401910047,Total de puntos,Menos de 213.5,0.5223,casas,0
+2026-11-28,nba,401910047,Puntos (línea segura),Más de 199.5,0.7662,casas,1
+2026-11-28,liga,401933722,Ganador,Nashville SC,0.4976,casas + modelo,0
+2026-11-28,liga,401933722,Doble oportunidad,TBD Home o Nashville SC (no empate),0.757,casas + modelo,1
+2026-11-28,liga,401933722,Goles,Más de 2.5,0.5515,modelo,0
+2026-11-28,liga,401933722,Goles (línea segura),Más de 1.5,0.7697,modelo,0
+2026-11-28,liga,401933722,Ambos anotan,Sí,0.5143,modelo,0
+2026-11-28,liga,401841336,Ganador,Botafogo,0.4472,casas + modelo,0
+2026-11-28,liga,401841336,Doble oportunidad,Botafogo o Bahia (no empate),0.7463,casas + modelo,1
+2026-11-28,liga,401841336,Goles,Más de 2.5,0.626,casas + modelo,1
+2026-11-28,liga,401841336,Goles (línea segura),Más de 1.5,0.7241,modelo,1
+2026-11-28,liga,401841336,Ambos anotan,Sí,0.5573,modelo,1
