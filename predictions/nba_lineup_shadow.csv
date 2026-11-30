@@ -1660,3 +1660,18 @@ snapshot_utc,event_id,kickoff_utc,home,away,p_base,p_lineup,lineup_gs,abs_gs,out
 2026-11-30T18:43:59.108513+00:00,401910073,2026-12-02T02:00Z,Phoenix Suns,LA Clippers,0.71719,0.71894,-0.341,4.709,,,3,1876.0
 2026-11-30T18:43:59.108513+00:00,401910075,2026-12-02T03:00Z,Golden State Warriors,Utah Jazz,0.68669,0.66711,-0.983,1.002,Stephen Curry,,5,1936.0
 2026-11-30T18:43:59.108513+00:00,401910074,2026-12-02T04:00Z,Portland Trail Blazers,Minnesota Timberwolves,0.55169,0.56812,0.908,0.874,,Jaylen Clark,5,1996.0
+2026-11-30T20:28:11.991614+00:00,401910061,2026-12-01T00:00Z,Charlotte Hornets,Washington Wizards,0.66694,0.59545,0.088,-6.85,Kon Knueppel; Dennis Schroder,Felix Okpara,3,212.0
+2026-11-30T20:28:11.991614+00:00,401910062,2026-12-01T00:00Z,Detroit Pistons,Denver Nuggets,0.68937,0.55823,-3.155,-11.854,Duncan Robinson; Ebuka Okorie; Taurean Prince; Cade Cunningham,Spencer Jones,1,212.0
+2026-11-30T20:28:11.991614+00:00,401910063,2026-12-01T00:30Z,Brooklyn Nets,Oklahoma City Thunder,0.23232,0.22001,-2.606,-8.26,Nolan Traore; Moritz Wagner,Jaylin Williams; Aday Mara; Nikola Topic,4,242.0
+2026-11-30T20:28:11.991614+00:00,401910064,2026-12-01T00:30Z,Houston Rockets,Los Angeles Lakers,0.67599,0.6521,-2.597,0.798,Isaiah Crawford,,0,242.0
+2026-11-30T20:28:11.991614+00:00,401910065,2026-12-01T01:00Z,Dallas Mavericks,Boston Celtics,0.48347,0.54586,1.592,3.555,Tobi Lawal,Mitchell Robinson; Paul George,3,272.0
+2026-11-30T20:28:11.991614+00:00,401910066,2026-12-01T01:00Z,Milwaukee Bucks,San Antonio Spurs,0.17369,0.28844,11.199,0.007,Kasparas Jakucionis; Myles Turner,Victor Wembanyama; Dylan Harper,2,272.0
+2026-11-30T20:28:11.991614+00:00,401910067,2026-12-01T03:00Z,Sacramento Kings,New Orleans Pelicans,0.51779,0.49491,1.629,-5.374,,Bennedict Mathurin; Trey Murphy III; Dejounte Murray,1,392.0
+2026-11-30T20:28:11.991614+00:00,401910068,2026-12-02T00:00Z,Cleveland Cavaliers,Indiana Pacers,0.75978,0.75211,-0.711,4.105,Evan Mobley,,3,1652.0
+2026-11-30T20:28:11.991614+00:00,401910069,2026-12-02T00:00Z,Philadelphia 76ers,Memphis Grizzlies,0.58446,0.60015,0.295,1.691,,Cameron Boozer; Jerami Grant; GG Jackson,3,1652.0
+2026-11-30T20:28:11.991614+00:00,401910070,2026-12-02T00:30Z,Miami Heat,Atlanta Hawks,0.52014,0.57102,-0.258,5.746,,CJ McCollum; Jock Landale,3,1682.0
+2026-11-30T20:28:11.991614+00:00,401910071,2026-12-02T01:00Z,Chicago Bulls,New York Knicks,0.32117,0.34692,-0.146,-2.103,Norman Powell; Caleb Wilson,,0,1712.0
+2026-11-30T20:28:11.991614+00:00,401910072,2026-12-02T01:30Z,Houston Rockets,Toronto Raptors,0.74061,0.73756,-2.393,6.143,Isaiah Crawford,RJ Barrett,1,1742.0
+2026-11-30T20:28:11.991614+00:00,401910073,2026-12-02T02:00Z,Phoenix Suns,LA Clippers,0.71719,0.71894,-0.341,4.709,,,3,1772.0
+2026-11-30T20:28:11.991614+00:00,401910075,2026-12-02T03:00Z,Golden State Warriors,Utah Jazz,0.68669,0.66711,-0.983,1.002,Stephen Curry,,5,1832.0
+2026-11-30T20:28:11.991614+00:00,401910074,2026-12-02T04:00Z,Portland Trail Blazers,Minnesota Timberwolves,0.55169,0.56812,0.908,0.874,,Jaylen Clark,5,1892.0
