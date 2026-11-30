@@ -1,4 +1,4 @@
-# Mocha Picks — predicciones actualizadas 30 Nov 2026 11:39 (hora Chicago)
+# Mocha Picks — predicciones actualizadas 30 Nov 2026 12:40 (hora Chicago)
 
 📱 **Versión para el teléfono:** https://gabrielreyesu.github.io/mocha-picks/ (tarjetas, filtros por deporte y día, buscador).
 
@@ -266,19 +266,14 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 
 | Hora (Chicago) | Competición | Partido | Mercado | Pick | Probabilidad | Confianza | Fuente | Kalshi |
 |---|---|---|---|---|---|---|---|---|
-| Mon 30 Nov 12:00 | Superliga de Turquía | Besiktas vs Galatasaray | Ganador | Besiktas | 43% | Baja | casas + modelo | — |
-| Mon 30 Nov 12:00 | Superliga de Turquía | Besiktas vs Galatasaray | Doble oportunidad | Besiktas o Galatasaray (no empate) | 75% | Alta | casas + modelo | — |
-| Mon 30 Nov 12:00 | Superliga de Turquía | Besiktas vs Galatasaray | Goles | Más de 2.5 | 56% | Media | casas + modelo | — |
-| Mon 30 Nov 12:00 | Superliga de Turquía | Besiktas vs Galatasaray | Goles (línea segura) | Más de 1.5 | 84% | Alta | modelo | — |
-| Mon 30 Nov 12:00 | Superliga de Turquía | Besiktas vs Galatasaray | Ambos anotan | Sí | 65% | Media | modelo | — |
 | Mon 30 Nov 13:30 | LaLiga 2 | Real Oviedo vs RC Celta Fortuna | Ganador | Real Oviedo | 64% | Media | casas + modelo | — |
 | Mon 30 Nov 13:30 | LaLiga 2 | Real Oviedo vs RC Celta Fortuna | Doble oportunidad | Real Oviedo o empate | 85% | Alta | casas + modelo | — |
 | Mon 30 Nov 13:30 | LaLiga 2 | Real Oviedo vs RC Celta Fortuna | Goles | Más de 2.5 | 58% | Media | modelo | — |
 | Mon 30 Nov 13:30 | LaLiga 2 | Real Oviedo vs RC Celta Fortuna | Goles (línea segura) | Más de 1.5 | 81% | Alta | modelo | — |
 | Mon 30 Nov 13:30 | LaLiga 2 | Real Oviedo vs RC Celta Fortuna | Ambos anotan | Sí | 59% | Media | modelo | — |
-| Mon 30 Nov 13:30 | Serie B | Catanzaro vs US Avellino | Ganador | US Avellino | 36% | Baja | casas + modelo | — |
-| Mon 30 Nov 13:30 | Serie B | Catanzaro vs US Avellino | Doble oportunidad | Catanzaro o US Avellino (no empate) | 71% | Alta | casas + modelo | — |
-| Mon 30 Nov 13:30 | Serie B | Catanzaro vs US Avellino | Goles | Más de 2.5 | 51% | Baja | casas + modelo | — |
+| Mon 30 Nov 13:30 | Serie B | Catanzaro vs US Avellino | Ganador | US Avellino | 35% | Baja | casas + modelo | — |
+| Mon 30 Nov 13:30 | Serie B | Catanzaro vs US Avellino | Doble oportunidad | Catanzaro o US Avellino (no empate) | 70% | Alta | casas + modelo | — |
+| Mon 30 Nov 13:30 | Serie B | Catanzaro vs US Avellino | Goles | Menos de 2.5 | 51% | Baja | casas + modelo | — |
 | Mon 30 Nov 13:30 | Serie B | Catanzaro vs US Avellino | Goles (línea segura) | Más de 1.5 | 75% | Alta | modelo | — |
 | Mon 30 Nov 13:30 | Serie B | Catanzaro vs US Avellino | Ambos anotan | Sí | 55% | Baja | modelo | — |
 | Mon 30 Nov 13:45 | Serie A | Cagliari vs Milan | Ganador | Milan | 58% | Media | Kalshi + modelo | 56¢ |
@@ -335,8 +330,8 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Mon 30 Nov 21:00 | NBA | New Orleans Pelicans en Sacramento Kings | Total de puntos | Menos de 228.5 | 52% | Baja | casas | 52¢ |
 | Mon 30 Nov 21:00 | NBA | New Orleans Pelicans en Sacramento Kings | Puntos (línea segura) | Más de 214.5 | 77% | Alta | casas | 78¢ |
 | Tue 01 Dec 11:00 | Copa de Alemania | Holstein Kiel vs FC Cologne | Ganador | FC Cologne | 60% | Media | casas + modelo | — |
-| Tue 01 Dec 11:00 | Copa de Alemania | Holstein Kiel vs FC Cologne | Doble oportunidad | FC Cologne o empate | 81% | Alta | casas + modelo | — |
-| Tue 01 Dec 11:00 | Copa de Alemania | Holstein Kiel vs FC Cologne | Goles | Más de 2.5 | 61% | Media | casas + modelo | — |
+| Tue 01 Dec 11:00 | Copa de Alemania | Holstein Kiel vs FC Cologne | Doble oportunidad | FC Cologne o empate | 82% | Alta | casas + modelo | — |
+| Tue 01 Dec 11:00 | Copa de Alemania | Holstein Kiel vs FC Cologne | Goles | Más de 2.5 | 56% | Media | modelo | — |
 | Tue 01 Dec 11:00 | Copa de Alemania | Holstein Kiel vs FC Cologne | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |
 | Tue 01 Dec 11:00 | Copa de Alemania | Holstein Kiel vs FC Cologne | Ambos anotan | Sí | 57% | Media | modelo | — |
 | Tue 01 Dec 11:00 | Copa de Alemania | VfB Stuttgart vs Dynamo Dresden | Ganador | VfB Stuttgart | 80% | Alta | casas + modelo | — |
