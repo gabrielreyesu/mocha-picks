@@ -19,12 +19,6 @@ jobs:
         env:
           PR_BASE_SHA: ${{ github.event.pull_request.base.sha }}
           PR_HEAD_SHA: ${{ github.event.pull_request.head.sha }}
-        run: |
-          # La fusión de prueba puede incluir commits nuevos de main que no pertenecen al PR.
-          bad=$(git diff --name-only "$PR_BASE_SHA...$PR_HEAD_SHA" -- docs/index.html docs/progreso.html PREDICCIONES.md)
-          if [ -n "$bad" ]; then
-            echo "::error::Este PR modifica archivos generados por los bots: $bad"
-            echo "Quítalos del PR (git checkout origin/main -- <archivo>). Se regeneran solos al fusionar (workflow pages-refresh)."
-            exit 1
-          fi
-          echo "OK: el PR no toca archivos generados."
+        run: bash .github/scripts/check_generated_files.sh
+      - name: Probar regresiones de pr-guard
+        run: python -m unittest discover -s tests -p 'test_pr_guard.py' -v
