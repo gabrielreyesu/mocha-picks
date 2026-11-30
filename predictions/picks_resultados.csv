@@ -2911,3 +2911,17 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-11-29,nba,401910059,Hándicap,Golden State Warriors gana por más de 3.5,0.5,casas,0
 2026-11-29,nba,401910059,Total de puntos,Más de 215.5,0.5,casas,0
 2026-11-29,nba,401910059,Puntos (línea segura),Más de 201.5,0.7829,casas,1
+2026-11-29,nfl,401873086,Ganador,Cleveland Browns,0.6852,Kalshi + casas + modelo,0
+2026-11-29,nfl,401873086,Hándicap,Cleveland Browns gana por más de 6.5,0.5,casas,0
+2026-11-29,nfl,401873086,Total de puntos,Más de 37.5,0.5,casas,0
+2026-11-29,nfl,401873086,Puntos (línea segura),Más de 28.5,0.7556,casas,1
+2026-11-29,nba,401910060,Ganador,Minnesota Timberwolves,0.7924,Kalshi + casas + modelo,1
+2026-11-29,nba,401910060,Hándicap,Minnesota Timberwolves gana por más de 9.5,0.5,casas,1
+2026-11-29,nba,401910060,Hándicap seguro,Minnesota Timberwolves gana por más de 1.5,0.7248,casas,1
+2026-11-29,nba,401910060,Total de puntos,Más de 218.5,0.5,casas,0
+2026-11-29,nba,401910060,Puntos (línea segura),Más de 204.5,0.7829,casas,1
+2026-11-29,liga,401932000,Ganador,Cruz Azul,0.5871,casas + modelo,0
+2026-11-29,liga,401932000,Doble oportunidad,Cruz Azul o empate,0.8081,casas + modelo,1
+2026-11-29,liga,401932000,Goles,Más de 2.5,0.5164,casas + modelo,1
+2026-11-29,liga,401932000,Goles (línea segura),Más de 1.5,0.8585,modelo,1
+2026-11-29,liga,401932000,Ambos anotan,Sí,0.5761,modelo,1
