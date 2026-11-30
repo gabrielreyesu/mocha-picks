@@ -2902,3 +2902,12 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-11-29,nba,401910056,Puntos (línea segura),Más de 205.5,0.7662,casas,1
 2026-11-29,liga,401936657,Ganador,Boca Juniors,0.732,casas + modelo,0
 2026-11-29,liga,401936657,Doble oportunidad,Boca Juniors o empate,0.9049,casas + modelo,1
+2026-11-29,liga,401931983,Ganador,Guadalajara,0.5921,casas + modelo,1
+2026-11-29,liga,401931983,Doble oportunidad,Guadalajara o empate,0.8219,casas + modelo,1
+2026-11-29,liga,401931983,Goles,Más de 2.5,0.5351,casas + modelo,1
+2026-11-29,liga,401931983,Goles (línea segura),Más de 1.5,0.7696,modelo,1
+2026-11-29,liga,401931983,Ambos anotan,Sí,0.5489,modelo,1
+2026-11-29,nba,401910059,Ganador,Golden State Warriors,0.5729,Kalshi + casas + modelo,1
+2026-11-29,nba,401910059,Hándicap,Golden State Warriors gana por más de 3.5,0.5,casas,0
+2026-11-29,nba,401910059,Total de puntos,Más de 215.5,0.5,casas,0
+2026-11-29,nba,401910059,Puntos (línea segura),Más de 201.5,0.7829,casas,1
