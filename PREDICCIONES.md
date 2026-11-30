@@ -1,4 +1,4 @@
-# Mocha Picks — predicciones actualizadas 30 Nov 2026 09:55 (hora Chicago)
+# Mocha Picks — predicciones actualizadas 30 Nov 2026 10:11 (hora Chicago)
 
 📱 **Versión para el teléfono:** https://gabrielreyesu.github.io/mocha-picks/ (tarjetas, filtros por deporte y día, buscador).
 
@@ -267,19 +267,14 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 
 | Hora (Chicago) | Competición | Partido | Mercado | Pick | Probabilidad | Confianza | Fuente | Kalshi |
 |---|---|---|---|---|---|---|---|---|
-| Mon 30 Nov 10:00 | Superliga de Turquía | Goztepe vs Trabzonspor | Ganador | Trabzonspor | 51% | Baja | casas + modelo | — |
-| Mon 30 Nov 10:00 | Superliga de Turquía | Goztepe vs Trabzonspor | Doble oportunidad | Goztepe o Trabzonspor (no empate) | 76% | Alta | casas + modelo | — |
-| Mon 30 Nov 10:00 | Superliga de Turquía | Goztepe vs Trabzonspor | Goles | Más de 2.5 | 60% | Media | modelo | — |
-| Mon 30 Nov 10:00 | Superliga de Turquía | Goztepe vs Trabzonspor | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |
-| Mon 30 Nov 10:00 | Superliga de Turquía | Goztepe vs Trabzonspor | Ambos anotan | Sí | 61% | Media | modelo | — |
 | Mon 30 Nov 11:30 | Serie A | Lecce vs Atalanta | Ganador | Atalanta | 51% | Baja | Kalshi + modelo | 50¢ |
 | Mon 30 Nov 11:30 | Serie A | Lecce vs Atalanta | Doble oportunidad | Atalanta o empate | 76% | Alta | Kalshi + modelo | — |
 | Mon 30 Nov 11:30 | Serie A | Lecce vs Atalanta | Goles | Menos de 2.5 | 53% | Baja | modelo | — |
 | Mon 30 Nov 11:30 | Serie A | Lecce vs Atalanta | Goles (línea segura) | Más de 1.5 | 72% | Alta | modelo | — |
 | Mon 30 Nov 11:30 | Serie A | Lecce vs Atalanta | Ambos anotan | Sí | 52% | Baja | modelo | — |
-| Mon 30 Nov 12:00 | Superliga de Turquía | Besiktas vs Galatasaray | Ganador | Besiktas | 40% | Baja | casas + modelo | — |
+| Mon 30 Nov 12:00 | Superliga de Turquía | Besiktas vs Galatasaray | Ganador | Besiktas | 39% | Baja | casas + modelo | — |
 | Mon 30 Nov 12:00 | Superliga de Turquía | Besiktas vs Galatasaray | Doble oportunidad | Besiktas o Galatasaray (no empate) | 75% | Alta | casas + modelo | — |
-| Mon 30 Nov 12:00 | Superliga de Turquía | Besiktas vs Galatasaray | Goles | Más de 2.5 | 56% | Media | casas + modelo | — |
+| Mon 30 Nov 12:00 | Superliga de Turquía | Besiktas vs Galatasaray | Goles | Más de 2.5 | 58% | Media | casas + modelo | — |
 | Mon 30 Nov 12:00 | Superliga de Turquía | Besiktas vs Galatasaray | Goles (línea segura) | Más de 1.5 | 84% | Alta | modelo | — |
 | Mon 30 Nov 12:00 | Superliga de Turquía | Besiktas vs Galatasaray | Ambos anotan | Sí | 65% | Media | modelo | — |
 | Mon 30 Nov 13:30 | Serie B | Catanzaro vs US Avellino | Ganador | US Avellino | 36% | Baja | casas + modelo | — |
@@ -304,7 +299,7 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Mon 30 Nov 14:00 | La Liga | Espanol vs Getafe | Ambos anotan | No | 55% | Media | modelo | — |
 | Mon 30 Nov 14:15 | Liga Portugal | Casa Pia vs Braga | Ganador | Braga | 69% | Media | casas + modelo | — |
 | Mon 30 Nov 14:15 | Liga Portugal | Casa Pia vs Braga | Doble oportunidad | Braga o empate | 89% | Alta | casas + modelo | — |
-| Mon 30 Nov 14:15 | Liga Portugal | Casa Pia vs Braga | Goles | Más de 2.5 | 51% | Baja | casas + modelo | — |
+| Mon 30 Nov 14:15 | Liga Portugal | Casa Pia vs Braga | Goles | Más de 2.5 | 50% | Baja | casas + modelo | — |
 | Mon 30 Nov 14:15 | Liga Portugal | Casa Pia vs Braga | Goles (línea segura) | Más de 1.5 | 70% | Alta | modelo | — |
 | Mon 30 Nov 14:15 | Liga Portugal | Casa Pia vs Braga | Ambos anotan | No | 53% | Baja | modelo | — |
 | Mon 30 Nov 14:15 | Liga Portugal | Benfica vs FC Famalicao | Ganador | Benfica | 86% | Alta | casas + modelo | — |
@@ -382,4 +377,5 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Tue 01 Dec 19:30 | NBA | Toronto Raptors en Houston Rockets | Ganador | Houston Rockets | 69% | Media | Kalshi + modelo | 70¢ |
 | Tue 01 Dec 20:00 | NBA | LA Clippers en Phoenix Suns | Ganador | Phoenix Suns | 68% | Media | Kalshi + modelo | 68¢ |
 | Tue 01 Dec 21:00 | NBA | Utah Jazz en Golden State Warriors | Ganador | Golden State Warriors | 63% | Media | Kalshi + modelo | 64¢ |
+| Tue 01 Dec 22:00 | NBA | Minnesota Timberwolves en Portland Trail Blazers | Ganador | Portland Trail Blazers | 52% | Baja | Kalshi + modelo | 53¢ |
 
