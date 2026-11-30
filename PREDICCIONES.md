@@ -1,4 +1,4 @@
-# Mocha Picks — predicciones actualizadas 30 Nov 2026 15:49 (hora Chicago)
+# Mocha Picks — predicciones actualizadas 30 Nov 2026 16:44 (hora Chicago)
 
 📱 **Versión para el teléfono:** https://gabrielreyesu.github.io/mocha-picks/ (tarjetas, filtros por deporte y día, buscador).
 
@@ -18,12 +18,12 @@
 | Fecha (hora Chicago) | Partido | Favorito del modelo | Modelo | Kalshi | Polymarket | Casas | Diferencia esperada | Total esperado | Bajas: local / visita |
 |---|---|---|---|---|---|---|---|---|---|
 | Mon 30 Nov 18:00 | Washington Wizards en Charlotte Hornets | Charlotte Hornets | 68% | 60% | 60% | 59% | 5.0 pts | 218 pts | 2 / 5 |
-| Mon 30 Nov 18:00 | Denver Nuggets en Detroit Pistons | Detroit Pistons | 62% | 54% | 54% | 54% | 3.7 pts | 230 pts | 5 / 0 |
+| Mon 30 Nov 18:00 | Denver Nuggets en Detroit Pistons | Detroit Pistons | 62% | 62% | 57% | 53% | 3.7 pts | 230 pts | 5 / 0 |
 | Mon 30 Nov 18:30 | Oklahoma City Thunder en Brooklyn Nets | Oklahoma City Thunder | 81% | 74% | 74% | 74% | 10.5 pts | 231 pts | 2 / 7 |
-| Mon 30 Nov 18:30 | Los Angeles Lakers en Houston Rockets | Houston Rockets | 57% | 66% | 66% | 66% | 2.1 pts | 235 pts | 1 / 0 |
+| Mon 30 Nov 18:30 | Los Angeles Lakers en Houston Rockets | Houston Rockets | 57% | 66% | 66% | 65% | 2.1 pts | 235 pts | 1 / 0 |
 | Mon 30 Nov 19:00 | Boston Celtics en Dallas Mavericks | Boston Celtics | 68% | 56% | 56% | 54% | 5.7 pts | 220 pts | 4 / 1 |
-| Mon 30 Nov 19:00 | San Antonio Spurs en Milwaukee Bucks | San Antonio Spurs | 88% | 78% | 78% | 75% | 15.2 pts | 228 pts | 1 / 2 |
-| Mon 30 Nov 21:00 | New Orleans Pelicans en Sacramento Kings | Sacramento Kings | 57% | 46% | 46% | 46% | 2.0 pts | 235 pts | 3 / 3 |
+| Mon 30 Nov 19:00 | San Antonio Spurs en Milwaukee Bucks | San Antonio Spurs | 88% | 76% | 76% | 75% | 15.2 pts | 228 pts | 1 / 2 |
+| Mon 30 Nov 21:00 | New Orleans Pelicans en Sacramento Kings | Sacramento Kings | 57% | 46% | 46% | 47% | 2.0 pts | 235 pts | 3 / 3 |
 | Tue 01 Dec 18:00 | Indiana Pacers en Cleveland Cavaliers | Cleveland Cavaliers | 76% | 56% | 57% | — | 8.5 pts | 233 pts | 2 / 3 |
 | Tue 01 Dec 18:00 | Memphis Grizzlies en Philadelphia 76ers | Philadelphia 76ers | 61% | 66% | 66% | — | 2.7 pts | 235 pts | 1 / 6 |
 | Tue 01 Dec 18:30 | Atlanta Hawks en Miami Heat | Miami Heat | 56% | 60% | 60% | — | 1.8 pts | 239 pts | 0 / 5 |
@@ -267,36 +267,36 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Mon 30 Nov 18:00 | NBA | Washington Wizards en Charlotte Hornets | Ganador | Charlotte Hornets | 59% | Media | Kalshi + casas + modelo | 60¢ |
 | Mon 30 Nov 18:00 | NBA | Washington Wizards en Charlotte Hornets | Hándicap | Charlotte Hornets gana por más de 3.5 | 50% | Baja | casas | 52¢ |
 | Mon 30 Nov 18:00 | NBA | Washington Wizards en Charlotte Hornets | Total de puntos | Menos de 214.5 | 52% | Baja | casas | 54¢ |
-| Mon 30 Nov 18:00 | NBA | Washington Wizards en Charlotte Hornets | Puntos (línea segura) | Más de 200.5 | 77% | Alta | casas | 78¢ |
-| Mon 30 Nov 18:00 | NBA | Denver Nuggets en Detroit Pistons | Ganador | Detroit Pistons | 53% | Baja | Kalshi + casas + modelo | 54¢ |
-| Mon 30 Nov 18:00 | NBA | Denver Nuggets en Detroit Pistons | Hándicap | Detroit Pistons gana por más de 2.5 | 50% | Baja | casas | 48¢ |
-| Mon 30 Nov 18:00 | NBA | Denver Nuggets en Detroit Pistons | Total de puntos | Más de 219.5 | 50% | Baja | casas | 50¢ |
+| Mon 30 Nov 18:00 | NBA | Washington Wizards en Charlotte Hornets | Puntos (línea segura) | Más de 200.5 | 77% | Alta | casas | 79¢ |
+| Mon 30 Nov 18:00 | NBA | Denver Nuggets en Detroit Pistons | Ganador | Detroit Pistons | 56% | Media | Kalshi + casas + modelo | 62¢ |
+| Mon 30 Nov 18:00 | NBA | Denver Nuggets en Detroit Pistons | Hándicap | Detroit Pistons gana por más de 1.5 | 50% | Baja | casas | 58¢ |
+| Mon 30 Nov 18:00 | NBA | Denver Nuggets en Detroit Pistons | Total de puntos | Más de 219.5 | 50% | Baja | casas | 48¢ |
 | Mon 30 Nov 18:00 | NBA | Denver Nuggets en Detroit Pistons | Puntos (línea segura) | Más de 205.5 | 78% | Alta | casas | 79¢ |
 | Mon 30 Nov 18:30 | NBA | Oklahoma City Thunder en Brooklyn Nets | Ganador | Oklahoma City Thunder | 76% | Alta | Kalshi + casas + modelo | 74¢ |
 | Mon 30 Nov 18:30 | NBA | Oklahoma City Thunder en Brooklyn Nets | Hándicap | Oklahoma City Thunder gana por más de 9.5 | 50% | Baja | casas | 48¢ |
 | Mon 30 Nov 18:30 | NBA | Oklahoma City Thunder en Brooklyn Nets | Hándicap seguro | Oklahoma City Thunder gana por más de 1.5 | 72% | Alta | casas | 72¢ |
 | Mon 30 Nov 18:30 | NBA | Oklahoma City Thunder en Brooklyn Nets | Total de puntos | Menos de 226.5 | 52% | Baja | casas | 54¢ |
-| Mon 30 Nov 18:30 | NBA | Oklahoma City Thunder en Brooklyn Nets | Puntos (línea segura) | Más de 212.5 | 77% | Alta | casas | 77¢ |
-| Mon 30 Nov 18:30 | NBA | Los Angeles Lakers en Houston Rockets | Ganador | Houston Rockets | 66% | Media | Kalshi + casas + modelo | 66¢ |
-| Mon 30 Nov 18:30 | NBA | Los Angeles Lakers en Houston Rockets | Hándicap | Houston Rockets gana por más de 6.5 | 50% | Baja | casas | 48¢ |
-| Mon 30 Nov 18:30 | NBA | Los Angeles Lakers en Houston Rockets | Total de puntos | Más de 221.5 | 50% | Baja | casas | 50¢ |
-| Mon 30 Nov 18:30 | NBA | Los Angeles Lakers en Houston Rockets | Puntos (línea segura) | Más de 207.5 | 78% | Alta | casas | 80¢ |
+| Mon 30 Nov 18:30 | NBA | Oklahoma City Thunder en Brooklyn Nets | Puntos (línea segura) | Más de 212.5 | 77% | Alta | casas | 78¢ |
+| Mon 30 Nov 18:30 | NBA | Los Angeles Lakers en Houston Rockets | Ganador | Houston Rockets | 65% | Media | Kalshi + casas + modelo | 66¢ |
+| Mon 30 Nov 18:30 | NBA | Los Angeles Lakers en Houston Rockets | Hándicap | Houston Rockets gana por más de 5.5 | 50% | Baja | casas | 52¢ |
+| Mon 30 Nov 18:30 | NBA | Los Angeles Lakers en Houston Rockets | Total de puntos | Menos de 221.5 | 52% | Baja | casas | 50¢ |
+| Mon 30 Nov 18:30 | NBA | Los Angeles Lakers en Houston Rockets | Puntos (línea segura) | Más de 207.5 | 77% | Alta | casas | 80¢ |
 | Mon 30 Nov 19:00 | NBA | Boston Celtics en Dallas Mavericks | Ganador | Boston Celtics | 57% | Media | Kalshi + casas + modelo | 56¢ |
-| Mon 30 Nov 19:00 | NBA | Boston Celtics en Dallas Mavericks | Hándicap | Boston Celtics gana por más de 1.5 | 50% | Baja | casas | 52¢ |
+| Mon 30 Nov 19:00 | NBA | Boston Celtics en Dallas Mavericks | Hándicap | Boston Celtics gana por más de 1.5 | 50% | Baja | casas | 55¢ |
 | Mon 30 Nov 19:00 | NBA | Boston Celtics en Dallas Mavericks | Total de puntos | Menos de 219.5 | 52% | Baja | casas | 52¢ |
 | Mon 30 Nov 19:00 | NBA | Boston Celtics en Dallas Mavericks | Puntos (línea segura) | Más de 205.5 | 77% | Alta | casas | 78¢ |
-| Mon 30 Nov 19:00 | NBA | San Antonio Spurs en Milwaukee Bucks | Ganador | San Antonio Spurs | 78% | Alta | Kalshi + casas + modelo | 76¢ |
-| Mon 30 Nov 19:00 | NBA | San Antonio Spurs en Milwaukee Bucks | Hándicap | San Antonio Spurs gana por más de 8.5 | 50% | Baja | casas | 50¢ |
+| Mon 30 Nov 19:00 | NBA | San Antonio Spurs en Milwaukee Bucks | Ganador | San Antonio Spurs | 77% | Alta | Kalshi + casas + modelo | 76¢ |
+| Mon 30 Nov 19:00 | NBA | San Antonio Spurs en Milwaukee Bucks | Hándicap | San Antonio Spurs gana por más de 8.5 | 50% | Baja | casas | 48¢ |
 | Mon 30 Nov 19:00 | NBA | San Antonio Spurs en Milwaukee Bucks | Total de puntos | Menos de 228.5 | 52% | Baja | casas | 52¢ |
 | Mon 30 Nov 19:00 | NBA | San Antonio Spurs en Milwaukee Bucks | Puntos (línea segura) | Más de 214.5 | 77% | Alta | casas | 76¢ |
 | Mon 30 Nov 19:15 | NFL | Carolina Panthers en Tampa Bay Buccaneers | Ganador | Tampa Bay Buccaneers | 61% | Media | Kalshi + casas + modelo | 64¢ |
 | Mon 30 Nov 19:15 | NFL | Carolina Panthers en Tampa Bay Buccaneers | Hándicap | Tampa Bay Buccaneers gana por más de 3.5 | 50% | Baja | casas | 48¢ |
 | Mon 30 Nov 19:15 | NFL | Carolina Panthers en Tampa Bay Buccaneers | Total de puntos | Más de 43.5 | 50% | Baja | casas | 50¢ |
 | Mon 30 Nov 19:15 | NFL | Carolina Panthers en Tampa Bay Buccaneers | Puntos (línea segura) | Más de 34.5 | 76% | Alta | casas | 76¢ |
-| Mon 30 Nov 21:00 | NBA | New Orleans Pelicans en Sacramento Kings | Ganador | New Orleans Pelicans | 55% | Media | Kalshi + casas + modelo | 55¢ |
+| Mon 30 Nov 21:00 | NBA | New Orleans Pelicans en Sacramento Kings | Ganador | New Orleans Pelicans | 55% | Baja | Kalshi + casas + modelo | 55¢ |
 | Mon 30 Nov 21:00 | NBA | New Orleans Pelicans en Sacramento Kings | Hándicap | New Orleans Pelicans gana por más de 1.5 | 50% | Baja | casas | 52¢ |
-| Mon 30 Nov 21:00 | NBA | New Orleans Pelicans en Sacramento Kings | Total de puntos | Menos de 230.5 | 52% | Baja | casas | 50¢ |
-| Mon 30 Nov 21:00 | NBA | New Orleans Pelicans en Sacramento Kings | Puntos (línea segura) | Más de 216.5 | 77% | Alta | casas | 80¢ |
+| Mon 30 Nov 21:00 | NBA | New Orleans Pelicans en Sacramento Kings | Total de puntos | Más de 230.5 | 50% | Baja | casas | 52¢ |
+| Mon 30 Nov 21:00 | NBA | New Orleans Pelicans en Sacramento Kings | Puntos (línea segura) | Más de 216.5 | 78% | Alta | casas | 80¢ |
 | Tue 01 Dec 11:00 | Copa de Alemania | VfB Stuttgart vs Dynamo Dresden | Ganador | VfB Stuttgart | 80% | Alta | casas + modelo | — |
 | Tue 01 Dec 11:00 | Copa de Alemania | VfB Stuttgart vs Dynamo Dresden | Doble oportunidad | VfB Stuttgart o empate | 92% | Alta | casas + modelo | — |
 | Tue 01 Dec 11:00 | Copa de Alemania | VfB Stuttgart vs Dynamo Dresden | Goles | Más de 2.5 | 68% | Media | modelo | — |
