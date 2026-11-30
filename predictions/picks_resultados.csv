@@ -2883,3 +2883,22 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-11-29,liga,401841328,Goles,Más de 2.5,0.5394,casas + modelo,0
 2026-11-29,liga,401841328,Goles (línea segura),Más de 1.5,0.7234,modelo,1
 2026-11-29,liga,401841328,Ambos anotan,Sí,0.5391,modelo,0
+2026-11-29,nba,401910057,Ganador,Denver Nuggets,0.5787,Kalshi + casas + modelo,0
+2026-11-29,nba,401910057,Hándicap,Denver Nuggets gana por más de 2.5,0.5,casas,0
+2026-11-29,nba,401910057,Total de puntos,Menos de 225.5,0.5223,casas,1
+2026-11-29,nba,401910057,Puntos (línea segura),Más de 211.5,0.7662,casas,1
+2026-11-29,nba,401910058,Ganador,Portland Trail Blazers,0.8224,Kalshi + casas + modelo,1
+2026-11-29,nba,401910058,Hándicap,Portland Trail Blazers gana por más de 12.5,0.5,casas,0
+2026-11-29,nba,401910058,Hándicap seguro,Portland Trail Blazers gana por más de 4.5,0.7248,casas,0
+2026-11-29,nba,401910058,Total de puntos,Más de 229.5,0.5,casas,0
+2026-11-29,nba,401910058,Puntos (línea segura),Más de 215.5,0.7829,casas,1
+2026-11-29,nba,401910055,Ganador,Detroit Pistons,0.6097,Kalshi + casas + modelo,0
+2026-11-29,nba,401910055,Hándicap,Detroit Pistons gana por más de 3.5,0.5,casas,0
+2026-11-29,nba,401910055,Total de puntos,Menos de 207.5,0.5223,casas,0
+2026-11-29,nba,401910055,Puntos (línea segura),Más de 193.5,0.7662,casas,1
+2026-11-29,nba,401910056,Ganador,New York Knicks,0.6617,Kalshi + casas + modelo,0
+2026-11-29,nba,401910056,Hándicap,New York Knicks gana por más de 5.5,0.5,casas,0
+2026-11-29,nba,401910056,Total de puntos,Menos de 219.5,0.5223,casas,0
+2026-11-29,nba,401910056,Puntos (línea segura),Más de 205.5,0.7662,casas,1
+2026-11-29,liga,401936657,Ganador,Boca Juniors,0.732,casas + modelo,0
+2026-11-29,liga,401936657,Doble oportunidad,Boca Juniors o empate,0.9049,casas + modelo,1
