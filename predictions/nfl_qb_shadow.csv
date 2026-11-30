@@ -767,3 +767,5 @@ snapshot_utc,event_id,kickoff_utc,home,away,p_base,p_lineup,qb_home,qb_away,qb_h
 2026-11-29T20:30:49.693218+00:00,401873094,2026-12-01T01:15Z,Tampa Bay Buccaneers,Carolina Panthers,0.62966,0.63167,3052587,4685720,Baker Mayfield,Bryce Young,0,0,0.0,1,1724.0
 2026-11-30T00:28:55.300498+00:00,401873086,2026-11-30T01:20Z,Cleveland Browns,Las Vegas Raiders,0.71318,0.79286,3122840,4837248,Deshaun Watson,Fernando Mendoza,0,1,1.661,1,51.0
 2026-11-30T00:28:55.300498+00:00,401873094,2026-12-01T01:15Z,Tampa Bay Buccaneers,Carolina Panthers,0.63033,0.63235,3052587,4685720,Baker Mayfield,Bryce Young,0,0,0.0,1,1486.0
+2026-11-30T02:04:29.562559+00:00,401873094,2026-12-01T01:15Z,Tampa Bay Buccaneers,Carolina Panthers,0.6306,0.63272,3052587,4685720,Baker Mayfield,Bryce Young,0,0,0.0,1,1391.0
+2026-11-30T02:04:29.562559+00:00,401873096,2026-12-04T01:15Z,Los Angeles Rams,Kansas City Chiefs,0.59279,0.58306,12483,3139477,Matthew Stafford,Patrick Mahomes,0,0,0.0,1,5711.0
