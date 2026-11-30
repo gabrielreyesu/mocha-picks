@@ -168,14 +168,47 @@ def research_snapshot(preview, games, confirmed_lineup=None):
         confirmed_lineup.get("event_id")==preview.get("event_id") and
         utc(confirmed_lineup.get("captured_utc"))<=as_of
     ) else None
+    # A matched feed establishes zero only when every relevant report can
+    # be classified. Unlinked sides and unrecognized provider statuses are
+    # retained as unknown rather than silently becoming zero exposure.
+    fixture_teams={str(preview["home_id"]),str(preview["away_id"])}
+    provider_reports=preview.get("provider_injury_context") or []
+    unlinked_provider_reports=[
+        report for report in provider_reports
+        if report.get("identity_match")=="unlinked_provider_team"
+        or (
+            report.get("availability") in ("reported_absent","uncertain","unknown_provider_status")
+            and str(report.get("espn_team_id") or "") not in fixture_teams
+        )
+    ]
+    unknown_status_reports=[
+        report for report in provider_reports
+        if report.get("availability")=="unknown_provider_status"
+    ]
+    coverage=(
+        bool(preview.get("api_injury_coverage_confirmed"))
+        and not unlinked_provider_reports
+        and not unknown_status_reports
+    )
     teams=[]
     for team_id in [str(preview["home_id"]),str(preview["away_id"])]:
         members=roster.get(team_id,{})
         unresolved=[]
         absences=[]
         matched_absent_ids=set()
-        for injury in preview.get("provider_injury_context") or []:
+        for injury in provider_reports:
             if str(injury.get("espn_team_id") or "")!=team_id:
+                continue
+            if injury.get("availability")=="unknown_provider_status":
+                unresolved.append({
+                    "player":str(injury.get("player") or ""),
+                    "provider_status":"unknown_provider_status",
+                    "provider_report_type":str(injury.get("type") or ""),
+                    "matching_confidence":"unknown_provider_status",
+                    "role_index_0_100":None,
+                    "position":None,
+                    "espn_player_id":None,
+                })
                 continue
             if injury.get("availability") not in ("reported_absent","uncertain"):
                 continue
@@ -231,7 +264,7 @@ def research_snapshot(preview, games, confirmed_lineup=None):
             "team_history_games":max((p["prior_team_games"] for p in members.values()),default=0),
             "player_roles_evaluable":sum(x["role_evaluable"] for x in members.values()),
             "reported_absences":len(all_missing),
-            "absence_role_index_sum":round(sum(verified),2) if full_coverage and verified else None,
+            "absence_role_index_sum":round(sum(verified),2) if coverage and full_coverage else None,
             "all_reported_absences_role_resolved":full_coverage,
             "linked_absences_and_uncertain":absences,
             "unresolved_provider_reports":unresolved,
@@ -241,7 +274,6 @@ def research_snapshot(preview, games, confirmed_lineup=None):
     home,away=teams
     # Difference only when BOTH teams have sufficient linked player roles
     # and their injury feed is actually covered (unknown != zero).
-    coverage=bool(preview.get("api_injury_coverage_confirmed"))
     difference=(round((away["absence_role_index_sum"] or 0) -
                       (home["absence_role_index_sum"] or 0),2)
                 if coverage and home["all_reported_absences_role_resolved"]
@@ -258,6 +290,8 @@ def research_snapshot(preview, games, confirmed_lineup=None):
         "home_id":str(preview["home_id"]),"away_id":str(preview["away_id"]),
         "home_minus_away_absence_exposure":difference,
         "availability_coverage_known":coverage,
+        "unlinked_provider_reports":unlinked_provider_reports,
+        "unknown_provider_status_reports":unknown_status_reports,
         "teams":teams,
         "lineup_confirmed":known_lineup is not None,
         "status":"RESEARCH_ONLY_NOT_MODEL_INPUT",
