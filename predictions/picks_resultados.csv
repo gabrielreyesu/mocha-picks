@@ -2862,3 +2862,24 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-11-29,liga,401841331,Goles,Más de 2.5,0.6018,casas + modelo,0
 2026-11-29,liga,401841331,Goles (línea segura),Más de 1.5,0.7649,modelo,0
 2026-11-29,liga,401841331,Ambos anotan,Sí,0.531,modelo,0
+2026-11-29,nfl,401873093,Ganador,New England Patriots,0.6891,Kalshi + casas + modelo,1
+2026-11-29,nfl,401873093,Hándicap,Los Angeles Chargers +3.5 (gana o pierde por menos de 3.5),0.5157,casas,0
+2026-11-29,nfl,401873093,Total de puntos,Más de 36.5,0.5,casas,1
+2026-11-29,nfl,401873093,Puntos (línea segura),Más de 27.5,0.7556,casas,1
+2026-11-29,nfl,401873092,Ganador,Washington Commanders,0.7418,Kalshi + casas + modelo,1
+2026-11-29,nfl,401873092,Hándicap,Arizona Cardinals +6.5 (gana o pierde por menos de 6.5),0.5157,casas,0
+2026-11-29,nfl,401873092,Total de puntos,Más de 42.5,0.5,casas,1
+2026-11-29,nfl,401873092,Puntos (línea segura),Menos de 52.5,0.7791,casas,1
+2026-11-29,nfl,401873091,Ganador,Seattle Seahawks,0.5355,Kalshi + casas + modelo,0
+2026-11-29,nfl,401873091,Hándicap,Seattle Seahawks gana por más de 1.5,0.5,casas,0
+2026-11-29,nfl,401873091,Total de puntos,Más de 40.5,0.5,casas,0
+2026-11-29,nfl,401873091,Puntos (línea segura),Más de 31.5,0.7556,casas,1
+2026-11-29,nba,401910053,Ganador,Phoenix Suns,0.6456,Kalshi + casas + modelo,0
+2026-11-29,nba,401910053,Hándicap,Phoenix Suns gana por más de 4.5,0.5,casas,0
+2026-11-29,nba,401910053,Total de puntos,Más de 221.5,0.5,casas,0
+2026-11-29,nba,401910053,Puntos (línea segura),Más de 207.5,0.7829,casas,1
+2026-11-29,liga,401841328,Ganador,Atlético-MG,0.4012,casas + modelo,0
+2026-11-29,liga,401841328,Doble oportunidad,Atlético-MG o Vasco da Gama (no empate),0.7245,casas + modelo,1
+2026-11-29,liga,401841328,Goles,Más de 2.5,0.5394,casas + modelo,0
+2026-11-29,liga,401841328,Goles (línea segura),Más de 1.5,0.7234,modelo,1
+2026-11-29,liga,401841328,Ambos anotan,Sí,0.5391,modelo,0
