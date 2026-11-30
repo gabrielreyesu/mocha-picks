@@ -1,4 +1,4 @@
-# Mocha Picks — predicciones actualizadas 30 Nov 2026 02:44 (hora Chicago)
+# Mocha Picks — predicciones actualizadas 30 Nov 2026 08:50 (hora Chicago)
 
 📱 **Versión para el teléfono:** https://gabrielreyesu.github.io/mocha-picks/ (tarjetas, filtros por deporte y día, buscador).
 
@@ -277,14 +277,14 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Mon 30 Nov 11:30 | Serie A | Lecce vs Atalanta | Goles | Menos de 2.5 | 53% | Baja | modelo | — |
 | Mon 30 Nov 11:30 | Serie A | Lecce vs Atalanta | Goles (línea segura) | Más de 1.5 | 72% | Alta | modelo | — |
 | Mon 30 Nov 11:30 | Serie A | Lecce vs Atalanta | Ambos anotan | Sí | 52% | Baja | modelo | — |
-| Mon 30 Nov 12:00 | Superliga de Turquía | Besiktas vs Galatasaray | Ganador | Besiktas | 41% | Baja | casas + modelo | — |
+| Mon 30 Nov 12:00 | Superliga de Turquía | Besiktas vs Galatasaray | Ganador | Besiktas | 40% | Baja | casas + modelo | — |
 | Mon 30 Nov 12:00 | Superliga de Turquía | Besiktas vs Galatasaray | Doble oportunidad | Besiktas o Galatasaray (no empate) | 75% | Alta | casas + modelo | — |
-| Mon 30 Nov 12:00 | Superliga de Turquía | Besiktas vs Galatasaray | Goles | Más de 2.5 | 63% | Media | modelo | — |
+| Mon 30 Nov 12:00 | Superliga de Turquía | Besiktas vs Galatasaray | Goles | Más de 2.5 | 56% | Media | casas + modelo | — |
 | Mon 30 Nov 12:00 | Superliga de Turquía | Besiktas vs Galatasaray | Goles (línea segura) | Más de 1.5 | 84% | Alta | modelo | — |
 | Mon 30 Nov 12:00 | Superliga de Turquía | Besiktas vs Galatasaray | Ambos anotan | Sí | 65% | Media | modelo | — |
 | Mon 30 Nov 13:30 | Serie B | Catanzaro vs US Avellino | Ganador | US Avellino | 36% | Baja | casas + modelo | — |
 | Mon 30 Nov 13:30 | Serie B | Catanzaro vs US Avellino | Doble oportunidad | Catanzaro o US Avellino (no empate) | 71% | Alta | casas + modelo | — |
-| Mon 30 Nov 13:30 | Serie B | Catanzaro vs US Avellino | Goles | Más de 2.5 | 53% | Baja | casas + modelo | — |
+| Mon 30 Nov 13:30 | Serie B | Catanzaro vs US Avellino | Goles | Más de 2.5 | 51% | Baja | casas + modelo | — |
 | Mon 30 Nov 13:30 | Serie B | Catanzaro vs US Avellino | Goles (línea segura) | Más de 1.5 | 75% | Alta | modelo | — |
 | Mon 30 Nov 13:30 | Serie B | Catanzaro vs US Avellino | Ambos anotan | Sí | 55% | Baja | modelo | — |
 | Mon 30 Nov 13:30 | LaLiga 2 | Real Oviedo vs RC Celta Fortuna | Ganador | Real Oviedo | 64% | Media | casas + modelo | — |
@@ -302,12 +302,12 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Mon 30 Nov 14:00 | La Liga | Espanol vs Getafe | Goles | Menos de 2.5 | 61% | Media | modelo | — |
 | Mon 30 Nov 14:00 | La Liga | Espanol vs Getafe | Goles (línea segura) | Más de 1.5 | 64% | Media | modelo | — |
 | Mon 30 Nov 14:00 | La Liga | Espanol vs Getafe | Ambos anotan | No | 55% | Media | modelo | — |
-| Mon 30 Nov 14:15 | Liga Portugal | Casa Pia vs Braga | Ganador | Braga | 70% | Media | casas + modelo | — |
-| Mon 30 Nov 14:15 | Liga Portugal | Casa Pia vs Braga | Doble oportunidad | Braga o empate | 90% | Alta | casas + modelo | — |
+| Mon 30 Nov 14:15 | Liga Portugal | Casa Pia vs Braga | Ganador | Braga | 69% | Media | casas + modelo | — |
+| Mon 30 Nov 14:15 | Liga Portugal | Casa Pia vs Braga | Doble oportunidad | Braga o empate | 89% | Alta | casas + modelo | — |
 | Mon 30 Nov 14:15 | Liga Portugal | Casa Pia vs Braga | Goles | Más de 2.5 | 51% | Baja | casas + modelo | — |
 | Mon 30 Nov 14:15 | Liga Portugal | Casa Pia vs Braga | Goles (línea segura) | Más de 1.5 | 70% | Alta | modelo | — |
 | Mon 30 Nov 14:15 | Liga Portugal | Casa Pia vs Braga | Ambos anotan | No | 53% | Baja | modelo | — |
-| Mon 30 Nov 14:15 | Liga Portugal | Benfica vs FC Famalicao | Ganador | Benfica | 85% | Alta | casas + modelo | — |
+| Mon 30 Nov 14:15 | Liga Portugal | Benfica vs FC Famalicao | Ganador | Benfica | 86% | Alta | casas + modelo | — |
 | Mon 30 Nov 14:15 | Liga Portugal | Benfica vs FC Famalicao | Doble oportunidad | Benfica o empate | 95% | Alta | casas + modelo | — |
 | Mon 30 Nov 14:15 | Liga Portugal | Benfica vs FC Famalicao | Goles | Más de 2.5 | 65% | Media | modelo | — |
 | Mon 30 Nov 14:15 | Liga Portugal | Benfica vs FC Famalicao | Goles (línea segura) | Más de 1.5 | 85% | Alta | modelo | — |
@@ -362,4 +362,10 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Tue 01 Dec 14:00 | Coppa Italia | Internazionale vs Genoa | Goles | Más de 2.5 | 69% | Media | modelo | — |
 | Tue 01 Dec 14:00 | Coppa Italia | Internazionale vs Genoa | Goles (línea segura) | Más de 1.5 | 88% | Alta | modelo | — |
 | Tue 01 Dec 14:00 | Coppa Italia | Internazionale vs Genoa | Ambos anotan | Sí | 57% | Media | modelo | — |
+| Tue 01 Dec 18:00 | NBA | Indiana Pacers en Cleveland Cavaliers | Ganador | Cleveland Cavaliers | 69% | Media | Kalshi + modelo | 70¢ |
+| Tue 01 Dec 18:00 | NBA | Memphis Grizzlies en Philadelphia 76ers | Ganador | Philadelphia 76ers | 62% | Media | Kalshi + modelo | 62¢ |
+| Tue 01 Dec 18:30 | NBA | Atlanta Hawks en Miami Heat | Ganador | Miami Heat | 60% | Media | Kalshi + modelo | 60¢ |
+| Tue 01 Dec 19:00 | NBA | New York Knicks en Chicago Bulls | Ganador | New York Knicks | 71% | Alta | Kalshi + modelo | 70¢ |
+| Tue 01 Dec 19:30 | NBA | Toronto Raptors en Houston Rockets | Ganador | Houston Rockets | 70% | Alta | Kalshi + modelo | 70¢ |
+| Tue 01 Dec 20:00 | NBA | LA Clippers en Phoenix Suns | Ganador | Phoenix Suns | 69% | Media | Kalshi + modelo | 70¢ |
 
