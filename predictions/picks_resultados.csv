@@ -2930,3 +2930,28 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-11-30,liga,401888239,Goles,Más de 2.5,0.5951,modelo,0
 2026-11-30,liga,401888239,Goles (línea segura),Más de 1.5,0.8021,modelo,0
 2026-11-30,liga,401888239,Ambos anotan,Sí,0.6147,modelo,0
+2026-11-30,liga,558516,Ganador,Atalanta,0.5109,Kalshi + modelo,1
+2026-11-30,liga,558516,Doble oportunidad,Atalanta o empate,0.756,Kalshi + modelo,1
+2026-11-30,liga,558516,Goles,Menos de 2.5,0.5269,modelo,0
+2026-11-30,liga,558516,Goles (línea segura),Más de 1.5,0.7221,modelo,1
+2026-11-30,liga,558516,Ambos anotan,Sí,0.5182,modelo,1
+2026-11-30,liga,401888237,Ganador,Besiktas,0.4309,casas + modelo,0
+2026-11-30,liga,401888237,Doble oportunidad,Besiktas o Galatasaray (no empate),0.7488,casas + modelo,0
+2026-11-30,liga,401888237,Goles,Más de 2.5,0.5568,casas + modelo,0
+2026-11-30,liga,401888237,Goles (línea segura),Más de 1.5,0.8383,modelo,1
+2026-11-30,liga,401888237,Ambos anotan,Sí,0.6476,modelo,1
+2026-11-30,liga,401883303,Ganador,Real Oviedo,0.6429,casas + modelo,0
+2026-11-30,liga,401883303,Doble oportunidad,Real Oviedo o empate,0.8469,casas + modelo,1
+2026-11-30,liga,401883303,Goles,Más de 2.5,0.5778,modelo,1
+2026-11-30,liga,401883303,Goles (línea segura),Más de 1.5,0.8134,modelo,1
+2026-11-30,liga,401883303,Ambos anotan,Sí,0.5894,modelo,1
+2026-11-30,liga,401899526,Ganador,US Avellino,0.3522,casas + modelo,0
+2026-11-30,liga,401899526,Doble oportunidad,Catanzaro o US Avellino (no empate),0.7,casas + modelo,1
+2026-11-30,liga,401899526,Goles,Menos de 2.5,0.5069,casas + modelo,0
+2026-11-30,liga,401899526,Goles (línea segura),Más de 1.5,0.7541,modelo,1
+2026-11-30,liga,401899526,Ambos anotan,Sí,0.5469,modelo,1
+2026-11-30,liga,558510,Ganador,Milan,0.5773,Kalshi + modelo,1
+2026-11-30,liga,558510,Doble oportunidad,Milan o empate,0.8197,Kalshi + modelo,1
+2026-11-30,liga,558510,Goles,Menos de 2.5,0.5475,modelo,1
+2026-11-30,liga,558510,Goles (línea segura),Más de 1.5,0.7033,modelo,0
+2026-11-30,liga,558510,Ambos anotan,Sí,0.5043,modelo,0
