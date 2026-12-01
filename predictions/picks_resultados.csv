@@ -2998,3 +2998,13 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-11-30,nba,401910067,Hándicap,New Orleans Pelicans gana por más de 1.5,0.5,casas,1
 2026-11-30,nba,401910067,Total de puntos,Menos de 232.5,0.5223,casas,1
 2026-11-30,nba,401910067,Puntos (línea segura),Más de 218.5,0.7662,casas,0
+2026-12-01,club,401932919,Ganador,FC Cologne,0.5747,casas + modelo,0
+2026-12-01,club,401932919,Doble oportunidad,FC Cologne o empate,0.8004,casas + modelo,0
+2026-12-01,club,401932919,Goles,Más de 2.5,0.5839,casas + modelo,1
+2026-12-01,club,401932919,Goles (línea segura),Más de 1.5,0.8049,modelo,1
+2026-12-01,club,401932919,Ambos anotan,Sí,0.567,modelo,1
+2026-12-01,club,401932937,Ganador,VfB Stuttgart,0.8079,casas + modelo,1
+2026-12-01,club,401932937,Doble oportunidad,VfB Stuttgart o empate,0.9268,casas + modelo,1
+2026-12-01,club,401932937,Goles,Más de 2.5,0.682,modelo,1
+2026-12-01,club,401932937,Goles (línea segura),Más de 1.5,0.858,modelo,1
+2026-12-01,club,401932937,Ambos anotan,Sí,0.5639,modelo,1
