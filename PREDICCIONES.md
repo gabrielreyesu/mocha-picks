@@ -1,4 +1,4 @@
-# Mocha Picks — predicciones actualizadas 30 Nov 2026 19:03 (hora Chicago)
+# Mocha Picks — predicciones actualizadas 30 Nov 2026 19:45 (hora Chicago)
 
 📱 **Versión para el teléfono:** https://gabrielreyesu.github.io/mocha-picks/ (tarjetas, filtros por deporte y día, buscador).
 
@@ -22,7 +22,7 @@
 | Tue 01 Dec 18:00 | Memphis Grizzlies en Philadelphia 76ers | Philadelphia 76ers | 61% | 66% | 66% | — | 2.7 pts | 235 pts | 3 / 6 |
 | Tue 01 Dec 18:30 | Atlanta Hawks en Miami Heat | Miami Heat | 56% | 56% | 56% | — | 1.8 pts | 239 pts | 0 / 5 |
 | Tue 01 Dec 19:00 | New York Knicks en Chicago Bulls | New York Knicks | 77% | 73% | 74% | — | 8.7 pts | 230 pts | 2 / 1 |
-| Tue 01 Dec 19:30 | Toronto Raptors en Houston Rockets | Houston Rockets | 74% | 66% | 68% | — | 7.7 pts | 228 pts | 1 / 2 |
+| Tue 01 Dec 19:30 | Toronto Raptors en Houston Rockets | Houston Rockets | 74% | 66% | 67% | — | 7.7 pts | 228 pts | 1 / 2 |
 | Tue 01 Dec 20:00 | LA Clippers en Phoenix Suns | Phoenix Suns | 72% | 70% | 70% | — | 7.3 pts | 233 pts | 1 / 2 |
 | Tue 01 Dec 21:00 | Utah Jazz en Golden State Warriors | Golden State Warriors | 72% | 64% | 62% | — | 6.9 pts | 223 pts | 4 / 2 |
 | Tue 01 Dec 22:00 | Minnesota Timberwolves en Portland Trail Blazers | Portland Trail Blazers | 52% | 51% | 51% | — | 0.6 pts | 228 pts | 3 / 4 |
@@ -59,7 +59,6 @@
 ## NFL
 | Fecha (hora Chicago) | Partido | Favorito del modelo | Modelo | Kalshi | Polymarket | Casas | Diferencia esperada | Total esperado | Bajas: local / visita |
 |---|---|---|---|---|---|---|---|---|---|
-| Mon 30 Nov 19:15 | Carolina Panthers en Tampa Bay Buccaneers | Tampa Bay Buccaneers | 63% | 64% | 62% | 63% | 4.3 pts | 45 pts | 4 / 5 |
 | Thu 03 Dec 19:15 | Kansas City Chiefs en Los Angeles Rams | Los Angeles Rams | 55% | — | 44% | — | 2.0 pts | 46 pts | 5 / 2 |
 | Sun 06 Dec 12:00 | Detroit Lions en Atlanta Falcons | Detroit Lions | 68% | 70% | 70% | 70% | 5.8 pts | 48 pts | 6 / 5 |
 | Sun 06 Dec 12:00 | Jacksonville Jaguars en Chicago Bears | Jacksonville Jaguars | 51% | 36% | 36% | 38% | 0.3 pts | 48 pts | 4 / 6 |
@@ -262,14 +261,10 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 
 | Hora (Chicago) | Competición | Partido | Mercado | Pick | Probabilidad | Confianza | Fuente | Kalshi |
 |---|---|---|---|---|---|---|---|---|
-| Mon 30 Nov 19:15 | NFL | Carolina Panthers en Tampa Bay Buccaneers | Ganador | Tampa Bay Buccaneers | 61% | Media | Kalshi + casas + modelo | 64¢ |
-| Mon 30 Nov 19:15 | NFL | Carolina Panthers en Tampa Bay Buccaneers | Hándicap | Tampa Bay Buccaneers gana por más de 3.5 | 50% | Baja | casas | 48¢ |
-| Mon 30 Nov 19:15 | NFL | Carolina Panthers en Tampa Bay Buccaneers | Total de puntos | Más de 43.5 | 50% | Baja | casas | 50¢ |
-| Mon 30 Nov 19:15 | NFL | Carolina Panthers en Tampa Bay Buccaneers | Puntos (línea segura) | Más de 34.5 | 76% | Alta | casas | 76¢ |
 | Mon 30 Nov 21:00 | NBA | New Orleans Pelicans en Sacramento Kings | Ganador | New Orleans Pelicans | 55% | Baja | Kalshi + casas + modelo | 54¢ |
 | Mon 30 Nov 21:00 | NBA | New Orleans Pelicans en Sacramento Kings | Hándicap | New Orleans Pelicans gana por más de 1.5 | 50% | Baja | casas | 52¢ |
-| Mon 30 Nov 21:00 | NBA | New Orleans Pelicans en Sacramento Kings | Total de puntos | Menos de 232.5 | 52% | Baja | casas | 53¢ |
-| Mon 30 Nov 21:00 | NBA | New Orleans Pelicans en Sacramento Kings | Puntos (línea segura) | Más de 218.5 | 77% | Alta | casas | 76¢ |
+| Mon 30 Nov 21:00 | NBA | New Orleans Pelicans en Sacramento Kings | Total de puntos | Menos de 232.5 | 52% | Baja | casas | 52¢ |
+| Mon 30 Nov 21:00 | NBA | New Orleans Pelicans en Sacramento Kings | Puntos (línea segura) | Más de 218.5 | 77% | Alta | casas | 77¢ |
 | Tue 01 Dec 11:00 | Copa de Alemania | VfB Stuttgart vs Dynamo Dresden | Ganador | VfB Stuttgart | 80% | Alta | casas + modelo | — |
 | Tue 01 Dec 11:00 | Copa de Alemania | VfB Stuttgart vs Dynamo Dresden | Doble oportunidad | VfB Stuttgart o empate | 92% | Alta | casas + modelo | — |
 | Tue 01 Dec 11:00 | Copa de Alemania | VfB Stuttgart vs Dynamo Dresden | Goles | Más de 2.5 | 68% | Media | modelo | — |
@@ -302,17 +297,20 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Tue 01 Dec 14:00 | Coppa Italia | Internazionale vs Genoa | Ambos anotan | Sí | 57% | Media | modelo | — |
 | Tue 01 Dec 18:00 | NBA | Memphis Grizzlies en Philadelphia 76ers | Ganador | Philadelphia 76ers | 65% | Media | Kalshi + modelo | 66¢ |
 | Tue 01 Dec 18:00 | NBA | Memphis Grizzlies en Philadelphia 76ers | Hándicap | Memphis Grizzlies +2.5 (gana o pierde por menos de 2.5) | 51% | Baja | modelo | 40¢ |
-| Tue 01 Dec 18:00 | NBA | Memphis Grizzlies en Philadelphia 76ers | Total de puntos | Menos de 232.5 | 51% | Baja | modelo | 63¢ |
-| Tue 01 Dec 18:00 | NBA | Memphis Grizzlies en Philadelphia 76ers | Puntos (línea segura) | Más de 218.5 | 76% | Alta | modelo | 64¢ |
+| Tue 01 Dec 18:00 | NBA | Memphis Grizzlies en Philadelphia 76ers | Total de puntos | Menos de 232.5 | 51% | Baja | modelo | 60¢ |
+| Tue 01 Dec 18:00 | NBA | Memphis Grizzlies en Philadelphia 76ers | Puntos (línea segura) | Más de 218.5 | 76% | Alta | modelo | 70¢ |
 | Tue 01 Dec 18:00 | NBA | Indiana Pacers en Cleveland Cavaliers | Ganador | Cleveland Cavaliers | 56% | Media | Kalshi + modelo | 57¢ |
-| Tue 01 Dec 18:00 | NBA | Indiana Pacers en Cleveland Cavaliers | Hándicap | Indiana Pacers +8.5 (gana o pierde por menos de 8.5) | 50% | Baja | modelo | 66¢ |
+| Tue 01 Dec 18:00 | NBA | Indiana Pacers en Cleveland Cavaliers | Hándicap | Indiana Pacers +8.5 (gana o pierde por menos de 8.5) | 50% | Baja | modelo | 67¢ |
 | Tue 01 Dec 18:00 | NBA | Indiana Pacers en Cleveland Cavaliers | Total de puntos | Más de 229.5 | 52% | Baja | modelo | 66¢ |
-| Tue 01 Dec 18:00 | NBA | Indiana Pacers en Cleveland Cavaliers | Puntos (línea segura) | Más de 217.5 | 76% | Alta | modelo | 58¢ |
+| Tue 01 Dec 18:00 | NBA | Indiana Pacers en Cleveland Cavaliers | Puntos (línea segura) | Más de 217.5 | 76% | Alta | modelo | 79¢ |
 | Tue 01 Dec 18:30 | NBA | Atlanta Hawks en Miami Heat | Ganador | Miami Heat | 56% | Media | Kalshi + modelo | 56¢ |
-| Tue 01 Dec 18:30 | NBA | Atlanta Hawks en Miami Heat | Hándicap | Atlanta Hawks +1.5 (gana o pierde por menos de 1.5) | 52% | Baja | modelo | 49¢ |
-| Tue 01 Dec 18:30 | NBA | Atlanta Hawks en Miami Heat | Total de puntos | Más de 233.5 | 52% | Baja | modelo | 62¢ |
-| Tue 01 Dec 18:30 | NBA | Atlanta Hawks en Miami Heat | Puntos (línea segura) | Más de 221.5 | 75% | Alta | modelo | 49¢ |
+| Tue 01 Dec 18:30 | NBA | Atlanta Hawks en Miami Heat | Hándicap | Atlanta Hawks +1.5 (gana o pierde por menos de 1.5) | 52% | Baja | modelo | 46¢ |
+| Tue 01 Dec 18:30 | NBA | Atlanta Hawks en Miami Heat | Total de puntos | Más de 233.5 | 52% | Baja | modelo | 57¢ |
+| Tue 01 Dec 18:30 | NBA | Atlanta Hawks en Miami Heat | Puntos (línea segura) | Más de 221.5 | 75% | Alta | modelo | 80¢ |
 | Tue 01 Dec 19:00 | NBA | New York Knicks en Chicago Bulls | Ganador | New York Knicks | 74% | Alta | Kalshi + modelo | 73¢ |
+| Tue 01 Dec 19:00 | NBA | New York Knicks en Chicago Bulls | Hándicap | Chicago Bulls +5.5 (gana o pierde por menos de 5.5) | 51% | Baja | modelo | 46¢ |
+| Tue 01 Dec 19:00 | NBA | New York Knicks en Chicago Bulls | Total de puntos | Más de 224.5 | 52% | Baja | modelo | 42¢ |
+| Tue 01 Dec 19:00 | NBA | New York Knicks en Chicago Bulls | Puntos (línea segura) | Más de 212.5 | 76% | Alta | modelo | 66¢ |
 | Tue 01 Dec 19:30 | NBA | Toronto Raptors en Houston Rockets | Ganador | Houston Rockets | 66% | Media | Kalshi + modelo | 66¢ |
 | Tue 01 Dec 20:00 | NBA | LA Clippers en Phoenix Suns | Ganador | Phoenix Suns | 69% | Media | Kalshi + modelo | 70¢ |
 | Tue 01 Dec 21:00 | NBA | Utah Jazz en Golden State Warriors | Ganador | Golden State Warriors | 63% | Media | Kalshi + modelo | 64¢ |
