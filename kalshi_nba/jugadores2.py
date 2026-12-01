@@ -197,3 +197,63 @@ def main(argv=None):
 
 if __name__ == "__main__":
     main()
+
+
+# ------------------------------------------------------------------ uso en la página (dato informativo, no cambia picks)
+# Parámetros entrenados con 140.587 partidos de jugador anteriores al 17/11/2026 (JUGADORES2_RESEARCH.md).
+PARAMS = {"pts": {"alpha": 0.1666}, "reb": {"alpha": 0.1129}, "ast": {"alpha": 0.0914}}
+
+
+def recent_rows(days: int = 400, box_dir: str = "data/nba/box", now=None) -> pd.DataFrame:
+    """Box scores NBA de los últimos `days` días (en caché) en el formato de pregame()."""
+    from kalshi_lineup.box import load_boxes
+    from kalshi_nba.data import load_league
+    now = pd.Timestamp(now or pd.Timestamp.now(tz="UTC"))
+    start = now - pd.Timedelta(days=days)
+    g = load_league("nba", first_season=start.year if start.month >= 9 else start.year - 1, with_odds=False, verbose=False)
+    k = pd.to_datetime(g["kickoff_utc"], utc=True)
+    g = g[~g["status"].isin({"STATUS_CANCELED", "STATUS_POSTPONED"}) & (k >= now - pd.Timedelta(days=days)) & (k < now - pd.Timedelta(hours=4))]
+    boxes = load_boxes(g["event_id"].astype(str), cache_dir=box_dir, workers=8)
+    return box_rows(boxes, dict(zip(g["event_id"].astype(str), pd.to_datetime(g["kickoff_utc"], utc=True))))
+
+
+def project(hist: pd.DataFrame, rows: list) -> dict:
+    """Proyección del modelo A para picks de jugadores NBA. rows: dicts con gid, player, field (pts/reb/ast), team_id,
+    opp_id y t. Devuelve {(gid, player, field): {media, partidos, min, sd}} solo con jugadores con ≥ 4 partidos.
+    El estado se calcula con partidos de días anteriores al del pick (bloques por día, como en el backtest)."""
+    if hist is None or hist.empty:
+        return {}
+    by_name = hist.dropna(subset=["pid"]).sort_values("t").groupby("name")["pid"].last().to_dict()
+    fut = []
+    for r in rows:
+        pid = by_name.get(r["player"])
+        if pid is None or not r.get("team_id") or not r.get("opp_id"):
+            continue
+        fut.append({"event_id": f"fut-{r['gid']}", "t": pd.Timestamp(r["t"]), "team_id": str(r["team_id"]), "opp_id": str(r["opp_id"]),
+                    "pid": pid, "name": r["player"], "played": False, "out": False, "min": 0.0, **{s: np.nan for s in STATS}})
+    if not fut:
+        return {}
+    f = pd.DataFrame(fut).drop_duplicates(["event_id", "pid"])
+    t0 = f["t"].min().tz_convert("America/New_York").normalize()
+    h = hist[pd.to_datetime(hist["t"], utc=True) < t0]          # solo días anteriores al primer pick
+    pre = pregame(pd.concat([h, f], ignore_index=True).sort_values(["t", "event_id"]).reset_index(drop=True))
+    pre = pre[pre["event_id"].astype(str).str.startswith("fut-")].set_index(["event_id", "name"])
+    out = {}
+    for r in rows:
+        key = (f"fut-{r['gid']}", r["player"])
+        if key not in pre.index:
+            continue
+        x = pre.loc[key]
+        x = x.iloc[0] if isinstance(x, pd.DataFrame) else x
+        mu, s = x.get(f"mu_{r['field']}"), r["field"]
+        if x["n"] < MIN_GAMES or mu is None or not np.isfinite(mu):
+            continue
+        out[(str(r["gid"]), r["player"], s)] = {"media": round(float(mu), 1), "partidos": int(x["n"]), "min": round(float(x["min_pre"]), 1),
+                                               "sd": round(float(np.sqrt(mu + PARAMS[s]["alpha"] * mu * mu)), 2), "modelo": "A"}
+    return out
+
+
+def p_model_A(proj: dict | None, line, field: str) -> float | None:
+    if not proj:
+        return None
+    return round(p_over(proj["media"], line, PARAMS[field]["alpha"]), 4)

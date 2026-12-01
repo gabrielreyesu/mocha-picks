@@ -97,7 +97,7 @@ def attach(rows: list, games: list) -> list:
             if not r.get("day") and r["when"] and abs(pd.Timestamp(r["when"]) - pd.Timestamp(g["t"])) > pd.Timedelta(hours=36):
                 continue
             side = "home" if r["team"] == h else ("away" if r["team"] == a else None)
-            out.append({**r, "gid": g["id"], "side": side, "team_name": g["home"] if side == "home" else (g["away"] if side == "away" else None),
+            out.append({**r, "gid": g["id"], "side": side, "home_id": str(g.get("home_id")), "away_id": str(g.get("away_id")), "team_name": g["home"] if side == "home" else (g["away"] if side == "away" else None),
                         "logo": g.get("hlogo") if side == "home" else (g.get("alogo") if side == "away" else None),
                         "partido": f"{g['away']} en {g['home']}", "t": g["t"], "state": g.get("state", "pre")})
             break
@@ -207,10 +207,25 @@ def build(games: list, now=None, getter=None, hist: pd.DataFrame | None = None) 
         except Exception as ex:  # noqa: BLE001 - una serie que falla no detiene el resto
             print("AVISO Kalshi", s, type(ex).__name__)
     rows = attach(rows, games)
-    for r in rows:
-        if r["sport"] == "nba":
-            pr = projection(hist, r["player"], SERIES[r["series"]][2], r["t"])
-            r["proy"], r["p_modelo"] = pr, p_model(pr, r["line"])
+    nba = [r for r in rows if r["sport"] == "nba" and SERIES[r["series"]][2] in ("pts", "reb", "ast")]
+    if nba and hist is not None and "opp_id" in hist:
+        # modelo A (JUGADORES2_RESEARCH.md): minutos previstos × producción por minuto × rival. Solo informativo.
+        from .jugadores2 import p_model_A, project
+        q = [{"gid": r["gid"], "player": r["player"], "field": SERIES[r["series"]][2], "t": r["t"],
+              "team_id": r["home_id"] if r.get("side") == "home" else (r["away_id"] if r.get("side") == "away" else None),
+              "opp_id": r["away_id"] if r.get("side") == "home" else (r["home_id"] if r.get("side") == "away" else None)} for r in nba]
+        try:
+            proj = project(hist, q)
+        except Exception as ex:  # noqa: BLE001 - la proyección es informativa: si falla, los picks siguen
+            print("AVISO proyección de jugadores:", type(ex).__name__, ex); proj = {}
+        for r, x in zip(nba, q):
+            pr = proj.get((str(r["gid"]), r["player"], x["field"]))
+            r["proy"], r["p_modelo"] = pr, p_model_A(pr, r["line"], x["field"])
+    elif hist is not None:
+        for r in rows:
+            if r["sport"] == "nba":
+                pr = projection(hist, r["player"], SERIES[r["series"]][2], r["t"])
+                r["proy"], r["p_modelo"] = pr, p_model(pr, r["line"])
     picks = best_lines(rows)
     return {"updated": pd.Timestamp(now or pd.Timestamp.now(tz="UTC")).isoformat(), "picks": picks, "combis": combos(picks)}
 
@@ -236,7 +251,8 @@ def main():
     data = pagina.collect(score_getter=None)                   # incluye estado, logos y escudos de cada partido
     games = [g for g in data["games"] if g["sport"] in ("nba", "nfl")]
     try:
-        hist = nba_history(now=now)
+        from .jugadores2 import recent_rows
+        hist = recent_rows(now=now)                                 # modelo A (desde el 01/12/2026; antes, media de 10)
     except Exception as ex:  # noqa: BLE001
         print("AVISO historial NBA:", type(ex).__name__); hist = None
     out = build(games, now, hist=hist)

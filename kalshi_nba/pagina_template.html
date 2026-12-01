@@ -632,7 +632,7 @@ const STAT_TXT = {"Puntos": "puntos", "Rebotes": "rebotes", "Asistencias": "asis
   "Yardas de carrera": "yardas de carrera", "Yardas de recepción": "yardas de recepción", "Anota touchdown": "touchdown", "Marca gol": "gol"};
 const propTxt = p => p.stat === "Anota touchdown" ? "Anota touchdown" : p.stat === "Marca gol" ? "Marca gol" : `${p.line}+ ${STAT_TXT[p.stat] || p.stat}`;
 function playerRow(p) {
-  const pr = p.proy ? `Proyección: ${n1(p.proy.media)} (últ. ${p.proy.partidos}, ${n1(p.proy.min)} min)${p.p_modelo != null ? " · modelo " + pc(p.p_modelo) : ""}` : "";
+  const pr = p.proy ? `Proyección: ${n1(p.proy.media)} (${n1(p.proy.min)} min previstos, rival incluido)${p.p_modelo != null ? " · modelo " + pc(p.p_modelo) : ""}` : "";
   return `<div class="gl"><span class="sm">${p.logo ? `<img class="crest" src="${esc(p.logo)}" alt="" loading="lazy">` : ""}</span>
     <div style="min-width:0"><div class="o"><b>${esc(p.player)}</b> · ${esc(propTxt(p))}${mark(p.hit)}${p.valor != null ? ` <span class="m">(hizo ${n1(p.valor)})</span>` : ""}</div>
     <div class="m">${esc(p.partido)} · ${hhmm(p.t)}${pr ? " · " + esc(pr) : ""}</div></div>
