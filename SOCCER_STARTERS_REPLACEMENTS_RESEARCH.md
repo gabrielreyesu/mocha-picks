@@ -13,7 +13,7 @@ Research the user's question: **does a key starter's absence or replacement help
 
 For a uniquely matched player marked `Missing Fixture`, the report shows the historical role index and up to three same-position **possible cover players**, ranked by the same evidence. Without a verified starting XI they are clearly *unconfirmed candidates*. Even with a confirmed XI, exact-name mapping must be unambiguous before the alternative is called an observed starter. Questionable players remain uncertain, never automatically absent.
 
-Teams with missing, ambiguous or unavailable history retain an unknown role-burden signal rather than assigning a fictitious percentage. A positive `home_minus_away_absence_exposure` indicates more identified absences on the away side, **not** a percentage point advantage.
+Teams with missing, ambiguous or unavailable history retain an unknown role-burden signal rather than assigning a fictitious percentage. A positive `home_minus_away_absence_exposure` indicates more identified absences on the away side, **not** a percentage point advantage. A successfully matched injury feed with no confirmed absences records **0** exposure. Unlinked provider-team reports and unrecognized injury statuses remain unknown rather than being silently discarded; unavailable or unmatched coverage and unresolved confirmed absences also remain unknown.
 
 ## Prospective storage
 - `soccer_confirmed_lineups.jsonl` and `soccer_starter_impact.jsonl` are added to private `kalshi-ai-data`, restored and persisted every regular external-research run.

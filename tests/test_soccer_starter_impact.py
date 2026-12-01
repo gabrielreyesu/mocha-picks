@@ -111,6 +111,97 @@ class RoleImportanceTests(unittest.TestCase):
         r2=research_snapshot(p,past_games())
         self.assertIsNone(r2["home_minus_away_absence_exposure"])
 
+    def test_empty_matched_injury_feed_is_zero_but_unavailable_feed_is_unknown(self):
+        from kalshi_external.soccer_player_collect import join_vendor_injuries
+
+        # A successful provider fixture match with an empty injury response is
+        # a known zero, not missing coverage.
+        matched = join_vendor_injuries([fixture()], [vendor_fixture()], [])
+        self.assertEqual(matched, {"777": []})
+        p = preview()
+        p["provider_injury_context"] = matched["777"]
+        p["api_injury_coverage_confirmed"] = "777" in matched
+        known = research_snapshot(p, past_games())
+        self.assertTrue(known["availability_coverage_known"])
+        self.assertEqual(known["home_minus_away_absence_exposure"], 0.0)
+        self.assertEqual(
+            [team["absence_role_index_sum"] for team in known["teams"]],
+            [0.0, 0.0],
+        )
+
+        # Missing/unmatched provider coverage must remain unknown, not zero.
+        p["api_injury_coverage_confirmed"] = False
+        unknown = research_snapshot(p, past_games())
+        self.assertFalse(unknown["availability_coverage_known"])
+        self.assertIsNone(unknown["home_minus_away_absence_exposure"])
+        self.assertEqual(
+            [team["absence_role_index_sum"] for team in unknown["teams"]],
+            [None, None],
+        )
+
+    def test_confirmed_absence_on_unlinked_team_keeps_coverage_unknown(self):
+        p=preview()
+        # The player name is resolvable, but the provider team is not one of
+        # the fixture teams. This must not be mistaken for a known zero.
+        p["provider_injury_context"][0]["espn_team_id"]="99"
+        r=research_snapshot(p,past_games())
+        self.assertFalse(r["availability_coverage_known"])
+        self.assertIsNone(r["home_minus_away_absence_exposure"])
+        self.assertEqual(
+            [team["absence_role_index_sum"] for team in r["teams"]],
+            [None,None],
+        )
+
+    def test_unlinked_provider_team_report_is_not_silently_treated_as_zero(self):
+        from kalshi_external.soccer_player_collect import join_vendor_injuries
+
+        # A fixture can match uniquely while one injury row carries a team ID
+        # or team name that cannot be reconciled to either side.
+        for provider_team_id, team_name in (("999", "Other FC"), ("55", "Wrong Club")):
+            with self.subTest(provider_team_id=provider_team_id, team_name=team_name):
+                reports = [{
+                    "players": [{
+                        "fixture_id": "500",
+                        "provider_team_id": provider_team_id,
+                        "team": team_name,
+                        "provider_player_id": "9001",
+                        "player": "Star Forward",
+                        "availability": "reported_absent",
+                        "reason": "injury",
+                        "type": "Missing Fixture",
+                    }]
+                }]
+                matched = join_vendor_injuries([fixture()], [vendor_fixture()], reports)
+                self.assertIn("777", matched)
+                self.assertEqual(matched["777"][0]["identity_match"], "unlinked_provider_team")
+
+                p = preview()
+                p["provider_injury_context"] = matched["777"]
+                p["api_injury_coverage_confirmed"] = True
+                result = research_snapshot(p, past_games())
+                self.assertFalse(result["availability_coverage_known"])
+                self.assertIsNone(result["home_minus_away_absence_exposure"])
+                self.assertEqual(len(result["unlinked_provider_reports"]), 1)
+
+    def test_unknown_provider_status_does_not_become_known_zero(self):
+        p = preview()
+        p["provider_injury_context"] = [{
+            "espn_team_id": "10",
+            "player": "Star Forward",
+            "type": "Unrecognized status",
+            "availability": "unknown_provider_status",
+            "provider_team_id": "55",
+            "provider_player_id": "9001",
+        }]
+        result = research_snapshot(p, past_games())
+        self.assertFalse(result["availability_coverage_known"])
+        self.assertIsNone(result["home_minus_away_absence_exposure"])
+        self.assertEqual(len(result["unknown_provider_status_reports"]), 1)
+        self.assertEqual(
+            result["teams"][0]["unresolved_provider_reports"][0]["matching_confidence"],
+            "unknown_provider_status",
+        )
+
     def test_no_minutes_stays_unevaluable_not_fictitious(self):
         games=past_games()
         for g in games:
