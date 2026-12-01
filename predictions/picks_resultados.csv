@@ -3008,3 +3008,23 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-01,club,401932937,Goles,Más de 2.5,0.682,modelo,1
 2026-12-01,club,401932937,Goles (línea segura),Más de 1.5,0.858,modelo,1
 2026-12-01,club,401932937,Ambos anotan,Sí,0.5639,modelo,1
+2026-12-01,club,401932935,Ganador,Bayern Munich,0.7785,casas + modelo,1
+2026-12-01,club,401932935,Doble oportunidad,Bayern Munich o empate,0.9089,casas + modelo,1
+2026-12-01,club,401932935,Goles,Más de 2.5,0.8651,modelo,1
+2026-12-01,club,401932935,Goles (línea segura),Más de 1.5,0.9253,modelo,1
+2026-12-01,club,401932935,Ambos anotan,Sí,0.6072,modelo,1
+2026-12-01,club,401932915,Ganador,Borussia Mönchengladbach,0.6255,casas + modelo,0
+2026-12-01,club,401932915,Doble oportunidad,Borussia Mönchengladbach o empate,0.8295,casas + modelo,0
+2026-12-01,club,401932915,Goles,Más de 2.5,0.5775,casas + modelo,1
+2026-12-01,club,401932915,Goles (línea segura),Más de 1.5,0.8425,modelo,1
+2026-12-01,club,401932915,Ambos anotan,Sí,0.6368,modelo,1
+2026-12-01,liga,560668,Ganador,Coventry,0.5182,modelo,1
+2026-12-01,liga,560668,Doble oportunidad,Coventry o empate,0.7615,modelo,1
+2026-12-01,liga,560668,Goles,Más de 2.5,0.6182,modelo,0
+2026-12-01,liga,560668,Goles (línea segura),Más de 1.5,0.8258,modelo,1
+2026-12-01,liga,560668,Ambos anotan,Sí,0.5835,modelo,0
+2026-12-01,club,401912257,Ganador,Internazionale,0.8291,casas + modelo,1
+2026-12-01,club,401912257,Doble oportunidad,Internazionale o empate,0.9439,casas + modelo,1
+2026-12-01,club,401912257,Goles,Más de 2.5,0.5913,casas + modelo,0
+2026-12-01,club,401912257,Goles (línea segura),Más de 1.5,0.8825,modelo,0
+2026-12-01,club,401912257,Ambos anotan,Sí,0.5732,modelo,0
