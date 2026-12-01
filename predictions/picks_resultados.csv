@@ -2965,3 +2965,32 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-11-30,liga,401885391,Goles,Más de 2.5,0.5002,casas + modelo,0
 2026-11-30,liga,401885391,Goles (línea segura),Más de 1.5,0.7049,modelo,1
 2026-11-30,liga,401885391,Ambos anotan,No,0.5336,modelo,0
+2026-11-30,nba,401910061,Ganador,Charlotte Hornets,0.5784,Kalshi + casas + modelo,1
+2026-11-30,nba,401910061,Hándicap,Charlotte Hornets gana por más de 3.5,0.5,casas,1
+2026-11-30,nba,401910061,Total de puntos,Menos de 214.5,0.5223,casas,0
+2026-11-30,nba,401910061,Puntos (línea segura),Más de 200.5,0.7662,casas,1
+2026-11-30,nba,401910062,Ganador,Detroit Pistons,0.6306,Kalshi + casas + modelo,1
+2026-11-30,nba,401910062,Hándicap,Detroit Pistons gana por más de 4.5,0.5,casas,1
+2026-11-30,nba,401910062,Total de puntos,Más de 219.5,0.5,casas,0
+2026-11-30,nba,401910062,Puntos (línea segura),Más de 205.5,0.7829,casas,1
+2026-11-30,nba,401910063,Ganador,Oklahoma City Thunder,0.7592,Kalshi + casas + modelo,1
+2026-11-30,nba,401910063,Hándicap,Oklahoma City Thunder gana por más de 9.5,0.5,casas,0
+2026-11-30,nba,401910063,Hándicap seguro,Oklahoma City Thunder gana por más de 1.5,0.7248,casas,1
+2026-11-30,nba,401910063,Total de puntos,Menos de 226.5,0.5223,casas,1
+2026-11-30,nba,401910063,Puntos (línea segura),Más de 212.5,0.7662,casas,0
+2026-11-30,nba,401910064,Ganador,Houston Rockets,0.645,Kalshi + casas + modelo,1
+2026-11-30,nba,401910064,Hándicap,Houston Rockets gana por más de 5.5,0.5,casas,0
+2026-11-30,nba,401910064,Total de puntos,Más de 221.5,0.5,casas,0
+2026-11-30,nba,401910064,Puntos (línea segura),Más de 207.5,0.7829,casas,1
+2026-11-30,nba,401910065,Ganador,Boston Celtics,0.571,Kalshi + casas + modelo,1
+2026-11-30,nba,401910065,Hándicap,Boston Celtics gana por más de 2.5,0.5,casas,1
+2026-11-30,nba,401910065,Total de puntos,Menos de 219.5,0.5223,casas,0
+2026-11-30,nba,401910065,Puntos (línea segura),Más de 205.5,0.7662,casas,1
+2026-11-30,nba,401910066,Ganador,San Antonio Spurs,0.7657,Kalshi + casas + modelo,0
+2026-11-30,nba,401910066,Hándicap,San Antonio Spurs gana por más de 6.5,0.5297,casas,0
+2026-11-30,nba,401910066,Total de puntos,Más de 228.5,0.5,casas,1
+2026-11-30,nba,401910066,Puntos (línea segura),Más de 214.5,0.7829,casas,1
+2026-11-30,nfl,401873094,Ganador,Tampa Bay Buccaneers,0.6133,Kalshi + casas + modelo,0
+2026-11-30,nfl,401873094,Hándicap,Tampa Bay Buccaneers gana por más de 3.5,0.5,casas,0
+2026-11-30,nfl,401873094,Total de puntos,Más de 43.5,0.5,casas,1
+2026-11-30,nfl,401873094,Puntos (línea segura),Más de 34.5,0.7556,casas,1
