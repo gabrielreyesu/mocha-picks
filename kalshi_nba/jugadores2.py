@@ -61,23 +61,28 @@ def pregame(pg: pd.DataFrame) -> pd.DataFrame:
     allow = defaultdict(lambda: defaultdict(float)); wallow = defaultdict(float)
     L = {"rate": {s: 0.0 for s in STATS}, "min": 0.0, "team_game": {s: 0.0 for s in STATS}, "n_tg": 0}
     out = []
-    for e, gm in pg.groupby("event_id", sort=False):
+    # Bloques por DÍA (hora del Este): todos los partidos de un día se prevén con el estado anterior a ese día y sus
+    # resultados se incorporan después. Así ningún partido ve el resultado de otro que se juega a la vez o que aún no
+    # había terminado al empezar el suyo (revisión de ChatGPT en el PR #83).
+    day = pd.to_datetime(pg["t"], utc=True).dt.tz_convert("America/New_York").dt.date
+    for _, block in pg.groupby(day, sort=True):
         lg_rate = {s: (L["rate"][s] / L["min"] if L["min"] > 0 else {"pts": 0.47, "reb": 0.18, "ast": 0.11}[s]) for s in STATS}
         lg_tg = {s: (L["team_game"][s] / L["n_tg"] if L["n_tg"] else {"pts": 113.0, "reb": 44.0, "ast": 26.0}[s]) for s in STATS}
-        team_tot = gm.groupby("team_id")["pid"].apply(lambda x: sum(ppg[p] for p in x)).to_dict()
-        team_out = gm[gm["out"]].groupby("team_id")["pid"].apply(lambda x: sum(ppg[p] for p in x)).to_dict()
-        for r in gm.itertuples():
-            row = {"event_id": e, "t": r.t, "pid": r.pid, "name": r.name, "played": r.played, "n": ngames[r.pid],
-                   "min_pre": mins[r.pid] / nmin[r.pid] if nmin[r.pid] else np.nan,
-                   "out_share": team_out.get(r.team_id, 0.0) / team_tot[r.team_id] if team_tot.get(r.team_id) else 0.0}
-            for s in STATS:
-                rate = (S[r.pid][s] + PRIOR_MIN * lg_rate[s]) / (M[r.pid] + PRIOR_MIN)
-                opp = (allow[r.opp_id][s] / wallow[r.opp_id]) / lg_tg[s] if wallow[r.opp_id] else 1.0
-                row[f"mu_{s}"] = row["min_pre"] * rate * opp
-                row[s] = getattr(r, s)
-            out.append(row)
-        # actualizar con el resultado del partido
-        for r in gm[gm["played"]].itertuples():
+        for e, gm in block.groupby("event_id", sort=False):
+            team_tot = gm.groupby("team_id")["pid"].apply(lambda x: sum(ppg[p] for p in x)).to_dict()
+            team_out = gm[gm["out"]].groupby("team_id")["pid"].apply(lambda x: sum(ppg[p] for p in x)).to_dict()
+            for r in gm.itertuples():
+                row = {"event_id": e, "t": r.t, "pid": r.pid, "name": r.name, "played": r.played, "n": ngames[r.pid],
+                       "min_pre": mins[r.pid] / nmin[r.pid] if nmin[r.pid] else np.nan,
+                       "out_share": team_out.get(r.team_id, 0.0) / team_tot[r.team_id] if team_tot.get(r.team_id) else 0.0}
+                for s in STATS:
+                    rate = (S[r.pid][s] + PRIOR_MIN * lg_rate[s]) / (M[r.pid] + PRIOR_MIN)
+                    opp = (allow[r.opp_id][s] / wallow[r.opp_id]) / lg_tg[s] if wallow[r.opp_id] else 1.0
+                    row[f"mu_{s}"] = row["min_pre"] * rate * opp
+                    row[s] = getattr(r, s)
+                out.append(row)
+        # actualizar con los resultados de TODOS los partidos del día, solo después de prever el día entero
+        for r in block[block["played"]].itertuples():
             mins[r.pid] = D_MIN * mins[r.pid] + r.min; nmin[r.pid] = D_MIN * nmin[r.pid] + 1
             M[r.pid] = D_RATE * M[r.pid] + r.min
             for s in STATS:
@@ -88,7 +93,7 @@ def pregame(pg: pd.DataFrame) -> pd.DataFrame:
             ppg[r.pid] = D_RATE * ppg[r.pid] + (1 - D_RATE) * (r.pts if not np.isnan(r.pts) else 0.0)
             ngames[r.pid] += 1
             L["min"] += r.min
-        for team, tg in gm[gm["played"]].groupby("team_id"):
+        for (e, team), tg in block[block["played"]].groupby(["event_id", "team_id"]):
             opp = tg["opp_id"].iloc[0]
             for s in STATS:
                 allow[opp][s] = D_OPP * allow[opp][s] + tg[s].sum()
