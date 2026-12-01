@@ -1701,3 +1701,12 @@ snapshot_utc,event_id,kickoff_utc,home,away,p_base,p_lineup,lineup_gs,abs_gs,out
 2026-12-01T00:45:51.113077+00:00,401910073,2026-12-02T02:00Z,Phoenix Suns,LA Clippers,0.71719,0.71892,-0.341,4.704,,,3,1514.0
 2026-12-01T00:45:51.113077+00:00,401910075,2026-12-02T03:00Z,Golden State Warriors,Utah Jazz,0.68669,0.6671,-0.979,0.999,Stephen Curry,,5,1574.0
 2026-12-01T00:45:51.113077+00:00,401910074,2026-12-02T04:00Z,Portland Trail Blazers,Minnesota Timberwolves,0.55169,0.57698,1.535,1.5,Yang Hansen; Damian Lillard,Jaylen Clark; LaMelo Ball,5,1634.0
+2026-12-01T02:54:52.463506+00:00,401910067,2026-12-01T03:00Z,Sacramento Kings,New Orleans Pelicans,0.51799,0.41168,-4.227,-11.217,Zach LaVine,Dejounte Murray; Herbert Jones; Yves Missi; Trey Murphy III,2,5.0
+2026-12-01T02:54:52.463506+00:00,401910068,2026-12-02T00:00Z,Cleveland Cavaliers,Indiana Pacers,0.75988,0.75224,-0.708,4.104,Evan Mobley,,4,1265.0
+2026-12-01T02:54:52.463506+00:00,401910069,2026-12-02T00:00Z,Philadelphia 76ers,Memphis Grizzlies,0.5846,0.60603,0.705,2.109,Jaylen Brown; Dean Wade,Cameron Boozer; GG Jackson; Jerami Grant; Zach Edey,3,1265.0
+2026-12-01T02:54:52.463506+00:00,401910070,2026-12-02T00:30Z,Miami Heat,Atlanta Hawks,0.52008,0.57068,-0.259,5.734,,CJ McCollum; Jock Landale,3,1295.0
+2026-12-01T02:54:52.463506+00:00,401910071,2026-12-02T01:00Z,Chicago Bulls,New York Knicks,0.32101,0.34368,-0.365,-2.33,Norman Powell; Caleb Wilson,Andre Drummond,0,1325.0
+2026-12-01T02:54:52.463506+00:00,401910072,2026-12-02T01:30Z,Houston Rockets,Toronto Raptors,0.74065,0.73748,-2.391,6.137,Isaiah Crawford,RJ Barrett,1,1355.0
+2026-12-01T02:54:52.463506+00:00,401910073,2026-12-02T02:00Z,Phoenix Suns,LA Clippers,0.71719,0.7189,-0.34,4.704,,,3,1385.0
+2026-12-01T02:54:52.463506+00:00,401910075,2026-12-02T03:00Z,Golden State Warriors,Utah Jazz,0.68677,0.65039,-2.277,-0.299,Stephen Curry,Svi Mykhailiuk,5,1445.0
+2026-12-01T02:54:52.463506+00:00,401910074,2026-12-02T04:00Z,Portland Trail Blazers,Minnesota Timberwolves,0.55172,0.57702,1.536,1.5,Damian Lillard; Yang Hansen,Jaylen Clark; LaMelo Ball,5,1505.0
