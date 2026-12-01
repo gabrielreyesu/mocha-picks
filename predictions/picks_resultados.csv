@@ -2994,3 +2994,7 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-11-30,nfl,401873094,Hándicap,Tampa Bay Buccaneers gana por más de 3.5,0.5,casas,0
 2026-11-30,nfl,401873094,Total de puntos,Más de 43.5,0.5,casas,1
 2026-11-30,nfl,401873094,Puntos (línea segura),Más de 34.5,0.7556,casas,1
+2026-11-30,nba,401910067,Ganador,New Orleans Pelicans,0.5455,Kalshi + casas + modelo,1
+2026-11-30,nba,401910067,Hándicap,New Orleans Pelicans gana por más de 1.5,0.5,casas,1
+2026-11-30,nba,401910067,Total de puntos,Menos de 232.5,0.5223,casas,1
+2026-11-30,nba,401910067,Puntos (línea segura),Más de 218.5,0.7662,casas,0
