@@ -137,13 +137,20 @@ def _ece(p, y, bins=10):
     return float(sum(abs(p[idx == b].mean() - y[idx == b].mean()) * (idx == b).sum() for b in range(bins) if (idx == b).any()) / len(p))
 
 
-def main():
+def main(argv=None):
+    import argparse
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--hasta", default=None, help="última fecha de picks evaluados (AAAA-MM-DD)")
+    ap.add_argument("--salida", default="reports/jugadores2.json")
+    a = ap.parse_args(argv)
     from sklearn.linear_model import LogisticRegression
     from kalshi_nba.backtest import paired_bootstrap
     pre = pregame(player_games())
     par = fit(pre)
     k = pd.read_csv("predictions/jugadores_resultados.csv", dtype={"gid": str})
     k = k[(k["sport"] == "nba") & k["stat"].isin(STAT_NAME)].copy()
+    if a.hasta:
+        k = k[k["fecha"] <= a.hasta]
     k["s"] = k["stat"].map(STAT_NAME)
     key = pre.assign(event_id=pre["event_id"].astype(str)).set_index(["event_id", "name"])
     key = key[~key.index.duplicated()]
@@ -184,7 +191,7 @@ def main():
     res["veredicto"] = {"A_sustituye_a_la_antigua": res["A_frente_a_antigua"]["ic95_inf"] > 0,
                         "combinacion_aporta": res["combinacion"]["mejora"]["ic95_inf"] > 0}
     Path("reports").mkdir(exist_ok=True)
-    Path("reports/jugadores2.json").write_text(json.dumps(res, ensure_ascii=False, indent=1, default=str), encoding="utf-8")
+    Path(a.salida).write_text(json.dumps(res, ensure_ascii=False, indent=1, default=str), encoding="utf-8")
     print(json.dumps(res, ensure_ascii=False, indent=1, default=str))
 
 

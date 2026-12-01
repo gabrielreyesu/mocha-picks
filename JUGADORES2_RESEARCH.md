@@ -101,3 +101,33 @@ falta, y queda como idea nueva:
 1. dispersión por jugador o por rol;
 2. calibrar con las propias líneas de Kalshi cuando haya varios meses de historial de precios;
 3. la lista oficial de bajas a la hora del precio.
+
+**Segunda revisión de ChatGPT (30/11/2026): fuga entre partidos simultáneos.** ChatGPT demostró, con un ejemplo
+sintético, que `pregame()` actualizaba el estado al terminar cada partido, así que un partido que empezaba a la misma
+hora (o que todavía no había terminado) podía influir en la previsión de otro. Tenía razón.
+
+**Corrección (01/12/2026).** Ahora se prevén todos los partidos de un mismo día (hora del Este) con el estado anterior a
+ese día, y sus resultados se incorporan solo después. Es más estricto que agrupar por hora exacta, porque un partido de
+las 19:00 tampoco ha terminado cuando empieza uno de las 20:00. Hay dos pruebas nuevas:
+- **invariancia:** cambiar el box score de otro partido del mismo día, a la misma hora o más temprano, no cambia la
+  previsión;
+- **control positivo:** el día siguiente sí ve esos resultados.
+
+Se volvió a ejecutar con la misma muestra (`--hasta 2026-11-24`). **Todos los números coinciden** con los de arriba
+(la mayor diferencia está en el sexto decimal), así que la conclusión registrada no cambia. Casi todos los partidos
+NBA de un día empiezan a horas parecidas, y la fuga solo movía las medias de la liga.
+
+**Datos nuevos (descriptivo, no sustituye al veredicto registrado).** Desde la primera ejecución se resolvieron 5 días
+más de picks (25–30/11), que el modelo nunca había visto. Con los 13 días (n = 4.201):
+
+| Comparación | Mejora log loss | IC95% por fecha |
+|---|---|---|
+| A frente a la proyección antigua | **+0,015** | **[+0,004; +0,024]** |
+| Brecha A frente a Kalshi | −0,097 | [−0,116; −0,081] (antigua −0,112) |
+| Kalshi + A frente a Kalshi recalibrado (n = 2.362, 7 fechas) | −0,0007 | [−0,0017; −0,0000] (empeora) |
+
+Con más datos, el modelo A **sí mejora con seguridad a la media de 10 partidos**. Según el protocolo, eso bastaría
+para mostrarlo en la página como dato informativo en lugar de la proyección antigua. **No se hace en este PR:** el
+veredicto pre-registrado sobre la muestra original fue negativo y los 5 días extra no estaban fijados de antemano.
+Se propone al dueño como paso siguiente, ya que solo cambia un número informativo y ningún pick. Combinado con Kalshi
+sigue sin aportar (incluso empeora un poco), así que el precio publicado no cambia.
