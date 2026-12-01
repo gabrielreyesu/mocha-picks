@@ -166,29 +166,45 @@ def join_vendor_injuries(espn_fixtures, api_fixtures, reports):
         injuries=[]
         for report in reports:
             for player in report.get("players") or []:
-                if str(player["fixture_id"])!=vendor["fixture_id"]:
+                if str(player.get("fixture_id") or "")!=vendor["fixture_id"]:
                     continue
                 allowed={
                     vendor["home_provider_id"]:vendor["home"],
                     vendor["away_provider_id"]:vendor["away"],
                 }
-                if player["provider_team_id"] not in allowed:
-                    continue
-                if canonical_name(player["team"])!=canonical_name(allowed[player["provider_team_id"]]):
+                provider_team_id=str(player.get("provider_team_id") or "")
+                provider_team=str(player.get("team") or "")
+                if (provider_team_id not in allowed or
+                        canonical_name(provider_team)!=canonical_name(allowed[provider_team_id])):
+                    # Do not silently discard a report for this fixture. If it
+                    # describes a possible absence but its side cannot be
+                    # verified, downstream coverage must remain unknown.
+                    injuries.append({
+                        "espn_team_id":"",
+                        "player":str(player.get("player") or ""),
+                        "provider_player_id":str(player.get("provider_player_id") or ""),
+                        "provider_team_id":provider_team_id,
+                        "provider_team":provider_team,
+                        "availability":player.get("availability"),
+                        "reason":player.get("reason"),
+                        "type":player.get("type"),
+                        "source":"API-Football",
+                        "identity_match":"unlinked_provider_team",
+                    })
                     continue
                 # Verified fixture side identifies TEAM only. Athlete ID
                 # remains provider-specific and must never be equated to ESPN.
                 espn_team_id=(str(event["home_id"]) if
-                              player["provider_team_id"]==vendor["home_provider_id"]
+                              provider_team_id==vendor["home_provider_id"]
                               else str(event["away_id"]))
                 injuries.append({
                     "espn_team_id":espn_team_id,
-                    "player":player["player"],
-                    "provider_player_id":player["provider_player_id"],
-                    "provider_team_id":player["provider_team_id"],
-                    "availability":player["availability"],
-                    "reason":player["reason"],
-                    "type":player["type"],
+                    "player":player.get("player",""),
+                    "provider_player_id":player.get("provider_player_id",""),
+                    "provider_team_id":provider_team_id,
+                    "availability":player.get("availability"),
+                    "reason":player.get("reason",""),
+                    "type":player.get("type",""),
                     "source":"API-Football",
                     "identity_match":"unverified_cross_provider_player",
                 })

@@ -16,7 +16,7 @@ Estados: ⬜ pendiente · 🔄 en curso · ✅ hecho (aporta) · ❌ hecho (no a
 | 1 | Eficiencia ofensiva/defensiva y ritmo desde las estadísticas de cada partido (box score), en vez de solo puntos | NBA | Mide la calidad real mejor que el Elo; puede cerrar la brecha | ❌ no aporta (EFICIENCIA_RESEARCH.md) |
 | 2 | Tiros y tiros a puerta como «xG aproximado» del equipo (ESPN), como variables del modelo de fútbol | fútbol | Los goles tienen mucho azar; los tiros predicen mejor la fuerza | ✅ aporta al modelo (−18% de brecha); en sombra (TIROS_RESEARCH.md) |
 | 3 | Modelado del empate (Dixon-Coles / inflación de empates) por liga | fútbol | El 1X2 depende mucho de acertar el empate | ❌ sin efecto (EMPATES_RESEARCH.md) |
-| 4 | Ventaja de local variable por liga y por temporada (post-COVID) | todos | La ventaja de local cambió en los últimos años | ⬜ |
+| 4 | Ventaja de local variable por liga y por temporada (post-COVID) | todos | La ventaja de local cambió en los últimos años | ❌ 5 grandes: sin efecto, el modelo ya la sigue (LOCALIA_RESEARCH.md) |
 | 5 | Ajuste de K y de la ventaja de local del Elo por liga (walk-forward) | fútbol | Hoy se usa una configuración común | ⬜ |
 | 6 | Impacto de lesiones ponderado por minutos y +/- del jugador dentro del modelo (no solo en sombra) | NBA | Es lo que hoy solo sabe el mercado | ⏳ sombra de alineaciones (30/200) |
 | 7 | QB titular dentro del combinador NFL | NFL | La sombra va mejorando | ⏳ sombra QB (12/200) |

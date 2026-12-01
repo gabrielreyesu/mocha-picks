@@ -1559,3 +1559,1442 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-11-25,club,401915378,Goles,Más de 2.5,0.8375,modelo,1
 2026-11-25,club,401915378,Goles (línea segura),Más de 1.5,0.9441,modelo,1
 2026-11-25,club,401915378,Ambos anotan,Sí,0.5333,modelo,1
+2026-11-25,club,401915293,Ganador,Villarreal,0.4467,Kalshi + casas + modelo,1
+2026-11-25,club,401915293,Doble oportunidad,Slavia Prague o Villarreal (no empate),0.7469,Kalshi + casas + modelo,1
+2026-11-25,club,401915293,Goles,Más de 2.5,0.6125,casas + modelo,0
+2026-11-25,club,401915293,Goles (línea segura),Más de 1.5,0.7881,modelo,0
+2026-11-25,club,401915293,Ambos anotan,Sí,0.5634,modelo,0
+2026-11-25,liga,401899537,Ganador,Cremonese,0.5172,casas + modelo,0
+2026-11-25,liga,401899537,Doble oportunidad,Cremonese o empate,0.786,casas + modelo,0
+2026-11-25,liga,401899537,Goles,Menos de 2.5,0.5136,casas + modelo,1
+2026-11-25,liga,401899537,Goles (línea segura),Más de 1.5,0.737,modelo,0
+2026-11-25,liga,401899537,Ambos anotan,Sí,0.5064,modelo,0
+2026-11-25,liga,401899534,Ganador,Mantova,0.6165,casas + modelo,1
+2026-11-25,liga,401899534,Doble oportunidad,Mantova o empate,0.8442,casas + modelo,1
+2026-11-25,liga,401899534,Goles,Más de 2.5,0.5241,casas + modelo,1
+2026-11-25,liga,401899534,Goles (línea segura),Más de 1.5,0.7488,modelo,1
+2026-11-25,liga,401899534,Ambos anotan,Sí,0.5149,modelo,0
+2026-11-25,liga,401899533,Ganador,Sampdoria,0.4008,casas + modelo,1
+2026-11-25,liga,401899533,Doble oportunidad,Sampdoria o empate,0.7042,casas + modelo,1
+2026-11-25,liga,401899533,Goles,Menos de 2.5,0.5317,casas + modelo,0
+2026-11-25,liga,401899533,Goles (línea segura),Más de 1.5,0.7235,modelo,1
+2026-11-25,liga,401899533,Ambos anotan,No,0.5045,modelo,0
+2026-11-25,liga,401899531,Ganador,Pisa,0.3769,casas + modelo,0
+2026-11-25,liga,401899531,Doble oportunidad,Pisa o Modena (no empate),0.7231,casas + modelo,0
+2026-11-25,liga,401899531,Goles,Más de 2.5,0.5523,casas + modelo,0
+2026-11-25,liga,401899531,Goles (línea segura),Más de 1.5,0.7789,modelo,1
+2026-11-25,liga,401899531,Ambos anotan,Sí,0.5856,modelo,1
+2026-11-25,liga,401880139,Ganador,Birmingham City,0.4368,casas + modelo,1
+2026-11-25,liga,401880139,Doble oportunidad,Burnley o Birmingham City (no empate),0.7419,casas + modelo,1
+2026-11-25,liga,401880139,Goles,Más de 2.5,0.5406,casas + modelo,0
+2026-11-25,liga,401880139,Goles (línea segura),Más de 1.5,0.797,modelo,1
+2026-11-25,liga,401880139,Ambos anotan,Sí,0.5746,modelo,0
+2026-11-25,liga,401880137,Ganador,Blackburn Rovers,0.369,casas + modelo,1
+2026-11-25,liga,401880137,Doble oportunidad,Watford o Blackburn Rovers (no empate),0.7202,casas + modelo,1
+2026-11-25,liga,401880137,Goles,Menos de 2.5,0.5206,casas + modelo,1
+2026-11-25,liga,401880137,Goles (línea segura),Más de 1.5,0.7543,modelo,0
+2026-11-25,liga,401880137,Ambos anotan,Sí,0.5253,modelo,0
+2026-11-25,liga,401880140,Ganador,West Bromwich Albion,0.5073,casas + modelo,1
+2026-11-25,liga,401880140,Doble oportunidad,West Bromwich Albion o empate,0.7588,casas + modelo,1
+2026-11-25,liga,401880140,Goles,Más de 2.5,0.5402,casas + modelo,1
+2026-11-25,liga,401880140,Goles (línea segura),Más de 1.5,0.7676,modelo,1
+2026-11-25,liga,401880140,Ambos anotan,Sí,0.5698,modelo,1
+2026-11-25,club,401915375,Ganador,Fenerbahce,0.3734,Kalshi + casas + modelo,1
+2026-11-25,club,401915375,Doble oportunidad,Shakhtar Donetsk o Fenerbahce (no empate),0.7312,Kalshi + casas + modelo,1
+2026-11-25,club,401915375,Goles,Más de 2.5,0.5284,casas + modelo,0
+2026-11-25,club,401915375,Goles (línea segura),Más de 1.5,0.799,modelo,0
+2026-11-25,club,401915375,Ambos anotan,Sí,0.5934,modelo,0
+2026-11-25,club,401915376,Ganador,Internazionale,0.7347,Kalshi + casas + modelo,1
+2026-11-25,club,401915376,Doble oportunidad,Internazionale o empate,0.8847,Kalshi + casas + modelo,1
+2026-11-25,club,401915376,Goles,Más de 2.5,0.6221,modelo,0
+2026-11-25,club,401915376,Goles (línea segura),Más de 1.5,0.8365,modelo,1
+2026-11-25,club,401915376,Ambos anotan,Sí,0.5735,modelo,0
+2026-11-25,club,401915291,Ganador,Atlético Madrid,0.8975,Kalshi + casas + modelo,1
+2026-11-25,club,401915291,Doble oportunidad,Atlético Madrid o empate,0.9637,Kalshi + casas + modelo,1
+2026-11-25,club,401915291,Goles,Más de 2.5,0.6311,modelo,0
+2026-11-25,club,401915291,Goles (línea segura),Más de 1.5,0.8584,modelo,1
+2026-11-25,club,401915291,Ambos anotan,Sí,0.6159,modelo,0
+2026-11-25,liga,401880138,Ganador,Stoke City,0.473,casas + modelo,1
+2026-11-25,liga,401880138,Doble oportunidad,Stoke City o empate,0.744,casas + modelo,1
+2026-11-25,liga,401880138,Goles,Menos de 2.5,0.5357,casas + modelo,0
+2026-11-25,liga,401880138,Goles (línea segura),Más de 1.5,0.7501,modelo,1
+2026-11-25,liga,401880138,Ambos anotan,Sí,0.5474,modelo,1
+2026-11-25,club,401915374,Ganador,Paris Saint-Germain,0.7009,casas + modelo,0
+2026-11-25,club,401915374,Doble oportunidad,Paris Saint-Germain o empate,0.8693,casas + modelo,1
+2026-11-25,club,401915374,Goles,Más de 2.5,0.7266,modelo,1
+2026-11-25,club,401915374,Goles (línea segura),Más de 1.5,0.9093,modelo,1
+2026-11-25,club,401915374,Ambos anotan,Sí,0.6444,modelo,1
+2026-11-25,club,401915292,Ganador,Liverpool,0.608,Kalshi + casas + modelo,1
+2026-11-25,club,401915292,Doble oportunidad,Club Brugge o Liverpool (no empate),0.8086,Kalshi + casas + modelo,1
+2026-11-25,club,401915292,Goles,Más de 2.5,0.6114,modelo,1
+2026-11-25,club,401915292,Goles (línea segura),Más de 1.5,0.85,modelo,1
+2026-11-25,club,401915292,Ambos anotan,Sí,0.6388,modelo,0
+2026-11-25,club,401915377,Ganador,Bayern Munich,0.6704,Kalshi + casas + modelo,0
+2026-11-25,club,401915377,Doble oportunidad,Bayern Munich o empate,0.8728,Kalshi + casas + modelo,0
+2026-11-25,club,401915377,Goles,Más de 2.5,0.5612,casas + modelo,1
+2026-11-25,club,401915377,Goles (línea segura),Más de 1.5,0.8535,modelo,1
+2026-11-25,club,401915377,Ambos anotan,Sí,0.561,modelo,1
+2026-11-25,club,401915373,Ganador,Manchester United,0.3925,Kalshi + casas + modelo,0
+2026-11-25,club,401915373,Doble oportunidad,Sporting CP o Manchester United (no empate),0.7525,Kalshi + casas + modelo,0
+2026-11-25,club,401915373,Goles,Más de 2.5,0.5395,modelo,1
+2026-11-25,club,401915373,Goles (línea segura),Más de 1.5,0.7839,modelo,1
+2026-11-25,club,401915373,Ambos anotan,Sí,0.5726,modelo,1
+2026-11-25,nba,401909317,Ganador,Miami Heat,0.5171,Kalshi + casas + modelo,0
+2026-11-25,nba,401909317,Hándicap,Miami Heat gana por más de 1.5,0.5,casas,0
+2026-11-25,nba,401909317,Total de puntos,Menos de 238.5,0.5223,casas,1
+2026-11-25,nba,401909317,Puntos (línea segura),Más de 224.5,0.7662,casas,0
+2026-11-25,liga,401841319,Ganador,Atlético-MG,0.3699,casas + modelo,0
+2026-11-25,liga,401841319,Doble oportunidad,Atlético-MG o Corinthians (no empate),0.7111,casas + modelo,0
+2026-11-25,liga,401841319,Goles,Menos de 2.5,0.5605,casas + modelo,1
+2026-11-25,liga,401841319,Goles (línea segura),Más de 1.5,0.7236,modelo,1
+2026-11-25,liga,401841319,Ambos anotan,Sí,0.5034,modelo,1
+2026-11-25,liga,401933757,Ganador,Boca Juniors,0.6961,casas + modelo,1
+2026-11-25,liga,401933757,Doble oportunidad,Boca Juniors o empate,0.8929,casas + modelo,1
+2026-11-25,liga,401933757,Goles,Menos de 2.5,0.5302,casas + modelo,1
+2026-11-25,liga,401933757,Goles (línea segura),Más de 1.5,0.7742,modelo,1
+2026-11-25,liga,401933757,Ambos anotan,Sí,0.5162,modelo,0
+2026-11-25,nba,401909318,Ganador,Charlotte Hornets,0.6218,Kalshi + casas + modelo,0
+2026-11-25,nba,401909318,Hándicap,Charlotte Hornets gana por más de 4.5,0.5,casas,0
+2026-11-25,nba,401909318,Total de puntos,Menos de 218.5,0.5223,casas,1
+2026-11-25,nba,401909318,Puntos (línea segura),Más de 204.5,0.7662,casas,1
+2026-11-25,nba,401909319,Ganador,New York Knicks,0.6156,Kalshi + casas + modelo,1
+2026-11-25,nba,401909319,Hándicap,New York Knicks gana por más de 4.5,0.5,casas,1
+2026-11-25,nba,401909319,Total de puntos,Menos de 222.5,0.5223,casas,0
+2026-11-25,nba,401909319,Puntos (línea segura),Más de 208.5,0.7662,casas,1
+2026-11-25,liga,401931986,Ganador,Toluca,0.6967,casas + modelo,1
+2026-11-25,liga,401931986,Doble oportunidad,Toluca o empate,0.8675,casas + modelo,1
+2026-11-25,liga,401931986,Goles,Más de 2.5,0.5891,casas + modelo,0
+2026-11-25,liga,401931986,Goles (línea segura),Más de 1.5,0.8739,modelo,1
+2026-11-25,liga,401931986,Ambos anotan,Sí,0.6345,modelo,0
+2026-11-25,nba,401909320,Ganador,Oklahoma City Thunder,0.549,Kalshi + casas + modelo,0
+2026-11-25,nba,401909320,Hándicap,Oklahoma City Thunder gana por más de 2.5,0.5,casas,0
+2026-11-25,nba,401909320,Total de puntos,Menos de 224.5,0.5223,casas,1
+2026-11-25,nba,401909320,Puntos (línea segura),Más de 210.5,0.7662,casas,1
+2026-11-25,nba,401909322,Ganador,Milwaukee Bucks,0.5076,Kalshi + casas + modelo,0
+2026-11-25,nba,401909322,Hándicap,Milwaukee Bucks gana por más de 1.5,0.5,casas,0
+2026-11-25,nba,401909322,Total de puntos,Menos de 235.5,0.5223,casas,1
+2026-11-25,nba,401909322,Puntos (línea segura),Más de 221.5,0.7662,casas,0
+2026-11-25,nba,401909321,Ganador,Memphis Grizzlies,0.7075,Kalshi + casas + modelo,1
+2026-11-25,nba,401909321,Hándicap,Memphis Grizzlies gana por más de 7.5,0.5,casas,1
+2026-11-25,nba,401909321,Total de puntos,Menos de 228.5,0.5223,casas,1
+2026-11-25,nba,401909321,Puntos (línea segura),Más de 214.5,0.7662,casas,0
+2026-11-25,nfl,401873079,Ganador,Los Angeles Rams,0.6428,modelo,1
+2026-11-25,nba,401909323,Ganador,Houston Rockets,0.7769,Kalshi + casas + modelo,1
+2026-11-25,nba,401909323,Hándicap,Houston Rockets gana por más de 9.5,0.5,casas,1
+2026-11-25,nba,401909323,Hándicap seguro,Houston Rockets gana por más de 1.5,0.7248,casas,1
+2026-11-25,nba,401909323,Total de puntos,Menos de 223.5,0.5223,casas,1
+2026-11-25,nba,401909323,Puntos (línea segura),Más de 209.5,0.7662,casas,1
+2026-11-25,nba,401909324,Ganador,Golden State Warriors,0.744,Kalshi + casas + modelo,1
+2026-11-25,nba,401909324,Hándicap,Golden State Warriors gana por más de 8.5,0.5,casas,1
+2026-11-25,nba,401909324,Total de puntos,Más de 216.5,0.5,casas,1
+2026-11-25,nba,401909324,Puntos (línea segura),Más de 202.5,0.7829,casas,1
+2026-11-25,nba,401909325,Ganador,San Antonio Spurs,0.6059,Kalshi + casas + modelo,0
+2026-11-25,nba,401909325,Hándicap,San Antonio Spurs gana por más de 3.5,0.5,casas,0
+2026-11-25,nba,401909325,Total de puntos,Menos de 228.5,0.5223,casas,1
+2026-11-25,nba,401909325,Puntos (línea segura),Más de 214.5,0.7662,casas,1
+2026-11-25,liga,401931998,Ganador,Monterrey,0.4429,casas + modelo,0
+2026-11-25,liga,401931998,Doble oportunidad,Monterrey o América (no empate),0.7351,casas + modelo,0
+2026-11-25,liga,401931998,Goles,Menos de 2.5,0.5213,casas + modelo,1
+2026-11-25,liga,401931998,Goles (línea segura),Más de 1.5,0.8165,modelo,0
+2026-11-25,liga,401931998,Ambos anotan,Sí,0.6201,modelo,0
+2026-11-26,liga,401900874,Ganador,Al Fateh,0.3881,casas + modelo,1
+2026-11-26,liga,401900874,Doble oportunidad,Al Fateh o Al Riyadh (no empate),0.7421,casas + modelo,1
+2026-11-26,liga,401900874,Goles,Más de 2.5,0.587,casas + modelo,0
+2026-11-26,liga,401900874,Goles (línea segura),Más de 1.5,0.754,modelo,0
+2026-11-26,liga,401900874,Ambos anotan,Sí,0.5494,modelo,0
+2026-11-26,liga,401900443,Ganador,Al Shabab,0.5768,casas + modelo,1
+2026-11-26,liga,401900443,Doble oportunidad,Al Shabab o empate,0.8109,casas + modelo,1
+2026-11-26,liga,401900443,Goles,Más de 2.5,0.5291,casas + modelo,0
+2026-11-26,liga,401900443,Goles (línea segura),Más de 1.5,0.7443,modelo,0
+2026-11-26,liga,401900443,Ambos anotan,Sí,0.5232,modelo,0
+2026-11-26,club,401915816,Ganador,Kairat Almaty,0.4229,Kalshi + casas + modelo,1
+2026-11-26,club,401915816,Doble oportunidad,Kairat Almaty o Mjällby AIF (no empate),0.7204,Kalshi + casas + modelo,1
+2026-11-26,club,401915816,Goles,Menos de 2.5,0.5048,casas + modelo,1
+2026-11-26,club,401915816,Goles (línea segura),Más de 1.5,0.7171,modelo,0
+2026-11-26,club,401915816,Ambos anotan,Sí,0.5137,modelo,0
+2026-11-26,club,401915506,Ganador,Besiktas,0.7581,casas + modelo,0
+2026-11-26,club,401915506,Doble oportunidad,Besiktas o empate,0.9032,casas + modelo,1
+2026-11-26,liga,401900871,Ganador,Al Diriyah,0.489,casas + modelo,0
+2026-11-26,liga,401900871,Doble oportunidad,Al Faisaly o Al Diriyah (no empate),0.755,casas + modelo,0
+2026-11-26,liga,401900871,Goles,Más de 2.5,0.616,casas + modelo,1
+2026-11-26,liga,401900871,Goles (línea segura),Más de 1.5,0.7171,modelo,1
+2026-11-26,liga,401900871,Ambos anotan,Sí,0.5133,modelo,1
+2026-11-26,club,401915808,Ganador,SK Brann,0.4432,casas + modelo,0
+2026-11-26,club,401915808,Doble oportunidad,SK Brann o AGF (no empate),0.7596,casas + modelo,1
+2026-11-26,club,401915808,Goles,Menos de 2.5,0.5131,modelo,0
+2026-11-26,club,401915808,Goles (línea segura),Más de 1.5,0.7774,modelo,1
+2026-11-26,club,401915808,Ambos anotan,Sí,0.5401,modelo,1
+2026-11-26,club,401915815,Ganador,Ajax Amsterdam,0.832,Kalshi + casas + modelo,1
+2026-11-26,club,401915815,Doble oportunidad,Ajax Amsterdam o empate,0.9357,Kalshi + casas + modelo,1
+2026-11-26,club,401915815,Goles,Más de 2.5,0.6883,modelo,1
+2026-11-26,club,401915815,Goles (línea segura),Más de 1.5,0.876,modelo,1
+2026-11-26,club,401915815,Ambos anotan,Sí,0.5702,modelo,0
+2026-11-26,club,401915814,Ganador,Brighton & Hove Albion,0.8896,casas + modelo,1
+2026-11-26,club,401915814,Doble oportunidad,Brighton & Hove Albion o empate,0.9692,casas + modelo,1
+2026-11-26,club,401915814,Goles,Más de 2.5,0.6687,modelo,1
+2026-11-26,club,401915814,Goles (línea segura),Más de 1.5,0.8382,modelo,1
+2026-11-26,club,401915814,Ambos anotan,No,0.5505,modelo,1
+2026-11-26,club,401915517,Ganador,Bayer Leverkusen,0.6493,Kalshi + casas + modelo,1
+2026-11-26,club,401915517,Doble oportunidad,Bayer Leverkusen o empate,0.8445,Kalshi + casas + modelo,1
+2026-11-26,club,401915517,Goles,Más de 2.5,0.5789,modelo,0
+2026-11-26,club,401915517,Goles (línea segura),Más de 1.5,0.8115,modelo,1
+2026-11-26,club,401915517,Ambos anotan,Sí,0.5883,modelo,0
+2026-11-26,club,401915521,Ganador,AC Milan,0.4095,Kalshi + casas + modelo,1
+2026-11-26,club,401915521,Doble oportunidad,Olympiacos o AC Milan (no empate),0.7325,Kalshi + casas + modelo,1
+2026-11-26,club,401915521,Goles,Menos de 2.5,0.5093,casas + modelo,0
+2026-11-26,club,401915521,Goles (línea segura),Más de 1.5,0.7869,modelo,1
+2026-11-26,club,401915521,Ambos anotan,Sí,0.5492,modelo,1
+2026-11-26,club,401915508,Ganador,Union St.-Gilloise,0.76,casas + modelo,0
+2026-11-26,club,401915508,Doble oportunidad,Union St.-Gilloise o empate,0.9094,casas + modelo,1
+2026-11-26,club,401915508,Goles,Más de 2.5,0.658,modelo,1
+2026-11-26,club,401915508,Goles (línea segura),Más de 1.5,0.8498,modelo,1
+2026-11-26,club,401915508,Ambos anotan,Sí,0.5197,modelo,1
+2026-11-26,club,401915518,Ganador,Benfica,0.714,Kalshi + casas + modelo,0
+2026-11-26,club,401915518,Doble oportunidad,Benfica o empate,0.8793,Kalshi + casas + modelo,0
+2026-11-26,club,401915518,Goles,Más de 2.5,0.5548,modelo,1
+2026-11-26,club,401915518,Goles (línea segura),Más de 1.5,0.7943,modelo,1
+2026-11-26,club,401915518,Ambos anotan,Sí,0.5241,modelo,0
+2026-11-26,club,401915519,Ganador,AFC Bournemouth,0.5459,Kalshi + casas + modelo,1
+2026-11-26,club,401915519,Doble oportunidad,AFC Bournemouth o empate,0.7902,Kalshi + casas + modelo,1
+2026-11-26,club,401915519,Goles,Más de 2.5,0.5086,casas + modelo,1
+2026-11-26,club,401915519,Goles (línea segura),Más de 1.5,0.7775,modelo,1
+2026-11-26,club,401915519,Ambos anotan,Sí,0.5201,modelo,1
+2026-11-26,club,401915507,Ganador,Marseille,0.7295,Kalshi + casas + modelo,1
+2026-11-26,club,401915507,Doble oportunidad,Marseille o empate,0.8982,Kalshi + casas + modelo,1
+2026-11-26,club,401915507,Goles,Más de 2.5,0.575,casas + modelo,0
+2026-11-26,club,401915507,Goles (línea segura),Más de 1.5,0.7863,modelo,0
+2026-11-26,club,401915507,Ambos anotan,Sí,0.5073,modelo,0
+2026-11-26,club,401915520,Ganador,RB Salzburg,0.874,Kalshi + casas + modelo,1
+2026-11-26,club,401915520,Doble oportunidad,RB Salzburg o empate,0.9577,Kalshi + casas + modelo,1
+2026-11-26,club,401915520,Goles,Más de 2.5,0.6118,modelo,0
+2026-11-26,club,401915520,Goles (línea segura),Más de 1.5,0.8086,modelo,1
+2026-11-26,club,401915520,Ambos anotan,Sí,0.5804,modelo,0
+2026-11-26,club,401915809,Ganador,FC Midtjylland,0.4343,Kalshi + modelo,1
+2026-11-26,club,401915809,Doble oportunidad,Pafos o FC Midtjylland (no empate),0.7459,Kalshi + modelo,1
+2026-11-26,club,401915809,Goles,Más de 2.5,0.5474,modelo,0
+2026-11-26,club,401915809,Goles (línea segura),Más de 1.5,0.7909,modelo,1
+2026-11-26,club,401915809,Ambos anotan,Sí,0.5877,modelo,0
+2026-11-26,club,401915810,Ganador,Egnatia,0.626,Kalshi + casas + modelo,1
+2026-11-26,club,401915810,Doble oportunidad,Egnatia o empate,0.8293,Kalshi + casas + modelo,1
+2026-11-26,club,401915810,Goles,Más de 2.5,0.5919,casas + modelo,1
+2026-11-26,club,401915810,Goles (línea segura),Más de 1.5,0.7594,modelo,1
+2026-11-26,club,401915810,Ambos anotan,Sí,0.5254,modelo,1
+2026-11-26,club,401915811,Ganador,AS Monaco,0.6839,Kalshi + casas + modelo,1
+2026-11-26,club,401915811,Doble oportunidad,AS Monaco o empate,0.8681,Kalshi + casas + modelo,1
+2026-11-26,club,401915811,Goles,Más de 2.5,0.6066,casas + modelo,1
+2026-11-26,club,401915811,Goles (línea segura),Más de 1.5,0.8153,modelo,1
+2026-11-26,club,401915811,Ambos anotan,Sí,0.5689,modelo,1
+2026-11-26,club,401915812,Ganador,FC Lugano,0.4264,Kalshi + casas + modelo,0
+2026-11-26,club,401915812,Doble oportunidad,Jablonec o FC Lugano (no empate),0.742,Kalshi + casas + modelo,1
+2026-11-26,club,401915812,Goles,Más de 2.5,0.5913,casas + modelo,0
+2026-11-26,club,401915812,Goles (línea segura),Más de 1.5,0.7487,modelo,1
+2026-11-26,club,401915812,Ambos anotan,Sí,0.5413,modelo,0
+2026-11-26,club,401915813,Ganador,Getafe,0.6537,Kalshi + casas + modelo,0
+2026-11-26,club,401915813,Doble oportunidad,Getafe o empate,0.8747,Kalshi + casas + modelo,0
+2026-11-26,club,401915813,Goles,Menos de 2.5,0.564,casas + modelo,1
+2026-11-26,club,401915813,Goles (línea segura),Más de 1.5,0.7244,modelo,0
+2026-11-26,club,401915813,Ambos anotan,Sí,0.5172,modelo,0
+2026-11-26,club,401915739,Ganador,Riga FC,0.506,Kalshi + casas + modelo,0
+2026-11-26,club,401915739,Doble oportunidad,Riga FC o empate,0.7721,Kalshi + casas + modelo,0
+2026-11-26,club,401915739,Goles,Más de 2.5,0.5085,casas + modelo,0
+2026-11-26,club,401915739,Goles (línea segura),Más de 1.5,0.7343,modelo,1
+2026-11-26,club,401915739,Ambos anotan,Sí,0.5298,modelo,0
+2026-11-26,club,401915506,Goles,Más de 2.5,0.587,modelo,1
+2026-11-26,club,401915506,Goles (línea segura),Más de 1.5,0.8277,modelo,1
+2026-11-26,club,401915506,Ambos anotan,Sí,0.6,modelo,1
+2026-11-26,nfl,401873081,Ganador,Chicago Bears,0.5143,Kalshi + casas + modelo,1
+2026-11-26,nfl,401873081,Hándicap,Chicago Bears gana por más de 1.5,0.5,casas,1
+2026-11-26,nfl,401873081,Total de puntos,Más de 56.5,0.5,casas,1
+2026-11-26,nfl,401873081,Puntos (línea segura),Más de 46.5,0.7791,casas,1
+2026-11-26,club,401915807,Ganador,FC Nordsjælland,0.3844,casas + modelo,1
+2026-11-26,club,401915807,Doble oportunidad,FC Nordsjælland o Panathinaikos (no empate),0.7467,casas + modelo,1
+2026-11-26,club,401915807,Goles,Más de 2.5,0.5631,casas + modelo,1
+2026-11-26,club,401915807,Goles (línea segura),Más de 1.5,0.8152,modelo,1
+2026-11-26,club,401915807,Ambos anotan,Sí,0.6065,modelo,1
+2026-11-26,club,401915806,Ganador,Atalanta,0.7257,Kalshi + casas + modelo,1
+2026-11-26,club,401915806,Doble oportunidad,Atalanta o empate,0.8924,Kalshi + casas + modelo,1
+2026-11-26,club,401915806,Goles,Menos de 2.5,0.5216,modelo,0
+2026-11-26,club,401915806,Goles (línea segura),Más de 1.5,0.76,modelo,1
+2026-11-26,club,401915806,Ambos anotan,Sí,0.5183,modelo,1
+2026-11-26,club,401915805,Ganador,Hajduk Split,0.454,casas + modelo,0
+2026-11-26,club,401915805,Doble oportunidad,Hajduk Split o Sint-Truidense (no empate),0.7469,casas + modelo,1
+2026-11-26,club,401915805,Goles,Más de 2.5,0.5672,casas + modelo,0
+2026-11-26,club,401915805,Goles (línea segura),Más de 1.5,0.753,modelo,1
+2026-11-26,club,401915805,Ambos anotan,Sí,0.5526,modelo,0
+2026-11-26,club,401915804,Ganador,KAA Gent,0.406,casas + modelo,0
+2026-11-26,club,401915804,Doble oportunidad,KAA Gent o Red Star Belgrade (no empate),0.7252,casas + modelo,0
+2026-11-26,club,401915804,Goles,Más de 2.5,0.5267,casas + modelo,0
+2026-11-26,club,401915804,Goles (línea segura),Más de 1.5,0.6989,modelo,1
+2026-11-26,club,401915804,Ambos anotan,No,0.5115,modelo,0
+2026-11-26,club,401915802,Ganador,Braga,0.8559,casas + modelo,1
+2026-11-26,club,401915802,Doble oportunidad,Braga o empate,0.956,casas + modelo,1
+2026-11-26,club,401915802,Goles,Menos de 2.5,0.5465,modelo,0
+2026-11-26,club,401915802,Goles (línea segura),Más de 1.5,0.7194,modelo,1
+2026-11-26,club,401915802,Ambos anotan,No,0.5588,modelo,1
+2026-11-26,club,401915801,Ganador,SC Freiburg,0.5211,casas + modelo,1
+2026-11-26,club,401915801,Doble oportunidad,SC Freiburg o empate,0.7671,casas + modelo,1
+2026-11-26,club,401915801,Goles,Más de 2.5,0.5279,casas + modelo,1
+2026-11-26,club,401915801,Goles (línea segura),Más de 1.5,0.8202,modelo,1
+2026-11-26,club,401915801,Ambos anotan,Sí,0.6119,modelo,1
+2026-11-26,club,401915513,Ganador,Sunderland,0.7917,Kalshi + casas + modelo,0
+2026-11-26,club,401915513,Doble oportunidad,Sunderland o empate,0.9342,Kalshi + casas + modelo,1
+2026-11-26,club,401915513,Goles,Más de 2.5,0.6,casas + modelo,0
+2026-11-26,club,401915513,Goles (línea segura),Más de 1.5,0.7469,modelo,1
+2026-11-26,club,401915513,Ambos anotan,No,0.5179,modelo,0
+2026-11-26,club,401915503,Ganador,Anderlecht,0.5867,Kalshi + casas + modelo,1
+2026-11-26,club,401915503,Doble oportunidad,Anderlecht o empate,0.8223,Kalshi + casas + modelo,1
+2026-11-26,club,401915503,Goles,Más de 2.5,0.5457,casas + modelo,1
+2026-11-26,club,401915503,Goles (línea segura),Más de 1.5,0.7319,modelo,1
+2026-11-26,club,401915503,Ambos anotan,Sí,0.5243,modelo,1
+2026-11-26,club,401915502,Ganador,Juventus,0.8389,Kalshi + casas + modelo,1
+2026-11-26,club,401915502,Doble oportunidad,Juventus o empate,0.9484,Kalshi + casas + modelo,1
+2026-11-26,club,401915502,Goles,Más de 2.5,0.5864,modelo,1
+2026-11-26,club,401915502,Goles (línea segura),Más de 1.5,0.8181,modelo,1
+2026-11-26,club,401915502,Ambos anotan,Sí,0.5868,modelo,1
+2026-11-26,club,401915738,Ganador,F.C. København,0.7558,casas + modelo,0
+2026-11-26,club,401915738,Doble oportunidad,F.C. København o empate,0.9248,casas + modelo,0
+2026-11-26,club,401915738,Goles,Más de 2.5,0.5114,casas + modelo,0
+2026-11-26,club,401915738,Goles (línea segura),Más de 1.5,0.7664,modelo,1
+2026-11-26,club,401915738,Ambos anotan,Sí,0.5339,modelo,0
+2026-11-26,club,401915505,Ganador,Stade Rennais,0.4802,Kalshi + casas + modelo,0
+2026-11-26,club,401915505,Doble oportunidad,NEC Nijmegen o Stade Rennais (no empate),0.7668,Kalshi + casas + modelo,1
+2026-11-26,club,401915505,Goles,Más de 2.5,0.5671,modelo,1
+2026-11-26,club,401915505,Goles (línea segura),Más de 1.5,0.8028,modelo,1
+2026-11-26,club,401915505,Ambos anotan,Sí,0.5965,modelo,1
+2026-11-26,club,401915516,Ganador,Ferencvaros,0.7312,Kalshi + casas + modelo,0
+2026-11-26,club,401915516,Doble oportunidad,Ferencvaros o empate,0.8933,Kalshi + casas + modelo,1
+2026-11-26,club,401915516,Goles,Más de 2.5,0.5575,modelo,0
+2026-11-26,club,401915516,Goles (línea segura),Más de 1.5,0.7962,modelo,0
+2026-11-26,club,401915516,Ambos anotan,Sí,0.5555,modelo,0
+2026-11-26,club,401915501,Ganador,Lyon,0.8169,casas + modelo,0
+2026-11-26,club,401915501,Doble oportunidad,Lyon o empate,0.9382,casas + modelo,1
+2026-11-26,club,401915501,Goles,Más de 2.5,0.6114,modelo,0
+2026-11-26,club,401915501,Goles (línea segura),Más de 1.5,0.816,modelo,0
+2026-11-26,club,401915501,Ambos anotan,No,0.503,modelo,1
+2026-11-26,club,401915803,Ganador,Trabzonspor,0.6299,Kalshi + casas + modelo,1
+2026-11-26,club,401915803,Doble oportunidad,Trabzonspor o empate,0.8343,Kalshi + casas + modelo,1
+2026-11-26,club,401915803,Goles,Más de 2.5,0.5424,modelo,1
+2026-11-26,club,401915803,Goles (línea segura),Más de 1.5,0.7824,modelo,1
+2026-11-26,club,401915803,Ambos anotan,Sí,0.5537,modelo,1
+2026-11-26,club,401915512,Ganador,Celtic,0.6278,Kalshi + casas + modelo,1
+2026-11-26,club,401915512,Doble oportunidad,Celtic o empate,0.8249,Kalshi + casas + modelo,1
+2026-11-26,club,401915512,Goles,Más de 2.5,0.6175,casas + modelo,1
+2026-11-26,club,401915512,Goles (línea segura),Más de 1.5,0.8148,modelo,1
+2026-11-26,club,401915512,Ambos anotan,Sí,0.598,modelo,1
+2026-11-26,club,401915504,Ganador,Crystal Palace,0.5018,Kalshi + casas + modelo,1
+2026-11-26,club,401915504,Doble oportunidad,Crystal Palace o Real Sociedad (no empate),0.7701,Kalshi + casas + modelo,1
+2026-11-26,club,401915504,Goles,Más de 2.5,0.6068,casas + modelo,1
+2026-11-26,club,401915504,Goles (línea segura),Más de 1.5,0.8233,modelo,1
+2026-11-26,club,401915504,Ambos anotan,Sí,0.6232,modelo,1
+2026-11-26,club,401915514,Ganador,AZ Alkmaar,0.3891,Kalshi + casas + modelo,1
+2026-11-26,club,401915514,Doble oportunidad,Sparta Prague o AZ Alkmaar (no empate),0.7394,Kalshi + casas + modelo,1
+2026-11-26,club,401915514,Goles,Más de 2.5,0.5637,casas + modelo,1
+2026-11-26,club,401915514,Goles (línea segura),Más de 1.5,0.7615,modelo,1
+2026-11-26,club,401915514,Ambos anotan,Sí,0.5522,modelo,1
+2026-11-26,club,401915515,Ganador,TSG Hoffenheim,0.7856,Kalshi + casas + modelo,1
+2026-11-26,club,401915515,Doble oportunidad,TSG Hoffenheim o empate,0.9148,Kalshi + casas + modelo,1
+2026-11-26,club,401915515,Goles,Más de 2.5,0.6,modelo,1
+2026-11-26,club,401915515,Goles (línea segura),Más de 1.5,0.8042,modelo,1
+2026-11-26,club,401915515,Ambos anotan,Sí,0.5732,modelo,1
+2026-11-26,nfl,401873080,Ganador,Dallas Cowboys,0.7599,Kalshi + casas + modelo,0
+2026-11-26,nfl,401873080,Hándicap,Dallas Cowboys gana por más de 8.5,0.5,casas,0
+2026-11-26,nfl,401873080,Hándicap seguro,Dallas Cowboys gana por más de 1.5,0.7092,casas,0
+2026-11-26,nfl,401873080,Total de puntos,Más de 49.5,0.5,casas,1
+2026-11-26,nfl,401873080,Puntos (línea segura),Menos de 59.5,0.7791,casas,0
+2026-11-26,liga,401841329,Ganador,São Paulo,0.7267,casas + modelo,1
+2026-11-26,liga,401841329,Doble oportunidad,São Paulo o empate,0.9084,casas + modelo,1
+2026-11-26,liga,401841329,Goles,Más de 2.5,0.5312,casas + modelo,1
+2026-11-26,liga,401841329,Goles (línea segura),Más de 1.5,0.7236,modelo,1
+2026-11-26,liga,401841329,Ambos anotan,No,0.5163,modelo,0
+2026-11-26,liga,401931982,Ganador,Guadalajara,0.4006,casas + modelo,0
+2026-11-26,liga,401931982,Doble oportunidad,Pachuca o Guadalajara (no empate),0.7056,casas + modelo,1
+2026-11-26,liga,401931982,Goles,Menos de 2.5,0.5565,casas + modelo,0
+2026-11-26,liga,401931982,Goles (línea segura),Más de 1.5,0.7621,modelo,1
+2026-11-26,liga,401931982,Ambos anotan,Sí,0.5556,modelo,1
+2026-11-26,nfl,401873082,Ganador,Buffalo Bills,0.5949,Kalshi + casas + modelo,1
+2026-11-26,nfl,401873082,Hándicap,Kansas City Chiefs +3.5 (gana o pierde por menos de 3.5),0.5157,casas,1
+2026-11-26,nfl,401873082,Total de puntos,Menos de 47.5,0.5307,casas,1
+2026-11-26,nfl,401873082,Puntos (línea segura),Menos de 56.5,0.7791,casas,1
+2026-11-26,liga,401931995,Ganador,Cruz Azul,0.5047,casas + modelo,1
+2026-11-26,liga,401931995,Doble oportunidad,León o Cruz Azul (no empate),0.7538,casas + modelo,1
+2026-11-26,liga,401931995,Goles,Más de 2.5,0.5483,casas + modelo,1
+2026-11-26,liga,401931995,Goles (línea segura),Más de 1.5,0.8131,modelo,1
+2026-11-26,liga,401931995,Ambos anotan,Sí,0.6012,modelo,0
+2026-11-27,liga,401900872,Ganador,Al Kholood,0.3965,casas + modelo,1
+2026-11-27,liga,401900872,Doble oportunidad,Al Kholood o Al Khaleej (no empate),0.7472,casas + modelo,1
+2026-11-27,liga,401900872,Goles,Más de 2.5,0.5802,casas + modelo,1
+2026-11-27,liga,401900872,Goles (línea segura),Más de 1.5,0.7788,modelo,1
+2026-11-27,liga,401900872,Ambos anotan,Sí,0.5765,modelo,1
+2026-11-27,liga,401900870,Ganador,Al Qadsiah,0.856,casas + modelo,1
+2026-11-27,liga,401900870,Doble oportunidad,Al Qadsiah o empate,0.95,casas + modelo,1
+2026-11-27,liga,401900870,Goles,Más de 2.5,0.7058,modelo,0
+2026-11-27,liga,401900870,Goles (línea segura),Más de 1.5,0.8835,modelo,1
+2026-11-27,liga,401900870,Ambos anotan,Sí,0.5219,modelo,0
+2026-11-27,liga,401888240,Ganador,Caykur Rizespor,0.489,casas + modelo,1
+2026-11-27,liga,401888240,Doble oportunidad,Caykur Rizespor o Kasimpasa (no empate),0.7543,casas + modelo,1
+2026-11-27,liga,401888240,Goles,Más de 2.5,0.6021,casas + modelo,1
+2026-11-27,liga,401888240,Goles (línea segura),Más de 1.5,0.736,modelo,1
+2026-11-27,liga,401888240,Ambos anotan,Sí,0.5305,modelo,1
+2026-11-27,liga,401888241,Ganador,Alanyaspor,0.3521,casas + modelo,0
+2026-11-27,liga,401888241,Doble oportunidad,Alanyaspor o Konyaspor (no empate),0.6951,casas + modelo,1
+2026-11-27,liga,401888241,Goles,Menos de 2.5,0.5519,casas + modelo,0
+2026-11-27,liga,401888241,Goles (línea segura),Más de 1.5,0.6994,modelo,1
+2026-11-27,liga,401888241,Ambos anotan,No,0.5205,modelo,0
+2026-11-27,liga,401885045,Ganador,VfL Bochum,0.592,casas + modelo,1
+2026-11-27,liga,401885045,Doble oportunidad,VfL Bochum o empate,0.8128,casas + modelo,1
+2026-11-27,liga,401885045,Goles,Más de 2.5,0.5806,casas + modelo,0
+2026-11-27,liga,401885045,Goles (línea segura),Más de 1.5,0.734,modelo,1
+2026-11-27,liga,401885045,Ambos anotan,Sí,0.5046,modelo,0
+2026-11-27,liga,401885047,Ganador,1. FC Heidenheim 1846,0.3998,casas + modelo,1
+2026-11-27,liga,401885047,Doble oportunidad,1. FC Heidenheim 1846 o 1. FC Nürnberg (no empate),0.7591,casas + modelo,1
+2026-11-27,liga,401885047,Goles,Más de 2.5,0.6242,modelo,1
+2026-11-27,liga,401885047,Goles (línea segura),Más de 1.5,0.8165,modelo,1
+2026-11-27,liga,401885047,Ambos anotan,Sí,0.642,modelo,1
+2026-11-27,liga,401900873,Ganador,Al Ittihad,0.5156,casas + modelo,1
+2026-11-27,liga,401900873,Doble oportunidad,Al Ittihad o Neom SC (no empate),0.7628,casas + modelo,1
+2026-11-27,liga,401900873,Goles,Más de 2.5,0.5808,casas + modelo,0
+2026-11-27,liga,401900873,Goles (línea segura),Más de 1.5,0.7758,modelo,0
+2026-11-27,liga,401900873,Ambos anotan,Sí,0.5385,modelo,0
+2026-11-27,liga,401875536,Ganador,FC Groningen,0.7812,casas + modelo,0
+2026-11-27,liga,401875536,Doble oportunidad,FC Groningen o empate,0.9137,casas + modelo,1
+2026-11-27,liga,401875536,Goles,Más de 2.5,0.7316,modelo,0
+2026-11-27,liga,401875536,Goles (línea segura),Más de 1.5,0.892,modelo,1
+2026-11-27,liga,401875536,Ambos anotan,Sí,0.6562,modelo,1
+2026-11-27,liga,401883102,Ganador,Leganés,0.392,casas + modelo,0
+2026-11-27,liga,401883102,Doble oportunidad,Leganés o empate,0.6987,casas + modelo,1
+2026-11-27,liga,401883102,Goles,Menos de 2.5,0.592,casas + modelo,1
+2026-11-27,liga,401883102,Goles (línea segura),Más de 1.5,0.7327,modelo,0
+2026-11-27,liga,401883102,Ambos anotan,Sí,0.5138,modelo,0
+2026-11-27,liga,558515,Ganador,Bologna,0.4871,Kalshi + modelo,0
+2026-11-27,liga,558515,Doble oportunidad,Bologna o empate,0.7453,Kalshi + modelo,1
+2026-11-27,liga,558515,Goles,Menos de 2.5,0.5205,modelo,1
+2026-11-27,liga,558515,Goles (línea segura),Más de 1.5,0.7259,modelo,0
+2026-11-27,liga,558515,Ambos anotan,Sí,0.5127,modelo,0
+2026-11-27,liga,559616,Ganador,Paris FC,0.421,Kalshi + modelo,0
+2026-11-27,liga,559616,Doble oportunidad,Brest o Paris FC (no empate),0.7272,Kalshi + modelo,1
+2026-11-27,liga,559616,Goles,Menos de 2.5,0.5196,modelo,1
+2026-11-27,liga,559616,Goles (línea segura),Más de 1.5,0.7335,modelo,0
+2026-11-27,liga,559616,Ambos anotan,Sí,0.5234,modelo,0
+2026-11-27,liga,401878930,Ganador,OH Leuven,0.502,casas + modelo,0
+2026-11-27,liga,401878930,Doble oportunidad,OH Leuven o empate,0.7518,casas + modelo,1
+2026-11-27,liga,401878930,Goles,Más de 2.5,0.5881,casas + modelo,1
+2026-11-27,liga,401878930,Goles (línea segura),Más de 1.5,0.7198,modelo,1
+2026-11-27,liga,401878930,Ambos anotan,No,0.5024,modelo,0
+2026-11-27,liga,564765,Ganador,Levante,0.4632,Kalshi + modelo,0
+2026-11-27,liga,564765,Doble oportunidad,Levante o Santander (no empate),0.7598,Kalshi + modelo,1
+2026-11-27,liga,564765,Goles,Más de 2.5,0.6064,modelo,1
+2026-11-27,liga,564765,Goles (línea segura),Más de 1.5,0.8199,modelo,1
+2026-11-27,liga,564765,Ambos anotan,Sí,0.5644,modelo,1
+2026-11-27,liga,401880129,Ganador,Middlesbrough,0.426,casas + modelo,0
+2026-11-27,liga,401880129,Doble oportunidad,Southampton o Middlesbrough (no empate),0.7487,casas + modelo,1
+2026-11-27,liga,401880129,Goles,Más de 2.5,0.614,casas + modelo,0
+2026-11-27,liga,401880129,Goles (línea segura),Más de 1.5,0.7887,modelo,1
+2026-11-27,liga,401880129,Ambos anotan,Sí,0.5631,modelo,0
+2026-11-27,liga,401885389,Ganador,Maritimo,0.4324,casas + modelo,0
+2026-11-27,liga,401885389,Doble oportunidad,Maritimo o empate,0.7304,casas + modelo,0
+2026-11-27,liga,401885389,Goles,Menos de 2.5,0.5755,casas + modelo,0
+2026-11-27,liga,401885389,Goles (línea segura),Más de 1.5,0.7403,modelo,1
+2026-11-27,liga,401885389,Ambos anotan,Sí,0.5361,modelo,1
+2026-11-27,nfl,401873083,Ganador,Denver Broncos,0.7047,Kalshi + casas + modelo,0
+2026-11-27,nfl,401873083,Hándicap,Denver Broncos gana por más de 4.5,0.5,casas,0
+2026-11-27,nfl,401873083,Total de puntos,Menos de 37.5,0.5307,casas,1
+2026-11-27,nfl,401873083,Puntos (línea segura),Menos de 46.5,0.7791,casas,1
+2026-11-27,liga,401841337,Ganador,Fluminense,0.4938,casas + modelo,0
+2026-11-27,liga,401841337,Doble oportunidad,Fluminense o empate,0.7621,casas + modelo,0
+2026-11-27,liga,401841337,Goles,Menos de 2.5,0.5251,casas + modelo,1
+2026-11-27,liga,401841337,Goles (línea segura),Más de 1.5,0.778,modelo,0
+2026-11-27,liga,401841337,Ambos anotan,Sí,0.5891,modelo,0
+2026-11-27,nba,401909326,Ganador,New York Knicks,0.5804,Kalshi + casas + modelo,0
+2026-11-27,nba,401909326,Hándicap,New York Knicks gana por más de 2.5,0.5,casas,0
+2026-11-27,nba,401909326,Total de puntos,Más de 221.5,0.5,casas,0
+2026-11-27,nba,401909326,Puntos (línea segura),Más de 207.5,0.7829,casas,1
+2026-11-27,nba,401909328,Ganador,Philadelphia 76ers,0.6403,Kalshi + casas + modelo,1
+2026-11-27,nba,401909328,Hándicap,Philadelphia 76ers gana por más de 4.5,0.5,casas,1
+2026-11-27,nba,401909328,Total de puntos,Más de 228.5,0.5,casas,0
+2026-11-27,nba,401909328,Puntos (línea segura),Más de 214.5,0.7829,casas,0
+2026-11-27,nba,401909329,Ganador,Toronto Raptors,0.7633,Kalshi + casas + modelo,1
+2026-11-27,nba,401909329,Hándicap,Toronto Raptors gana por más de 9.5,0.5,casas,1
+2026-11-27,nba,401909329,Hándicap seguro,Toronto Raptors gana por más de 1.5,0.7248,casas,1
+2026-11-27,nba,401909329,Total de puntos,Más de 218.5,0.5,casas,1
+2026-11-27,nba,401909329,Puntos (línea segura),Más de 204.5,0.7829,casas,1
+2026-11-27,nba,401909327,Ganador,Detroit Pistons,0.7835,Kalshi + casas + modelo,1
+2026-11-27,nba,401909327,Hándicap,Detroit Pistons gana por más de 9.5,0.5,casas,1
+2026-11-27,nba,401909327,Hándicap seguro,Detroit Pistons gana por más de 1.5,0.7248,casas,1
+2026-11-27,nba,401909327,Total de puntos,Más de 218.5,0.5,casas,0
+2026-11-27,nba,401909327,Puntos (línea segura),Más de 204.5,0.7829,casas,1
+2026-11-27,nba,401909330,Ganador,Boston Celtics,0.7724,Kalshi + casas + modelo,0
+2026-11-27,nba,401909330,Hándicap,Boston Celtics gana por más de 9.5,0.5,casas,0
+2026-11-27,nba,401909330,Hándicap seguro,Boston Celtics gana por más de 1.5,0.7248,casas,0
+2026-11-27,nba,401909330,Total de puntos,Más de 224.5,0.5,casas,0
+2026-11-27,nba,401909330,Puntos (línea segura),Más de 210.5,0.7829,casas,0
+2026-11-27,liga,401933727,Ganador,Columbus Crew,0.411,casas + modelo,1
+2026-11-27,liga,401933727,Doble oportunidad,Columbus Crew o Inter Miami CF (no empate),0.7793,casas + modelo,1
+2026-11-27,liga,401933727,Goles,Más de 2.5,0.5936,modelo,0
+2026-11-27,liga,401933727,Goles (línea segura),Más de 1.5,0.8195,modelo,0
+2026-11-27,liga,401933727,Ambos anotan,Sí,0.6239,modelo,0
+2026-11-27,nba,401909331,Ganador,Minnesota Timberwolves,0.5711,Kalshi + casas + modelo,0
+2026-11-27,nba,401909331,Hándicap,Minnesota Timberwolves gana por más de 2.5,0.5,casas,0
+2026-11-27,nba,401909331,Total de puntos,Más de 219.5,0.5,casas,1
+2026-11-27,nba,401909331,Puntos (línea segura),Más de 205.5,0.7829,casas,1
+2026-11-27,nba,401909332,Ganador,Phoenix Suns,0.6055,Kalshi + casas + modelo,0
+2026-11-27,nba,401909332,Hándicap,Phoenix Suns gana por más de 4.5,0.5,casas,0
+2026-11-27,nba,401909332,Total de puntos,Menos de 226.5,0.5223,casas,1
+2026-11-27,nba,401909332,Puntos (línea segura),Más de 212.5,0.7662,casas,1
+2026-11-27,nba,401909335,Ganador,LA Clippers,0.5433,Kalshi + casas + modelo,0
+2026-11-27,nba,401909335,Hándicap,LA Clippers gana por más de 2.5,0.5,casas,0
+2026-11-27,nba,401909335,Total de puntos,Menos de 231.5,0.5223,casas,1
+2026-11-27,nba,401909335,Puntos (línea segura),Más de 217.5,0.7662,casas,0
+2026-11-27,nba,401909336,Ganador,Portland Trail Blazers,0.7453,Kalshi + casas + modelo,1
+2026-11-27,nba,401909336,Hándicap,Portland Trail Blazers gana por más de 8.5,0.5,casas,1
+2026-11-27,nba,401909336,Total de puntos,Menos de 217.5,0.5223,casas,1
+2026-11-27,nba,401909336,Puntos (línea segura),Más de 203.5,0.7662,casas,1
+2026-11-27,nba,401909333,Ganador,San Antonio Spurs,0.6771,Kalshi + casas + modelo,1
+2026-11-27,nba,401909333,Hándicap,San Antonio Spurs gana por más de 6.5,0.5,casas,0
+2026-11-27,nba,401909333,Total de puntos,Menos de 228.5,0.5223,casas,1
+2026-11-27,nba,401909333,Puntos (línea segura),Más de 214.5,0.7662,casas,0
+2026-11-27,nba,401909334,Ganador,Denver Nuggets,0.7991,Kalshi + casas + modelo,1
+2026-11-27,nba,401909334,Hándicap,Denver Nuggets gana por más de 9.5,0.5,casas,1
+2026-11-27,nba,401909334,Hándicap seguro,Denver Nuggets gana por más de 1.5,0.7248,casas,1
+2026-11-27,nba,401909334,Total de puntos,Más de 232.5,0.5,casas,0
+2026-11-27,nba,401909334,Puntos (línea segura),Más de 218.5,0.7829,casas,1
+2026-11-27,liga,401933725,Ganador,Vancouver Whitecaps,0.4471,casas + modelo,1
+2026-11-27,liga,401933725,Doble oportunidad,TBD Home o Vancouver Whitecaps (no empate),0.7417,casas + modelo,1
+2026-11-27,liga,401933725,Goles,Más de 2.5,0.577,casas + modelo,0
+2026-11-27,liga,401933725,Goles (línea segura),Más de 1.5,0.7722,modelo,0
+2026-11-27,liga,401933725,Ambos anotan,Sí,0.5455,modelo,0
+2026-11-28,liga,401885043,Ganador,Kaiserslautern,0.3763,casas + modelo,0
+2026-11-28,liga,401885043,Doble oportunidad,Holstein Kiel o Kaiserslautern (no empate),0.7329,casas + modelo,1
+2026-11-28,liga,401885043,Goles,Más de 2.5,0.5946,casas + modelo,1
+2026-11-28,liga,401885043,Goles (línea segura),Más de 1.5,0.676,modelo,1
+2026-11-28,liga,401885043,Ambos anotan,No,0.5365,modelo,1
+2026-11-28,liga,401885044,Ganador,St. Pauli,0.4172,casas + modelo,0
+2026-11-28,liga,401885044,Doble oportunidad,Dynamo Dresden o St. Pauli (no empate),0.7421,casas + modelo,1
+2026-11-28,liga,401885044,Goles,Más de 2.5,0.576,casas + modelo,1
+2026-11-28,liga,401885044,Goles (línea segura),Más de 1.5,0.7894,modelo,1
+2026-11-28,liga,401885044,Ambos anotan,Sí,0.5555,modelo,1
+2026-11-28,liga,401885046,Ganador,Hertha Berlin,0.7343,casas + modelo,1
+2026-11-28,liga,401885046,Doble oportunidad,Hertha Berlin o empate,0.8924,casas + modelo,1
+2026-11-28,liga,401885046,Goles,Más de 2.5,0.6347,modelo,1
+2026-11-28,liga,401885046,Goles (línea segura),Más de 1.5,0.8468,modelo,1
+2026-11-28,liga,401885046,Ambos anotan,Sí,0.5415,modelo,0
+2026-11-28,liga,401900442,Ganador,Al Nassr,0.8321,casas + modelo,1
+2026-11-28,liga,401900442,Doble oportunidad,Al Nassr o empate,0.9386,casas + modelo,1
+2026-11-28,liga,401900442,Goles,Más de 2.5,0.6318,modelo,0
+2026-11-28,liga,401900442,Goles (línea segura),Más de 1.5,0.8311,modelo,0
+2026-11-28,liga,401900442,Ambos anotan,Sí,0.5407,modelo,0
+2026-11-28,liga,401880131,Ganador,Norwich City,0.5911,casas + modelo,0
+2026-11-28,liga,401880131,Doble oportunidad,Norwich City o empate,0.8092,casas + modelo,1
+2026-11-28,liga,401880131,Goles,Más de 2.5,0.5938,casas + modelo,0
+2026-11-28,liga,401880131,Goles (línea segura),Más de 1.5,0.8042,modelo,1
+2026-11-28,liga,401880131,Ambos anotan,Sí,0.59,modelo,1
+2026-11-28,liga,401880135,Ganador,Blackburn Rovers,0.4967,casas + modelo,1
+2026-11-28,liga,401880135,Doble oportunidad,Blackburn Rovers o empate,0.7561,casas + modelo,1
+2026-11-28,liga,401880135,Goles,Más de 2.5,0.5175,casas + modelo,0
+2026-11-28,liga,401880135,Goles (línea segura),Más de 1.5,0.7607,modelo,0
+2026-11-28,liga,401880135,Ambos anotan,Sí,0.5172,modelo,0
+2026-11-28,liga,401880133,Ganador,Wolverhampton Wanderers,0.6366,casas + modelo,0
+2026-11-28,liga,401880133,Doble oportunidad,Wolverhampton Wanderers o empate,0.8503,casas + modelo,1
+2026-11-28,liga,401880133,Goles,Más de 2.5,0.5327,casas + modelo,0
+2026-11-28,liga,401880133,Goles (línea segura),Más de 1.5,0.7328,modelo,0
+2026-11-28,liga,401880133,Ambos anotan,Sí,0.526,modelo,0
+2026-11-28,liga,401888236,Ganador,Samsunspor,0.5087,casas + modelo,1
+2026-11-28,liga,401888236,Doble oportunidad,Samsunspor o empate,0.7628,casas + modelo,1
+2026-11-28,liga,401888236,Goles,Más de 2.5,0.5236,casas + modelo,1
+2026-11-28,liga,401888236,Goles (línea segura),Más de 1.5,0.7684,modelo,1
+2026-11-28,liga,401888236,Ambos anotan,Sí,0.5693,modelo,1
+2026-11-28,liga,401883101,Ganador,Las Palmas,0.4545,casas + modelo,1
+2026-11-28,liga,401883101,Doble oportunidad,Las Palmas o FC Andorra (no empate),0.7362,casas + modelo,1
+2026-11-28,liga,401883101,Goles,Más de 2.5,0.572,casas + modelo,1
+2026-11-28,liga,401883101,Goles (línea segura),Más de 1.5,0.7825,modelo,1
+2026-11-28,liga,401883101,Ambos anotan,Sí,0.5305,modelo,1
+2026-11-28,liga,564760,Ganador,Betis,0.6605,Kalshi + modelo,0
+2026-11-28,liga,564760,Doble oportunidad,Betis o empate,0.8563,Kalshi + modelo,0
+2026-11-28,liga,564760,Goles,Más de 2.5,0.5202,modelo,0
+2026-11-28,liga,564760,Goles (línea segura),Más de 1.5,0.7703,modelo,0
+2026-11-28,liga,564760,Ambos anotan,Sí,0.5176,modelo,0
+2026-11-28,liga,558513,Ganador,Frosinone,0.6624,Kalshi + modelo,1
+2026-11-28,liga,558513,Doble oportunidad,Frosinone o empate,0.8485,Kalshi + modelo,1
+2026-11-28,liga,558513,Goles,Más de 2.5,0.5097,modelo,1
+2026-11-28,liga,558513,Goles (línea segura),Más de 1.5,0.7587,modelo,1
+2026-11-28,liga,558513,Ambos anotan,Sí,0.5452,modelo,0
+2026-11-28,liga,401899525,Ganador,Hellas Verona,0.5217,casas + modelo,0
+2026-11-28,liga,401899525,Doble oportunidad,Hellas Verona o empate,0.7778,casas + modelo,1
+2026-11-28,liga,401899525,Goles,Más de 2.5,0.5381,casas + modelo,1
+2026-11-28,liga,401899525,Goles (línea segura),Más de 1.5,0.761,modelo,1
+2026-11-28,liga,401899525,Ambos anotan,Sí,0.551,modelo,1
+2026-11-28,liga,401899527,Ganador,Carrarese,0.5302,casas + modelo,1
+2026-11-28,liga,401899527,Doble oportunidad,Carrarese o empate,0.7976,casas + modelo,1
+2026-11-28,liga,401899527,Goles,Más de 2.5,0.5273,casas + modelo,1
+2026-11-28,liga,401899527,Goles (línea segura),Más de 1.5,0.6812,modelo,1
+2026-11-28,liga,401899527,Ambos anotan,No,0.518,modelo,0
+2026-11-28,liga,401899528,Ganador,Ascoli,0.5721,casas + modelo,1
+2026-11-28,liga,401899528,Doble oportunidad,Ascoli o empate,0.8228,casas + modelo,1
+2026-11-28,liga,401899528,Goles,Menos de 2.5,0.5128,casas + modelo,1
+2026-11-28,liga,401899528,Goles (línea segura),Más de 1.5,0.7429,modelo,1
+2026-11-28,liga,401899528,Ambos anotan,No,0.5071,modelo,1
+2026-11-28,liga,401900875,Ganador,Al Hilal,0.8247,casas + modelo,1
+2026-11-28,liga,401900875,Doble oportunidad,Al Hilal o empate,0.9342,casas + modelo,1
+2026-11-28,liga,401900875,Goles,Más de 2.5,0.6021,modelo,1
+2026-11-28,liga,401900875,Goles (línea segura),Más de 1.5,0.825,modelo,1
+2026-11-28,liga,401900875,Ambos anotan,Sí,0.5693,modelo,1
+2026-11-28,liga,565874,Ganador,Bayern Munich,0.8944,Kalshi + modelo,0
+2026-11-28,liga,565874,Doble oportunidad,Bayern Munich o empate,0.9529,Kalshi + modelo,1
+2026-11-28,liga,565874,Goles,Más de 2.5,0.6208,modelo,0
+2026-11-28,liga,565874,Goles (línea segura),Más de 1.5,0.8265,modelo,0
+2026-11-28,liga,565874,Ambos anotan,Sí,0.5751,modelo,0
+2026-11-28,liga,565868,Ganador,Paderborn,0.4024,Kalshi + modelo,1
+2026-11-28,liga,565868,Doble oportunidad,Paderborn o Schalke 04 (no empate),0.7198,Kalshi + modelo,1
+2026-11-28,liga,565868,Goles,Más de 2.5,0.5718,modelo,1
+2026-11-28,liga,565868,Goles (línea segura),Más de 1.5,0.8097,modelo,1
+2026-11-28,liga,565868,Ambos anotan,Sí,0.5945,modelo,1
+2026-11-28,liga,565867,Ganador,Mainz,0.6637,Kalshi + modelo,1
+2026-11-28,liga,565867,Doble oportunidad,Mainz o empate,0.8617,Kalshi + modelo,1
+2026-11-28,liga,565867,Goles,Más de 2.5,0.5863,modelo,1
+2026-11-28,liga,565867,Goles (línea segura),Más de 1.5,0.8198,modelo,1
+2026-11-28,liga,565867,Ambos anotan,Sí,0.5962,modelo,1
+2026-11-28,liga,560652,Ganador,Leeds,0.6351,Kalshi + modelo,1
+2026-11-28,liga,560652,Doble oportunidad,Leeds o empate,0.8529,Kalshi + modelo,1
+2026-11-28,liga,560652,Goles,Más de 2.5,0.5255,modelo,1
+2026-11-28,liga,560652,Goles (línea segura),Más de 1.5,0.7761,modelo,1
+2026-11-28,liga,560652,Ambos anotan,Sí,0.5073,modelo,0
+2026-11-28,liga,401878331,Ganador,Dundee United,0.5908,casas + modelo,0
+2026-11-28,liga,401878331,Doble oportunidad,Dundee United o empate,0.8051,casas + modelo,0
+2026-11-28,liga,401878331,Goles,Menos de 2.5,0.5238,modelo,0
+2026-11-28,liga,401878331,Goles (línea segura),Más de 1.5,0.7597,modelo,1
+2026-11-28,liga,401878331,Ambos anotan,Sí,0.5326,modelo,1
+2026-11-28,liga,401880130,Ganador,Queens Park Rangers,0.4752,casas + modelo,0
+2026-11-28,liga,401880130,Doble oportunidad,Queens Park Rangers o Sheffield United (no empate),0.7449,casas + modelo,0
+2026-11-28,liga,401880130,Goles,Más de 2.5,0.5151,casas + modelo,0
+2026-11-28,liga,401880130,Goles (línea segura),Más de 1.5,0.7513,modelo,1
+2026-11-28,liga,401880130,Ambos anotan,Sí,0.5482,modelo,1
+2026-11-28,liga,401880132,Ganador,Millwall,0.4672,casas + modelo,0
+2026-11-28,liga,401880132,Doble oportunidad,Millwall o Burnley (no empate),0.763,casas + modelo,1
+2026-11-28,liga,401880132,Goles,Más de 2.5,0.6123,casas + modelo,0
+2026-11-28,liga,401880132,Goles (línea segura),Más de 1.5,0.7924,modelo,0
+2026-11-28,liga,401880132,Ambos anotan,Sí,0.5691,modelo,0
+2026-11-28,liga,401878327,Ganador,St Mirren,0.4153,casas + modelo,0
+2026-11-28,liga,401878327,Doble oportunidad,St Mirren o Kilmarnock (no empate),0.7466,casas + modelo,1
+2026-11-28,liga,401878327,Goles,Más de 2.5,0.6236,casas + modelo,1
+2026-11-28,liga,401878327,Goles (línea segura),Más de 1.5,0.7507,modelo,1
+2026-11-28,liga,401878327,Ambos anotan,Sí,0.5293,modelo,1
+2026-11-28,liga,401878332,Ganador,Aberdeen,0.5024,casas + modelo,1
+2026-11-28,liga,401878332,Doble oportunidad,Aberdeen o Dundee (no empate),0.7514,casas + modelo,1
+2026-11-28,liga,401878332,Goles,Más de 2.5,0.5672,casas + modelo,0
+2026-11-28,liga,401878332,Goles (línea segura),Más de 1.5,0.7823,modelo,1
+2026-11-28,liga,401878332,Ambos anotan,Sí,0.5287,modelo,0
+2026-11-28,liga,401880134,Ganador,Derby County,0.4651,casas + modelo,0
+2026-11-28,liga,401880134,Doble oportunidad,Derby County o empate,0.7373,casas + modelo,1
+2026-11-28,liga,401880134,Goles,Menos de 2.5,0.5081,casas + modelo,1
+2026-11-28,liga,401880134,Goles (línea segura),Más de 1.5,0.7331,modelo,0
+2026-11-28,liga,401880134,Ambos anotan,Sí,0.5133,modelo,0
+2026-11-28,liga,401878328,Ganador,Rangers,0.8006,casas + modelo,1
+2026-11-28,liga,401878328,Doble oportunidad,Rangers o empate,0.929,casas + modelo,1
+2026-11-28,liga,401878328,Goles,Más de 2.5,0.5223,modelo,1
+2026-11-28,liga,401878328,Goles (línea segura),Más de 1.5,0.7968,modelo,1
+2026-11-28,liga,401878328,Ambos anotan,Sí,0.5166,modelo,1
+2026-11-28,liga,401880127,Ganador,West Bromwich Albion,0.5836,casas + modelo,1
+2026-11-28,liga,401880127,Doble oportunidad,West Bromwich Albion o empate,0.8172,casas + modelo,1
+2026-11-28,liga,401880127,Goles,Más de 2.5,0.5188,casas + modelo,0
+2026-11-28,liga,401880127,Goles (línea segura),Más de 1.5,0.755,modelo,0
+2026-11-28,liga,401880127,Ambos anotan,No,0.5078,modelo,1
+2026-11-28,liga,401880125,Ganador,Wrexham,0.4615,casas + modelo,1
+2026-11-28,liga,401880125,Doble oportunidad,Wrexham o empate,0.7485,casas + modelo,1
+2026-11-28,liga,401880125,Goles,Menos de 2.5,0.5871,casas + modelo,1
+2026-11-28,liga,401880125,Goles (línea segura),Más de 1.5,0.7182,modelo,0
+2026-11-28,liga,401880125,Ambos anotan,Sí,0.5098,modelo,0
+2026-11-28,liga,401878929,Ganador,KVC Westerlo,0.5628,casas + modelo,0
+2026-11-28,liga,401878929,Doble oportunidad,KVC Westerlo o empate,0.7882,casas + modelo,0
+2026-11-28,liga,401878929,Goles,Más de 2.5,0.5447,casas + modelo,0
+2026-11-28,liga,401878929,Goles (línea segura),Más de 1.5,0.8616,modelo,1
+2026-11-28,liga,401878929,Ambos anotan,Sí,0.6578,modelo,0
+2026-11-28,liga,401880126,Ganador,West Ham United,0.5933,casas + modelo,1
+2026-11-28,liga,401880126,Doble oportunidad,West Ham United o empate,0.8112,casas + modelo,1
+2026-11-28,liga,401880126,Goles,Más de 2.5,0.5572,casas + modelo,0
+2026-11-28,liga,401880126,Goles (línea segura),Más de 1.5,0.7962,modelo,0
+2026-11-28,liga,401880126,Ambos anotan,Sí,0.6051,modelo,0
+2026-11-28,liga,401880136,Ganador,Birmingham City,0.6623,casas + modelo,0
+2026-11-28,liga,401880136,Doble oportunidad,Birmingham City o empate,0.8512,casas + modelo,0
+2026-11-28,liga,401880136,Goles,Más de 2.5,0.6141,casas + modelo,1
+2026-11-28,liga,401880136,Goles (línea segura),Más de 1.5,0.8071,modelo,1
+2026-11-28,liga,401880136,Ambos anotan,Sí,0.578,modelo,1
+2026-11-28,liga,401882296,Ganador,Girona,0.4859,casas + modelo,0
+2026-11-28,liga,401882296,Doble oportunidad,Girona o empate,0.7648,casas + modelo,0
+2026-11-28,liga,401882296,Goles,Menos de 2.5,0.542,casas + modelo,0
+2026-11-28,liga,401882296,Goles (línea segura),Más de 1.5,0.7188,modelo,1
+2026-11-28,liga,401882296,Ambos anotan,Sí,0.5011,modelo,1
+2026-11-28,liga,401882297,Ganador,Albacete,0.4506,casas + modelo,1
+2026-11-28,liga,401882297,Doble oportunidad,Albacete o empate,0.7409,casas + modelo,1
+2026-11-28,liga,401882297,Goles,Menos de 2.5,0.5618,casas + modelo,0
+2026-11-28,liga,401882297,Goles (línea segura),Más de 1.5,0.7553,modelo,1
+2026-11-28,liga,401882297,Ambos anotan,Sí,0.5288,modelo,0
+2026-11-28,liga,401885392,Ganador,Arouca,0.6263,casas + modelo,0
+2026-11-28,liga,401885392,Doble oportunidad,Arouca o empate,0.8471,casas + modelo,1
+2026-11-28,liga,401885392,Goles,Más de 2.5,0.5332,casas + modelo,0
+2026-11-28,liga,401885392,Goles (línea segura),Más de 1.5,0.7523,modelo,0
+2026-11-28,liga,401885392,Ambos anotan,No,0.5137,modelo,1
+2026-11-28,liga,401885388,Ganador,Santa Clara,0.351,casas + modelo,1
+2026-11-28,liga,401885388,Doble oportunidad,Moreirense o Santa Clara (no empate),0.6815,casas + modelo,1
+2026-11-28,liga,401885388,Goles,Menos de 2.5,0.5898,casas + modelo,1
+2026-11-28,liga,401885388,Goles (línea segura),Más de 1.5,0.7095,modelo,1
+2026-11-28,liga,401885388,Ambos anotan,Sí,0.5058,modelo,0
+2026-11-28,liga,401875537,Ganador,Excelsior,0.4446,casas + modelo,1
+2026-11-28,liga,401875537,Doble oportunidad,Excelsior o Telstar (no empate),0.7408,casas + modelo,1
+2026-11-28,liga,401875537,Goles,Más de 2.5,0.5649,casas + modelo,0
+2026-11-28,liga,401875537,Goles (línea segura),Más de 1.5,0.8222,modelo,0
+2026-11-28,liga,401875537,Ambos anotan,Sí,0.6199,modelo,0
+2026-11-28,liga,401888368,Ganador,Amed SFK,0.4629,casas + modelo,1
+2026-11-28,liga,401888368,Doble oportunidad,Gaziantep FK o Amed SFK (no empate),0.7324,casas + modelo,1
+2026-11-28,liga,401888368,Goles,Menos de 2.5,0.5031,casas + modelo,0
+2026-11-28,liga,401888368,Goles (línea segura),Más de 1.5,0.78,modelo,1
+2026-11-28,liga,401888368,Ambos anotan,Sí,0.5785,modelo,1
+2026-11-28,liga,559612,Ganador,Lens,0.5703,Kalshi + modelo,1
+2026-11-28,liga,559612,Doble oportunidad,Lens o empate,0.8057,Kalshi + modelo,1
+2026-11-28,liga,559612,Goles,Más de 2.5,0.5196,modelo,1
+2026-11-28,liga,559612,Goles (línea segura),Más de 1.5,0.7557,modelo,1
+2026-11-28,liga,559612,Ambos anotan,Sí,0.5355,modelo,1
+2026-11-28,liga,401899524,Ganador,Cesena,0.3749,casas + modelo,0
+2026-11-28,liga,401899524,Doble oportunidad,Vicenza o Cesena (no empate),0.6921,casas + modelo,0
+2026-11-28,liga,401899524,Goles,Menos de 2.5,0.5538,casas + modelo,1
+2026-11-28,liga,401899524,Goles (línea segura),Más de 1.5,0.7587,modelo,1
+2026-11-28,liga,401899524,Ambos anotan,Sí,0.5478,modelo,1
+2026-11-28,liga,558514,Ganador,Lazio,0.4781,Kalshi + modelo,1
+2026-11-28,liga,558514,Doble oportunidad,Lazio o empate,0.7588,Kalshi + modelo,1
+2026-11-28,liga,558514,Goles,Menos de 2.5,0.5002,modelo,0
+2026-11-28,liga,558514,Goles (línea segura),Más de 1.5,0.7435,modelo,1
+2026-11-28,liga,558514,Ambos anotan,Sí,0.5361,modelo,1
+2026-11-28,liga,401878932,Ganador,Cercle Brugge KSV,0.456,casas + modelo,1
+2026-11-28,liga,401878932,Doble oportunidad,Cercle Brugge KSV o KV Mechelen (no empate),0.7325,casas + modelo,1
+2026-11-28,liga,401878932,Goles,Más de 2.5,0.5503,casas + modelo,1
+2026-11-28,liga,401878932,Goles (línea segura),Más de 1.5,0.7771,modelo,1
+2026-11-28,liga,401878932,Ambos anotan,Sí,0.5749,modelo,1
+2026-11-28,liga,560653,Ganador,Aston Villa,0.4962,Kalshi + modelo,0
+2026-11-28,liga,560653,Doble oportunidad,Ipswich o Aston Villa (no empate),0.7627,Kalshi + modelo,0
+2026-11-28,liga,560653,Goles,Más de 2.5,0.5865,modelo,1
+2026-11-28,liga,560653,Goles (línea segura),Más de 1.5,0.7991,modelo,1
+2026-11-28,liga,560653,Ambos anotan,Sí,0.5417,modelo,1
+2026-11-28,liga,401900876,Ganador,Al Ahli,0.7651,casas + modelo,1
+2026-11-28,liga,401900876,Doble oportunidad,Al Ahli o empate,0.9142,casas + modelo,1
+2026-11-28,liga,401900876,Goles,Más de 2.5,0.5766,casas + modelo,1
+2026-11-28,liga,401900876,Goles (línea segura),Más de 1.5,0.8505,modelo,1
+2026-11-28,liga,401900876,Ambos anotan,Sí,0.5358,modelo,1
+2026-11-28,liga,401933737,Ganador,Chicago Fire FC,0.4041,casas + modelo,0
+2026-11-28,liga,401933737,Doble oportunidad,Charlotte FC o Chicago Fire FC (no empate),0.7643,casas + modelo,1
+2026-11-28,liga,401933737,Goles,Más de 2.5,0.6169,modelo,1
+2026-11-28,liga,401933737,Goles (línea segura),Más de 1.5,0.8505,modelo,1
+2026-11-28,liga,401933737,Ambos anotan,Sí,0.6303,modelo,1
+2026-11-28,liga,401883104,Ganador,Eibar,0.5182,casas + modelo,1
+2026-11-28,liga,401883104,Doble oportunidad,Eibar o empate,0.7899,casas + modelo,1
+2026-11-28,liga,401883104,Goles,Menos de 2.5,0.5699,casas + modelo,0
+2026-11-28,liga,401883104,Goles (línea segura),Más de 1.5,0.7793,modelo,1
+2026-11-28,liga,401883104,Ambos anotan,Sí,0.5563,modelo,0
+2026-11-28,liga,401875531,Ganador,PSV Eindhoven,0.8689,casas + modelo,1
+2026-11-28,liga,401875531,Doble oportunidad,PSV Eindhoven o empate,0.9502,casas + modelo,1
+2026-11-28,liga,401875531,Goles,Más de 2.5,0.7354,modelo,1
+2026-11-28,liga,401875531,Goles (línea segura),Más de 1.5,0.9247,modelo,1
+2026-11-28,liga,401875531,Ambos anotan,Sí,0.5808,modelo,0
+2026-11-28,liga,401878329,Ganador,Hibernian,0.3715,casas + modelo,0
+2026-11-28,liga,401878329,Doble oportunidad,Motherwell o Hibernian (no empate),0.734,casas + modelo,1
+2026-11-28,liga,401878329,Goles,Más de 2.5,0.5611,casas + modelo,1
+2026-11-28,liga,401878329,Goles (línea segura),Más de 1.5,0.7531,modelo,1
+2026-11-28,liga,401878329,Ambos anotan,Sí,0.5334,modelo,0
+2026-11-28,liga,401885393,Ganador,Alverca,0.3546,casas + modelo,1
+2026-11-28,liga,401885393,Doble oportunidad,Académico de Viseu o Alverca (no empate),0.7018,casas + modelo,1
+2026-11-28,liga,401885393,Goles,Menos de 2.5,0.5218,casas + modelo,0
+2026-11-28,liga,401885393,Goles (línea segura),Más de 1.5,0.7356,modelo,1
+2026-11-28,liga,401885393,Ambos anotan,Sí,0.5152,modelo,1
+2026-11-28,liga,401899522,Ganador,Palermo,0.5382,casas + modelo,1
+2026-11-28,liga,401899522,Doble oportunidad,Palermo o empate,0.7823,casas + modelo,1
+2026-11-28,liga,401899522,Goles,Más de 2.5,0.5232,casas + modelo,1
+2026-11-28,liga,401899522,Goles (línea segura),Más de 1.5,0.8482,modelo,1
+2026-11-28,liga,401899522,Ambos anotan,Sí,0.5504,modelo,0
+2026-11-28,club,401934502,Ganador,Pontarlier,0.3853,modelo,1
+2026-11-28,club,401934502,Doble oportunidad,Pontarlier o Siroco Les Abymes (no empate),0.7471,modelo,1
+2026-11-28,club,401934502,Goles,Más de 2.5,0.5711,modelo,1
+2026-11-28,club,401934502,Goles (línea segura),Más de 1.5,0.8061,modelo,1
+2026-11-28,club,401934502,Ambos anotan,Sí,0.6081,modelo,1
+2026-11-28,club,401934505,Ganador,Reipertswiller,0.3779,modelo,1
+2026-11-28,club,401934505,Doble oportunidad,Reipertswiller o Sundhoffen (no empate),0.7337,modelo,1
+2026-11-28,club,401934505,Goles,Más de 2.5,0.5134,modelo,1
+2026-11-28,club,401934505,Goles (línea segura),Más de 1.5,0.7661,modelo,1
+2026-11-28,club,401934505,Ambos anotan,Sí,0.5638,modelo,1
+2026-11-28,club,401934508,Ganador,Chateaubriant,0.4077,modelo,0
+2026-11-28,club,401934508,Doble oportunidad,La Roche-sur-Yon o Chateaubriant (no empate),0.7554,modelo,0
+2026-11-28,club,401934511,Ganador,Bayonne,0.3921,modelo,1
+2026-11-28,club,401934511,Doble oportunidad,Bayonne o Club Franciscain (no empate),0.7386,modelo,1
+2026-11-28,club,401934511,Goles,Más de 2.5,0.5328,modelo,0
+2026-11-28,club,401934511,Goles (línea segura),Más de 1.5,0.7801,modelo,1
+2026-11-28,club,401934511,Ambos anotan,Sí,0.5785,modelo,0
+2026-11-28,club,401934478,Ganador,Stade de Reims,0.6782,casas + modelo,1
+2026-11-28,club,401934478,Doble oportunidad,Stade de Reims o empate,0.8706,casas + modelo,1
+2026-11-28,club,401934478,Goles,Más de 2.5,0.629,modelo,0
+2026-11-28,club,401934478,Goles (línea segura),Más de 1.5,0.823,modelo,1
+2026-11-28,club,401934478,Ambos anotan,Sí,0.6075,modelo,0
+2026-11-28,club,401934507,Ganador,Stade Laval,0.4483,modelo,0
+2026-11-28,club,401934507,Doble oportunidad,Lannion o Stade Laval (no empate),0.7546,modelo,0
+2026-11-28,club,401934516,Ganador,Orléans,0.4174,modelo,1
+2026-11-28,club,401934516,Doble oportunidad,Massay o Orléans (no empate),0.7526,modelo,1
+2026-11-28,club,401934516,Goles,Más de 2.5,0.591,modelo,1
+2026-11-28,club,401934516,Goles (línea segura),Más de 1.5,0.8185,modelo,1
+2026-11-28,club,401934516,Ambos anotan,Sí,0.621,modelo,0
+2026-11-28,club,401934515,Ganador,Saint-Pryvé Saint Hilaire,0.4797,casas + modelo,1
+2026-11-28,club,401934515,Doble oportunidad,Saint-Pryvé Saint Hilaire o empate,0.7659,casas + modelo,1
+2026-11-28,club,401934515,Goles,Más de 2.5,0.547,modelo,1
+2026-11-28,club,401934515,Goles (línea segura),Más de 1.5,0.7897,modelo,1
+2026-11-28,club,401934515,Ambos anotan,Sí,0.5896,modelo,0
+2026-11-28,club,401934512,Ganador,Pau,0.6807,casas + modelo,0
+2026-11-28,club,401934512,Doble oportunidad,Pau o empate,0.8707,casas + modelo,1
+2026-11-28,club,401934499,Ganador,AS Nancy Lorraine,0.4499,modelo,1
+2026-11-28,club,401934499,Doble oportunidad,Furiani-Agliani o AS Nancy Lorraine (no empate),0.7591,modelo,1
+2026-11-28,club,401934499,Goles,Más de 2.5,0.6073,modelo,0
+2026-11-28,club,401934499,Goles (línea segura),Más de 1.5,0.8304,modelo,1
+2026-11-28,club,401934499,Ambos anotan,Sí,0.6311,modelo,0
+2026-11-28,club,401934493,Ganador,Red Star FC 93,0.8471,casas + modelo,1
+2026-11-28,club,401934493,Doble oportunidad,Red Star FC 93 o empate,0.9485,casas + modelo,1
+2026-11-28,club,401934493,Goles,Más de 2.5,0.5556,modelo,0
+2026-11-28,club,401934493,Goles (línea segura),Más de 1.5,0.8069,modelo,0
+2026-11-28,club,401934493,Ambos anotan,Sí,0.5896,modelo,0
+2026-11-28,club,401934496,Ganador,Racing Club de France,0.4363,modelo,1
+2026-11-28,club,401934496,Doble oportunidad,Loon Plage FC o Racing Club de France (no empate),0.7539,modelo,1
+2026-11-28,club,401934496,Goles,Más de 2.5,0.591,modelo,1
+2026-11-28,club,401934496,Goles (línea segura),Más de 1.5,0.8187,modelo,1
+2026-11-28,club,401934496,Ambos anotan,Sí,0.6188,modelo,1
+2026-11-28,club,401934494,Ganador,Sedan,0.4185,modelo,0
+2026-11-28,club,401934494,Doble oportunidad,Union Cosnoise o Sedan (no empate),0.7479,modelo,1
+2026-11-28,club,401934494,Goles,Más de 2.5,0.5689,modelo,1
+2026-11-28,club,401934494,Goles (línea segura),Más de 1.5,0.8044,modelo,1
+2026-11-28,club,401934494,Ambos anotan,Sí,0.6038,modelo,1
+2026-11-28,club,401934498,Ganador,US Quevilly,0.4681,modelo,1
+2026-11-28,club,401934498,Doble oportunidad,Stade Sotteville o US Quevilly (no empate),0.7557,modelo,1
+2026-11-28,club,401934498,Goles,Más de 2.5,0.5851,modelo,1
+2026-11-28,club,401934498,Goles (línea segura),Más de 1.5,0.8145,modelo,1
+2026-11-28,club,401934498,Ambos anotan,Sí,0.6086,modelo,1
+2026-11-28,club,401934518,Ganador,Annecy,0.6522,casas + modelo,1
+2026-11-28,club,401934518,Doble oportunidad,US Feurs o Annecy (no empate),0.8324,casas + modelo,1
+2026-11-28,club,401934518,Goles,Más de 2.5,0.5857,casas + modelo,1
+2026-11-28,club,401934518,Goles (línea segura),Más de 1.5,0.8724,modelo,1
+2026-11-28,club,401934518,Ambos anotan,Sí,0.6675,modelo,1
+2026-11-28,club,401934520,Ganador,Saint-Étienne,0.7647,casas + modelo,1
+2026-11-28,club,401934520,Doble oportunidad,Saint-Étienne o empate,0.9097,casas + modelo,1
+2026-11-28,club,401934520,Goles,Más de 2.5,0.6119,modelo,1
+2026-11-28,club,401934520,Goles (línea segura),Más de 1.5,0.823,modelo,1
+2026-11-28,club,401934520,Ambos anotan,Sí,0.6046,modelo,0
+2026-11-28,club,401934535,Ganador,Thionville,0.382,casas + modelo,0
+2026-11-28,club,401934535,Doble oportunidad,Bourg-Peronnas o Thionville (no empate),0.7196,casas + modelo,1
+2026-11-28,club,401934535,Goles,Menos de 2.5,0.5126,casas + modelo,0
+2026-11-28,club,401934535,Goles (línea segura),Más de 1.5,0.8423,modelo,1
+2026-11-28,club,401934535,Ambos anotan,Sí,0.6506,modelo,0
+2026-11-28,club,401934536,Ganador,Sablé FC,0.4157,modelo,1
+2026-11-28,club,401934536,Doble oportunidad,Le Poire SV o Sablé FC (no empate),0.7629,modelo,1
+2026-11-28,club,401934536,Goles,Más de 2.5,0.6387,modelo,1
+2026-11-28,club,401934536,Goles (línea segura),Más de 1.5,0.848,modelo,1
+2026-11-28,club,401934536,Ambos anotan,Sí,0.6579,modelo,1
+2026-11-28,club,401934497,Ganador,FC Chambly,0.3711,casas + modelo,1
+2026-11-28,club,401934497,Doble oportunidad,FC Chambly o Avranches (no empate),0.7334,casas + modelo,1
+2026-11-28,club,401934497,Goles,Más de 2.5,0.6017,modelo,0
+2026-11-28,club,401934497,Goles (línea segura),Más de 1.5,0.8259,modelo,0
+2026-11-28,club,401934497,Ambos anotan,Sí,0.6283,modelo,0
+2026-11-28,club,401934484,Ganador,Clermont Foot,0.3768,modelo,1
+2026-11-28,club,401934484,Doble oportunidad,Montlucon Football o Clermont Foot (no empate),0.7407,modelo,1
+2026-11-28,club,401934484,Goles,Más de 2.5,0.5336,modelo,0
+2026-11-28,club,401934484,Goles (línea segura),Más de 1.5,0.7871,modelo,1
+2026-11-28,club,401934484,Ambos anotan,Sí,0.579,modelo,0
+2026-11-28,club,401934480,Ganador,SC Amiens,0.4907,casas + modelo,0
+2026-11-28,club,401934480,Doble oportunidad,SC Amiens o empate,0.7523,casas + modelo,0
+2026-11-28,club,401934480,Goles,Más de 2.5,0.569,modelo,0
+2026-11-28,club,401934480,Goles (línea segura),Más de 1.5,0.8042,modelo,1
+2026-11-28,club,401934480,Ambos anotan,Sí,0.598,modelo,0
+2026-11-28,club,401934487,Ganador,Versailles 78,0.3904,modelo,1
+2026-11-28,club,401934487,Doble oportunidad,Rives 82 o Versailles 78 (no empate),0.7447,modelo,1
+2026-11-28,club,401934487,Goles,Más de 2.5,0.5598,modelo,0
+2026-11-28,club,401934487,Goles (línea segura),Más de 1.5,0.7985,modelo,0
+2026-11-28,club,401934487,Ambos anotan,Sí,0.599,modelo,0
+2026-11-28,club,401934477,Ganador,St-Ouen L'Aumone,0.376,modelo,1
+2026-11-28,club,401934477,Doble oportunidad,St-Ouen L'Aumone o Calais (no empate),0.7481,modelo,1
+2026-11-28,club,401934477,Goles,Más de 2.5,0.5758,modelo,1
+2026-11-28,club,401934477,Goles (línea segura),Más de 1.5,0.8089,modelo,1
+2026-11-28,club,401934477,Ambos anotan,Sí,0.6117,modelo,1
+2026-11-28,club,401934490,Ganador,Montpellier,0.5434,modelo,1
+2026-11-28,club,401934490,Doble oportunidad,Montpellier o empate,0.7808,modelo,1
+2026-11-28,club,401934490,Goles,Más de 2.5,0.5642,modelo,1
+2026-11-28,club,401934490,Goles (línea segura),Más de 1.5,0.7965,modelo,1
+2026-11-28,club,401934490,Ambos anotan,Sí,0.5626,modelo,1
+2026-11-28,club,401934514,Ganador,Grenoble,0.3879,casas + modelo,0
+2026-11-28,club,401934514,Doble oportunidad,Nimes o Grenoble (no empate),0.7174,casas + modelo,1
+2026-11-28,club,401934514,Goles,Menos de 2.5,0.6184,casas + modelo,1
+2026-11-28,club,401934514,Goles (línea segura),Más de 1.5,0.8172,modelo,0
+2026-11-28,club,401934514,Ambos anotan,Sí,0.6178,modelo,0
+2026-11-28,club,401934479,Ganador,Vermelles,0.379,modelo,0
+2026-11-28,club,401934479,Doble oportunidad,Vermelles o ES Thaon (no empate),0.7355,modelo,1
+2026-11-28,club,401934479,Goles,Más de 2.5,0.5211,modelo,0
+2026-11-28,club,401934479,Goles (línea segura),Más de 1.5,0.7716,modelo,1
+2026-11-28,club,401934479,Ambos anotan,Sí,0.5698,modelo,0
+2026-11-28,club,401934482,Ganador,Saint-Pierre Milizac,0.4455,modelo,1
+2026-11-28,club,401934482,Doble oportunidad,Saint-Pierre Milizac o Stade Pontivy (no empate),0.7537,modelo,1
+2026-11-28,club,401934482,Goles,Más de 2.5,0.5864,modelo,1
+2026-11-28,club,401934482,Goles (línea segura),Más de 1.5,0.8158,modelo,1
+2026-11-28,club,401934482,Ambos anotan,Sí,0.6148,modelo,1
+2026-11-28,club,401934483,Ganador,Rouen,0.3803,modelo,1
+2026-11-28,club,401934483,Doble oportunidad,Rennes TA o Rouen (no empate),0.747,modelo,1
+2026-11-28,club,401934483,Goles,Más de 2.5,0.5707,modelo,1
+2026-11-28,club,401934483,Goles (línea segura),Más de 1.5,0.8057,modelo,1
+2026-11-28,club,401934483,Ambos anotan,Sí,0.6077,modelo,1
+2026-11-28,liga,401885039,Ganador,Hannover 96,0.4724,casas + modelo,1
+2026-11-28,liga,401885039,Doble oportunidad,VfL Osnabruck o Hannover 96 (no empate),0.7401,casas + modelo,1
+2026-11-28,liga,401885039,Goles,Más de 2.5,0.554,casas + modelo,0
+2026-11-28,liga,401885039,Goles (línea segura),Más de 1.5,0.7624,modelo,0
+2026-11-28,liga,401885039,Ambos anotan,Sí,0.5715,modelo,0
+2026-11-28,club,401934501,Ganador,AS Etoile Matoury,0.4088,modelo,0
+2026-11-28,club,401934501,Doble oportunidad,AS Etoile Matoury o FC Fleury 91 (no empate),0.7511,modelo,1
+2026-11-28,club,401934501,Goles,Más de 2.5,0.5854,modelo,1
+2026-11-28,club,401934501,Goles (línea segura),Más de 1.5,0.8153,modelo,1
+2026-11-28,club,401934501,Ambos anotan,Sí,0.618,modelo,1
+2026-11-28,club,401934506,Ganador,Concarneau,0.454,casas + modelo,1
+2026-11-28,club,401934506,Doble oportunidad,Vannes OC o Concarneau (no empate),0.7614,casas + modelo,1
+2026-11-28,club,401934506,Goles,Más de 2.5,0.6661,modelo,1
+2026-11-28,club,401934506,Goles (línea segura),Más de 1.5,0.8639,modelo,1
+2026-11-28,club,401934506,Ambos anotan,Sí,0.6798,modelo,1
+2026-11-28,liga,401933724,Ganador,Houston Dynamo FC,0.428,casas + modelo,1
+2026-11-28,liga,401933724,Doble oportunidad,Houston Dynamo FC o San Jose Earthquakes (no empate),0.7304,casas + modelo,1
+2026-11-28,liga,401933724,Goles,Más de 2.5,0.5419,casas + modelo,1
+2026-11-28,liga,401933724,Goles (línea segura),Más de 1.5,0.7612,modelo,1
+2026-11-28,liga,401933724,Ambos anotan,Sí,0.5374,modelo,1
+2026-11-28,liga,559613,Ganador,Strasbourg,0.4275,Kalshi + modelo,1
+2026-11-28,liga,559613,Doble oportunidad,Le Havre o Strasbourg (no empate),0.7525,Kalshi + modelo,1
+2026-11-28,liga,559613,Goles,Más de 2.5,0.5207,modelo,1
+2026-11-28,liga,559613,Goles (línea segura),Más de 1.5,0.7601,modelo,1
+2026-11-28,liga,559613,Ambos anotan,Sí,0.549,modelo,1
+2026-11-28,liga,559617,Ganador,Lille,0.5326,Kalshi + modelo,0
+2026-11-28,liga,559617,Doble oportunidad,Lille o empate,0.7977,Kalshi + modelo,0
+2026-11-28,liga,559617,Goles,Menos de 2.5,0.5086,modelo,0
+2026-11-28,liga,559617,Goles (línea segura),Más de 1.5,0.7379,modelo,1
+2026-11-28,liga,559617,Ambos anotan,Sí,0.5298,modelo,1
+2026-11-28,liga,559620,Ganador,Nice,0.5904,Kalshi + modelo,1
+2026-11-28,liga,559620,Doble oportunidad,Nice o empate,0.8269,Kalshi + modelo,1
+2026-11-28,liga,559620,Goles,Más de 2.5,0.5665,modelo,1
+2026-11-28,liga,559620,Goles (línea segura),Más de 1.5,0.7956,modelo,1
+2026-11-28,liga,559620,Ambos anotan,Sí,0.5599,modelo,1
+2026-11-28,liga,558518,Ganador,Inter,0.7987,Kalshi + modelo,1
+2026-11-28,liga,558518,Doble oportunidad,Inter o empate,0.9368,Kalshi + modelo,1
+2026-11-28,liga,558518,Goles,Más de 2.5,0.5677,modelo,1
+2026-11-28,liga,558518,Goles (línea segura),Más de 1.5,0.8024,modelo,1
+2026-11-28,liga,558518,Ambos anotan,Sí,0.5241,modelo,0
+2026-11-28,liga,401878931,Ganador,Zulte-Waregem,0.4216,casas + modelo,1
+2026-11-28,liga,401878931,Doble oportunidad,Lommel SK o Zulte-Waregem (no empate),0.7379,casas + modelo,1
+2026-11-28,liga,401878931,Goles,Más de 2.5,0.5546,casas + modelo,0
+2026-11-28,liga,401878931,Goles (línea segura),Más de 1.5,0.7641,modelo,0
+2026-11-28,liga,401878931,Ambos anotan,Sí,0.5294,modelo,0
+2026-11-28,liga,401878933,Ganador,Royal Charleroi SC,0.6334,casas + modelo,0
+2026-11-28,liga,401878933,Doble oportunidad,Royal Charleroi SC o empate,0.8395,casas + modelo,1
+2026-11-28,liga,401878933,Goles,Más de 2.5,0.5272,casas + modelo,0
+2026-11-28,liga,401878933,Goles (línea segura),Más de 1.5,0.8522,modelo,0
+2026-11-28,liga,401878933,Ambos anotan,Sí,0.5406,modelo,0
+2026-11-28,liga,564762,Ganador,Real Madrid,0.8678,Kalshi + modelo,0
+2026-11-28,liga,564762,Doble oportunidad,Real Madrid o empate,0.9556,Kalshi + modelo,0
+2026-11-28,liga,564762,Goles,Más de 2.5,0.6042,modelo,1
+2026-11-28,liga,564762,Goles (línea segura),Más de 1.5,0.8231,modelo,1
+2026-11-28,liga,564762,Ambos anotan,Sí,0.5084,modelo,1
+2026-11-28,club,401934491,Ganador,Riviera,0.4039,modelo,1
+2026-11-28,club,401934491,Doble oportunidad,Puissalicon Magalas o Riviera (no empate),0.7587,modelo,1
+2026-11-28,club,401934491,Goles,Más de 2.5,0.621,modelo,1
+2026-11-28,club,401934491,Goles (línea segura),Más de 1.5,0.8375,modelo,1
+2026-11-28,club,401934491,Ambos anotan,Sí,0.6451,modelo,1
+2026-11-28,liga,401875530,Ganador,SC Cambuur,0.5526,casas + modelo,0
+2026-11-28,liga,401875530,Doble oportunidad,SC Cambuur o Sparta Rotterdam (no empate),0.7907,casas + modelo,0
+2026-11-28,liga,401875530,Goles,Más de 2.5,0.6796,modelo,1
+2026-11-28,liga,401875530,Goles (línea segura),Más de 1.5,0.8921,modelo,1
+2026-11-28,liga,401875530,Ambos anotan,Sí,0.6735,modelo,1
+2026-11-28,liga,401883100,Ganador,Real Valladolid,0.5626,casas + modelo,1
+2026-11-28,liga,401883100,Doble oportunidad,Real Valladolid o empate,0.7935,casas + modelo,1
+2026-11-28,liga,401883100,Goles,Más de 2.5,0.5505,casas + modelo,1
+2026-11-28,liga,401883100,Goles (línea segura),Más de 1.5,0.7943,modelo,1
+2026-11-28,liga,401883100,Ambos anotan,Sí,0.5748,modelo,1
+2026-11-28,club,401912519,Ganador,Palmeiras,0.4984,casas + modelo,1
+2026-11-28,club,401912519,Doble oportunidad,Palmeiras o empate,0.8096,casas + modelo,1
+2026-11-28,club,401912519,Goles,Menos de 2.5,0.6286,casas + modelo,1
+2026-11-28,club,401912519,Goles (línea segura),Más de 1.5,0.7626,modelo,0
+2026-11-28,club,401912519,Ambos anotan,No,0.5117,modelo,1
+2026-11-28,club,401934485,Ganador,Bressuire,0.3758,modelo,1
+2026-11-28,club,401934485,Doble oportunidad,Bressuire o La Baule-Le Pouliguen (no empate),0.7475,modelo,1
+2026-11-28,club,401934485,Goles,Más de 2.5,0.5728,modelo,0
+2026-11-28,club,401934485,Goles (línea segura),Más de 1.5,0.8071,modelo,0
+2026-11-28,club,401934485,Ambos anotan,Sí,0.6094,modelo,0
+2026-11-28,liga,401885385,Ganador,Vitória de Guimaraes,0.4974,casas + modelo,0
+2026-11-28,liga,401885385,Doble oportunidad,Vitória de Guimaraes o empate,0.7591,casas + modelo,1
+2026-11-28,liga,401885385,Goles,Más de 2.5,0.548,casas + modelo,0
+2026-11-28,liga,401885385,Goles (línea segura),Más de 1.5,0.7604,modelo,1
+2026-11-28,liga,401885385,Ambos anotan,Sí,0.533,modelo,1
+2026-11-28,liga,401933723,Ganador,Philadelphia Union,0.6062,casas + modelo,1
+2026-11-28,liga,401933723,Doble oportunidad,Philadelphia Union o empate,0.8149,casas + modelo,1
+2026-11-28,liga,401933723,Goles,Más de 2.5,0.632,modelo,0
+2026-11-28,liga,401933723,Goles (línea segura),Más de 1.5,0.8322,modelo,0
+2026-11-28,liga,401933723,Ambos anotan,Sí,0.6041,modelo,0
+2026-11-28,nba,401910046,Ganador,Orlando Magic,0.6805,Kalshi + casas + modelo,1
+2026-11-28,nba,401910046,Hándicap,Orlando Magic gana por más de 6.5,0.5,casas,1
+2026-11-28,nba,401910046,Total de puntos,Más de 217.5,0.5,casas,0
+2026-11-28,nba,401910046,Puntos (línea segura),Más de 203.5,0.7829,casas,1
+2026-11-28,nba,401910047,Ganador,Charlotte Hornets,0.7041,Kalshi + casas + modelo,0
+2026-11-28,nba,401910047,Hándicap,Charlotte Hornets gana por más de 6.5,0.5,casas,0
+2026-11-28,nba,401910047,Total de puntos,Menos de 213.5,0.5223,casas,0
+2026-11-28,nba,401910047,Puntos (línea segura),Más de 199.5,0.7662,casas,1
+2026-11-28,liga,401933722,Ganador,Nashville SC,0.4976,casas + modelo,0
+2026-11-28,liga,401933722,Doble oportunidad,TBD Home o Nashville SC (no empate),0.757,casas + modelo,1
+2026-11-28,liga,401933722,Goles,Más de 2.5,0.5515,modelo,0
+2026-11-28,liga,401933722,Goles (línea segura),Más de 1.5,0.7697,modelo,0
+2026-11-28,liga,401933722,Ambos anotan,Sí,0.5143,modelo,0
+2026-11-28,liga,401841336,Ganador,Botafogo,0.4472,casas + modelo,0
+2026-11-28,liga,401841336,Doble oportunidad,Botafogo o Bahia (no empate),0.7463,casas + modelo,1
+2026-11-28,liga,401841336,Goles,Más de 2.5,0.626,casas + modelo,1
+2026-11-28,liga,401841336,Goles (línea segura),Más de 1.5,0.7241,modelo,1
+2026-11-28,liga,401841336,Ambos anotan,Sí,0.5573,modelo,1
+2026-11-28,nba,401910049,Ganador,Oklahoma City Thunder,0.855,Kalshi + casas + modelo,0
+2026-11-28,nba,401910049,Hándicap,Oklahoma City Thunder gana por más de 12.5,0.5,casas,0
+2026-11-28,nba,401910049,Hándicap seguro,Oklahoma City Thunder gana por más de 3.5,0.7491,casas,0
+2026-11-28,nba,401910049,Total de puntos,Más de 222.5,0.5,casas,1
+2026-11-28,nba,401910049,Puntos (línea segura),Más de 208.5,0.7829,casas,1
+2026-11-28,nba,401910048,Ganador,Indiana Pacers,0.5756,Kalshi + casas + modelo,0
+2026-11-28,nba,401910048,Hándicap,Indiana Pacers gana por más de 2.5,0.5,casas,0
+2026-11-28,nba,401910048,Total de puntos,Más de 230.5,0.5,casas,0
+2026-11-28,nba,401910048,Puntos (línea segura),Más de 216.5,0.7829,casas,0
+2026-11-28,liga,401931997,Ganador,Toluca,0.4766,casas + modelo,0
+2026-11-28,liga,401931997,Doble oportunidad,Atlas o Toluca (no empate),0.7643,casas + modelo,0
+2026-11-28,liga,401931997,Goles,Más de 2.5,0.6536,modelo,1
+2026-11-28,liga,401931997,Goles (línea segura),Más de 1.5,0.8446,modelo,1
+2026-11-28,liga,401931997,Ambos anotan,Sí,0.6587,modelo,1
+2026-11-28,nba,401910050,Ganador,Houston Rockets,0.838,Kalshi + casas + modelo,1
+2026-11-28,nba,401910050,Hándicap,Houston Rockets gana por más de 13.5,0.5,casas,1
+2026-11-28,nba,401910050,Hándicap seguro,Houston Rockets gana por más de 4.5,0.7491,casas,1
+2026-11-28,nba,401910050,Total de puntos,Menos de 221.5,0.5223,casas,0
+2026-11-28,nba,401910050,Puntos (línea segura),Más de 207.5,0.7662,casas,1
+2026-11-28,liga,401933726,Ganador,LAFC,0.5923,casas + modelo,1
+2026-11-28,liga,401933726,Doble oportunidad,LAFC o empate,0.8059,casas + modelo,1
+2026-11-28,liga,401933726,Goles,Más de 2.5,0.6136,casas + modelo,1
+2026-11-28,liga,401933726,Goles (línea segura),Más de 1.5,0.8146,modelo,1
+2026-11-28,liga,401933726,Ambos anotan,Sí,0.593,modelo,1
+2026-11-28,liga,401931996,Ganador,América,0.4796,casas + modelo,0
+2026-11-28,liga,401931996,Doble oportunidad,América o empate,0.7446,casas + modelo,0
+2026-11-28,liga,401931996,Goles,Más de 2.5,0.5206,casas + modelo,0
+2026-11-28,liga,401931996,Goles (línea segura),Más de 1.5,0.8133,modelo,1
+2026-11-28,liga,401931996,Ambos anotan,Sí,0.612,modelo,0
+2026-11-28,liga,401933721,Ganador,Portland Timbers,0.3903,casas + modelo,0
+2026-11-28,liga,401933721,Doble oportunidad,Portland Timbers o FC Dallas (no empate),0.7519,casas + modelo,0
+2026-11-29,liga,401888367,Ganador,Çorum FK,0.4509,casas + modelo,0
+2026-11-29,liga,401888367,Doble oportunidad,Çorum FK o Kocaelispor (no empate),0.727,casas + modelo,1
+2026-11-29,liga,401888367,Goles,Menos de 2.5,0.5114,casas + modelo,1
+2026-11-29,liga,401888367,Goles (línea segura),Más de 1.5,0.7845,modelo,0
+2026-11-29,liga,401888367,Ambos anotan,Sí,0.5559,modelo,0
+2026-11-29,liga,401875538,Ganador,FC Utrecht,0.422,casas + modelo,1
+2026-11-29,liga,401875538,Doble oportunidad,ADO Den Haag o FC Utrecht (no empate),0.7628,casas + modelo,1
+2026-11-29,liga,401875538,Goles,Más de 2.5,0.6252,modelo,1
+2026-11-29,liga,401875538,Goles (línea segura),Más de 1.5,0.8491,modelo,1
+2026-11-29,liga,401875538,Ambos anotan,Sí,0.6472,modelo,1
+2026-11-29,liga,558517,Ganador,Fiorentina,0.4548,Kalshi + modelo,0
+2026-11-29,liga,558517,Doble oportunidad,Udinese o Fiorentina (no empate),0.7379,Kalshi + modelo,1
+2026-11-29,liga,558517,Goles,Más de 2.5,0.5094,modelo,0
+2026-11-29,liga,558517,Goles (línea segura),Más de 1.5,0.7533,modelo,0
+2026-11-29,liga,558517,Ambos anotan,Sí,0.5515,modelo,0
+2026-11-29,liga,560656,Ganador,Liverpool,0.4781,Kalshi + modelo,0
+2026-11-29,liga,560656,Doble oportunidad,Everton o Liverpool (no empate),0.7452,Kalshi + modelo,0
+2026-11-29,liga,560656,Goles,Más de 2.5,0.5896,modelo,0
+2026-11-29,liga,560656,Goles (línea segura),Más de 1.5,0.8067,modelo,1
+2026-11-29,liga,560656,Ambos anotan,Sí,0.5717,modelo,1
+2026-11-29,liga,401880128,Ganador,Swansea City,0.4644,casas + modelo,1
+2026-11-29,liga,401880128,Doble oportunidad,Swansea City o Cardiff City (no empate),0.759,casas + modelo,1
+2026-11-29,liga,401880128,Goles,Más de 2.5,0.6145,casas + modelo,1
+2026-11-29,liga,401880128,Goles (línea segura),Más de 1.5,0.8162,modelo,1
+2026-11-29,liga,401880128,Ambos anotan,Sí,0.5886,modelo,0
+2026-11-29,liga,401878926,Ganador,Sint-Truidense,0.3944,casas + modelo,0
+2026-11-29,liga,401878926,Doble oportunidad,Sint-Truidense o Racing Genk (no empate),0.7496,casas + modelo,0
+2026-11-29,liga,401878926,Goles,Más de 2.5,0.6061,casas + modelo,1
+2026-11-29,liga,401878926,Goles (línea segura),Más de 1.5,0.788,modelo,1
+2026-11-29,liga,401878926,Ambos anotan,Sí,0.5878,modelo,1
+2026-11-29,liga,401885040,Ganador,Arminia Bielefeld,0.4423,casas + modelo,0
+2026-11-29,liga,401885040,Doble oportunidad,SpVgg Greuther Fürth o Arminia Bielefeld (no empate),0.7223,casas + modelo,0
+2026-11-29,liga,401885040,Goles,Menos de 2.5,0.5313,casas + modelo,1
+2026-11-29,liga,401885040,Goles (línea segura),Más de 1.5,0.7738,modelo,0
+2026-11-29,liga,401885040,Ambos anotan,Sí,0.5668,modelo,0
+2026-11-29,liga,401885041,Ganador,VfL Wolfsburg,0.6105,casas + modelo,0
+2026-11-29,liga,401885041,Doble oportunidad,VfL Wolfsburg o empate,0.8104,casas + modelo,1
+2026-11-29,liga,401885041,Goles,Más de 2.5,0.6355,modelo,0
+2026-11-29,liga,401885041,Goles (línea segura),Más de 1.5,0.8386,modelo,1
+2026-11-29,liga,401885041,Ambos anotan,Sí,0.6464,modelo,1
+2026-11-29,liga,401885042,Ganador,1. FC Magdeburg,0.7229,casas + modelo,1
+2026-11-29,liga,401885042,Doble oportunidad,1. FC Magdeburg o empate,0.8803,casas + modelo,1
+2026-11-29,liga,401885042,Goles,Más de 2.5,0.6246,modelo,1
+2026-11-29,liga,401885042,Goles (línea segura),Más de 1.5,0.8406,modelo,1
+2026-11-29,liga,401885042,Ambos anotan,Sí,0.5928,modelo,1
+2026-11-29,liga,564761,Ganador,Valencia,0.4425,Kalshi + modelo,0
+2026-11-29,liga,564761,Doble oportunidad,Valencia o empate,0.7274,Kalshi + modelo,1
+2026-11-29,liga,564761,Goles,Menos de 2.5,0.5174,modelo,1
+2026-11-29,liga,564761,Goles (línea segura),Más de 1.5,0.7367,modelo,1
+2026-11-29,liga,564761,Ambos anotan,Sí,0.5385,modelo,1
+2026-11-29,liga,401888242,Ganador,Istanbul Basaksehir,0.7795,casas + modelo,1
+2026-11-29,liga,401888242,Doble oportunidad,Istanbul Basaksehir o empate,0.9169,casas + modelo,1
+2026-11-29,liga,401888242,Goles,Más de 2.5,0.5697,modelo,1
+2026-11-29,liga,401888242,Goles (línea segura),Más de 1.5,0.7992,modelo,1
+2026-11-29,liga,401888242,Ambos anotan,Sí,0.5459,modelo,1
+2026-11-29,liga,401883103,Ganador,Granada,0.6243,casas + modelo,1
+2026-11-29,liga,401883103,Doble oportunidad,Granada o empate,0.8338,casas + modelo,1
+2026-11-29,liga,401883103,Goles,Más de 2.5,0.5586,casas + modelo,1
+2026-11-29,liga,401883103,Goles (línea segura),Más de 1.5,0.8034,modelo,1
+2026-11-29,liga,401883103,Ambos anotan,Sí,0.5207,modelo,1
+2026-11-29,liga,401875534,Ganador,Heerenveen,0.5251,casas + modelo,1
+2026-11-29,liga,401875534,Doble oportunidad,Fortuna Sittard o Heerenveen (no empate),0.768,casas + modelo,1
+2026-11-29,liga,401875534,Goles,Más de 2.5,0.5669,modelo,1
+2026-11-29,liga,401875534,Goles (línea segura),Más de 1.5,0.8035,modelo,1
+2026-11-29,liga,401875534,Ambos anotan,Sí,0.6041,modelo,1
+2026-11-29,liga,401875535,Ganador,Feyenoord Rotterdam,0.4377,casas + modelo,0
+2026-11-29,liga,401875535,Doble oportunidad,Feyenoord Rotterdam o Ajax Amsterdam (no empate),0.777,casas + modelo,0
+2026-11-29,liga,401875535,Goles,Más de 2.5,0.691,modelo,0
+2026-11-29,liga,401875535,Goles (línea segura),Más de 1.5,0.8607,modelo,1
+2026-11-29,liga,401875535,Ambos anotan,Sí,0.6989,modelo,1
+2026-11-29,liga,558509,Ganador,Napoli,0.5828,Kalshi + modelo,0
+2026-11-29,liga,558509,Doble oportunidad,Napoli o empate,0.802,Kalshi + modelo,1
+2026-11-29,liga,558509,Goles,Más de 2.5,0.5435,modelo,0
+2026-11-29,liga,558509,Goles (línea segura),Más de 1.5,0.7748,modelo,0
+2026-11-29,liga,558509,Ambos anotan,Sí,0.5659,modelo,0
+2026-11-29,liga,559619,Ganador,Marseille,0.528,Kalshi + modelo,1
+2026-11-29,liga,559619,Doble oportunidad,Marseille o empate,0.7643,Kalshi + modelo,1
+2026-11-29,liga,559619,Goles,Menos de 2.5,0.5223,modelo,1
+2026-11-29,liga,559619,Goles (línea segura),Más de 1.5,0.7285,modelo,1
+2026-11-29,liga,559619,Ambos anotan,Sí,0.5239,modelo,0
+2026-11-29,liga,401899520,Ganador,Mantova,0.3867,casas + modelo,1
+2026-11-29,liga,401899520,Doble oportunidad,Sudtirol o Mantova (no empate),0.6977,casas + modelo,1
+2026-11-29,liga,401899520,Goles,Más de 2.5,0.5306,casas + modelo,0
+2026-11-29,liga,401899520,Goles (línea segura),Más de 1.5,0.7313,modelo,1
+2026-11-29,liga,401899520,Ambos anotan,Sí,0.5146,modelo,0
+2026-11-29,liga,401899523,Ganador,Modena,0.6619,casas + modelo,1
+2026-11-29,liga,401899523,Doble oportunidad,Modena o empate,0.8651,casas + modelo,1
+2026-11-29,liga,401899523,Goles,Más de 2.5,0.561,casas + modelo,1
+2026-11-29,liga,401899523,Goles (línea segura),Más de 1.5,0.7568,modelo,1
+2026-11-29,liga,401899523,Ambos anotan,Sí,0.5125,modelo,0
+2026-11-29,liga,560660,Ganador,Tottenham,0.4234,Kalshi + modelo,1
+2026-11-29,liga,560660,Doble oportunidad,Sunderland o Tottenham (no empate),0.7132,Kalshi + modelo,1
+2026-11-29,liga,560660,Goles,Menos de 2.5,0.5429,modelo,1
+2026-11-29,liga,560660,Goles (línea segura),Más de 1.5,0.7129,modelo,1
+2026-11-29,liga,560660,Ambos anotan,No,0.5086,modelo,1
+2026-11-29,liga,560659,Ganador,Brighton,0.6346,Kalshi + modelo,0
+2026-11-29,liga,560659,Doble oportunidad,Brighton o empate,0.84,Kalshi + modelo,0
+2026-11-29,liga,560659,Goles,Más de 2.5,0.5405,modelo,0
+2026-11-29,liga,560659,Goles (línea segura),Más de 1.5,0.7865,modelo,0
+2026-11-29,liga,560659,Ambos anotan,Sí,0.5125,modelo,0
+2026-11-29,liga,560657,Ganador,Bournemouth,0.3706,Kalshi + modelo,1
+2026-11-29,liga,560657,Doble oportunidad,Fulham o Bournemouth (no empate),0.7382,Kalshi + modelo,1
+2026-11-29,liga,560657,Goles,Más de 2.5,0.5866,modelo,1
+2026-11-29,liga,560657,Goles (línea segura),Más de 1.5,0.8093,modelo,1
+2026-11-29,liga,560657,Ambos anotan,Sí,0.569,modelo,1
+2026-11-29,liga,560661,Ganador,Crystal Palace,0.5357,Kalshi + modelo,0
+2026-11-29,liga,560661,Doble oportunidad,Crystal Palace o empate,0.7805,Kalshi + modelo,0
+2026-11-29,liga,560661,Goles,Menos de 2.5,0.5278,modelo,0
+2026-11-29,liga,560661,Goles (línea segura),Más de 1.5,0.7315,modelo,1
+2026-11-29,liga,560661,Ambos anotan,No,0.5175,modelo,0
+2026-11-29,liga,565873,Ganador,RB Leipzig,0.3902,Kalshi + modelo,0
+2026-11-29,liga,565873,Doble oportunidad,Freiburg o RB Leipzig (no empate),0.7675,Kalshi + modelo,0
+2026-11-29,liga,565873,Goles,Más de 2.5,0.6072,modelo,1
+2026-11-29,liga,565873,Goles (línea segura),Más de 1.5,0.8319,modelo,1
+2026-11-29,liga,565873,Ambos anotan,Sí,0.602,modelo,1
+2026-11-29,liga,401878330,Ganador,Celtic,0.5268,casas + modelo,0
+2026-11-29,liga,401878330,Doble oportunidad,Heart of Midlothian o Celtic (no empate),0.7794,casas + modelo,1
+2026-11-29,liga,401878330,Goles,Más de 2.5,0.5881,modelo,1
+2026-11-29,liga,401878330,Goles (línea segura),Más de 1.5,0.8542,modelo,1
+2026-11-29,liga,401878330,Ambos anotan,Sí,0.6192,modelo,1
+2026-11-29,liga,401878928,Ganador,Anderlecht,0.6248,casas + modelo,1
+2026-11-29,liga,401878928,Doble oportunidad,Anderlecht o empate,0.8304,casas + modelo,1
+2026-11-29,liga,401878928,Goles,Más de 2.5,0.6101,casas + modelo,0
+2026-11-29,liga,401878928,Goles (línea segura),Más de 1.5,0.8019,modelo,0
+2026-11-29,liga,401878928,Ambos anotan,Sí,0.5707,modelo,0
+2026-11-29,liga,401882295,Ganador,Castellón,0.3903,casas + modelo,0
+2026-11-29,liga,401882295,Doble oportunidad,Mallorca o Castellón (no empate),0.7149,casas + modelo,0
+2026-11-29,liga,401882295,Goles,Menos de 2.5,0.5072,casas + modelo,1
+2026-11-29,liga,401882295,Goles (línea segura),Más de 1.5,0.72,modelo,0
+2026-11-29,liga,401882295,Ambos anotan,Sí,0.523,modelo,0
+2026-11-29,liga,401875532,Ganador,AZ Alkmaar,0.6914,casas + modelo,0
+2026-11-29,liga,401875532,Doble oportunidad,AZ Alkmaar o empate,0.8676,casas + modelo,1
+2026-11-29,liga,401875532,Goles,Más de 2.5,0.5184,modelo,0
+2026-11-29,liga,401875532,Goles (línea segura),Más de 1.5,0.8112,modelo,1
+2026-11-29,liga,401875532,Ambos anotan,Sí,0.5543,modelo,1
+2026-11-29,liga,401888238,Ganador,Fenerbahce,0.833,casas + modelo,1
+2026-11-29,liga,401888238,Doble oportunidad,Fenerbahce o empate,0.9485,casas + modelo,1
+2026-11-29,liga,401888238,Goles,Más de 2.5,0.6631,modelo,1
+2026-11-29,liga,401888238,Goles (línea segura),Más de 1.5,0.8785,modelo,1
+2026-11-29,liga,401888238,Ambos anotan,Sí,0.5206,modelo,0
+2026-11-29,liga,401899521,Ganador,Cremonese,0.3811,casas + modelo,1
+2026-11-29,liga,401899521,Doble oportunidad,Cremonese o empate,0.693,casas + modelo,1
+2026-11-29,liga,401899521,Goles,Menos de 2.5,0.5448,casas + modelo,0
+2026-11-29,liga,401899521,Goles (línea segura),Más de 1.5,0.7258,modelo,1
+2026-11-29,liga,401899521,Ambos anotan,Sí,0.5108,modelo,1
+2026-11-29,liga,565871,Ganador,Hoffenheim,0.6107,Kalshi + modelo,0
+2026-11-29,liga,565871,Doble oportunidad,Hoffenheim o Augsburg (no empate),0.8082,Kalshi + modelo,1
+2026-11-29,liga,565871,Goles,Más de 2.5,0.6648,modelo,1
+2026-11-29,liga,565871,Goles (línea segura),Más de 1.5,0.8629,modelo,1
+2026-11-29,liga,565871,Ambos anotan,Sí,0.5979,modelo,0
+2026-11-29,liga,558512,Ganador,Roma,0.8166,Kalshi + modelo,1
+2026-11-29,liga,558512,Doble oportunidad,Roma o empate,0.9351,Kalshi + modelo,1
+2026-11-29,liga,558512,Goles,Más de 2.5,0.6457,modelo,1
+2026-11-29,liga,558512,Goles (línea segura),Más de 1.5,0.8487,modelo,1
+2026-11-29,liga,558512,Ambos anotan,No,0.5345,modelo,1
+2026-11-29,liga,564758,Ganador,Villarreal,0.3701,Kalshi + modelo,1
+2026-11-29,liga,564758,Doble oportunidad,Celta o Villarreal (no empate),0.7252,Kalshi + modelo,1
+2026-11-29,liga,564758,Goles,Más de 2.5,0.5123,modelo,1
+2026-11-29,liga,564758,Goles (línea segura),Más de 1.5,0.7571,modelo,1
+2026-11-29,liga,564758,Ambos anotan,Sí,0.556,modelo,1
+2026-11-29,liga,401878927,Ganador,Club Brugge,0.7045,casas + modelo,0
+2026-11-29,liga,401878927,Doble oportunidad,Club Brugge o empate,0.8715,casas + modelo,0
+2026-11-29,liga,401878927,Goles,Más de 2.5,0.6269,modelo,1
+2026-11-29,liga,401878927,Goles (línea segura),Más de 1.5,0.8631,modelo,1
+2026-11-29,liga,401878927,Ambos anotan,Sí,0.5833,modelo,1
+2026-11-29,liga,401883105,Ganador,Córdoba,0.4776,casas + modelo,1
+2026-11-29,liga,401883105,Doble oportunidad,Cádiz o Córdoba (no empate),0.7533,casas + modelo,1
+2026-11-29,liga,401883105,Goles,Más de 2.5,0.6111,casas + modelo,1
+2026-11-29,liga,401883105,Goles (línea segura),Más de 1.5,0.7731,modelo,1
+2026-11-29,liga,401883105,Ambos anotan,Sí,0.5821,modelo,1
+2026-11-29,liga,401885390,Ganador,Gil Vicente,0.5691,casas + modelo,1
+2026-11-29,liga,401885390,Doble oportunidad,Gil Vicente o empate,0.8118,casas + modelo,1
+2026-11-29,liga,401885390,Goles,Más de 2.5,0.5338,casas + modelo,1
+2026-11-29,liga,401885390,Goles (línea segura),Más de 1.5,0.7049,modelo,1
+2026-11-29,liga,401885390,Ambos anotan,No,0.5469,modelo,0
+2026-11-29,liga,401878925,Ganador,Union St.-Gilloise,0.7187,casas + modelo,1
+2026-11-29,liga,401878925,Doble oportunidad,Union St.-Gilloise o empate,0.8957,casas + modelo,1
+2026-11-29,liga,401878925,Goles,Más de 2.5,0.5151,casas + modelo,1
+2026-11-29,liga,401878925,Goles (línea segura),Más de 1.5,0.8175,modelo,1
+2026-11-29,liga,401878925,Ambos anotan,Sí,0.5129,modelo,1
+2026-11-29,liga,565872,Ganador,Dortmund,0.4649,Kalshi + modelo,0
+2026-11-29,liga,565872,Doble oportunidad,Dortmund o Leverkusen (no empate),0.7649,Kalshi + modelo,1
+2026-11-29,liga,565872,Goles,Más de 2.5,0.6382,modelo,1
+2026-11-29,liga,565872,Goles (línea segura),Más de 1.5,0.8488,modelo,1
+2026-11-29,liga,565872,Ambos anotan,Sí,0.6057,modelo,1
+2026-11-29,liga,401899529,Ganador,Pisa,0.5349,casas + modelo,0
+2026-11-29,liga,401899529,Doble oportunidad,Pisa o empate,0.7963,casas + modelo,0
+2026-11-29,liga,401899529,Goles,Más de 2.5,0.5033,casas + modelo,0
+2026-11-29,liga,401899529,Goles (línea segura),Más de 1.5,0.7528,modelo,0
+2026-11-29,liga,401899529,Ambos anotan,Sí,0.55,modelo,0
+2026-11-29,liga,401875533,Ganador,FC Twente,0.5225,casas + modelo,1
+2026-11-29,liga,401875533,Doble oportunidad,NEC Nijmegen o FC Twente (no empate),0.784,casas + modelo,1
+2026-11-29,liga,401875533,Goles,Más de 2.5,0.599,modelo,0
+2026-11-29,liga,401875533,Goles (línea segura),Más de 1.5,0.8319,modelo,0
+2026-11-29,liga,401875533,Ambos anotan,Sí,0.6214,modelo,0
+2026-11-29,nfl,401873087,Ganador,Cincinnati Bengals,0.7987,Kalshi + casas + modelo,1
+2026-11-29,nfl,401873087,Hándicap,Cincinnati Bengals gana por más de 9.5,0.5,casas,1
+2026-11-29,nfl,401873087,Hándicap seguro,Cincinnati Bengals gana por más de 2.5,0.7092,casas,1
+2026-11-29,nfl,401873087,Total de puntos,Menos de 48.5,0.5307,casas,1
+2026-11-29,nfl,401873087,Puntos (línea segura),Menos de 57.5,0.7791,casas,1
+2026-11-29,nfl,401873085,Ganador,Houston Texans,0.7248,Kalshi + casas + modelo,1
+2026-11-29,nfl,401873085,Hándicap,Houston Texans gana por más de 6.5,0.5,casas,0
+2026-11-29,nfl,401873085,Total de puntos,Más de 47.5,0.5,casas,1
+2026-11-29,nfl,401873085,Puntos (línea segura),Menos de 57.5,0.7791,casas,1
+2026-11-29,nfl,401873088,Ganador,New York Giants,0.692,Kalshi + casas + modelo,1
+2026-11-29,nfl,401873088,Hándicap,New York Giants gana por más de 4.5,0.5,casas,0
+2026-11-29,nfl,401873088,Total de puntos,Más de 41.5,0.5,casas,1
+2026-11-29,nfl,401873088,Puntos (línea segura),Menos de 51.5,0.7791,casas,0
+2026-11-29,nfl,401873090,Ganador,Jacksonville Jaguars,0.8843,Kalshi + casas + modelo,1
+2026-11-29,nfl,401873090,Hándicap,Jacksonville Jaguars gana por más de 13.5,0.5,casas,1
+2026-11-29,nfl,401873090,Hándicap seguro,Jacksonville Jaguars gana por más de 6.5,0.7092,casas,1
+2026-11-29,nfl,401873090,Total de puntos,Más de 47.5,0.5,casas,1
+2026-11-29,nfl,401873090,Puntos (línea segura),Más de 38.5,0.7556,casas,1
+2026-11-29,nfl,401873089,Ganador,New York Jets,0.7011,Kalshi + casas + modelo,1
+2026-11-29,nfl,401873089,Hándicap,New York Jets gana por más de 6.5,0.5,casas,1
+2026-11-29,nfl,401873089,Total de puntos,Más de 39.5,0.5,casas,0
+2026-11-29,nfl,401873089,Puntos (línea segura),Más de 29.5,0.7791,casas,1
+2026-11-29,nfl,401873084,Ganador,Minnesota Vikings,0.7146,Kalshi + casas + modelo,1
+2026-11-29,nfl,401873084,Hándicap,Minnesota Vikings gana por más de 6.5,0.5,casas,1
+2026-11-29,nfl,401873084,Total de puntos,Más de 41.5,0.5,casas,1
+2026-11-29,nfl,401873084,Puntos (línea segura),Menos de 51.5,0.7791,casas,1
+2026-11-29,liga,401841332,Ganador,Santos,0.446,casas + modelo,1
+2026-11-29,liga,401841332,Doble oportunidad,Vitória o Santos (no empate),0.7405,casas + modelo,1
+2026-11-29,liga,401841332,Goles,Más de 2.5,0.5614,casas + modelo,1
+2026-11-29,liga,401841332,Goles (línea segura),Más de 1.5,0.766,modelo,1
+2026-11-29,liga,401841332,Ambos anotan,Sí,0.5455,modelo,1
+2026-11-29,liga,401841333,Ganador,Flamengo,0.62,casas + modelo,0
+2026-11-29,liga,401841333,Doble oportunidad,Flamengo o empate,0.8404,casas + modelo,1
+2026-11-29,liga,401841333,Goles,Menos de 2.5,0.5142,casas + modelo,0
+2026-11-29,liga,401841333,Goles (línea segura),Más de 1.5,0.7787,modelo,1
+2026-11-29,liga,401841333,Ambos anotan,Sí,0.509,modelo,1
+2026-11-29,liga,558511,Ganador,Como,0.4372,Kalshi + modelo,1
+2026-11-29,liga,558511,Doble oportunidad,Como o Juventus (no empate),0.7304,Kalshi + modelo,1
+2026-11-29,liga,558511,Goles,Menos de 2.5,0.5189,modelo,0
+2026-11-29,liga,558511,Goles (línea segura),Más de 1.5,0.736,modelo,1
+2026-11-29,liga,558511,Ambos anotan,Sí,0.5261,modelo,0
+2026-11-29,liga,559615,Ganador,Lyon,0.4323,Kalshi + modelo,0
+2026-11-29,liga,559615,Doble oportunidad,Lyon o Monaco (no empate),0.7368,Kalshi + modelo,1
+2026-11-29,liga,559615,Goles,Más de 2.5,0.5673,modelo,1
+2026-11-29,liga,559615,Goles (línea segura),Más de 1.5,0.7961,modelo,1
+2026-11-29,liga,559615,Ambos anotan,Sí,0.56,modelo,1
+2026-11-29,liga,401883106,Ganador,Almería,0.6295,casas + modelo,1
+2026-11-29,liga,401883106,Doble oportunidad,Almería o empate,0.8463,casas + modelo,1
+2026-11-29,liga,401883106,Goles,Más de 2.5,0.5493,casas + modelo,0
+2026-11-29,liga,401883106,Goles (línea segura),Más de 1.5,0.8011,modelo,0
+2026-11-29,liga,401883106,Ambos anotan,Sí,0.5452,modelo,0
+2026-11-29,liga,564764,Ganador,Sociedad,0.4479,Kalshi + modelo,0
+2026-11-29,liga,564764,Doble oportunidad,Sociedad o Sevilla (no empate),0.7435,Kalshi + modelo,1
+2026-11-29,liga,564764,Goles,Más de 2.5,0.6121,modelo,1
+2026-11-29,liga,564764,Goles (línea segura),Más de 1.5,0.8201,modelo,1
+2026-11-29,liga,564764,Ambos anotan,Sí,0.5861,modelo,1
+2026-11-29,liga,401936373,Ganador,Rosario Central,0.6696,casas + modelo,0
+2026-11-29,liga,401936373,Doble oportunidad,Rosario Central o empate,0.8861,casas + modelo,1
+2026-11-29,liga,401885387,Ganador,FC Porto,0.4976,casas + modelo,1
+2026-11-29,liga,401885387,Doble oportunidad,FC Porto o empate,0.7764,casas + modelo,1
+2026-11-29,liga,401885387,Goles,Menos de 2.5,0.5024,casas + modelo,1
+2026-11-29,liga,401885387,Goles (línea segura),Más de 1.5,0.7845,modelo,1
+2026-11-29,liga,401885387,Ambos anotan,Sí,0.5875,modelo,0
+2026-11-29,nba,401910054,Ganador,Cleveland Cavaliers,0.5091,Kalshi + casas + modelo,0
+2026-11-29,nba,401910054,Hándicap,Cleveland Cavaliers gana por más de 1.5,0.5,casas,0
+2026-11-29,nba,401910054,Total de puntos,Menos de 242.5,0.5223,casas,0
+2026-11-29,nba,401910054,Puntos (línea segura),Más de 228.5,0.7662,casas,1
+2026-11-29,nba,401910052,Ganador,San Antonio Spurs,0.6092,Kalshi + casas + modelo,1
+2026-11-29,nba,401910052,Hándicap,San Antonio Spurs gana por más de 3.5,0.5,casas,1
+2026-11-29,nba,401910052,Total de puntos,Menos de 216.5,0.5223,casas,0
+2026-11-29,nba,401910052,Puntos (línea segura),Más de 202.5,0.7662,casas,1
+2026-11-29,nba,401910051,Ganador,Los Angeles Lakers,0.669,Kalshi + casas + modelo,1
+2026-11-29,nba,401910051,Hándicap,Los Angeles Lakers gana por más de 4.5,0.5,casas,1
+2026-11-29,nba,401910051,Total de puntos,Menos de 230.5,0.5223,casas,1
+2026-11-29,nba,401910051,Puntos (línea segura),Más de 216.5,0.7662,casas,0
+2026-11-29,liga,401841334,Ganador,Corinthians,0.5786,casas + modelo,1
+2026-11-29,liga,401841334,Doble oportunidad,Corinthians o empate,0.83,casas + modelo,1
+2026-11-29,liga,401841334,Goles,Menos de 2.5,0.5581,casas + modelo,0
+2026-11-29,liga,401841334,Goles (línea segura),Más de 1.5,0.7293,modelo,1
+2026-11-29,liga,401841334,Ambos anotan,Sí,0.5182,modelo,1
+2026-11-29,liga,401841330,Ganador,Mirassol,0.4745,casas + modelo,1
+2026-11-29,liga,401841330,Doble oportunidad,Mirassol o empate,0.7462,casas + modelo,1
+2026-11-29,liga,401841330,Goles,Menos de 2.5,0.5289,casas + modelo,0
+2026-11-29,liga,401841330,Goles (línea segura),Más de 1.5,0.7632,modelo,1
+2026-11-29,liga,401841330,Ambos anotan,Sí,0.5517,modelo,0
+2026-11-29,liga,401841331,Ganador,Internacional,0.454,casas + modelo,1
+2026-11-29,liga,401841331,Doble oportunidad,Internacional o Red Bull Bragantino (no empate),0.7458,casas + modelo,1
+2026-11-29,liga,401841331,Goles,Más de 2.5,0.6018,casas + modelo,0
+2026-11-29,liga,401841331,Goles (línea segura),Más de 1.5,0.7649,modelo,0
+2026-11-29,liga,401841331,Ambos anotan,Sí,0.531,modelo,0
+2026-11-29,nfl,401873093,Ganador,New England Patriots,0.6891,Kalshi + casas + modelo,1
+2026-11-29,nfl,401873093,Hándicap,Los Angeles Chargers +3.5 (gana o pierde por menos de 3.5),0.5157,casas,0
+2026-11-29,nfl,401873093,Total de puntos,Más de 36.5,0.5,casas,1
+2026-11-29,nfl,401873093,Puntos (línea segura),Más de 27.5,0.7556,casas,1
+2026-11-29,nfl,401873092,Ganador,Washington Commanders,0.7418,Kalshi + casas + modelo,1
+2026-11-29,nfl,401873092,Hándicap,Arizona Cardinals +6.5 (gana o pierde por menos de 6.5),0.5157,casas,0
+2026-11-29,nfl,401873092,Total de puntos,Más de 42.5,0.5,casas,1
+2026-11-29,nfl,401873092,Puntos (línea segura),Menos de 52.5,0.7791,casas,1
+2026-11-29,nfl,401873091,Ganador,Seattle Seahawks,0.5355,Kalshi + casas + modelo,0
+2026-11-29,nfl,401873091,Hándicap,Seattle Seahawks gana por más de 1.5,0.5,casas,0
+2026-11-29,nfl,401873091,Total de puntos,Más de 40.5,0.5,casas,0
+2026-11-29,nfl,401873091,Puntos (línea segura),Más de 31.5,0.7556,casas,1
+2026-11-29,nba,401910053,Ganador,Phoenix Suns,0.6456,Kalshi + casas + modelo,0
+2026-11-29,nba,401910053,Hándicap,Phoenix Suns gana por más de 4.5,0.5,casas,0
+2026-11-29,nba,401910053,Total de puntos,Más de 221.5,0.5,casas,0
+2026-11-29,nba,401910053,Puntos (línea segura),Más de 207.5,0.7829,casas,1
+2026-11-29,liga,401841328,Ganador,Atlético-MG,0.4012,casas + modelo,0
+2026-11-29,liga,401841328,Doble oportunidad,Atlético-MG o Vasco da Gama (no empate),0.7245,casas + modelo,1
+2026-11-29,liga,401841328,Goles,Más de 2.5,0.5394,casas + modelo,0
+2026-11-29,liga,401841328,Goles (línea segura),Más de 1.5,0.7234,modelo,1
+2026-11-29,liga,401841328,Ambos anotan,Sí,0.5391,modelo,0
+2026-11-29,nba,401910057,Ganador,Denver Nuggets,0.5787,Kalshi + casas + modelo,0
+2026-11-29,nba,401910057,Hándicap,Denver Nuggets gana por más de 2.5,0.5,casas,0
+2026-11-29,nba,401910057,Total de puntos,Menos de 225.5,0.5223,casas,1
+2026-11-29,nba,401910057,Puntos (línea segura),Más de 211.5,0.7662,casas,1
+2026-11-29,nba,401910058,Ganador,Portland Trail Blazers,0.8224,Kalshi + casas + modelo,1
+2026-11-29,nba,401910058,Hándicap,Portland Trail Blazers gana por más de 12.5,0.5,casas,0
+2026-11-29,nba,401910058,Hándicap seguro,Portland Trail Blazers gana por más de 4.5,0.7248,casas,0
+2026-11-29,nba,401910058,Total de puntos,Más de 229.5,0.5,casas,0
+2026-11-29,nba,401910058,Puntos (línea segura),Más de 215.5,0.7829,casas,1
+2026-11-29,nba,401910055,Ganador,Detroit Pistons,0.6097,Kalshi + casas + modelo,0
+2026-11-29,nba,401910055,Hándicap,Detroit Pistons gana por más de 3.5,0.5,casas,0
+2026-11-29,nba,401910055,Total de puntos,Menos de 207.5,0.5223,casas,0
+2026-11-29,nba,401910055,Puntos (línea segura),Más de 193.5,0.7662,casas,1
+2026-11-29,nba,401910056,Ganador,New York Knicks,0.6617,Kalshi + casas + modelo,0
+2026-11-29,nba,401910056,Hándicap,New York Knicks gana por más de 5.5,0.5,casas,0
+2026-11-29,nba,401910056,Total de puntos,Menos de 219.5,0.5223,casas,0
+2026-11-29,nba,401910056,Puntos (línea segura),Más de 205.5,0.7662,casas,1
+2026-11-29,liga,401936657,Ganador,Boca Juniors,0.732,casas + modelo,0
+2026-11-29,liga,401936657,Doble oportunidad,Boca Juniors o empate,0.9049,casas + modelo,1
+2026-11-29,liga,401931983,Ganador,Guadalajara,0.5921,casas + modelo,1
+2026-11-29,liga,401931983,Doble oportunidad,Guadalajara o empate,0.8219,casas + modelo,1
+2026-11-29,liga,401931983,Goles,Más de 2.5,0.5351,casas + modelo,1
+2026-11-29,liga,401931983,Goles (línea segura),Más de 1.5,0.7696,modelo,1
+2026-11-29,liga,401931983,Ambos anotan,Sí,0.5489,modelo,1
+2026-11-29,nba,401910059,Ganador,Golden State Warriors,0.5729,Kalshi + casas + modelo,1
+2026-11-29,nba,401910059,Hándicap,Golden State Warriors gana por más de 3.5,0.5,casas,0
+2026-11-29,nba,401910059,Total de puntos,Más de 215.5,0.5,casas,0
+2026-11-29,nba,401910059,Puntos (línea segura),Más de 201.5,0.7829,casas,1
+2026-11-29,nfl,401873086,Ganador,Cleveland Browns,0.6852,Kalshi + casas + modelo,0
+2026-11-29,nfl,401873086,Hándicap,Cleveland Browns gana por más de 6.5,0.5,casas,0
+2026-11-29,nfl,401873086,Total de puntos,Más de 37.5,0.5,casas,0
+2026-11-29,nfl,401873086,Puntos (línea segura),Más de 28.5,0.7556,casas,1
+2026-11-29,nba,401910060,Ganador,Minnesota Timberwolves,0.7924,Kalshi + casas + modelo,1
+2026-11-29,nba,401910060,Hándicap,Minnesota Timberwolves gana por más de 9.5,0.5,casas,1
+2026-11-29,nba,401910060,Hándicap seguro,Minnesota Timberwolves gana por más de 1.5,0.7248,casas,1
+2026-11-29,nba,401910060,Total de puntos,Más de 218.5,0.5,casas,0
+2026-11-29,nba,401910060,Puntos (línea segura),Más de 204.5,0.7829,casas,1
+2026-11-29,liga,401932000,Ganador,Cruz Azul,0.5871,casas + modelo,0
+2026-11-29,liga,401932000,Doble oportunidad,Cruz Azul o empate,0.8081,casas + modelo,1
+2026-11-29,liga,401932000,Goles,Más de 2.5,0.5164,casas + modelo,1
+2026-11-29,liga,401932000,Goles (línea segura),Más de 1.5,0.8585,modelo,1
+2026-11-29,liga,401932000,Ambos anotan,Sí,0.5761,modelo,1
+2026-11-30,liga,401888239,Ganador,Trabzonspor,0.5121,casas + modelo,1
+2026-11-30,liga,401888239,Doble oportunidad,Goztepe o Trabzonspor (no empate),0.7635,casas + modelo,1
+2026-11-30,liga,401888239,Goles,Más de 2.5,0.5951,modelo,0
+2026-11-30,liga,401888239,Goles (línea segura),Más de 1.5,0.8021,modelo,0
+2026-11-30,liga,401888239,Ambos anotan,Sí,0.6147,modelo,0
+2026-11-30,liga,558516,Ganador,Atalanta,0.5109,Kalshi + modelo,1
+2026-11-30,liga,558516,Doble oportunidad,Atalanta o empate,0.756,Kalshi + modelo,1
+2026-11-30,liga,558516,Goles,Menos de 2.5,0.5269,modelo,0
+2026-11-30,liga,558516,Goles (línea segura),Más de 1.5,0.7221,modelo,1
+2026-11-30,liga,558516,Ambos anotan,Sí,0.5182,modelo,1
+2026-11-30,liga,401888237,Ganador,Besiktas,0.4309,casas + modelo,0
+2026-11-30,liga,401888237,Doble oportunidad,Besiktas o Galatasaray (no empate),0.7488,casas + modelo,0
+2026-11-30,liga,401888237,Goles,Más de 2.5,0.5568,casas + modelo,0
+2026-11-30,liga,401888237,Goles (línea segura),Más de 1.5,0.8383,modelo,1
+2026-11-30,liga,401888237,Ambos anotan,Sí,0.6476,modelo,1
+2026-11-30,liga,401883303,Ganador,Real Oviedo,0.6429,casas + modelo,0
+2026-11-30,liga,401883303,Doble oportunidad,Real Oviedo o empate,0.8469,casas + modelo,1
+2026-11-30,liga,401883303,Goles,Más de 2.5,0.5778,modelo,1
+2026-11-30,liga,401883303,Goles (línea segura),Más de 1.5,0.8134,modelo,1
+2026-11-30,liga,401883303,Ambos anotan,Sí,0.5894,modelo,1
+2026-11-30,liga,401899526,Ganador,US Avellino,0.3522,casas + modelo,0
+2026-11-30,liga,401899526,Doble oportunidad,Catanzaro o US Avellino (no empate),0.7,casas + modelo,1
+2026-11-30,liga,401899526,Goles,Menos de 2.5,0.5069,casas + modelo,0
+2026-11-30,liga,401899526,Goles (línea segura),Más de 1.5,0.7541,modelo,1
+2026-11-30,liga,401899526,Ambos anotan,Sí,0.5469,modelo,1
+2026-11-30,liga,558510,Ganador,Milan,0.5773,Kalshi + modelo,1
+2026-11-30,liga,558510,Doble oportunidad,Milan o empate,0.8197,Kalshi + modelo,1
+2026-11-30,liga,558510,Goles,Menos de 2.5,0.5475,modelo,1
+2026-11-30,liga,558510,Goles (línea segura),Más de 1.5,0.7033,modelo,0
+2026-11-30,liga,558510,Ambos anotan,Sí,0.5043,modelo,0
+2026-11-30,liga,401885386,Ganador,Benfica,0.8598,casas + modelo,1
+2026-11-30,liga,401885386,Doble oportunidad,Benfica o empate,0.9533,casas + modelo,1
+2026-11-30,liga,401885386,Goles,Más de 2.5,0.6523,modelo,1
+2026-11-30,liga,401885386,Goles (línea segura),Más de 1.5,0.8465,modelo,1
+2026-11-30,liga,401885386,Ambos anotan,Sí,0.513,modelo,0
+2026-11-30,liga,401885391,Ganador,Braga,0.6933,casas + modelo,0
+2026-11-30,liga,401885391,Doble oportunidad,Braga o empate,0.8946,casas + modelo,1
+2026-11-30,liga,401885391,Goles,Más de 2.5,0.5002,casas + modelo,0
+2026-11-30,liga,401885391,Goles (línea segura),Más de 1.5,0.7049,modelo,1
+2026-11-30,liga,401885391,Ambos anotan,No,0.5336,modelo,0
+2026-11-30,nba,401910061,Ganador,Charlotte Hornets,0.5784,Kalshi + casas + modelo,1
+2026-11-30,nba,401910061,Hándicap,Charlotte Hornets gana por más de 3.5,0.5,casas,1
+2026-11-30,nba,401910061,Total de puntos,Menos de 214.5,0.5223,casas,0
+2026-11-30,nba,401910061,Puntos (línea segura),Más de 200.5,0.7662,casas,1
+2026-11-30,nba,401910062,Ganador,Detroit Pistons,0.6306,Kalshi + casas + modelo,1
+2026-11-30,nba,401910062,Hándicap,Detroit Pistons gana por más de 4.5,0.5,casas,1
+2026-11-30,nba,401910062,Total de puntos,Más de 219.5,0.5,casas,0
+2026-11-30,nba,401910062,Puntos (línea segura),Más de 205.5,0.7829,casas,1
+2026-11-30,nba,401910063,Ganador,Oklahoma City Thunder,0.7592,Kalshi + casas + modelo,1
+2026-11-30,nba,401910063,Hándicap,Oklahoma City Thunder gana por más de 9.5,0.5,casas,0
+2026-11-30,nba,401910063,Hándicap seguro,Oklahoma City Thunder gana por más de 1.5,0.7248,casas,1
+2026-11-30,nba,401910063,Total de puntos,Menos de 226.5,0.5223,casas,1
+2026-11-30,nba,401910063,Puntos (línea segura),Más de 212.5,0.7662,casas,0
+2026-11-30,nba,401910064,Ganador,Houston Rockets,0.645,Kalshi + casas + modelo,1
+2026-11-30,nba,401910064,Hándicap,Houston Rockets gana por más de 5.5,0.5,casas,0
+2026-11-30,nba,401910064,Total de puntos,Más de 221.5,0.5,casas,0
+2026-11-30,nba,401910064,Puntos (línea segura),Más de 207.5,0.7829,casas,1
+2026-11-30,nba,401910065,Ganador,Boston Celtics,0.571,Kalshi + casas + modelo,1
+2026-11-30,nba,401910065,Hándicap,Boston Celtics gana por más de 2.5,0.5,casas,1
+2026-11-30,nba,401910065,Total de puntos,Menos de 219.5,0.5223,casas,0
+2026-11-30,nba,401910065,Puntos (línea segura),Más de 205.5,0.7662,casas,1
+2026-11-30,nba,401910066,Ganador,San Antonio Spurs,0.7657,Kalshi + casas + modelo,0
+2026-11-30,nba,401910066,Hándicap,San Antonio Spurs gana por más de 6.5,0.5297,casas,0
+2026-11-30,nba,401910066,Total de puntos,Más de 228.5,0.5,casas,1
+2026-11-30,nba,401910066,Puntos (línea segura),Más de 214.5,0.7829,casas,1
+2026-11-30,nfl,401873094,Ganador,Tampa Bay Buccaneers,0.6133,Kalshi + casas + modelo,0
+2026-11-30,nfl,401873094,Hándicap,Tampa Bay Buccaneers gana por más de 3.5,0.5,casas,0
+2026-11-30,nfl,401873094,Total de puntos,Más de 43.5,0.5,casas,1
+2026-11-30,nfl,401873094,Puntos (línea segura),Más de 34.5,0.7556,casas,1
+2026-11-30,nba,401910067,Ganador,New Orleans Pelicans,0.5455,Kalshi + casas + modelo,1
+2026-11-30,nba,401910067,Hándicap,New Orleans Pelicans gana por más de 1.5,0.5,casas,1
+2026-11-30,nba,401910067,Total de puntos,Menos de 232.5,0.5223,casas,1
+2026-11-30,nba,401910067,Puntos (línea segura),Más de 218.5,0.7662,casas,0
