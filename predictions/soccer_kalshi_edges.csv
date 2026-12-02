@@ -1,18 +1,9 @@
 liga,kickoff_utc,partido,resultado,p_modelo,ask,ventaja_bruta,volumen_evento
-Premier League,2026-12-02T19:30:00+00:00,Hull - Nott'm Forest,Hull,0.4119,0.24,0.1719,135479.89
-Premier League,2026-12-03T20:00:00+00:00,Tottenham - Fulham,Fulham,0.3066,0.2,0.1066,14135.03
-La Liga,2026-12-02T18:00:00+00:00,Sociedad - Real Madrid,Empate,0.2424,0.17,0.0724,1364062.53
-La Liga,2026-12-02T18:00:00+00:00,Sociedad - Real Madrid,Sociedad,0.1999,0.13,0.0699,1364062.53
-Premier League,2026-12-02T19:30:00+00:00,Liverpool - Sunderland,Empate,0.2226,0.17,0.0526,165714.91999999998
-Premier League,2026-12-02T19:30:00+00:00,Liverpool - Sunderland,Sunderland,0.1373,0.09,0.0473,165714.91999999998
-La Liga,2026-12-02T20:30:00+00:00,Barcelona - Ath Madrid,Empate,0.2095,0.17,0.0395,1121704.26
-Premier League,2026-12-02T19:30:00+00:00,Man City - Leeds,Man City,0.611,0.59,0.021,235535.80000000002
-Premier League,2026-12-02T19:30:00+00:00,Chelsea - Crystal Palace,Empate,0.2397,0.22,0.0197,92417.6
-Premier League,2026-12-03T20:00:00+00:00,Tottenham - Fulham,Empate,0.2777,0.26,0.0177,14135.03
-Premier League,2026-12-02T20:15:00+00:00,Newcastle - Man United,Newcastle,0.425,0.41,0.015,230865.88999999998
-Premier League,2026-12-02T20:15:00+00:00,Aston Villa - Everton,Empate,0.2744,0.26,0.0144,109154.97
-Premier League,2026-12-02T20:15:00+00:00,Brentford - Arsenal,Brentford,0.2595,0.25,0.0095,209806.43
-Premier League,2026-12-02T19:30:00+00:00,Chelsea - Crystal Palace,Crystal Palace,0.1958,0.19,0.0058,92417.6
-Premier League,2026-12-02T20:15:00+00:00,Newcastle - Man United,Empate,0.2646,0.26,0.0046,230865.88999999998
-Premier League,2026-12-02T20:15:00+00:00,Bournemouth - Brighton,Empate,0.2743,0.27,0.0043,113011.92000000001
-Premier League,2026-12-02T20:15:00+00:00,Aston Villa - Everton,Everton,0.2522,0.25,0.0022,109154.97
+Premier League,2026-12-03T20:00:00+00:00,Tottenham - Fulham,Fulham,0.3066,0.2,0.1066,17242.49
+Premier League,2026-12-02T20:15:00+00:00,Bournemouth - Brighton,Bournemouth,0.4495,0.41,0.0395,295107.52
+La Liga,2026-12-02T20:30:00+00:00,Barcelona - Ath Madrid,Empate,0.2095,0.17,0.0395,1874092.9
+Premier League,2026-12-03T20:00:00+00:00,Tottenham - Fulham,Empate,0.2777,0.26,0.0177,17242.49
+Premier League,2026-12-02T20:15:00+00:00,Newcastle - Man United,Newcastle,0.425,0.41,0.015,380610.47000000003
+Premier League,2026-12-02T20:15:00+00:00,Aston Villa - Everton,Empate,0.2744,0.26,0.0144,136225.83000000002
+Premier League,2026-12-02T20:15:00+00:00,Newcastle - Man United,Empate,0.2646,0.26,0.0046,380610.47000000003
+Premier League,2026-12-02T20:15:00+00:00,Aston Villa - Everton,Everton,0.2522,0.25,0.0022,136225.83000000002
