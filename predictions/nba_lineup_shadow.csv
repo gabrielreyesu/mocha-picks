@@ -1786,3 +1786,18 @@ snapshot_utc,event_id,kickoff_utc,home,away,p_base,p_lineup,lineup_gs,abs_gs,out
 2026-12-01T23:26:51.674389+00:00,401910088,2026-12-03T01:00Z,San Antonio Spurs,Toronto Raptors,0.77974,0.78101,-0.886,7.259,Stephon Castle,RJ Barrett,3,1533.0
 2026-12-01T23:26:51.674389+00:00,401910083,2026-12-03T02:00Z,Phoenix Suns,Sacramento Kings,0.82115,0.83,1.207,8.574,,Zach LaVine,3,1593.0
 2026-12-01T23:26:51.674389+00:00,401910084,2026-12-03T03:30Z,LA Clippers,Minnesota Timberwolves,0.27538,0.31116,2.397,-4.184,Yanic Konan Niederhauser,Jaylen Clark; LaMelo Ball,4,1683.0
+2026-12-02T01:20:45.950563+00:00,401910072,2026-12-02T01:30Z,Houston Rockets,Toronto Raptors,0.69224,0.70436,-1.702,7.165,Fred VanVleet; Isaiah Crawford,RJ Barrett,1,9.0
+2026-12-02T01:20:45.950563+00:00,401910073,2026-12-02T02:00Z,Phoenix Suns,LA Clippers,0.7172,0.71202,-0.922,4.117,,Yanic Konan Niederhauser,3,39.0
+2026-12-02T01:20:45.950563+00:00,401910075,2026-12-02T03:00Z,Golden State Warriors,Utah Jazz,0.68647,0.65009,-2.271,-0.3,Stephen Curry,Svi Mykhailiuk,5,99.0
+2026-12-02T01:20:45.950563+00:00,401910074,2026-12-02T04:00Z,Portland Trail Blazers,Minnesota Timberwolves,0.55182,0.56127,0.418,0.381,Robert Williams III; Damian Lillard; Yang Hansen,Jaylen Clark; LaMelo Ball,5,159.0
+2026-12-02T01:20:45.950563+00:00,401910076,2026-12-03T00:00Z,Detroit Pistons,Memphis Grizzlies,0.68478,0.63644,-1.881,-2.743,Cade Cunningham; Taurean Prince,Jerami Grant; Cameron Boozer; GG Jackson; Zach Edey,4,1359.0
+2026-12-02T01:20:45.950563+00:00,401910077,2026-12-03T00:00Z,Philadelphia 76ers,Denver Nuggets,0.58363,0.54691,0.444,-4.365,Jaylen Brown; Dean Wade,Spencer Jones,1,1359.0
+2026-12-02T01:20:45.950563+00:00,401910078,2026-12-03T00:30Z,Boston Celtics,Charlotte Hornets,0.80123,0.78882,-0.403,4.67,,,2,1389.0
+2026-12-02T01:20:45.950563+00:00,401910085,2026-12-03T01:00Z,Atlanta Hawks,Indiana Pacers,0.8269,0.7956,0.316,0.918,Jock Landale; CJ McCollum,,5,1419.0
+2026-12-02T01:20:45.950563+00:00,401910079,2026-12-03T01:00Z,Dallas Mavericks,Orlando Magic,0.49434,0.54183,1.237,2.881,Tobi Lawal; Marcus Sasser,,7,1419.0
+2026-12-02T01:20:45.950563+00:00,401910080,2026-12-03T01:00Z,Milwaukee Bucks,New York Knicks,0.20829,0.21661,-2.052,-5.828,Myles Turner; Kasparas Jakucionis,Josh Hart; Jordan Clarkson; Andre Drummond,0,1419.0
+2026-12-02T01:20:45.950563+00:00,401910081,2026-12-03T01:00Z,New Orleans Pelicans,Los Angeles Lakers,0.26005,0.2664,-1.032,-5.956,,,1,1419.0
+2026-12-02T01:20:45.950563+00:00,401910082,2026-12-03T01:00Z,Oklahoma City Thunder,Brooklyn Nets,0.85284,0.86204,2.371,8.667,Jaylin Williams,Moritz Wagner; Nolan Traore,4,1419.0
+2026-12-02T01:20:45.950563+00:00,401910088,2026-12-03T01:00Z,San Antonio Spurs,Toronto Raptors,0.77974,0.781,-0.885,7.256,Stephon Castle,RJ Barrett,3,1419.0
+2026-12-02T01:20:45.950563+00:00,401910083,2026-12-03T02:00Z,Phoenix Suns,Sacramento Kings,0.82115,0.82992,1.204,8.559,,Zach LaVine,2,1479.0
+2026-12-02T01:20:45.950563+00:00,401910084,2026-12-03T03:30Z,LA Clippers,Minnesota Timberwolves,0.27538,0.31118,2.393,-4.18,Yanic Konan Niederhauser,Jaylen Clark; LaMelo Ball,4,1569.0
