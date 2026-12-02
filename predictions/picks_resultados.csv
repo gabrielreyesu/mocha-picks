@@ -3173,3 +3173,18 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-02,club,401912495,Goles,Más de 2.5,0.7334,modelo,0
 2026-12-02,club,401912495,Goles (línea segura),Más de 1.5,0.9019,modelo,1
 2026-12-02,club,401912495,Ambos anotan,Sí,0.544,modelo,0
+2026-12-02,liga,560666,Ganador,Aston Villa,0.4698,modelo,1
+2026-12-02,liga,560666,Doble oportunidad,Aston Villa o empate,0.7362,modelo,1
+2026-12-02,liga,560666,Goles,Menos de 2.5,0.5118,modelo,0
+2026-12-02,liga,560666,Goles (línea segura),Más de 1.5,0.7428,modelo,1
+2026-12-02,liga,560666,Ambos anotan,Sí,0.5159,modelo,1
+2026-12-02,liga,560667,Ganador,Arsenal,0.5375,modelo,0
+2026-12-02,liga,560667,Doble oportunidad,Arsenal o empate,0.7756,modelo,1
+2026-12-02,liga,560667,Goles,Menos de 2.5,0.5006,modelo,1
+2026-12-02,liga,560667,Goles (línea segura),Más de 1.5,0.7501,modelo,1
+2026-12-02,liga,560667,Ambos anotan,Sí,0.5258,modelo,1
+2026-12-02,liga,560671,Ganador,Bournemouth,0.4012,modelo,0
+2026-12-02,liga,560671,Doble oportunidad,Bournemouth o Brighton (no empate),0.7366,modelo,0
+2026-12-02,liga,560671,Goles,Más de 2.5,0.5158,modelo,0
+2026-12-02,liga,560671,Goles (línea segura),Más de 1.5,0.7636,modelo,0
+2026-12-02,liga,560671,Ambos anotan,Sí,0.5354,modelo,0
