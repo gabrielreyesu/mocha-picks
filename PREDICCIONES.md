@@ -1,4 +1,4 @@
-# Mocha Picks — predicciones actualizadas 02 Dec 2026 06:49 (hora Chicago)
+# Mocha Picks — predicciones actualizadas 02 Dec 2026 09:52 (hora Chicago)
 
 📱 **Versión para el teléfono:** https://gabrielreyesu.github.io/mocha-picks/ (tarjetas, filtros por deporte y día, buscador).
 
@@ -252,9 +252,9 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 
 | Hora (Chicago) | Competición | Partido | Mercado | Pick | Probabilidad | Confianza | Fuente | Kalshi |
 |---|---|---|---|---|---|---|---|---|
-| Wed 02 Dec 11:00 | Copa de Alemania | Kaiserslautern vs SC Freiburg | Ganador | SC Freiburg | 63% | Media | casas + modelo | — |
+| Wed 02 Dec 11:00 | Copa de Alemania | Kaiserslautern vs SC Freiburg | Ganador | SC Freiburg | 64% | Media | casas + modelo | — |
 | Wed 02 Dec 11:00 | Copa de Alemania | Kaiserslautern vs SC Freiburg | Doble oportunidad | SC Freiburg o empate | 85% | Alta | casas + modelo | — |
-| Wed 02 Dec 11:00 | Copa de Alemania | Kaiserslautern vs SC Freiburg | Goles | Más de 2.5 | 56% | Media | casas + modelo | — |
+| Wed 02 Dec 11:00 | Copa de Alemania | Kaiserslautern vs SC Freiburg | Goles | Más de 2.5 | 53% | Baja | casas + modelo | — |
 | Wed 02 Dec 11:00 | Copa de Alemania | Kaiserslautern vs SC Freiburg | Goles (línea segura) | Más de 1.5 | 83% | Alta | modelo | — |
 | Wed 02 Dec 11:00 | Copa de Alemania | Kaiserslautern vs SC Freiburg | Ambos anotan | Sí | 55% | Baja | modelo | — |
 | Wed 02 Dec 11:00 | Copa de Alemania | Bayer Leverkusen vs RB Leipzig | Ganador | Bayer Leverkusen | 50% | Baja | casas + modelo | — |
@@ -287,39 +287,39 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Wed 02 Dec 13:30 | Premier League | Man City vs Leeds | Goles | Más de 2.5 | 57% | Media | modelo | — |
 | Wed 02 Dec 13:30 | Premier League | Man City vs Leeds | Goles (línea segura) | Más de 1.5 | 81% | Alta | modelo | — |
 | Wed 02 Dec 13:30 | Premier League | Man City vs Leeds | Ambos anotan | Sí | 51% | Baja | modelo | — |
-| Wed 02 Dec 13:45 | Premiership de Escocia | Falkirk vs Motherwell | Ganador | Falkirk | 43% | Baja | casas + modelo | — |
-| Wed 02 Dec 13:45 | Premiership de Escocia | Falkirk vs Motherwell | Doble oportunidad | Falkirk o Motherwell (no empate) | 74% | Alta | casas + modelo | — |
-| Wed 02 Dec 13:45 | Premiership de Escocia | Falkirk vs Motherwell | Goles | Más de 2.5 | 55% | Baja | casas + modelo | — |
+| Wed 02 Dec 13:45 | Premiership de Escocia | Falkirk vs Motherwell | Ganador | Falkirk | 39% | Baja | casas + modelo | — |
+| Wed 02 Dec 13:45 | Premiership de Escocia | Falkirk vs Motherwell | Doble oportunidad | Falkirk o Motherwell (no empate) | 73% | Alta | casas + modelo | — |
+| Wed 02 Dec 13:45 | Premiership de Escocia | Falkirk vs Motherwell | Goles | Más de 2.5 | 52% | Baja | casas + modelo | — |
 | Wed 02 Dec 13:45 | Premiership de Escocia | Falkirk vs Motherwell | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
 | Wed 02 Dec 13:45 | Premiership de Escocia | Falkirk vs Motherwell | Ambos anotan | Sí | 53% | Baja | modelo | — |
-| Wed 02 Dec 13:45 | Copa de Alemania | Eintracht Frankfurt vs Borussia Dortmund | Ganador | Borussia Dortmund | 55% | Media | casas + modelo | — |
-| Wed 02 Dec 13:45 | Copa de Alemania | Eintracht Frankfurt vs Borussia Dortmund | Doble oportunidad | Eintracht Frankfurt o Borussia Dortmund (no empate) | 79% | Alta | casas + modelo | — |
+| Wed 02 Dec 13:45 | Copa de Alemania | Eintracht Frankfurt vs Borussia Dortmund | Ganador | Borussia Dortmund | 55% | Baja | casas + modelo | — |
+| Wed 02 Dec 13:45 | Copa de Alemania | Eintracht Frankfurt vs Borussia Dortmund | Doble oportunidad | Eintracht Frankfurt o Borussia Dortmund (no empate) | 78% | Alta | casas + modelo | — |
 | Wed 02 Dec 13:45 | Copa de Alemania | Eintracht Frankfurt vs Borussia Dortmund | Goles | Más de 2.5 | 71% | Alta | modelo | — |
 | Wed 02 Dec 13:45 | Copa de Alemania | Eintracht Frankfurt vs Borussia Dortmund | Goles (línea segura) | Más de 1.5 | 84% | Alta | modelo | — |
 | Wed 02 Dec 13:45 | Copa de Alemania | Eintracht Frankfurt vs Borussia Dortmund | Ambos anotan | Sí | 67% | Media | modelo | — |
-| Wed 02 Dec 13:45 | Premiership de Escocia | Dundee vs Celtic | Ganador | Celtic | 77% | Alta | casas + modelo | — |
+| Wed 02 Dec 13:45 | Premiership de Escocia | Dundee vs Celtic | Ganador | Celtic | 76% | Alta | casas + modelo | — |
 | Wed 02 Dec 13:45 | Premiership de Escocia | Dundee vs Celtic | Doble oportunidad | Celtic o empate | 91% | Alta | casas + modelo | — |
-| Wed 02 Dec 13:45 | Premiership de Escocia | Dundee vs Celtic | Goles | Más de 2.5 | 53% | Baja | modelo | — |
+| Wed 02 Dec 13:45 | Premiership de Escocia | Dundee vs Celtic | Goles | Más de 2.5 | 61% | Media | casas + modelo | — |
 | Wed 02 Dec 13:45 | Premiership de Escocia | Dundee vs Celtic | Goles (línea segura) | Más de 1.5 | 84% | Alta | modelo | — |
 | Wed 02 Dec 13:45 | Premiership de Escocia | Dundee vs Celtic | Ambos anotan | Sí | 56% | Media | modelo | — |
-| Wed 02 Dec 13:45 | Premiership de Escocia | Heart of Midlothian vs Aberdeen | Ganador | Heart of Midlothian | 67% | Media | casas + modelo | — |
-| Wed 02 Dec 13:45 | Premiership de Escocia | Heart of Midlothian vs Aberdeen | Doble oportunidad | Heart of Midlothian o empate | 85% | Alta | casas + modelo | — |
+| Wed 02 Dec 13:45 | Premiership de Escocia | Heart of Midlothian vs Aberdeen | Ganador | Heart of Midlothian | 68% | Media | casas + modelo | — |
+| Wed 02 Dec 13:45 | Premiership de Escocia | Heart of Midlothian vs Aberdeen | Doble oportunidad | Heart of Midlothian o empate | 86% | Alta | casas + modelo | — |
 | Wed 02 Dec 13:45 | Premiership de Escocia | Heart of Midlothian vs Aberdeen | Goles | Más de 2.5 | 59% | Media | modelo | — |
 | Wed 02 Dec 13:45 | Premiership de Escocia | Heart of Midlothian vs Aberdeen | Goles (línea segura) | Más de 1.5 | 87% | Alta | modelo | — |
 | Wed 02 Dec 13:45 | Premiership de Escocia | Heart of Midlothian vs Aberdeen | Ambos anotan | Sí | 55% | Baja | modelo | — |
 | Wed 02 Dec 13:45 | Premiership de Escocia | Kilmarnock vs Hibernian | Ganador | Hibernian | 44% | Baja | casas + modelo | — |
 | Wed 02 Dec 13:45 | Premiership de Escocia | Kilmarnock vs Hibernian | Doble oportunidad | Kilmarnock o Hibernian (no empate) | 74% | Alta | casas + modelo | — |
-| Wed 02 Dec 13:45 | Premiership de Escocia | Kilmarnock vs Hibernian | Goles | Más de 2.5 | 60% | Media | casas + modelo | — |
+| Wed 02 Dec 13:45 | Premiership de Escocia | Kilmarnock vs Hibernian | Goles | Más de 2.5 | 61% | Media | casas + modelo | — |
 | Wed 02 Dec 13:45 | Premiership de Escocia | Kilmarnock vs Hibernian | Goles (línea segura) | Más de 1.5 | 75% | Alta | modelo | — |
 | Wed 02 Dec 13:45 | Premiership de Escocia | Kilmarnock vs Hibernian | Ambos anotan | Sí | 53% | Baja | modelo | — |
-| Wed 02 Dec 13:45 | Premiership de Escocia | Rangers vs Dundee United | Ganador | Rangers | 82% | Alta | casas + modelo | — |
-| Wed 02 Dec 13:45 | Premiership de Escocia | Rangers vs Dundee United | Doble oportunidad | Rangers o empate | 93% | Alta | casas + modelo | — |
+| Wed 02 Dec 13:45 | Premiership de Escocia | Rangers vs Dundee United | Ganador | Rangers | 80% | Alta | casas + modelo | — |
+| Wed 02 Dec 13:45 | Premiership de Escocia | Rangers vs Dundee United | Doble oportunidad | Rangers o empate | 92% | Alta | casas + modelo | — |
 | Wed 02 Dec 13:45 | Premiership de Escocia | Rangers vs Dundee United | Goles | Más de 2.5 | 55% | Media | modelo | — |
 | Wed 02 Dec 13:45 | Premiership de Escocia | Rangers vs Dundee United | Goles (línea segura) | Más de 1.5 | 84% | Alta | modelo | — |
 | Wed 02 Dec 13:45 | Premiership de Escocia | Rangers vs Dundee United | Ambos anotan | Sí | 50% | Baja | modelo | — |
-| Wed 02 Dec 13:45 | Premiership de Escocia | St Johnstone vs St Mirren | Ganador | St Johnstone | 54% | Baja | casas + modelo | — |
-| Wed 02 Dec 13:45 | Premiership de Escocia | St Johnstone vs St Mirren | Doble oportunidad | St Johnstone o empate | 78% | Alta | casas + modelo | — |
-| Wed 02 Dec 13:45 | Premiership de Escocia | St Johnstone vs St Mirren | Goles | Más de 2.5 | 57% | Media | casas + modelo | — |
+| Wed 02 Dec 13:45 | Premiership de Escocia | St Johnstone vs St Mirren | Ganador | St Johnstone | 55% | Media | casas + modelo | — |
+| Wed 02 Dec 13:45 | Premiership de Escocia | St Johnstone vs St Mirren | Doble oportunidad | St Johnstone o empate | 79% | Alta | casas + modelo | — |
+| Wed 02 Dec 13:45 | Premiership de Escocia | St Johnstone vs St Mirren | Goles | Más de 2.5 | 56% | Media | casas + modelo | — |
 | Wed 02 Dec 13:45 | Premiership de Escocia | St Johnstone vs St Mirren | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |
 | Wed 02 Dec 13:45 | Premiership de Escocia | St Johnstone vs St Mirren | Ambos anotan | No | 50% | Baja | modelo | — |
 | Wed 02 Dec 13:45 | Copa de Alemania | VfL Bochum vs FC Augsburg | Ganador | FC Augsburg | 55% | Media | casas + modelo | — |
@@ -327,9 +327,9 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Wed 02 Dec 13:45 | Copa de Alemania | VfL Bochum vs FC Augsburg | Goles | Más de 2.5 | 65% | Media | modelo | — |
 | Wed 02 Dec 13:45 | Copa de Alemania | VfL Bochum vs FC Augsburg | Goles (línea segura) | Más de 1.5 | 87% | Alta | modelo | — |
 | Wed 02 Dec 13:45 | Copa de Alemania | VfL Bochum vs FC Augsburg | Ambos anotan | Sí | 63% | Media | modelo | — |
-| Wed 02 Dec 14:00 | Copa del Rey | Almería vs Granada | Ganador | Almería | 49% | Baja | casas + modelo | — |
-| Wed 02 Dec 14:00 | Copa del Rey | Almería vs Granada | Doble oportunidad | Almería o Granada (no empate) | 75% | Alta | casas + modelo | — |
-| Wed 02 Dec 14:00 | Copa del Rey | Almería vs Granada | Goles | Más de 2.5 | 53% | Baja | casas + modelo | — |
+| Wed 02 Dec 14:00 | Copa del Rey | Almería vs Granada | Ganador | Almería | 51% | Baja | casas + modelo | — |
+| Wed 02 Dec 14:00 | Copa del Rey | Almería vs Granada | Doble oportunidad | Almería o Granada (no empate) | 76% | Alta | casas + modelo | — |
+| Wed 02 Dec 14:00 | Copa del Rey | Almería vs Granada | Goles | Más de 2.5 | 54% | Baja | casas + modelo | — |
 | Wed 02 Dec 14:00 | Copa del Rey | Almería vs Granada | Goles (línea segura) | Más de 1.5 | 83% | Alta | modelo | — |
 | Wed 02 Dec 14:00 | Copa del Rey | Almería vs Granada | Ambos anotan | Sí | 62% | Media | modelo | — |
 | Wed 02 Dec 14:00 | Copa del Rey | Ceuta vs Cádiz | Ganador | Cádiz | 40% | Baja | casas + modelo | — |
@@ -337,9 +337,9 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Wed 02 Dec 14:00 | Copa del Rey | Ceuta vs Cádiz | Goles | Más de 2.5 | 52% | Baja | casas + modelo | — |
 | Wed 02 Dec 14:00 | Copa del Rey | Ceuta vs Cádiz | Goles (línea segura) | Más de 1.5 | 82% | Alta | modelo | — |
 | Wed 02 Dec 14:00 | Copa del Rey | Ceuta vs Cádiz | Ambos anotan | Sí | 60% | Media | modelo | — |
-| Wed 02 Dec 14:00 | Copa del Rey | Eldense vs Tenerife | Ganador | Eldense | 38% | Baja | casas + modelo | — |
-| Wed 02 Dec 14:00 | Copa del Rey | Eldense vs Tenerife | Doble oportunidad | Eldense o Tenerife (no empate) | 70% | Alta | casas + modelo | — |
-| Wed 02 Dec 14:00 | Copa del Rey | Eldense vs Tenerife | Goles | Menos de 2.5 | 61% | Media | casas + modelo | — |
+| Wed 02 Dec 14:00 | Copa del Rey | Eldense vs Tenerife | Ganador | Eldense | 40% | Baja | casas + modelo | — |
+| Wed 02 Dec 14:00 | Copa del Rey | Eldense vs Tenerife | Doble oportunidad | Eldense o empate | 70% | Alta | casas + modelo | — |
+| Wed 02 Dec 14:00 | Copa del Rey | Eldense vs Tenerife | Goles | Menos de 2.5 | 62% | Media | casas + modelo | — |
 | Wed 02 Dec 14:00 | Copa del Rey | Eldense vs Tenerife | Goles (línea segura) | Más de 1.5 | 81% | Alta | modelo | — |
 | Wed 02 Dec 14:00 | Copa del Rey | Eldense vs Tenerife | Ambos anotan | Sí | 59% | Media | modelo | — |
 | Wed 02 Dec 14:00 | Copa del Rey | Ponferradina vs FC Andorra | Ganador | Ponferradina | 36% | Baja | casas + modelo | — |
@@ -347,9 +347,9 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Wed 02 Dec 14:00 | Copa del Rey | Ponferradina vs FC Andorra | Goles | Más de 2.5 | 56% | Media | modelo | — |
 | Wed 02 Dec 14:00 | Copa del Rey | Ponferradina vs FC Andorra | Goles (línea segura) | Más de 1.5 | 81% | Alta | modelo | — |
 | Wed 02 Dec 14:00 | Copa del Rey | Ponferradina vs FC Andorra | Ambos anotan | Sí | 60% | Media | modelo | — |
-| Wed 02 Dec 14:00 | Copa del Rey | Rayo Majadahonda vs Mallorca | Ganador | Mallorca | 59% | Media | casas + modelo | — |
-| Wed 02 Dec 14:00 | Copa del Rey | Rayo Majadahonda vs Mallorca | Doble oportunidad | Mallorca o empate | 82% | Alta | casas + modelo | — |
-| Wed 02 Dec 14:00 | Copa del Rey | Rayo Majadahonda vs Mallorca | Goles | Menos de 2.5 | 52% | Baja | casas + modelo | — |
+| Wed 02 Dec 14:00 | Copa del Rey | Rayo Majadahonda vs Mallorca | Ganador | Mallorca | 52% | Baja | casas + modelo | — |
+| Wed 02 Dec 14:00 | Copa del Rey | Rayo Majadahonda vs Mallorca | Doble oportunidad | Mallorca o empate | 78% | Alta | casas + modelo | — |
+| Wed 02 Dec 14:00 | Copa del Rey | Rayo Majadahonda vs Mallorca | Goles | Menos de 2.5 | 53% | Baja | casas + modelo | — |
 | Wed 02 Dec 14:00 | Copa del Rey | Rayo Majadahonda vs Mallorca | Goles (línea segura) | Más de 1.5 | 79% | Alta | modelo | — |
 | Wed 02 Dec 14:00 | Copa del Rey | Rayo Majadahonda vs Mallorca | Ambos anotan | Sí | 56% | Media | modelo | — |
 | Wed 02 Dec 14:00 | Copa del Rey | Real Ávila vs Getafe | Ganador | Getafe | 68% | Media | casas + modelo | — |
@@ -387,21 +387,16 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Wed 02 Dec 14:00 | Copa del Rey | Antequera CF vs Levante | Goles | Más de 2.5 | 56% | Media | casas + modelo | — |
 | Wed 02 Dec 14:00 | Copa del Rey | Antequera CF vs Levante | Goles (línea segura) | Más de 1.5 | 84% | Alta | modelo | — |
 | Wed 02 Dec 14:00 | Copa del Rey | Antequera CF vs Levante | Ambos anotan | Sí | 57% | Media | modelo | — |
-| Wed 02 Dec 14:00 | Copa del Rey | CD Extremadura vs Real Betis | Ganador | Real Betis | 84% | Alta | casas + modelo | — |
-| Wed 02 Dec 14:00 | Copa del Rey | CD Extremadura vs Real Betis | Doble oportunidad | Real Betis o empate | 95% | Alta | casas + modelo | — |
-| Wed 02 Dec 14:00 | Copa del Rey | CD Extremadura vs Real Betis | Goles | Más de 2.5 | 79% | Alta | modelo | — |
-| Wed 02 Dec 14:00 | Copa del Rey | CD Extremadura vs Real Betis | Goles (línea segura) | Más de 1.5 | 93% | Alta | modelo | — |
-| Wed 02 Dec 14:00 | Copa del Rey | CD Extremadura vs Real Betis | Ambos anotan | Sí | 55% | Baja | modelo | — |
+| Wed 02 Dec 14:00 | Copa del Rey | Real Jaen CF vs Valencia | Ganador | Valencia | 66% | Media | casas + modelo | — |
+| Wed 02 Dec 14:00 | Copa del Rey | Real Jaen CF vs Valencia | Doble oportunidad | Valencia o empate | 84% | Alta | casas + modelo | — |
+| Wed 02 Dec 14:00 | Copa del Rey | Real Jaen CF vs Valencia | Goles | Más de 2.5 | 53% | Baja | casas + modelo | — |
+| Wed 02 Dec 14:00 | Copa del Rey | Real Jaen CF vs Valencia | Goles (línea segura) | Más de 1.5 | 88% | Alta | modelo | — |
+| Wed 02 Dec 14:00 | Copa del Rey | Real Jaen CF vs Valencia | Ambos anotan | Sí | 55% | Media | modelo | — |
 | Wed 02 Dec 14:00 | Copa del Rey | Atlético Paso vs Sevilla | Ganador | Sevilla | 81% | Alta | casas + modelo | — |
 | Wed 02 Dec 14:00 | Copa del Rey | Atlético Paso vs Sevilla | Doble oportunidad | Sevilla o empate | 93% | Alta | casas + modelo | — |
 | Wed 02 Dec 14:00 | Copa del Rey | Atlético Paso vs Sevilla | Goles | Más de 2.5 | 61% | Media | modelo | — |
 | Wed 02 Dec 14:00 | Copa del Rey | Atlético Paso vs Sevilla | Goles (línea segura) | Más de 1.5 | 85% | Alta | modelo | — |
 | Wed 02 Dec 14:00 | Copa del Rey | Atlético Paso vs Sevilla | Ambos anotan | Sí | 53% | Baja | modelo | — |
-| Wed 02 Dec 14:00 | Copa del Rey | FC Cartagena vs Elche | Ganador | Elche | 55% | Baja | casas + modelo | — |
-| Wed 02 Dec 14:00 | Copa del Rey | FC Cartagena vs Elche | Doble oportunidad | Elche o empate | 78% | Alta | casas + modelo | — |
-| Wed 02 Dec 14:00 | Copa del Rey | FC Cartagena vs Elche | Goles | Más de 2.5 | 57% | Media | casas + modelo | — |
-| Wed 02 Dec 14:00 | Copa del Rey | FC Cartagena vs Elche | Goles (línea segura) | Más de 1.5 | 86% | Alta | modelo | — |
-| Wed 02 Dec 14:00 | Copa del Rey | FC Cartagena vs Elche | Ambos anotan | Sí | 54% | Baja | modelo | — |
 | Wed 02 Dec 14:00 | Copa del Rey | Sant Andreu vs Eibar | Ganador | Eibar | 53% | Baja | casas + modelo | — |
 | Wed 02 Dec 14:00 | Copa del Rey | Sant Andreu vs Eibar | Doble oportunidad | Eibar o empate | 77% | Alta | casas + modelo | — |
 | Wed 02 Dec 14:00 | Copa del Rey | Sant Andreu vs Eibar | Goles | Más de 2.5 | 53% | Baja | casas + modelo | — |
@@ -413,60 +408,65 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Wed 02 Dec 14:00 | Copa del Rey | Cultural Leonesa vs Castellón | Goles (línea segura) | Más de 1.5 | 81% | Alta | modelo | — |
 | Wed 02 Dec 14:00 | Copa del Rey | Cultural Leonesa vs Castellón | Ambos anotan | Sí | 54% | Baja | modelo | — |
 | Wed 02 Dec 14:00 | Copa del Rey | CD Sabadell vs Sporting Gijón | Ganador | CD Sabadell | 41% | Baja | casas + modelo | — |
-| Wed 02 Dec 14:00 | Copa del Rey | CD Sabadell vs Sporting Gijón | Doble oportunidad | CD Sabadell o Sporting Gijón (no empate) | 71% | Alta | casas + modelo | — |
-| Wed 02 Dec 14:00 | Copa del Rey | CD Sabadell vs Sporting Gijón | Goles | Menos de 2.5 | 57% | Media | casas + modelo | — |
+| Wed 02 Dec 14:00 | Copa del Rey | CD Sabadell vs Sporting Gijón | Doble oportunidad | CD Sabadell o empate | 71% | Alta | casas + modelo | — |
+| Wed 02 Dec 14:00 | Copa del Rey | CD Sabadell vs Sporting Gijón | Goles | Menos de 2.5 | 63% | Media | casas + modelo | — |
 | Wed 02 Dec 14:00 | Copa del Rey | CD Sabadell vs Sporting Gijón | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
 | Wed 02 Dec 14:00 | Copa del Rey | CD Sabadell vs Sporting Gijón | Ambos anotan | Sí | 57% | Media | modelo | — |
-| Wed 02 Dec 14:00 | Copa del Rey | Gimnástica Torrelavega vs Alavés | Ganador | Alavés | 83% | Alta | casas + modelo | — |
-| Wed 02 Dec 14:00 | Copa del Rey | Gimnástica Torrelavega vs Alavés | Doble oportunidad | Alavés o empate | 95% | Alta | casas + modelo | — |
-| Wed 02 Dec 14:00 | Copa del Rey | Gimnástica Torrelavega vs Alavés | Goles | Más de 2.5 | 70% | Alta | modelo | — |
-| Wed 02 Dec 14:00 | Copa del Rey | Gimnástica Torrelavega vs Alavés | Goles (línea segura) | Más de 1.5 | 89% | Alta | modelo | — |
-| Wed 02 Dec 14:00 | Copa del Rey | Gimnástica Torrelavega vs Alavés | Ambos anotan | Sí | 57% | Media | modelo | — |
 | Wed 02 Dec 14:00 | Copa del Rey | Mirandés vs Leganés | Ganador | Leganés | 39% | Baja | casas + modelo | — |
 | Wed 02 Dec 14:00 | Copa del Rey | Mirandés vs Leganés | Doble oportunidad | Mirandés o Leganés (no empate) | 73% | Alta | casas + modelo | — |
 | Wed 02 Dec 14:00 | Copa del Rey | Mirandés vs Leganés | Goles | Menos de 2.5 | 50% | Baja | casas + modelo | — |
 | Wed 02 Dec 14:00 | Copa del Rey | Mirandés vs Leganés | Goles (línea segura) | Más de 1.5 | 84% | Alta | modelo | — |
 | Wed 02 Dec 14:00 | Copa del Rey | Mirandés vs Leganés | Ambos anotan | Sí | 65% | Media | modelo | — |
-| Wed 02 Dec 14:00 | Copa del Rey | Numancia vs Athletic Club | Ganador | Athletic Club | 79% | Alta | casas + modelo | — |
-| Wed 02 Dec 14:00 | Copa del Rey | Numancia vs Athletic Club | Doble oportunidad | Athletic Club o empate | 93% | Alta | casas + modelo | — |
-| Wed 02 Dec 14:00 | Copa del Rey | Numancia vs Athletic Club | Goles | Más de 2.5 | 52% | Baja | casas + modelo | — |
-| Wed 02 Dec 14:00 | Copa del Rey | Numancia vs Athletic Club | Goles (línea segura) | Más de 1.5 | 88% | Alta | modelo | — |
-| Wed 02 Dec 14:00 | Copa del Rey | Numancia vs Athletic Club | Ambos anotan | Sí | 57% | Media | modelo | — |
-| Wed 02 Dec 14:00 | Copa del Rey | Zamora CF vs Real Valladolid | Ganador | Real Valladolid | 50% | Baja | casas + modelo | — |
-| Wed 02 Dec 14:00 | Copa del Rey | Zamora CF vs Real Valladolid | Doble oportunidad | Zamora CF o Real Valladolid (no empate) | 76% | Alta | casas + modelo | — |
-| Wed 02 Dec 14:00 | Copa del Rey | Zamora CF vs Real Valladolid | Goles | Menos de 2.5 | 52% | Baja | casas + modelo | — |
-| Wed 02 Dec 14:00 | Copa del Rey | Zamora CF vs Real Valladolid | Goles (línea segura) | Más de 1.5 | 84% | Alta | modelo | — |
-| Wed 02 Dec 14:00 | Copa del Rey | Zamora CF vs Real Valladolid | Ambos anotan | Sí | 64% | Media | modelo | — |
-| Wed 02 Dec 14:00 | Copa del Rey | Reus FC Reddis vs Racing Santander | Ganador | Racing Santander | 76% | Alta | casas + modelo | — |
-| Wed 02 Dec 14:00 | Copa del Rey | Reus FC Reddis vs Racing Santander | Doble oportunidad | Racing Santander o empate | 91% | Alta | casas + modelo | — |
-| Wed 02 Dec 14:00 | Copa del Rey | Reus FC Reddis vs Racing Santander | Goles | Más de 2.5 | 72% | Alta | modelo | — |
-| Wed 02 Dec 14:00 | Copa del Rey | Reus FC Reddis vs Racing Santander | Goles (línea segura) | Más de 1.5 | 90% | Alta | modelo | — |
-| Wed 02 Dec 14:00 | Copa del Rey | Reus FC Reddis vs Racing Santander | Ambos anotan | Sí | 58% | Media | modelo | — |
-| Wed 02 Dec 14:00 | Copa del Rey | Coria vs Málaga | Ganador | Málaga | 62% | Media | casas + modelo | — |
-| Wed 02 Dec 14:00 | Copa del Rey | Coria vs Málaga | Doble oportunidad | Málaga o empate | 82% | Alta | casas + modelo | — |
-| Wed 02 Dec 14:00 | Copa del Rey | Coria vs Málaga | Goles | Menos de 2.5 | 50% | Baja | casas + modelo | — |
-| Wed 02 Dec 14:00 | Copa del Rey | Coria vs Málaga | Goles (línea segura) | Más de 1.5 | 86% | Alta | modelo | — |
-| Wed 02 Dec 14:00 | Copa del Rey | Coria vs Málaga | Ambos anotan | Sí | 57% | Media | modelo | — |
-| Wed 02 Dec 14:00 | Copa del Rey | Real Jaen CF vs Valencia | Ganador | Valencia | 66% | Media | casas + modelo | — |
-| Wed 02 Dec 14:00 | Copa del Rey | Real Jaen CF vs Valencia | Doble oportunidad | Valencia o empate | 84% | Alta | casas + modelo | — |
-| Wed 02 Dec 14:00 | Copa del Rey | Real Jaen CF vs Valencia | Goles | Más de 2.5 | 53% | Baja | casas + modelo | — |
-| Wed 02 Dec 14:00 | Copa del Rey | Real Jaen CF vs Valencia | Goles (línea segura) | Más de 1.5 | 88% | Alta | modelo | — |
-| Wed 02 Dec 14:00 | Copa del Rey | Real Jaen CF vs Valencia | Ambos anotan | Sí | 55% | Media | modelo | — |
-| Wed 02 Dec 14:00 | Copa del Rey | Arosa vs Celta Vigo | Ganador | Celta Vigo | 84% | Alta | casas + modelo | — |
-| Wed 02 Dec 14:00 | Copa del Rey | Arosa vs Celta Vigo | Doble oportunidad | Celta Vigo o empate | 95% | Alta | casas + modelo | — |
-| Wed 02 Dec 14:00 | Copa del Rey | Arosa vs Celta Vigo | Goles | Más de 2.5 | 61% | Media | modelo | — |
-| Wed 02 Dec 14:00 | Copa del Rey | Arosa vs Celta Vigo | Goles (línea segura) | Más de 1.5 | 82% | Alta | modelo | — |
-| Wed 02 Dec 14:00 | Copa del Rey | Arosa vs Celta Vigo | Ambos anotan | Sí | 51% | Baja | modelo | — |
+| Wed 02 Dec 14:00 | Copa del Rey | Gimnástica Torrelavega vs Alavés | Ganador | Alavés | 83% | Alta | casas + modelo | — |
+| Wed 02 Dec 14:00 | Copa del Rey | Gimnástica Torrelavega vs Alavés | Doble oportunidad | Alavés o empate | 95% | Alta | casas + modelo | — |
+| Wed 02 Dec 14:00 | Copa del Rey | Gimnástica Torrelavega vs Alavés | Goles | Más de 2.5 | 70% | Alta | modelo | — |
+| Wed 02 Dec 14:00 | Copa del Rey | Gimnástica Torrelavega vs Alavés | Goles (línea segura) | Más de 1.5 | 89% | Alta | modelo | — |
+| Wed 02 Dec 14:00 | Copa del Rey | Gimnástica Torrelavega vs Alavés | Ambos anotan | Sí | 57% | Media | modelo | — |
 | Wed 02 Dec 14:00 | Copa del Rey | Sestao vs Villarreal | Ganador | Villarreal | 85% | Alta | casas + modelo | — |
 | Wed 02 Dec 14:00 | Copa del Rey | Sestao vs Villarreal | Doble oportunidad | Villarreal o empate | 95% | Alta | casas + modelo | — |
 | Wed 02 Dec 14:00 | Copa del Rey | Sestao vs Villarreal | Goles | Más de 2.5 | 76% | Alta | modelo | — |
 | Wed 02 Dec 14:00 | Copa del Rey | Sestao vs Villarreal | Goles (línea segura) | Más de 1.5 | 91% | Alta | modelo | — |
 | Wed 02 Dec 14:00 | Copa del Rey | Sestao vs Villarreal | Ambos anotan | Sí | 57% | Media | modelo | — |
+| Wed 02 Dec 14:00 | Copa del Rey | Numancia vs Athletic Club | Ganador | Athletic Club | 79% | Alta | casas + modelo | — |
+| Wed 02 Dec 14:00 | Copa del Rey | Numancia vs Athletic Club | Doble oportunidad | Athletic Club o empate | 93% | Alta | casas + modelo | — |
+| Wed 02 Dec 14:00 | Copa del Rey | Numancia vs Athletic Club | Goles | Más de 2.5 | 52% | Baja | casas + modelo | — |
+| Wed 02 Dec 14:00 | Copa del Rey | Numancia vs Athletic Club | Goles (línea segura) | Más de 1.5 | 88% | Alta | modelo | — |
+| Wed 02 Dec 14:00 | Copa del Rey | Numancia vs Athletic Club | Ambos anotan | Sí | 57% | Media | modelo | — |
+| Wed 02 Dec 14:00 | Copa del Rey | FC Cartagena vs Elche | Ganador | Elche | 55% | Baja | casas + modelo | — |
+| Wed 02 Dec 14:00 | Copa del Rey | FC Cartagena vs Elche | Doble oportunidad | Elche o empate | 78% | Alta | casas + modelo | — |
+| Wed 02 Dec 14:00 | Copa del Rey | FC Cartagena vs Elche | Goles | Más de 2.5 | 57% | Media | casas + modelo | — |
+| Wed 02 Dec 14:00 | Copa del Rey | FC Cartagena vs Elche | Goles (línea segura) | Más de 1.5 | 86% | Alta | modelo | — |
+| Wed 02 Dec 14:00 | Copa del Rey | FC Cartagena vs Elche | Ambos anotan | Sí | 54% | Baja | modelo | — |
+| Wed 02 Dec 14:00 | Copa del Rey | Reus FC Reddis vs Racing Santander | Ganador | Racing Santander | 76% | Alta | casas + modelo | — |
+| Wed 02 Dec 14:00 | Copa del Rey | Reus FC Reddis vs Racing Santander | Doble oportunidad | Racing Santander o empate | 91% | Alta | casas + modelo | — |
+| Wed 02 Dec 14:00 | Copa del Rey | Reus FC Reddis vs Racing Santander | Goles | Más de 2.5 | 72% | Alta | modelo | — |
+| Wed 02 Dec 14:00 | Copa del Rey | Reus FC Reddis vs Racing Santander | Goles (línea segura) | Más de 1.5 | 90% | Alta | modelo | — |
+| Wed 02 Dec 14:00 | Copa del Rey | Reus FC Reddis vs Racing Santander | Ambos anotan | Sí | 58% | Media | modelo | — |
 | Wed 02 Dec 14:00 | Copa del Rey | CE Europa vs Rayo Vallecano | Ganador | Rayo Vallecano | 70% | Media | casas + modelo | — |
 | Wed 02 Dec 14:00 | Copa del Rey | CE Europa vs Rayo Vallecano | Doble oportunidad | Rayo Vallecano o empate | 88% | Alta | casas + modelo | — |
 | Wed 02 Dec 14:00 | Copa del Rey | CE Europa vs Rayo Vallecano | Goles | Más de 2.5 | 57% | Media | casas + modelo | — |
 | Wed 02 Dec 14:00 | Copa del Rey | CE Europa vs Rayo Vallecano | Goles (línea segura) | Más de 1.5 | 87% | Alta | modelo | — |
 | Wed 02 Dec 14:00 | Copa del Rey | CE Europa vs Rayo Vallecano | Ambos anotan | Sí | 56% | Media | modelo | — |
+| Wed 02 Dec 14:00 | Copa del Rey | Coria vs Málaga | Ganador | Málaga | 62% | Media | casas + modelo | — |
+| Wed 02 Dec 14:00 | Copa del Rey | Coria vs Málaga | Doble oportunidad | Málaga o empate | 82% | Alta | casas + modelo | — |
+| Wed 02 Dec 14:00 | Copa del Rey | Coria vs Málaga | Goles | Menos de 2.5 | 50% | Baja | casas + modelo | — |
+| Wed 02 Dec 14:00 | Copa del Rey | Coria vs Málaga | Goles (línea segura) | Más de 1.5 | 86% | Alta | modelo | — |
+| Wed 02 Dec 14:00 | Copa del Rey | Coria vs Málaga | Ambos anotan | Sí | 57% | Media | modelo | — |
+| Wed 02 Dec 14:00 | Copa del Rey | Arosa vs Celta Vigo | Ganador | Celta Vigo | 84% | Alta | casas + modelo | — |
+| Wed 02 Dec 14:00 | Copa del Rey | Arosa vs Celta Vigo | Doble oportunidad | Celta Vigo o empate | 95% | Alta | casas + modelo | — |
+| Wed 02 Dec 14:00 | Copa del Rey | Arosa vs Celta Vigo | Goles | Más de 2.5 | 61% | Media | modelo | — |
+| Wed 02 Dec 14:00 | Copa del Rey | Arosa vs Celta Vigo | Goles (línea segura) | Más de 1.5 | 82% | Alta | modelo | — |
+| Wed 02 Dec 14:00 | Copa del Rey | Arosa vs Celta Vigo | Ambos anotan | Sí | 51% | Baja | modelo | — |
+| Wed 02 Dec 14:00 | Copa del Rey | CD Extremadura vs Real Betis | Ganador | Real Betis | 84% | Alta | casas + modelo | — |
+| Wed 02 Dec 14:00 | Copa del Rey | CD Extremadura vs Real Betis | Doble oportunidad | Real Betis o empate | 95% | Alta | casas + modelo | — |
+| Wed 02 Dec 14:00 | Copa del Rey | CD Extremadura vs Real Betis | Goles | Más de 2.5 | 79% | Alta | modelo | — |
+| Wed 02 Dec 14:00 | Copa del Rey | CD Extremadura vs Real Betis | Goles (línea segura) | Más de 1.5 | 93% | Alta | modelo | — |
+| Wed 02 Dec 14:00 | Copa del Rey | CD Extremadura vs Real Betis | Ambos anotan | Sí | 55% | Baja | modelo | — |
+| Wed 02 Dec 14:00 | Copa del Rey | Zamora CF vs Real Valladolid | Ganador | Real Valladolid | 50% | Baja | casas + modelo | — |
+| Wed 02 Dec 14:00 | Copa del Rey | Zamora CF vs Real Valladolid | Doble oportunidad | Zamora CF o Real Valladolid (no empate) | 76% | Alta | casas + modelo | — |
+| Wed 02 Dec 14:00 | Copa del Rey | Zamora CF vs Real Valladolid | Goles | Menos de 2.5 | 52% | Baja | casas + modelo | — |
+| Wed 02 Dec 14:00 | Copa del Rey | Zamora CF vs Real Valladolid | Goles (línea segura) | Más de 1.5 | 84% | Alta | modelo | — |
+| Wed 02 Dec 14:00 | Copa del Rey | Zamora CF vs Real Valladolid | Ambos anotan | Sí | 64% | Media | modelo | — |
 | Wed 02 Dec 14:00 | MLS | Vancouver Whitecaps vs TBD Away | Ganador | Vancouver Whitecaps | 63% | Media | modelo | — |
 | Wed 02 Dec 14:00 | MLS | Vancouver Whitecaps vs TBD Away | Doble oportunidad | Vancouver Whitecaps o empate | 84% | Alta | modelo | — |
 | Wed 02 Dec 14:00 | MLS | Vancouver Whitecaps vs TBD Away | Goles | Más de 2.5 | 62% | Media | modelo | — |
@@ -507,9 +507,9 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Wed 02 Dec 18:00 | NBA | Memphis Grizzlies en Detroit Pistons | Hándicap | Detroit Pistons gana por más de 7.5 | 50% | Baja | casas | 50¢ |
 | Wed 02 Dec 18:00 | NBA | Memphis Grizzlies en Detroit Pistons | Total de puntos | Menos de 218.5 | 52% | Baja | casas | 52¢ |
 | Wed 02 Dec 18:00 | NBA | Memphis Grizzlies en Detroit Pistons | Puntos (línea segura) | Más de 204.5 | 77% | Alta | casas | 74¢ |
-| Wed 02 Dec 18:00 | MLS | New England Revolution vs Philadelphia Union | Ganador | Philadelphia Union | 42% | Baja | casas + modelo | — |
+| Wed 02 Dec 18:00 | MLS | New England Revolution vs Philadelphia Union | Ganador | Philadelphia Union | 41% | Baja | casas + modelo | — |
 | Wed 02 Dec 18:00 | MLS | New England Revolution vs Philadelphia Union | Doble oportunidad | New England Revolution o Philadelphia Union (no empate) | 73% | Alta | casas + modelo | — |
-| Wed 02 Dec 18:00 | MLS | New England Revolution vs Philadelphia Union | Goles | Más de 2.5 | 56% | Media | casas + modelo | — |
+| Wed 02 Dec 18:00 | MLS | New England Revolution vs Philadelphia Union | Goles | Más de 2.5 | 54% | Baja | casas + modelo | — |
 | Wed 02 Dec 18:00 | MLS | New England Revolution vs Philadelphia Union | Goles (línea segura) | Más de 1.5 | 79% | Alta | modelo | — |
 | Wed 02 Dec 18:00 | MLS | New England Revolution vs Philadelphia Union | Ambos anotan | Sí | 62% | Media | modelo | — |
 | Wed 02 Dec 18:30 | NBA | Charlotte Hornets en Boston Celtics | Ganador | Boston Celtics | 84% | Alta | Kalshi + casas + modelo | 84¢ |
@@ -517,17 +517,17 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Wed 02 Dec 18:30 | NBA | Charlotte Hornets en Boston Celtics | Hándicap seguro | Boston Celtics gana por más de 4.5 | 72% | Alta | casas | 75¢ |
 | Wed 02 Dec 18:30 | NBA | Charlotte Hornets en Boston Celtics | Total de puntos | Más de 206.5 | 50% | Baja | casas | 51¢ |
 | Wed 02 Dec 18:30 | NBA | Charlotte Hornets en Boston Celtics | Puntos (línea segura) | Más de 192.5 | 78% | Alta | casas | 80¢ |
-| Wed 02 Dec 18:30 | Brasileirão | Athletico-PR vs São Paulo | Ganador | Athletico-PR | 63% | Media | casas + modelo | — |
-| Wed 02 Dec 18:30 | Brasileirão | Athletico-PR vs São Paulo | Doble oportunidad | Athletico-PR o empate | 85% | Alta | casas + modelo | — |
-| Wed 02 Dec 18:30 | Brasileirão | Athletico-PR vs São Paulo | Goles | Menos de 2.5 | 51% | Baja | casas + modelo | — |
+| Wed 02 Dec 18:30 | Brasileirão | Athletico-PR vs São Paulo | Ganador | Athletico-PR | 66% | Media | casas + modelo | — |
+| Wed 02 Dec 18:30 | Brasileirão | Athletico-PR vs São Paulo | Doble oportunidad | Athletico-PR o empate | 87% | Alta | casas + modelo | — |
+| Wed 02 Dec 18:30 | Brasileirão | Athletico-PR vs São Paulo | Goles | Menos de 2.5 | 53% | Baja | casas + modelo | — |
 | Wed 02 Dec 18:30 | Brasileirão | Athletico-PR vs São Paulo | Goles (línea segura) | Más de 1.5 | 76% | Alta | modelo | — |
 | Wed 02 Dec 18:30 | Brasileirão | Athletico-PR vs São Paulo | Ambos anotan | Sí | 56% | Media | modelo | — |
-| Wed 02 Dec 18:30 | Brasileirão | Vasco da Gama vs Vitória | Ganador | Vasco da Gama | 68% | Media | casas + modelo | — |
+| Wed 02 Dec 18:30 | Brasileirão | Vasco da Gama vs Vitória | Ganador | Vasco da Gama | 69% | Media | casas + modelo | — |
 | Wed 02 Dec 18:30 | Brasileirão | Vasco da Gama vs Vitória | Doble oportunidad | Vasco da Gama o empate | 87% | Alta | casas + modelo | — |
-| Wed 02 Dec 18:30 | Brasileirão | Vasco da Gama vs Vitória | Goles | Más de 2.5 | 59% | Media | casas + modelo | — |
+| Wed 02 Dec 18:30 | Brasileirão | Vasco da Gama vs Vitória | Goles | Más de 2.5 | 62% | Media | casas + modelo | — |
 | Wed 02 Dec 18:30 | Brasileirão | Vasco da Gama vs Vitória | Goles (línea segura) | Más de 1.5 | 78% | Alta | modelo | — |
 | Wed 02 Dec 18:30 | Brasileirão | Vasco da Gama vs Vitória | Ambos anotan | Sí | 53% | Baja | modelo | — |
-| Wed 02 Dec 18:30 | Brasileirão | Flamengo vs Chapecoense | Ganador | Flamengo | 92% | Alta | casas + modelo | — |
+| Wed 02 Dec 18:30 | Brasileirão | Flamengo vs Chapecoense | Ganador | Flamengo | 93% | Alta | casas + modelo | — |
 | Wed 02 Dec 18:30 | Brasileirão | Flamengo vs Chapecoense | Doble oportunidad | Flamengo o empate | 98% | Alta | casas + modelo | — |
 | Wed 02 Dec 18:30 | Brasileirão | Flamengo vs Chapecoense | Goles | Más de 2.5 | 74% | Alta | modelo | — |
 | Wed 02 Dec 18:30 | Brasileirão | Flamengo vs Chapecoense | Goles (línea segura) | Más de 1.5 | 89% | Alta | modelo | — |
@@ -537,29 +537,29 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Wed 02 Dec 18:30 | Brasileirão | Cruzeiro vs Internacional | Goles | Más de 2.5 | 58% | Media | modelo | — |
 | Wed 02 Dec 18:30 | Brasileirão | Cruzeiro vs Internacional | Goles (línea segura) | Más de 1.5 | 82% | Alta | modelo | — |
 | Wed 02 Dec 18:30 | Brasileirão | Cruzeiro vs Internacional | Ambos anotan | Sí | 54% | Baja | modelo | — |
-| Wed 02 Dec 18:30 | Brasileirão | Bahia vs Atlético-MG | Ganador | Bahia | 52% | Baja | casas + modelo | — |
-| Wed 02 Dec 18:30 | Brasileirão | Bahia vs Atlético-MG | Doble oportunidad | Bahia o Atlético-MG (no empate) | 77% | Alta | casas + modelo | — |
-| Wed 02 Dec 18:30 | Brasileirão | Bahia vs Atlético-MG | Goles | Menos de 2.5 | 51% | Baja | modelo | — |
+| Wed 02 Dec 18:30 | Brasileirão | Bahia vs Atlético-MG | Ganador | Bahia | 49% | Baja | casas + modelo | — |
+| Wed 02 Dec 18:30 | Brasileirão | Bahia vs Atlético-MG | Doble oportunidad | Bahia o Atlético-MG (no empate) | 76% | Alta | casas + modelo | — |
+| Wed 02 Dec 18:30 | Brasileirão | Bahia vs Atlético-MG | Goles | Más de 2.5 | 63% | Media | casas + modelo | — |
 | Wed 02 Dec 18:30 | Brasileirão | Bahia vs Atlético-MG | Goles (línea segura) | Más de 1.5 | 72% | Alta | modelo | — |
 | Wed 02 Dec 18:30 | Brasileirão | Bahia vs Atlético-MG | Ambos anotan | Sí | 54% | Baja | modelo | — |
-| Wed 02 Dec 18:30 | Brasileirão | Red Bull Bragantino vs Fluminense | Ganador | Red Bull Bragantino | 57% | Media | casas + modelo | — |
+| Wed 02 Dec 18:30 | Brasileirão | Red Bull Bragantino vs Fluminense | Ganador | Red Bull Bragantino | 58% | Media | casas + modelo | — |
 | Wed 02 Dec 18:30 | Brasileirão | Red Bull Bragantino vs Fluminense | Doble oportunidad | Red Bull Bragantino o empate | 80% | Alta | casas + modelo | — |
-| Wed 02 Dec 18:30 | Brasileirão | Red Bull Bragantino vs Fluminense | Goles | Más de 2.5 | 61% | Media | casas + modelo | — |
+| Wed 02 Dec 18:30 | Brasileirão | Red Bull Bragantino vs Fluminense | Goles | Más de 2.5 | 62% | Media | casas + modelo | — |
 | Wed 02 Dec 18:30 | Brasileirão | Red Bull Bragantino vs Fluminense | Goles (línea segura) | Más de 1.5 | 72% | Alta | modelo | — |
 | Wed 02 Dec 18:30 | Brasileirão | Red Bull Bragantino vs Fluminense | Ambos anotan | Sí | 55% | Media | modelo | — |
-| Wed 02 Dec 18:30 | Brasileirão | Palmeiras vs Coritiba | Ganador | Palmeiras | 39% | Baja | casas + modelo | — |
+| Wed 02 Dec 18:30 | Brasileirão | Palmeiras vs Coritiba | Ganador | Palmeiras | 42% | Baja | casas + modelo | — |
 | Wed 02 Dec 18:30 | Brasileirão | Palmeiras vs Coritiba | Doble oportunidad | Palmeiras o Coritiba (no empate) | 75% | Alta | casas + modelo | — |
 | Wed 02 Dec 18:30 | Brasileirão | Palmeiras vs Coritiba | Goles | Más de 2.5 | 57% | Media | casas + modelo | — |
 | Wed 02 Dec 18:30 | Brasileirão | Palmeiras vs Coritiba | Goles (línea segura) | Más de 1.5 | 78% | Alta | modelo | — |
 | Wed 02 Dec 18:30 | Brasileirão | Palmeiras vs Coritiba | Ambos anotan | No | 52% | Baja | modelo | — |
-| Wed 02 Dec 18:30 | Brasileirão | Remo vs Corinthians | Ganador | Corinthians | 57% | Media | casas + modelo | — |
-| Wed 02 Dec 18:30 | Brasileirão | Remo vs Corinthians | Doble oportunidad | Corinthians o empate | 82% | Alta | casas + modelo | — |
-| Wed 02 Dec 18:30 | Brasileirão | Remo vs Corinthians | Goles | Menos de 2.5 | 54% | Baja | casas + modelo | — |
+| Wed 02 Dec 18:30 | Brasileirão | Remo vs Corinthians | Ganador | Corinthians | 55% | Media | casas + modelo | — |
+| Wed 02 Dec 18:30 | Brasileirão | Remo vs Corinthians | Doble oportunidad | Corinthians o empate | 81% | Alta | casas + modelo | — |
+| Wed 02 Dec 18:30 | Brasileirão | Remo vs Corinthians | Goles | Menos de 2.5 | 51% | Baja | casas + modelo | — |
 | Wed 02 Dec 18:30 | Brasileirão | Remo vs Corinthians | Goles (línea segura) | Más de 1.5 | 75% | Alta | modelo | — |
 | Wed 02 Dec 18:30 | Brasileirão | Remo vs Corinthians | Ambos anotan | Sí | 54% | Baja | modelo | — |
-| Wed 02 Dec 18:30 | Brasileirão | Grêmio vs Mirassol | Ganador | Grêmio | 51% | Baja | casas + modelo | — |
-| Wed 02 Dec 18:30 | Brasileirão | Grêmio vs Mirassol | Doble oportunidad | Grêmio o empate | 77% | Alta | casas + modelo | — |
-| Wed 02 Dec 18:30 | Brasileirão | Grêmio vs Mirassol | Goles | Menos de 2.5 | 51% | Baja | casas + modelo | — |
+| Wed 02 Dec 18:30 | Brasileirão | Grêmio vs Mirassol | Ganador | Grêmio | 50% | Baja | casas + modelo | — |
+| Wed 02 Dec 18:30 | Brasileirão | Grêmio vs Mirassol | Doble oportunidad | Grêmio o empate | 76% | Alta | casas + modelo | — |
+| Wed 02 Dec 18:30 | Brasileirão | Grêmio vs Mirassol | Goles | Más de 2.5 | 53% | Baja | casas + modelo | — |
 | Wed 02 Dec 18:30 | Brasileirão | Grêmio vs Mirassol | Goles (línea segura) | Más de 1.5 | 71% | Alta | modelo | — |
 | Wed 02 Dec 18:30 | Brasileirão | Grêmio vs Mirassol | Ambos anotan | No | 50% | Baja | modelo | — |
 | Wed 02 Dec 18:30 | MLS | Inter Miami CF vs Columbus Crew | Ganador | Inter Miami CF | 45% | Baja | modelo | — |
@@ -567,7 +567,7 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Wed 02 Dec 18:30 | MLS | Inter Miami CF vs Columbus Crew | Goles | Más de 2.5 | 61% | Media | modelo | — |
 | Wed 02 Dec 18:30 | MLS | Inter Miami CF vs Columbus Crew | Goles (línea segura) | Más de 1.5 | 82% | Alta | modelo | — |
 | Wed 02 Dec 18:30 | MLS | Inter Miami CF vs Columbus Crew | Ambos anotan | Sí | 62% | Media | modelo | — |
-| Wed 02 Dec 18:30 | Brasileirão | Santos vs Botafogo | Ganador | Santos | 57% | Media | casas + modelo | — |
+| Wed 02 Dec 18:30 | Brasileirão | Santos vs Botafogo | Ganador | Santos | 58% | Media | casas + modelo | — |
 | Wed 02 Dec 18:30 | Brasileirão | Santos vs Botafogo | Doble oportunidad | Santos o empate | 79% | Alta | casas + modelo | — |
 | Wed 02 Dec 18:30 | Brasileirão | Santos vs Botafogo | Goles | Menos de 2.5 | 51% | Baja | modelo | — |
 | Wed 02 Dec 18:30 | Brasileirão | Santos vs Botafogo | Goles (línea segura) | Más de 1.5 | 76% | Alta | modelo | — |
@@ -606,8 +606,8 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Wed 02 Dec 19:00 | MLS | Chicago Fire FC vs Charlotte FC | Goles (línea segura) | Más de 1.5 | 84% | Alta | modelo | — |
 | Wed 02 Dec 19:00 | MLS | Chicago Fire FC vs Charlotte FC | Ambos anotan | Sí | 64% | Media | modelo | — |
 | Wed 02 Dec 19:00 | MLS | St. Louis CITY SC vs LAFC | Ganador | LAFC | 38% | Baja | casas + modelo | — |
-| Wed 02 Dec 19:00 | MLS | St. Louis CITY SC vs LAFC | Doble oportunidad | St. Louis CITY SC o LAFC (no empate) | 73% | Alta | casas + modelo | — |
-| Wed 02 Dec 19:00 | MLS | St. Louis CITY SC vs LAFC | Goles | Más de 2.5 | 54% | Baja | casas + modelo | — |
+| Wed 02 Dec 19:00 | MLS | St. Louis CITY SC vs LAFC | Doble oportunidad | St. Louis CITY SC o LAFC (no empate) | 72% | Alta | casas + modelo | — |
+| Wed 02 Dec 19:00 | MLS | St. Louis CITY SC vs LAFC | Goles | Más de 2.5 | 51% | Baja | casas + modelo | — |
 | Wed 02 Dec 19:00 | MLS | St. Louis CITY SC vs LAFC | Goles (línea segura) | Más de 1.5 | 83% | Alta | modelo | — |
 | Wed 02 Dec 19:00 | MLS | St. Louis CITY SC vs LAFC | Ambos anotan | Sí | 59% | Media | modelo | — |
 | Wed 02 Dec 20:00 | NBA | Sacramento Kings en Phoenix Suns | Ganador | Phoenix Suns | 78% | Alta | Kalshi + casas + modelo | 78¢ |
@@ -617,12 +617,12 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Wed 02 Dec 20:00 | NBA | Sacramento Kings en Phoenix Suns | Puntos (línea segura) | Más de 211.5 | 78% | Alta | casas | 80¢ |
 | Wed 02 Dec 20:00 | Liga MX | Toluca vs Cruz Azul | Ganador | Toluca | 44% | Baja | casas + modelo | — |
 | Wed 02 Dec 20:00 | Liga MX | Toluca vs Cruz Azul | Doble oportunidad | Toluca o Cruz Azul (no empate) | 76% | Alta | casas + modelo | — |
-| Wed 02 Dec 20:00 | Liga MX | Toluca vs Cruz Azul | Goles | Más de 2.5 | 62% | Media | modelo | — |
+| Wed 02 Dec 20:00 | Liga MX | Toluca vs Cruz Azul | Goles | Más de 2.5 | 60% | Media | casas + modelo | — |
 | Wed 02 Dec 20:00 | Liga MX | Toluca vs Cruz Azul | Goles (línea segura) | Más de 1.5 | 84% | Alta | modelo | — |
 | Wed 02 Dec 20:00 | Liga MX | Toluca vs Cruz Azul | Ambos anotan | Sí | 65% | Media | modelo | — |
-| Wed 02 Dec 21:00 | MLS | San Jose Earthquakes vs Houston Dynamo FC | Ganador | San Jose Earthquakes | 46% | Baja | casas + modelo | — |
-| Wed 02 Dec 21:00 | MLS | San Jose Earthquakes vs Houston Dynamo FC | Doble oportunidad | San Jose Earthquakes o Houston Dynamo FC (no empate) | 73% | Alta | casas + modelo | — |
-| Wed 02 Dec 21:00 | MLS | San Jose Earthquakes vs Houston Dynamo FC | Goles | Más de 2.5 | 54% | Baja | casas + modelo | — |
+| Wed 02 Dec 21:00 | MLS | San Jose Earthquakes vs Houston Dynamo FC | Ganador | San Jose Earthquakes | 47% | Baja | casas + modelo | — |
+| Wed 02 Dec 21:00 | MLS | San Jose Earthquakes vs Houston Dynamo FC | Doble oportunidad | San Jose Earthquakes o empate | 74% | Alta | casas + modelo | — |
+| Wed 02 Dec 21:00 | MLS | San Jose Earthquakes vs Houston Dynamo FC | Goles | Menos de 2.5 | 51% | Baja | casas + modelo | — |
 | Wed 02 Dec 21:00 | MLS | San Jose Earthquakes vs Houston Dynamo FC | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
 | Wed 02 Dec 21:00 | MLS | San Jose Earthquakes vs Houston Dynamo FC | Ambos anotan | Sí | 54% | Baja | modelo | — |
 | Wed 02 Dec 21:30 | NBA | Minnesota Timberwolves en LA Clippers | Ganador | Minnesota Timberwolves | 65% | Media | Kalshi + modelo | 64¢ |
@@ -656,4 +656,17 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Thu 03 Dec 14:00 | Coppa Italia | Juventus vs Sassuolo | Ambos anotan | Sí | 64% | Media | modelo | — |
 | Thu 03 Dec 18:00 | NBA | Indiana Pacers en Atlanta Hawks | Ganador | Atlanta Hawks | 68% | Media | Kalshi + modelo | 68¢ |
 | Thu 03 Dec 18:30 | NBA | Washington Wizards en Miami Heat | Ganador | Miami Heat | 81% | Alta | Kalshi + modelo | 81¢ |
+| Thu 03 Dec 19:00 | NBA | Toronto Raptors en San Antonio Spurs | Ganador | San Antonio Spurs | 83% | Alta | Kalshi + casas + modelo | 82¢ |
+| Thu 03 Dec 19:00 | NBA | Toronto Raptors en San Antonio Spurs | Hándicap | San Antonio Spurs gana por más de 12.5 | 50% | Baja | casas | 50¢ |
+| Thu 03 Dec 19:00 | NBA | Toronto Raptors en San Antonio Spurs | Hándicap seguro | San Antonio Spurs gana por más de 4.5 | 72% | Alta | casas | 74¢ |
+| Thu 03 Dec 19:00 | NBA | Toronto Raptors en San Antonio Spurs | Total de puntos | Más de 217.5 | 50% | Baja | casas | 48¢ |
+| Thu 03 Dec 19:00 | NBA | Toronto Raptors en San Antonio Spurs | Puntos (línea segura) | Más de 203.5 | 78% | Alta | casas | 81¢ |
+| Thu 03 Dec 19:00 | NBA | Cleveland Cavaliers en Chicago Bulls | Ganador | Cleveland Cavaliers | 59% | Media | Kalshi + modelo | 60¢ |
+| Thu 03 Dec 19:15 | NFL | Kansas City Chiefs en Los Angeles Rams | Ganador | Los Angeles Rams | 55% | Baja | modelo | — |
+| Thu 03 Dec 21:00 | NBA | Utah Jazz en Portland Trail Blazers | Ganador | Portland Trail Blazers | 79% | Alta | Kalshi + modelo | 79¢ |
+| Thu 03 Dec 21:00 | Liga MX | Monterrey vs Guadalajara | Ganador | Monterrey | 39% | Baja | casas + modelo | — |
+| Thu 03 Dec 21:00 | Liga MX | Monterrey vs Guadalajara | Doble oportunidad | Monterrey o Guadalajara (no empate) | 72% | Alta | casas + modelo | — |
+| Thu 03 Dec 21:00 | Liga MX | Monterrey vs Guadalajara | Goles | Menos de 2.5 | 51% | Baja | casas + modelo | — |
+| Thu 03 Dec 21:00 | Liga MX | Monterrey vs Guadalajara | Goles (línea segura) | Más de 1.5 | 75% | Alta | modelo | — |
+| Thu 03 Dec 21:00 | Liga MX | Monterrey vs Guadalajara | Ambos anotan | Sí | 55% | Baja | modelo | — |
 
