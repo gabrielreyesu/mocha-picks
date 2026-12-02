@@ -1,155 +1,18 @@
 liga,kickoff_utc,partido,resultado,p_modelo,ask,ventaja_bruta,volumen_evento
-La Liga,2026-12-09T19:00:00+00:00,Vallecano - Ath Bilbao,Vallecano,0.4842,0.2,0.2842,572.34
-Premier League,2026-12-14T20:00:00+00:00,Hull - Tottenham,Hull,0.4297,0.23,0.1997,14.83
-La Liga,2026-12-05T13:00:00+00:00,Santander - La Coruna,Santander,0.6163,0.42,0.1963,3106.4199999999996
-Serie A,2026-12-12T14:00:00+00:00,Cagliari - Venezia,Cagliari,0.5373,0.36,0.1773,6.0600000000000005
-Premier League,2026-12-02T19:30:00+00:00,Hull - Nott'm Forest,Hull,0.4119,0.25,0.1619,47688.23
-Ligue 1,2026-12-12T19:45:00+00:00,Brest - Troyes,Brest,0.6833,0.53,0.1533,120.82000000000001
-Premier League,2026-12-06T16:30:00+00:00,Tottenham - Arsenal,Arsenal,0.6299,0.48,0.1499,3222.35
-Serie A,2026-12-13T17:00:00+00:00,Parma - Fiorentina,Parma,0.3461,0.21,0.1361,18.74
-Serie A,2026-12-07T19:45:00+00:00,Fiorentina - Cagliari,Cagliari,0.3095,0.19,0.1195,1222.46
-Bundesliga,2026-12-11T19:30:00+00:00,Hamburg - Schalke 04,Hamburg,0.5553,0.44,0.1153,100.46000000000001
-Ligue 1,2026-12-12T19:45:00+00:00,Le Havre - Le Mans,Le Mans,0.4918,0.38,0.1118,0.06
-Premier League,2026-12-03T20:00:00+00:00,Tottenham - Fulham,Fulham,0.3066,0.2,0.1066,12310.0
-Serie A,2026-12-06T19:45:00+00:00,Milan - Parma,Empate,0.226,0.14,0.086,1127.35
-La Liga,2026-12-05T20:00:00+00:00,Barcelona - Celta,Empate,0.1638,0.08,0.0838,28237.019999999997
-Ligue 1,2026-12-05T19:45:00+00:00,Paris FC - Le Mans,Le Mans,0.2175,0.14,0.0775,176.88
-Ligue 1,2026-12-06T14:00:00+00:00,Troyes - Lyon,Lyon,0.5751,0.5,0.0751,49.12
-Bundesliga,2026-12-06T14:30:00+00:00,Schalke 04 - Dortmund,Dortmund,0.6726,0.6,0.0726,1436.0
-La Liga,2026-12-02T18:00:00+00:00,Sociedad - Real Madrid,Empate,0.2424,0.17,0.0724,514003.99
-Ligue 1,2026-12-12T19:45:00+00:00,Nice - Lens,Lens,0.4199,0.35,0.0699,0.0
-Serie A,2026-12-13T11:30:00+00:00,Lazio - Roma,Lazio,0.3391,0.27,0.0691,83.11999999999999
-Premier League,2026-12-12T17:30:00+00:00,Man City - Chelsea,Man City,0.6572,0.59,0.0672,228.37
-Serie A,2026-12-07T17:30:00+00:00,Venezia - Sassuolo,Sassuolo,0.3746,0.31,0.0646,224.41
-Ligue 1,2026-12-06T19:45:00+00:00,Marseille - Nice,Marseille,0.5642,0.5,0.0642,16.340000000000003
-Serie A,2026-12-14T19:45:00+00:00,Juventus - Monza,Juventus,0.7938,0.73,0.0638,8.0
-Premier League,2026-12-06T14:00:00+00:00,Everton - Fulham,Everton,0.4632,0.4,0.0632,68.39999999999999
-Premier League,2026-12-02T19:30:00+00:00,Liverpool - Sunderland,Empate,0.2226,0.16,0.0626,80271.84
-Premier League,2026-12-12T15:00:00+00:00,Ipswich - Newcastle,Newcastle,0.5119,0.45,0.0619,0.0
-Bundesliga,2026-12-12T14:30:00+00:00,Stuttgart - Union Berlin,Empate,0.2218,0.16,0.0618,139.45
-La Liga,2026-12-11T20:00:00+00:00,Elche - Sevilla,Elche,0.3618,0.3,0.0618,221.75
-Serie A,2026-12-05T19:45:00+00:00,Napoli - Lecce,Empate,0.2302,0.17,0.0602,3186.9300000000003
-La Liga,2026-12-02T18:00:00+00:00,Sociedad - Real Madrid,Sociedad,0.1999,0.14,0.0599,514003.99
-La Liga,2026-12-13T13:00:00+00:00,Ath Madrid - Valencia,Empate,0.2292,0.17,0.0592,474.69
-Premier League,2026-12-05T15:00:00+00:00,Man United - Coventry,Coventry,0.2186,0.16,0.0586,24968.53
-La Liga,2026-12-12T13:00:00+00:00,Levante - Alaves,Levante,0.4258,0.37,0.0558,1.91
-Premier League,2026-12-05T20:00:00+00:00,Brentford - Man City,Brentford,0.3349,0.28,0.0549,2410.66
-Bundesliga,2026-12-06T16:30:00+00:00,Elversberg - Stuttgart,Elversberg,0.3334,0.28,0.0534,192.32
-Ligue 1,2026-12-05T19:45:00+00:00,Paris FC - Le Mans,Empate,0.2519,0.2,0.0519,176.88
-Bundesliga,2026-12-06T16:30:00+00:00,Elversberg - Stuttgart,Empate,0.2716,0.22,0.0516,192.32
-La Liga,2026-12-06T20:00:00+00:00,Ath Madrid - Betis,Empate,0.2614,0.21,0.0514,12045.310000000001
-Serie A,2026-12-07T19:45:00+00:00,Fiorentina - Cagliari,Empate,0.2913,0.24,0.0513,1222.46
-Serie A,2026-12-13T19:45:00+00:00,Napoli - Milan,Milan,0.3799,0.33,0.0499,246.33999999999997
-Serie A,2026-12-12T19:45:00+00:00,Como - Bologna,Empate,0.2779,0.23,0.0479,451.37
-Premier League,2026-12-13T16:30:00+00:00,Coventry - Aston Villa,Coventry,0.3179,0.27,0.0479,75.98
-Premier League,2026-12-02T19:30:00+00:00,Liverpool - Sunderland,Sunderland,0.1373,0.09,0.0473,80271.84
-Ligue 1,2026-12-05T19:45:00+00:00,Monaco - Angers,Empate,0.197,0.15,0.047,135.09
-Bundesliga,2026-12-05T14:30:00+00:00,Freiburg - Hoffenheim,Freiburg,0.5653,0.52,0.0453,901.59
-Premier League,2026-12-05T15:00:00+00:00,Man United - Coventry,Empate,0.2327,0.19,0.0427,24968.53
-Ligue 1,2026-12-04T19:45:00+00:00,Toulouse - Paris SG,Toulouse,0.1926,0.15,0.0426,75915.04
-Ligue 1,2026-12-12T19:45:00+00:00,Angers - Strasbourg,Angers,0.2724,0.23,0.0424,2.38
-La Liga,2026-12-13T17:30:00+00:00,Sociedad - Getafe,Empate,0.2717,0.23,0.0417,19.0
-Premier League,2026-12-05T15:00:00+00:00,Aston Villa - Crystal Palace,Aston Villa,0.6302,0.59,0.0402,163.6
-Serie A,2026-12-13T17:00:00+00:00,Parma - Fiorentina,Empate,0.2802,0.24,0.0402,18.74
-La Liga,2026-12-12T20:00:00+00:00,Betis - Santander,Empate,0.2198,0.18,0.0398,0.0
-La Liga,2026-12-02T20:30:00+00:00,Barcelona - Ath Madrid,Empate,0.2095,0.17,0.0395,579290.03
-Bundesliga,2026-12-05T14:30:00+00:00,Augsburg - FC Koln,Augsburg,0.5188,0.48,0.0388,2861.12
-La Liga,2026-12-12T17:30:00+00:00,Malaga - Barcelona,Empate,0.1285,0.09,0.0385,1908.31
-Ligue 1,2026-12-04T19:45:00+00:00,Toulouse - Paris SG,Empate,0.2278,0.19,0.0378,75915.04
-La Liga,2026-12-13T20:00:00+00:00,Real Madrid - Osasuna,Empate,0.1371,0.1,0.0371,2665.27
-Ligue 1,2026-12-11T19:45:00+00:00,Auxerre - Toulouse,Auxerre,0.3059,0.27,0.0359,0.03
-La Liga,2026-12-07T20:00:00+00:00,Sevilla - Malaga,Empate,0.2557,0.22,0.0357,57.29
-Serie A,2026-12-05T17:00:00+00:00,Frosinone - Inter,Empate,0.2149,0.18,0.0349,23804.309999999998
-Bundesliga,2026-12-12T14:30:00+00:00,Paderborn - Elversberg,Elversberg,0.3644,0.33,0.0344,16.0
-Bundesliga,2026-12-05T14:30:00+00:00,Leverkusen - M'gladbach,Empate,0.1731,0.14,0.0331,1039.74
-Serie A,2026-12-11T19:45:00+00:00,Udinese - Frosinone,Empate,0.293,0.26,0.033,19.0
-Bundesliga,2026-12-05T14:30:00+00:00,RB Leipzig - Mainz,RB Leipzig,0.6623,0.63,0.0323,335.69
-La Liga,2026-12-06T15:15:00+00:00,Ath Bilbao - Real Madrid,Empate,0.2511,0.22,0.0311,57609.68
-Premier League,2026-12-02T19:30:00+00:00,Man City - Leeds,Man City,0.611,0.58,0.031,101567.43000000001
-La Liga,2026-12-13T15:15:00+00:00,La Coruna - Ath Bilbao,La Coruna,0.3507,0.32,0.0307,146.03
-Serie A,2026-12-12T19:45:00+00:00,Como - Bologna,Bologna,0.1896,0.16,0.0296,451.37
-Premier League,2026-12-05T15:00:00+00:00,Bournemouth - Hull,Hull,0.1493,0.12,0.0293,1924.16
-La Liga,2026-12-06T17:30:00+00:00,Getafe - Valencia,Getafe,0.3991,0.37,0.0291,950.49
-Serie A,2026-12-06T17:00:00+00:00,Juventus - Udinese,Empate,0.2386,0.21,0.0286,258.23
-Premier League,2026-12-13T16:30:00+00:00,Coventry - Aston Villa,Empate,0.2583,0.23,0.0283,75.98
-Bundesliga,2026-12-05T17:30:00+00:00,Ein Frankfurt - Werder Bremen,Empate,0.2782,0.25,0.0282,362.75
-Bundesliga,2026-12-13T16:30:00+00:00,Hoffenheim - Bayern Munich,Empate,0.2177,0.19,0.0277,38.82
-Premier League,2026-12-05T15:00:00+00:00,Bournemouth - Hull,Empate,0.2177,0.19,0.0277,1924.16
-Premier League,2026-12-13T14:00:00+00:00,Arsenal - Bournemouth,Arsenal,0.6276,0.6,0.0276,970.88
-Serie A,2026-12-06T19:45:00+00:00,Milan - Parma,Parma,0.0974,0.07,0.0274,1127.35
-La Liga,2026-12-13T17:30:00+00:00,Sociedad - Getafe,Getafe,0.1965,0.17,0.0265,19.0
-Bundesliga,2026-12-05T14:30:00+00:00,Augsburg - FC Koln,Empate,0.265,0.24,0.025,2861.12
-Premier League,2026-12-02T20:15:00+00:00,Newcastle - Man United,Newcastle,0.425,0.4,0.025,101614.05
-Premier League,2026-12-05T20:00:00+00:00,Brentford - Man City,Empate,0.2647,0.24,0.0247,2410.66
-Serie A,2026-12-06T14:00:00+00:00,Lazio - Atalanta,Lazio,0.5145,0.49,0.0245,2362.2200000000003
-Serie A,2026-12-06T14:00:00+00:00,Lazio - Atalanta,Empate,0.2736,0.25,0.0236,2362.2200000000003
-Bundesliga,2026-12-13T14:30:00+00:00,Mainz - Freiburg,Freiburg,0.4033,0.38,0.0233,0.0
-Bundesliga,2026-12-13T18:30:00+00:00,Werder Bremen - Leverkusen,Empate,0.2614,0.24,0.0214,9.0
-Bundesliga,2026-12-12T14:30:00+00:00,FC Koln - RB Leipzig,Empate,0.251,0.23,0.021,0.0
-Premier League,2026-12-05T17:30:00+00:00,Nott'm Forest - Brighton,Brighton,0.4108,0.39,0.0208,227.73999999999998
-Serie A,2026-12-05T14:00:00+00:00,Monza - Como,Como,0.7203,0.7,0.0203,24851.420000000002
-La Liga,2026-12-12T15:15:00+00:00,Villarreal - Vallecano,Villarreal,0.6101,0.59,0.0201,15.0
-Bundesliga,2026-12-12T14:30:00+00:00,Dortmund - Augsburg,Empate,0.1999,0.18,0.0199,0.0
-Premier League,2026-12-02T19:30:00+00:00,Chelsea - Crystal Palace,Empate,0.2397,0.22,0.0197,38073.41
-Serie A,2026-12-14T17:30:00+00:00,Atalanta - Genoa,Empate,0.2785,0.26,0.0185,0.0
-Premier League,2026-12-03T20:00:00+00:00,Tottenham - Fulham,Empate,0.2777,0.26,0.0177,12310.0
-Premier League,2026-12-13T14:00:00+00:00,Brighton - Everton,Everton,0.2273,0.21,0.0173,71.69
-Ligue 1,2026-12-05T19:45:00+00:00,Lens - Le Havre,Empate,0.1873,0.17,0.0173,176.87
-Bundesliga,2026-12-05T14:30:00+00:00,Union Berlin - Hamburg,Union Berlin,0.4071,0.39,0.0171,430.97
-Bundesliga,2026-12-12T17:30:00+00:00,M'gladbach - Ein Frankfurt,Ein Frankfurt,0.4271,0.41,0.0171,102.9
-Serie A,2026-12-12T17:00:00+00:00,Lecce - Sassuolo,Empate,0.2871,0.27,0.0171,0.0
-Serie A,2026-12-06T17:00:00+00:00,Juventus - Udinese,Udinese,0.1359,0.12,0.0159,258.23
-Serie A,2026-12-11T19:45:00+00:00,Udinese - Frosinone,Udinese,0.3552,0.34,0.0152,19.0
-Bundesliga,2026-12-12T14:30:00+00:00,Stuttgart - Union Berlin,Union Berlin,0.1449,0.13,0.0149,139.45
-La Liga,2026-12-05T17:30:00+00:00,Villarreal - Sociedad,Empate,0.2446,0.23,0.0146,1236.9
-Premier League,2026-12-02T20:15:00+00:00,Aston Villa - Everton,Empate,0.2744,0.26,0.0144,73901.54999999999
-Serie A,2026-12-07T17:30:00+00:00,Venezia - Sassuolo,Empate,0.2943,0.28,0.0143,224.41
-Ligue 1,2026-12-05T19:45:00+00:00,Strasbourg - Lorient,Lorient,0.2742,0.26,0.0142,36.59
-Serie A,2026-12-13T14:00:00+00:00,Inter - Torino,Empate,0.1442,0.13,0.0142,38.0
-La Liga,2026-12-05T17:30:00+00:00,Villarreal - Sociedad,Villarreal,0.5638,0.55,0.0138,1236.9
-La Liga,2026-12-05T15:15:00+00:00,Vallecano - Levante,Empate,0.2624,0.25,0.0124,1381.69
-Serie A,2026-12-04T19:45:00+00:00,Bologna - Roma,Bologna,0.2124,0.2,0.0124,27068.27
-La Liga,2026-12-06T13:00:00+00:00,Osasuna - Elche,Osasuna,0.4821,0.47,0.0121,1466.92
-Ligue 1,2026-12-05T19:45:00+00:00,Monaco - Angers,Angers,0.1014,0.09,0.0114,135.09
-Serie A,2026-12-05T19:45:00+00:00,Napoli - Lecce,Lecce,0.1112,0.1,0.0112,3186.9300000000003
-Premier League,2026-12-13T14:00:00+00:00,Brighton - Everton,Empate,0.271,0.26,0.011,71.69
-Serie A,2026-12-06T11:30:00+00:00,Genoa - Torino,Genoa,0.4405,0.43,0.0105,29.94
-Bundesliga,2026-12-12T14:30:00+00:00,Paderborn - Elversberg,Empate,0.2699,0.26,0.0099,16.0
-Premier League,2026-12-06T14:00:00+00:00,Newcastle - Sunderland,Newcastle,0.5398,0.53,0.0098,127.1
-Ligue 1,2026-12-12T19:45:00+00:00,Angers - Strasbourg,Empate,0.2596,0.25,0.0096,2.38
-La Liga,2026-12-12T20:00:00+00:00,Betis - Santander,Santander,0.1596,0.15,0.0096,0.0
-Premier League,2026-12-02T20:15:00+00:00,Brentford - Arsenal,Brentford,0.2595,0.25,0.0095,111361.22
-Ligue 1,2026-12-06T16:15:00+00:00,Rennes - Brest,Rennes,0.4994,0.49,0.0094,207.9
-Premier League,2026-12-14T20:00:00+00:00,Hull - Tottenham,Empate,0.2693,0.26,0.0093,14.83
-Premier League,2026-12-13T14:00:00+00:00,Sunderland - Nott'm Forest,Sunderland,0.3588,0.35,0.0088,0.0
-Serie A,2026-12-13T19:45:00+00:00,Napoli - Milan,Empate,0.2886,0.28,0.0086,246.33999999999997
-Ligue 1,2026-12-13T14:00:00+00:00,Lorient - Lille,Lille,0.4286,0.42,0.0086,0.0
-La Liga,2026-12-05T15:15:00+00:00,Vallecano - Levante,Vallecano,0.5583,0.55,0.0083,1381.69
-La Liga,2026-12-14T20:00:00+00:00,Espanol - Celta,Empate,0.3069,0.3,0.0069,129.42
-Premier League,2026-12-05T12:30:00+00:00,Chelsea - Liverpool,Empate,0.2562,0.25,0.0062,3075.3
-Premier League,2026-12-02T19:30:00+00:00,Chelsea - Crystal Palace,Crystal Palace,0.1958,0.19,0.0058,38073.41
-Premier League,2026-12-05T15:00:00+00:00,Leeds - Ipswich,Empate,0.2152,0.21,0.0052,383.03999999999996
-La Liga,2026-12-06T15:15:00+00:00,Ath Bilbao - Real Madrid,Ath Bilbao,0.2048,0.2,0.0048,57609.68
-Bundesliga,2026-12-12T17:30:00+00:00,M'gladbach - Ein Frankfurt,Empate,0.2648,0.26,0.0048,102.9
-Premier League,2026-12-02T20:15:00+00:00,Newcastle - Man United,Empate,0.2646,0.26,0.0046,101614.05
-Bundesliga,2026-12-13T14:30:00+00:00,Mainz - Freiburg,Empate,0.2744,0.27,0.0044,0.0
-Premier League,2026-12-02T20:15:00+00:00,Bournemouth - Brighton,Empate,0.2743,0.27,0.0043,60001.380000000005
-La Liga,2026-12-06T13:00:00+00:00,Osasuna - Elche,Empate,0.2838,0.28,0.0038,1466.92
-La Liga,2026-12-05T20:00:00+00:00,Barcelona - Celta,Celta,0.0536,0.05,0.0036,28237.019999999997
-Ligue 1,2026-12-05T16:15:00+00:00,Lille - Auxerre,Empate,0.2335,0.23,0.0035,24.310000000000002
-Ligue 1,2026-12-11T19:45:00+00:00,Auxerre - Toulouse,Empate,0.2733,0.27,0.0033,0.03
-Serie A,2026-12-06T11:30:00+00:00,Genoa - Torino,Torino,0.2728,0.27,0.0028,29.94
-Premier League,2026-12-12T15:00:00+00:00,Liverpool - Leeds,Empate,0.2624,0.26,0.0024,3.48
-La Liga,2026-12-13T15:15:00+00:00,La Coruna - Ath Bilbao,Empate,0.2823,0.28,0.0023,146.03
-Ligue 1,2026-12-13T19:45:00+00:00,Lyon - Marseille,Empate,0.2723,0.27,0.0023,0.0
-Premier League,2026-12-02T20:15:00+00:00,Aston Villa - Everton,Everton,0.2522,0.25,0.0022,73901.54999999999
-Serie A,2026-12-04T19:45:00+00:00,Bologna - Roma,Empate,0.2318,0.23,0.0018,27068.27
-La Liga,2026-12-13T20:00:00+00:00,Real Madrid - Osasuna,Osasuna,0.0615,0.06,0.0015,2665.27
-Bundesliga,2026-12-05T14:30:00+00:00,Freiburg - Hoffenheim,Empate,0.2411,0.24,0.0011,901.59
-Bundesliga,2026-12-04T19:30:00+00:00,Bayern Munich - Paderborn,Bayern Munich,0.8511,0.85,0.0011,55914.07
-La Liga,2026-12-06T17:30:00+00:00,Getafe - Valencia,Valencia,0.2909,0.29,0.0009,950.49
-Ligue 1,2026-12-13T19:45:00+00:00,Lyon - Marseille,Marseille,0.2905,0.29,0.0005,0.0
-La Liga,2026-12-04T20:00:00+00:00,Alaves - Espanol,Espanol,0.2305,0.23,0.0005,4248.29
-Bundesliga,2026-12-04T19:30:00+00:00,Bayern Munich - Paderborn,Empate,0.1003,0.1,0.0003,55914.07
-Premier League,2026-12-02T20:15:00+00:00,Brentford - Arsenal,Empate,0.26,0.26,-0.0,111361.22
-La Liga,2026-12-14T20:00:00+00:00,Espanol - Celta,Espanol,0.37,0.37,0.0,129.42
+Premier League,2026-12-02T19:30:00+00:00,Hull - Nott'm Forest,Hull,0.4119,0.24,0.1719,107045.5
+Premier League,2026-12-03T20:00:00+00:00,Tottenham - Fulham,Fulham,0.3066,0.2,0.1066,13408.7
+La Liga,2026-12-02T18:00:00+00:00,Sociedad - Real Madrid,Empate,0.2424,0.17,0.0724,710953.21
+Premier League,2026-12-02T19:30:00+00:00,Liverpool - Sunderland,Empate,0.2226,0.16,0.0626,135680.52
+La Liga,2026-12-02T18:00:00+00:00,Sociedad - Real Madrid,Sociedad,0.1999,0.15,0.0499,710953.21
+Premier League,2026-12-02T19:30:00+00:00,Liverpool - Sunderland,Sunderland,0.1373,0.09,0.0473,135680.52
+La Liga,2026-12-02T20:30:00+00:00,Barcelona - Ath Madrid,Empate,0.2095,0.17,0.0395,815022.05
+Premier League,2026-12-02T19:30:00+00:00,Man City - Leeds,Man City,0.611,0.58,0.031,174220.72
+Premier League,2026-12-02T19:30:00+00:00,Chelsea - Crystal Palace,Empate,0.2397,0.22,0.0197,67453.04
+Premier League,2026-12-03T20:00:00+00:00,Tottenham - Fulham,Empate,0.2777,0.26,0.0177,13408.7
+Premier League,2026-12-02T20:15:00+00:00,Newcastle - Man United,Newcastle,0.425,0.41,0.015,173474.05
+Premier League,2026-12-02T20:15:00+00:00,Brentford - Arsenal,Brentford,0.2595,0.25,0.0095,156653.5
+Premier League,2026-12-02T19:30:00+00:00,Chelsea - Crystal Palace,Crystal Palace,0.1958,0.19,0.0058,67453.04
+Premier League,2026-12-02T20:15:00+00:00,Newcastle - Man United,Empate,0.2646,0.26,0.0046,173474.05
+Premier League,2026-12-02T20:15:00+00:00,Aston Villa - Everton,Empate,0.2744,0.27,0.0044,90281.22
+Premier League,2026-12-02T20:15:00+00:00,Bournemouth - Brighton,Empate,0.2743,0.27,0.0043,89221.5
+Premier League,2026-12-02T20:15:00+00:00,Aston Villa - Everton,Everton,0.2522,0.25,0.0022,90281.22
