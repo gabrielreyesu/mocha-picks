@@ -1,56 +1,45 @@
-import os, sys, unittest
-sys.path.insert(0, os.path.dirname(os.path.dirname(__file__)))
 import pandas as pd
 
-from kalshi_nba import estadisticas as E
+from kalshi_soccer.estadisticas import NEW, stat_features
 
 
-def sev(i, t, h, a, hg, ag, stats=True, status="STATUS_FULL_TIME", details=None):
-    st = lambda sh, sot, cor, pos: [{"name": "totalShots", "displayValue": str(sh)}, {"name": "shotsOnTarget", "displayValue": str(sot)},
-                                    {"name": "wonCorners", "displayValue": str(cor)}, {"name": "possessionPct", "displayValue": str(pos)}]
-    return {"id": i, "date": t, "status": {"type": {"name": status}},
-            "competitions": [{"venue": {"fullName": "Estadio"}, "details": details or [],
-                              "competitors": [{"homeAway": "home", "score": str(hg), "team": {"id": h, "displayName": "T" + h},
-                                               "statistics": st(10, 4, 5, 55) if stats else st(0, 0, 0, 0)},
-                                              {"homeAway": "away", "score": str(ag), "team": {"id": a, "displayName": "T" + a},
-                                               "statistics": st(8, 2, 3, 45) if stats else st(0, 0, 0, 0)}]}]}
+def _games():
+    f = pd.DataFrame({"date": pd.to_datetime(["2024-08-10", "2024-08-10", "2024-08-17", "2024-08-24"]),
+                      "competition": "L", "season": "2425",
+                      "home": ["A", "C", "B", "A"], "away": ["B", "D", "A", "C"]})
+    s = f[["date", "competition", "home", "away"]].copy()
+    for k, (h, a) in {"cor": (9, 2), "foul": (10, 14), "card": (1, 3), "ht": (2, 0)}.items():
+        s[f"h_{k}"], s[f"a_{k}"] = float(h), float(a)
+    return f, s
 
 
-class TestEstadisticas(unittest.TestCase):
-    def test_parse_cards_scorers_and_zero_stats(self):
-        det = [{"yellowCard": True, "team": {"id": "1"}}, {"redCard": True, "team": {"id": "2"}, "clock": {"displayValue": "80'"},
-                                                            "athletesInvolved": [{"shortName": "X. Rojo"}]},
-               {"scoringPlay": True, "penaltyKick": True, "team": {"id": "1"}, "clock": {"displayValue": "10'"}, "athletesInvolved": [{"shortName": "A. Gol"}]}]
-        e = E.parse_soccer(sev("9", "2026-11-01T15:00Z", "1", "2", 1, 0, details=det), "eng.1")
-        self.assertEqual((e["h"]["yc"], e["a"]["rc"], e["h"]["sh"], e["venue"]), (1, 1, 10, "Estadio"))
-        self.assertEqual([x["k"] for x in e["ev"]], ["r", "g"]); self.assertTrue(e["ev"][1]["pen"])
-        z = E.parse_soccer(sev("8", "2026-11-01T15:00Z", "1", "2", 1, 0, stats=False), "aut.1")
-        self.assertIsNone(z["h"]["sh"]); self.assertIsNone(z["a"]["pos"])           # ligas sin datos: desconocido, no 0
-
-    def test_panel_uses_only_past_matches(self):
-        evs = []
-        for k in range(12):
-            d = f"2026-10-{k + 1:02d}T15:00Z"
-            evs.append(E.parse_soccer(sev(f"a{k}", d, "1", str(10 + k), 2, 1), "eng.1"))
-            evs.append(E.parse_soccer(sev(f"b{k}", d, str(30 + k), "2", 0, 0), "eng.1"))
-        evs.append(E.parse_soccer(sev("fut", "2026-10-20T15:00Z", "1", "2", 9, 9), "eng.1"))  # después del partido: no cuenta
-        rows = E.team_rows(evs)
-        p = E.panel(rows, "1", "2", pd.Timestamp("2026-10-15T15:00Z"), ["eng.1"])
-        self.assertEqual(p["avg"]["h"]["n"], 10); self.assertEqual(p["avg"]["h"]["gf"], 2.0)
-        self.assertEqual(p["form"]["h"][0]["r"], "G"); self.assertEqual(p["form"]["a"][0]["r"], "E")
-        self.assertEqual(p["h2h"], [])
-        # goles esperados = (2 a favor local + 0 en contra visita)/2 + (0 a favor visita + 1 en contra local)/2
-        self.assertAlmostEqual(p["exp"]["goals"], 1.5)
-        self.assertAlmostEqual(p["exp"]["corners"], (5 + 5) / 2 + (3 + 3) / 2)
-
-    def test_build_resolves_by_espn_id(self):
-        evs = [E.parse_soccer(sev(f"x{k}", f"2026-10-{k + 1:02d}T15:00Z", "1", "2", 1, 1), "uefa.champions") for k in range(5)]
-        evs.append(E.parse_soccer(sev("next", "2026-11-20T20:00Z", "1", "2", 0, 0, status="STATUS_SCHEDULED"), "uefa.champions"))
-        g = {"sport": "club", "id": "next", "code": "uefa.champions", "t": "2026-11-20T20:00Z", "home": "T1", "away": "T2"}
-        out = E.build([g], {"soccer": evs, "national": [], "nba": [], "nfl": []})
-        p = out["club:next"]
-        self.assertEqual(len(p["h2h"]), 5); self.assertEqual(p["venue"], "Estadio")
+def test_first_day_is_zero_and_same_day_does_not_leak():
+    f, s = _games()
+    out = stat_features(f, s)
+    assert (out.iloc[:2][NEW] == 0).all().all()
+    s2 = s.copy(); s2.loc[1, "h_cor"] = 50.0          # otro partido del mismo día
+    assert stat_features(f, s2).iloc[0]["cor_diff"] == out.iloc[0]["cor_diff"]
 
 
-if __name__ == "__main__":
-    unittest.main()
+def test_future_result_does_not_change_past():
+    f, s = _games()
+    out = stat_features(f, s)
+    s2 = s.copy(); s2.loc[2, ["h_cor", "h_ht"]] = [40.0, 7.0]   # partido del 17/08
+    out2 = stat_features(f, s2)
+    pd.testing.assert_frame_equal(out.iloc[:3], out2.iloc[:3])
+    assert out2.iloc[3]["cor_diff"] != out.iloc[3]["cor_diff"]  # el 24/08 sí lo ve
+
+
+def test_sign_dominant_home_team():
+    f, s = _games()
+    out = stat_features(f, s)
+    # B perdió en córners como visitante el 10/08 → el 17/08 B (local) tiene peor balance que A
+    assert out.iloc[2]["cor_diff"] < 0 and out.iloc[2]["ht_diff"] < 0
+    assert out.iloc[2]["foul_diff"] > 0                       # B cometió más faltas
+
+
+def test_missing_stats_do_not_update():
+    f, s = _games()
+    s2 = s.copy(); s2.loc[0, "h_card"] = float("nan")
+    out = stat_features(f, s2)
+    assert (out.iloc[2][NEW] == 0).all()                      # A y B sin datos válidos
