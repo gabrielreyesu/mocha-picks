@@ -3067,3 +3067,18 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-02,club,401932917,Ambos anotan,Sí,0.5472,modelo,1
 2026-12-02,club,401932936,Ganador,Bayer Leverkusen,0.4969,casas + modelo,0
 2026-12-02,club,401932936,Doble oportunidad,Bayer Leverkusen o RB Leipzig (no empate),0.796,casas + modelo,0
+2026-12-02,liga,564855,Ganador,Real Madrid,0.541,modelo,1
+2026-12-02,liga,564855,Doble oportunidad,Real Madrid o empate,0.7806,modelo,1
+2026-12-02,liga,564855,Goles,Más de 2.5,0.5456,modelo,1
+2026-12-02,liga,564855,Goles (línea segura),Más de 1.5,0.7729,modelo,1
+2026-12-02,liga,564855,Ambos anotan,Sí,0.5606,modelo,0
+2026-12-02,club,401936423,Ganador,Eibar,0.4761,casas + modelo,0
+2026-12-02,club,401936423,Doble oportunidad,Eibar o empate,0.7492,casas + modelo,0
+2026-12-02,club,401936423,Goles,Más de 2.5,0.5304,casas + modelo,1
+2026-12-02,club,401936423,Goles (línea segura),Más de 1.5,0.829,modelo,1
+2026-12-02,club,401936423,Ambos anotan,Sí,0.5898,modelo,0
+2026-12-02,club,401936415,Ganador,Deportivo,0.6965,casas + modelo,1
+2026-12-02,club,401936415,Doble oportunidad,Deportivo o empate,0.8854,casas + modelo,1
+2026-12-02,club,401936415,Goles,Más de 2.5,0.5202,casas + modelo,1
+2026-12-02,club,401936415,Goles (línea segura),Más de 1.5,0.8202,modelo,1
+2026-12-02,club,401936415,Ambos anotan,No,0.5047,modelo,0
