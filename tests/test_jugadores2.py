@@ -70,3 +70,15 @@ def test_next_day_sees_previous_results():
     b = pregame(pd.concat([d2, nxt], ignore_index=True))
     mu = lambda x: x[(x["event_id"] == "Z") & (x["pid"] == "p1")].iloc[0]["mu_pts"]
     assert not np.isclose(mu(a), mu(b))           # al día siguiente, los resultados del día anterior sí cuentan
+
+
+def test_project_for_upcoming_pick_uses_history_only():
+    from kalshi_nba.jugadores2 import p_model_A, project
+    hist = _pg(16)
+    q = [{"gid": "9", "player": "p1", "field": "pts", "t": pd.Timestamp("2026-01-10", tz="UTC"), "team_id": "A", "opp_id": "B"},
+         {"gid": "9", "player": "nuevo", "field": "pts", "t": pd.Timestamp("2026-01-10", tz="UTC"), "team_id": "A", "opp_id": "B"}]
+    pr = project(hist, q)
+    assert set(pr) == {("9", "p1", "pts")}                       # un jugador sin historial no recibe proyección
+    x = pr[("9", "p1", "pts")]
+    assert x["partidos"] == 5 and x["min"] == 30.0 and 10 < x["media"] < 25
+    assert 0 < p_model_A(x, 15, "pts") < 1 and p_model_A(None, 15, "pts") is None

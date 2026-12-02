@@ -131,3 +131,17 @@ para mostrarlo en la página como dato informativo en lugar de la proyección an
 veredicto pre-registrado sobre la muestra original fue negativo y los 5 días extra no estaban fijados de antemano.
 Se propone al dueño como paso siguiente, ya que solo cambia un número informativo y ningún pick. Combinado con Kalshi
 sigue sin aportar (incluso empeora un poco), así que el precio publicado no cambia.
+
+## En la página (PR aparte, autorizado por el dueño el 01/12/2026)
+
+Con los 13 días de datos, el modelo A mejora con seguridad a la media de 10 partidos (+0,015 [+0,004; +0,024]). Por
+eso, con la autorización del dueño, pasa a ser la **proyección informativa** de los picks de jugadores NBA:
+- **Qué cambia:** el texto «Proyección: X (N min previstos, rival incluido)» y la probabilidad «modelo» que se muestra
+  al lado.
+- **Qué no cambia:** la probabilidad publicada de cada pick, que sigue siendo el precio de Kalshi. Tampoco cambian los
+  picks ni las combinadas.
+- **Datos:** box scores de los últimos 400 días (temporada actual y anterior), con la misma lógica por bloques de día
+  del backtest. La dispersión se fija con la entrenada antes del 17/11/2026. Comparado con el backtest completo, la
+  media prevista difiere 0,09 de media (máximo 1,2) y cubre los mismos picks.
+- **Registro:** desde que se fusione, `p_modelo` en `predictions/jugadores_resultados.csv` es la del modelo A (antes,
+  media de 10 partidos). Cualquier análisis futuro debe separar por esa fecha.
