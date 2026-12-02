@@ -3060,3 +3060,10 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-01,nba,401910074,Hándicap,Portland Trail Blazers gana por más de 4.5,0.5,casas,0
 2026-12-01,nba,401910074,Total de puntos,Más de 219.5,0.5,casas,0
 2026-12-01,nba,401910074,Puntos (línea segura),Más de 205.5,0.7829,casas,1
+2026-12-02,club,401932917,Ganador,SC Freiburg,0.6359,casas + modelo,1
+2026-12-02,club,401932917,Doble oportunidad,SC Freiburg o empate,0.8515,casas + modelo,1
+2026-12-02,club,401932917,Goles,Más de 2.5,0.5301,casas + modelo,1
+2026-12-02,club,401932917,Goles (línea segura),Más de 1.5,0.8261,modelo,1
+2026-12-02,club,401932917,Ambos anotan,Sí,0.5472,modelo,1
+2026-12-02,club,401932936,Ganador,Bayer Leverkusen,0.4969,casas + modelo,0
+2026-12-02,club,401932936,Doble oportunidad,Bayer Leverkusen o RB Leipzig (no empate),0.796,casas + modelo,0
