@@ -66,3 +66,4 @@ Estados: ✅ en producción · 🟡 aporta al modelo / en sombra · ⚪ no concl
 | Modelo de jugadores NBA con minutos, ritmo y rival (idea 18) | NBA | ❌ | Frente a la media de 10: +0,012 [−0,005; +0,024]; brecha con Kalshi −0,111; combinado con Kalshi −0,0012 | `JUGADORES2_RESEARCH.md` |
 | Ventaja de local reciente por liga (post-COVID) | 5 grandes | ❌ | Confirmación −0,0005 [−0,0012; +0,0003]; el modelo ya la sigue con los goles medios de los últimos 300 partidos | `LOCALIA_RESEARCH.md` |
 | Elo con K y ventaja de local por liga | 5 grandes | ❌ | Confirmación +0,0001 [−0,0012; +0,0015]; la brecha no se mueve | `ELO_LIGA_RESEARCH.md` |
+| Aprender de las cuotas históricas (objetivo blando al entrenar) | 5 grandes | ❌ | Confirmación −0,0001 [−0,0013; +0,0011]: el límite es la información, no el objetivo | `APRENDER_MERCADO_RESEARCH.md` |
