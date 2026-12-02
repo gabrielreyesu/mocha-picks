@@ -39,3 +39,38 @@ por temporada de `kalshi_soccer`, con datos desde 2015/16.
   - Brier y acierto.
 
 Si no pasa, se documenta como resultado negativo en `FACTORES.md`.
+
+## Resultados
+
+Una sola ejecución (02/12/2026), `python -m kalshi_soccer.estadisticas`. Cobertura: 100% de los partidos tienen las
+cuatro estadísticas.
+
+| Comparación | Ventana | n | Mejora log loss | IC95% por fecha |
+|---|---|---|---|---|
+| Modelo + tiros + las 4 frente a modelo + tiros | Desarrollo | 5.404 | −0,0001 | [−0,0015; +0,0014] |
+| **Modelo + tiros + las 4 frente a modelo + tiros** | **Confirmación** | 4.100 | **+0,0006** | [−0,0008; +0,0019] ❌ |
+| (descriptivo) modelo + las 4, sin tiros, frente al modelo | Desarrollo | 5.404 | +0,0032 | [+0,0002; +0,0062] |
+| (descriptivo) modelo + las 4, sin tiros, frente al modelo | Confirmación | 4.100 | +0,0047 | [+0,0016; +0,0077] |
+| (descriptivo) casas + tiros + las 4 frente a casas + tiros | Confirmación | 4.100 | +0,0001 | [−0,0006; +0,0007] |
+
+Confirmación (2024/25 en adelante):
+
+| Modelo | Log loss | Brier | ECE | Acierto |
+|---|---|---|---|---|
+| Casas (sin margen) | **0,9671** | — | — | — |
+| Modelo | 0,9899 | 0,590 | 0,012 | 52,4% |
+| Modelo + las 4 | 0,9852 | 0,587 | 0,013 | 52,9% |
+| Modelo + tiros (en sombra) | 0,9830 | 0,585 | 0,014 | 53,4% |
+| Modelo + tiros + las 4 | 0,9824 | 0,585 | 0,014 | 53,1% |
+
+**Brecha con las casas:** modelo 0,0227 → modelo + tiros 0,0158 → modelo + tiros + las 4 0,0153. Las cuatro variables
+nuevas casi no la mueven una vez que están los tiros.
+
+**Conclusión (resultado negativo).** Por sí solas, las cuatro estadísticas sí mejoran el modelo (+0,0047, IC95% > 0),
+pero cuentan casi lo mismo que los tiros: qué equipo domina los partidos. Encima de los tiros no suman nada que se
+pueda confirmar. Frente a las casas tampoco aportan. **No entran en sombra**; se mantiene solo la sombra de tiros.
+
+**Lectura para el objetivo del modelo propio.** Los datos de partido de football-data (tiros, córners, faltas,
+tarjetas y descanso) ya están exprimidos: cierran un 30% de la brecha, y el resto no se cierra con más estadísticas del
+mismo tipo. Lo que falta debe venir de información de otra naturaleza que el mercado sí tiene: quién juega (bajas y
+onces con calidad de jugador, no solo continuidad) y la calidad de las ocasiones (goles esperados, xG).
