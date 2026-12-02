@@ -17,7 +17,7 @@ Estados: ⬜ pendiente · 🔄 en curso · ✅ hecho (aporta) · ❌ hecho (no a
 | 2 | Tiros y tiros a puerta como «xG aproximado» del equipo (ESPN), como variables del modelo de fútbol | fútbol | Los goles tienen mucho azar; los tiros predicen mejor la fuerza | ✅ aporta al modelo (−18% de brecha); en sombra (TIROS_RESEARCH.md) |
 | 3 | Modelado del empate (Dixon-Coles / inflación de empates) por liga | fútbol | El 1X2 depende mucho de acertar el empate | ❌ sin efecto (EMPATES_RESEARCH.md) |
 | 4 | Ventaja de local variable por liga y por temporada (post-COVID) | todos | La ventaja de local cambió en los últimos años | ❌ 5 grandes: sin efecto, el modelo ya la sigue (LOCALIA_RESEARCH.md) |
-| 5 | Ajuste de K y de la ventaja de local del Elo por liga (walk-forward) | fútbol | Hoy se usa una configuración común | ⬜ |
+| 5 | Ajuste de K y de la ventaja de local del Elo por liga (walk-forward) | fútbol | Hoy se usa una configuración común | ❌ 5 grandes: sin efecto (ELO_LIGA_RESEARCH.md) |
 | 6 | Impacto de lesiones ponderado por minutos y +/- del jugador dentro del modelo (no solo en sombra) | NBA | Es lo que hoy solo sabe el mercado | ⏳ sombra de alineaciones (30/200) |
 | 7 | QB titular dentro del combinador NFL | NFL | La sombra va mejorando | ⏳ sombra QB (12/200) |
 | 8 | Polymarket como cuarta fuente del combinador | NBA/NFL | Otra visión del mercado | ⏳ ~200 partidos con resultado |
@@ -34,3 +34,4 @@ Estados: ⬜ pendiente · 🔄 en curso · ✅ hecho (aporta) · ❌ hecho (no a
 | 19 | Repetir la idea 3 (empates por liga): la sesión automática del 21/11 la probó (sin efecto, +0,00003 [−0,00004; +0,00011]) pero no pudo subir el PR | fútbol | Dejarla documentada | ✅ hecho: −0,00001, sin efecto (EMPATES_RESEARCH.md) |
 | 20 | Once oficial y movimiento del mercado: ¿hay valor en los minutos entre que sale el once y el cierre? (precios Kalshi antes/después del once) | fútbol | La cuota de cierre ya incorpora el once (XI_LIGAS_RESEARCH.md); el valor estaría en el momento | ⬜ |
 | 21 | Jugadores NBA: dispersión por jugador/rol y calibración con las líneas extremas de Kalshi (cuando haya varios meses de precios) | NBA | El modelo de minutos y rival falla en la calibración, no en la media (JUGADORES2_RESEARCH.md) | ⏳ |
+| 22 | Modelo propio que **aprende de las cuotas históricas** (las usa solo para entrenar, nunca al predecir): objetivo = probabilidades de cierre de las casas, variables = solo datos propios | fútbol | Ajustar piezas del modelo no mueve la brecha; aprender qué ve el mercado con nuestros datos podría cerrarla sin depender de él al predecir | ⬜ |
