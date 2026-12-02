@@ -29,4 +29,33 @@ elegida, se entrena el mismo walk-forward y se compara con el modelo actual en l
 
 ## Resultados
 
-(pendiente — una sola ejecución de `python -m kalshi_soccer.elo_liga`)
+Una sola ejecución (02/12/2026), `python -m kalshi_soccer.elo_liga`.
+
+**Elección en desarrollo:**
+
+| Liga | K | Ventaja de local |
+|---|---|---|
+| Premier League | 15 | 100 |
+| La Liga | 10 | 100 |
+| Serie A | 15 | 100 |
+| Bundesliga | 20 | 100 |
+| Ligue 1 | 10 | 100 |
+
+(actual: K = 20 y ventaja de 65 en todas)
+
+| Ventana | n | Mejora log loss | IC95% | ECE base → por liga |
+|---|---|---|---|---|
+| Desarrollo 2021/22–2023/24 | 5.404 | +0,0003 | [−0,0009; +0,0015] | 0,0165 → 0,0109 |
+| **Confirmación 2024/25+** | 4.100 | **+0,0001** | [−0,0012; +0,0015] | 0,0116 → 0,0120 ❌ |
+| Casas recalibradas + Elo por liga (descriptivo) | 4.100 | +0,0004 | [−0,0007; +0,0013] | — |
+
+**Brecha en confirmación:** casas 0,9671 · modelo 0,9899 · modelo con Elo por liga 0,9897. La brecha no se mueve.
+
+**Conclusión (resultado negativo).** Ajustar el Elo por liga no mejora el modelo propio. Todas las ligas eligieron la
+ventaja de local más alta de la rejilla, que hace que el Elo se mueva menos con las victorias en casa, y casi todas un
+K más bajo (ratings más estables). Aun así, el cambio en las predicciones finales es mínimo. La regresión logística
+y las medias de goles ya compensan la configuración del Elo. **No entra en sombra.**
+
+**Qué sugiere para cerrar la brecha.** Ajustar piezas del modelo actual (Elo, local, empates) apenas mueve la brecha
+(0,022 en las 5 grandes). Lo que sí la movió fueron **datos nuevos** (tiros: −30%). La siguiente línea se anota como
+idea 22 en `IDEAS.md`.
