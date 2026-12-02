@@ -32,6 +32,16 @@ El registro de factores está en `FACTORES.md` y la lista de ideas en `IDEAS.md`
 7. **No duplicar:** si ves un PR o issue abierto sobre lo mismo, coméntalo en lugar de empezar otro.
 8. **Resultados negativos también se publican**, en el `.md` de la investigación y en `FACTORES.md`.
 
+## Prioridad del trabajo (decisión del dueño, 02/12/2026)
+El objetivo principal es un **modelo propio** que prediga bien sin depender del mercado. Se mide con la **brecha**: el
+log loss del modelo solo frente al mercado, por deporte (`predictions/final_shadow_scoreboard.json` → `brecha`).
+- Las tareas se ordenan por **cuánto pueden reducir la brecha**, empezando por donde es mayor y hay más partidos.
+  Hoy eso es el fútbol de clubes, después selecciones, NFL y NBA.
+- En cada prueba, el criterio que decide si un factor entra en sombra es **«frente al modelo»**: si mejora al modelo
+  propio. La comparación «frente al mercado» se informa siempre, pero un factor que mejora al modelo y no al mercado
+  **sí** es útil, porque acerca el modelo propio al mercado.
+- Cada PR de investigación informa cuánto cambia la brecha.
+
 ## Reparto inicial (se puede cambiar en los issues)
 - **Claude:** investigación de modelos y factores (backtests pre-registrados), la página y la revisión semanal.
 - **ChatGPT:** robustez de los bots y workflows (fallos de ESPN, Kalshi o The Odds API), pruebas automáticas y
