@@ -1,4 +1,4 @@
-# Mocha Picks — predicciones actualizadas 02 Dec 2026 09:52 (hora Chicago)
+# Mocha Picks — predicciones actualizadas 02 Dec 2026 10:55 (hora Chicago)
 
 📱 **Versión para el teléfono:** https://gabrielreyesu.github.io/mocha-picks/ (tarjetas, filtros por deporte y día, buscador).
 
@@ -17,35 +17,35 @@
 ## NBA
 | Fecha (hora Chicago) | Partido | Favorito del modelo | Modelo | Kalshi | Polymarket | Casas | Diferencia esperada | Total esperado | Bajas: local / visita |
 |---|---|---|---|---|---|---|---|---|---|
-| Wed 02 Dec 18:00 | Memphis Grizzlies en Detroit Pistons | Detroit Pistons | 70% | 72% | 72% | 69% | 5.9 pts | 228 pts | 4 / 6 |
-| Wed 02 Dec 18:00 | Denver Nuggets en Philadelphia 76ers | Philadelphia 76ers | 56% | 34% | 36% | — | 1.6 pts | 237 pts | 3 / 1 |
+| Wed 02 Dec 18:00 | Memphis Grizzlies en Detroit Pistons | Detroit Pistons | 70% | 68% | 68% | 68% | 5.9 pts | 228 pts | 4 / 6 |
+| Wed 02 Dec 18:00 | Denver Nuggets en Philadelphia 76ers | Philadelphia 76ers | 56% | 32% | 32% | 32% | 1.6 pts | 237 pts | 3 / 1 |
 | Wed 02 Dec 18:30 | Charlotte Hornets en Boston Celtics | Boston Celtics | 82% | 84% | 84% | 82% | 11.6 pts | 212 pts | 0 / 2 |
-| Wed 02 Dec 19:00 | Orlando Magic en Dallas Mavericks | Dallas Mavericks | 58% | 52% | 52% | 51% | 2.6 pts | 222 pts | 5 / 4 |
-| Wed 02 Dec 19:00 | New York Knicks en Milwaukee Bucks | New York Knicks | 87% | 72% | 72% | 72% | 13.7 pts | 222 pts | 2 / 3 |
-| Wed 02 Dec 19:00 | Los Angeles Lakers en New Orleans Pelicans | Los Angeles Lakers | 78% | 76% | 76% | 76% | 9.4 pts | 237 pts | 1 / 0 |
-| Wed 02 Dec 19:00 | Brooklyn Nets en Oklahoma City Thunder | Oklahoma City Thunder | 85% | 82% | 82% | 81% | 12.8 pts | 230 pts | 5 / 2 |
+| Wed 02 Dec 19:00 | Orlando Magic en Dallas Mavericks | Dallas Mavericks | 58% | 52% | 52% | 52% | 2.6 pts | 222 pts | 5 / 4 |
+| Wed 02 Dec 19:00 | New York Knicks en Milwaukee Bucks | New York Knicks | 87% | 70% | 72% | 71% | 13.7 pts | 222 pts | 2 / 3 |
+| Wed 02 Dec 19:00 | Los Angeles Lakers en New Orleans Pelicans | Los Angeles Lakers | 78% | 77% | 78% | 76% | 9.4 pts | 237 pts | 1 / 0 |
+| Wed 02 Dec 19:00 | Brooklyn Nets en Oklahoma City Thunder | Oklahoma City Thunder | 85% | 82% | 82% | 82% | 12.8 pts | 230 pts | 5 / 2 |
 | Wed 02 Dec 20:00 | Sacramento Kings en Phoenix Suns | Phoenix Suns | 83% | 78% | 78% | 77% | 11.7 pts | 230 pts | 1 / 2 |
-| Wed 02 Dec 21:30 | Minnesota Timberwolves en LA Clippers | Minnesota Timberwolves | 72% | 64% | 64% | — | 7.3 pts | 226 pts | 3 / 4 |
-| Thu 03 Dec 18:00 | Indiana Pacers en Atlanta Hawks | Atlanta Hawks | 78% | 68% | 68% | — | 9.0 pts | 231 pts | 5 / 2 |
-| Thu 03 Dec 18:30 | Washington Wizards en Miami Heat | Miami Heat | 81% | 81% | 80% | — | 10.7 pts | 236 pts | 0 / 4 |
-| Thu 03 Dec 19:00 | Cleveland Cavaliers en Chicago Bulls | Cleveland Cavaliers | 56% | 57% | 60% | — | 1.8 pts | 240 pts | 3 / 4 |
-| Thu 03 Dec 19:00 | Toronto Raptors en San Antonio Spurs | San Antonio Spurs | 83% | 82% | 82% | 82% | 12.0 pts | 225 pts | 3 / 2 |
-| Thu 03 Dec 21:00 | Utah Jazz en Portland Trail Blazers | Portland Trail Blazers | 84% | 79% | 80% | — | 11.9 pts | 224 pts | 6 / 3 |
+| Wed 02 Dec 21:30 | Minnesota Timberwolves en LA Clippers | Minnesota Timberwolves | 72% | 66% | 66% | 66% | 7.3 pts | 226 pts | 3 / 4 |
+| Thu 03 Dec 18:00 | Indiana Pacers en Atlanta Hawks | Atlanta Hawks | 78% | 68% | 66% | 66% | 9.0 pts | 231 pts | 5 / 2 |
+| Thu 03 Dec 18:30 | Washington Wizards en Miami Heat | Miami Heat | 81% | 80% | 80% | — | 10.7 pts | 236 pts | 0 / 4 |
+| Thu 03 Dec 19:00 | Cleveland Cavaliers en Chicago Bulls | Cleveland Cavaliers | 56% | 59% | 59% | — | 1.8 pts | 240 pts | 3 / 4 |
+| Thu 03 Dec 19:00 | Toronto Raptors en San Antonio Spurs | San Antonio Spurs | 83% | 84% | 84% | 84% | 12.0 pts | 225 pts | 3 / 2 |
+| Thu 03 Dec 21:00 | Utah Jazz en Portland Trail Blazers | Portland Trail Blazers | 84% | 80% | 79% | — | 11.9 pts | 224 pts | 6 / 3 |
 | Thu 03 Dec 23:00 | Philadelphia 76ers en Atlanta Hawks | Atlanta Hawks | 55% | 48% | 48% | 47% | 1.5 pts | 230 pts | 5 / 3 |
-| Fri 04 Dec 20:30 | San Antonio Spurs en Dallas Mavericks | San Antonio Spurs | 71% | 74% | 74% | 73% | 6.6 pts | 224 pts | 5 / 3 |
-| Sat 05 Dec 18:30 | Boston Celtics en Detroit Pistons | Detroit Pistons | 56% | 45% | 44% | 47% | 1.6 pts | 215 pts | 4 / 0 |
-| Sat 05 Dec 21:00 | Memphis Grizzlies en Portland Trail Blazers | Portland Trail Blazers | 66% | 65% | 66% | 66% | 4.5 pts | 231 pts | 6 / 6 |
-| Sun 06 Dec 14:30 | Phoenix Suns en Houston Rockets | Houston Rockets | 71% | 78% | 76% | — | 6.7 pts | 230 pts | 2 / 1 |
-| Sun 06 Dec 16:00 | Milwaukee Bucks en Utah Jazz | Utah Jazz | 58% | 48% | 48% | — | 2.5 pts | 224 pts | 3 / 2 |
-| Sun 06 Dec 17:00 | Orlando Magic en Cleveland Cavaliers | Cleveland Cavaliers | 58% | 57% | 58% | — | 2.2 pts | 229 pts | 4 / 4 |
-| Sun 06 Dec 17:00 | Washington Wizards en New York Knicks | New York Knicks | 90% | 79% | 82% | — | 16.0 pts | 220 pts | 3 / 4 |
-| Sun 06 Dec 18:00 | LA Clippers en Minnesota Timberwolves | Minnesota Timberwolves | 81% | 77% | 76% | — | 10.8 pts | 225 pts | 4 / 3 |
-| Sun 06 Dec 18:00 | Los Angeles Lakers en Oklahoma City Thunder | Oklahoma City Thunder | 53% | 40% | 44% | — | 0.9 pts | 229 pts | 5 / 0 |
-| Sun 06 Dec 20:00 | Sacramento Kings en Denver Nuggets | Denver Nuggets | 82% | 82% | 80% | — | 11.1 pts | 230 pts | 1 / 2 |
-| Mon 07 Dec 18:00 | Miami Heat en Indiana Pacers | Miami Heat | 71% | 61% | 62% | — | 6.7 pts | 236 pts | 2 / 0 |
-| Mon 07 Dec 18:30 | Charlotte Hornets en Toronto Raptors | Toronto Raptors | 66% | 61% | 70% | — | 5.1 pts | 219 pts | 2 / 2 |
-| Mon 07 Dec 19:00 | Brooklyn Nets en Chicago Bulls | Chicago Bulls | 72% | 60% | 68% | — | 7.0 pts | 235 pts | 3 / 2 |
-| Mon 07 Dec 19:00 | Golden State Warriors en New Orleans Pelicans | Golden State Warriors | 60% | 70% | 64% | — | 3.0 pts | 229 pts | 1 / 4 |
+| Fri 04 Dec 20:30 | San Antonio Spurs en Dallas Mavericks | San Antonio Spurs | 71% | 74% | 76% | 73% | 6.6 pts | 224 pts | 5 / 3 |
+| Sat 05 Dec 18:30 | Boston Celtics en Detroit Pistons | Detroit Pistons | 56% | 46% | 44% | 47% | 1.6 pts | 215 pts | 4 / 0 |
+| Sat 05 Dec 21:00 | Memphis Grizzlies en Portland Trail Blazers | Portland Trail Blazers | 66% | 66% | 66% | 66% | 4.5 pts | 231 pts | 6 / 6 |
+| Sun 06 Dec 14:30 | Phoenix Suns en Houston Rockets | Houston Rockets | 71% | 76% | 76% | — | 6.7 pts | 230 pts | 2 / 1 |
+| Sun 06 Dec 16:00 | Milwaukee Bucks en Utah Jazz | Utah Jazz | 58% | 48% | 46% | — | 2.5 pts | 224 pts | 3 / 2 |
+| Sun 06 Dec 17:00 | Orlando Magic en Cleveland Cavaliers | Cleveland Cavaliers | 58% | 57% | 57% | — | 2.2 pts | 229 pts | 4 / 4 |
+| Sun 06 Dec 17:00 | Washington Wizards en New York Knicks | New York Knicks | 90% | 74% | 77% | — | 16.0 pts | 220 pts | 3 / 4 |
+| Sun 06 Dec 18:00 | LA Clippers en Minnesota Timberwolves | Minnesota Timberwolves | 81% | 76% | 72% | — | 10.8 pts | 225 pts | 4 / 3 |
+| Sun 06 Dec 18:00 | Los Angeles Lakers en Oklahoma City Thunder | Oklahoma City Thunder | 53% | 43% | 45% | — | 0.9 pts | 229 pts | 5 / 0 |
+| Sun 06 Dec 20:00 | Sacramento Kings en Denver Nuggets | Denver Nuggets | 82% | 74% | 80% | — | 11.1 pts | 230 pts | 1 / 2 |
+| Mon 07 Dec 18:00 | Miami Heat en Indiana Pacers | Miami Heat | 71% | 60% | 61% | — | 6.7 pts | 236 pts | 2 / 0 |
+| Mon 07 Dec 18:30 | Charlotte Hornets en Toronto Raptors | Toronto Raptors | 66% | 62% | 70% | — | 5.1 pts | 219 pts | 2 / 2 |
+| Mon 07 Dec 19:00 | Brooklyn Nets en Chicago Bulls | Chicago Bulls | 72% | 64% | 66% | — | 7.0 pts | 235 pts | 3 / 2 |
+| Mon 07 Dec 19:00 | Golden State Warriors en New Orleans Pelicans | Golden State Warriors | 60% | 66% | 65% | — | 3.0 pts | 229 pts | 1 / 4 |
 
 ## NFL
 | Fecha (hora Chicago) | Partido | Favorito del modelo | Modelo | Kalshi | Polymarket | Casas | Diferencia esperada | Total esperado | Bajas: local / visita |
@@ -58,10 +58,10 @@
 | Sun 06 Dec 12:00 | San Francisco 49ers en New York Giants | San Francisco 49ers | 68% | 72% | 72% | 71% | 4.9 pts | 48 pts | 1 / 1 |
 | Sun 06 Dec 12:00 | Los Angeles Chargers en Tampa Bay Buccaneers | Tampa Bay Buccaneers | 72% | 76% | 76% | 75% | 7.6 pts | 44 pts | 3 / 4 |
 | Sun 06 Dec 12:00 | Washington Commanders en Tennessee Titans | Washington Commanders | 68% | 68% | 68% | 67% | 5.2 pts | 45 pts | 1 / 2 |
-| Sun 06 Dec 15:05 | Philadelphia Eagles en Arizona Cardinals | Arizona Cardinals | 53% | 32% | 32% | 35% | 0.2 pts | 43 pts | 4 / 0 |
-| Sun 06 Dec 15:05 | Miami Dolphins en Denver Broncos | Denver Broncos | 83% | 92% | 92% | 92% | 12.0 pts | 44 pts | 2 / 3 |
-| Sun 06 Dec 15:25 | Carolina Panthers en Minnesota Vikings | Minnesota Vikings | 65% | 72% | 72% | 71% | 5.2 pts | 42 pts | 0 / 3 |
-| Sun 06 Dec 15:25 | Buffalo Bills en New England Patriots | Buffalo Bills | 65% | 82% | 82% | 80% | 5.1 pts | 48 pts | 3 / 0 |
+| Sun 06 Dec 15:05 | Philadelphia Eagles en Arizona Cardinals | Arizona Cardinals | 53% | 34% | 33% | 35% | 0.2 pts | 43 pts | 4 / 0 |
+| Sun 06 Dec 15:05 | Miami Dolphins en Denver Broncos | Denver Broncos | 83% | 92% | 92% | 90% | 12.0 pts | 44 pts | 2 / 3 |
+| Sun 06 Dec 15:25 | Carolina Panthers en Minnesota Vikings | Minnesota Vikings | 65% | 72% | 72% | 70% | 5.2 pts | 42 pts | 0 / 3 |
+| Sun 06 Dec 15:25 | Buffalo Bills en New England Patriots | Buffalo Bills | 65% | 82% | 82% | 82% | 5.1 pts | 48 pts | 3 / 0 |
 | Sun 06 Dec 19:20 | Houston Texans en Pittsburgh Steelers | Pittsburgh Steelers | 55% | 44% | 44% | 45% | 2.1 pts | 47 pts | 1 / 1 |
 | Mon 07 Dec 19:15 | Dallas Cowboys en Seattle Seahawks | Seattle Seahawks | 67% | 72% | 72% | 72% | 5.5 pts | 47 pts | 2 / 2 |
 
@@ -387,21 +387,21 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Wed 02 Dec 14:00 | Copa del Rey | Antequera CF vs Levante | Goles | Más de 2.5 | 56% | Media | casas + modelo | — |
 | Wed 02 Dec 14:00 | Copa del Rey | Antequera CF vs Levante | Goles (línea segura) | Más de 1.5 | 84% | Alta | modelo | — |
 | Wed 02 Dec 14:00 | Copa del Rey | Antequera CF vs Levante | Ambos anotan | Sí | 57% | Media | modelo | — |
-| Wed 02 Dec 14:00 | Copa del Rey | Real Jaen CF vs Valencia | Ganador | Valencia | 66% | Media | casas + modelo | — |
-| Wed 02 Dec 14:00 | Copa del Rey | Real Jaen CF vs Valencia | Doble oportunidad | Valencia o empate | 84% | Alta | casas + modelo | — |
-| Wed 02 Dec 14:00 | Copa del Rey | Real Jaen CF vs Valencia | Goles | Más de 2.5 | 53% | Baja | casas + modelo | — |
-| Wed 02 Dec 14:00 | Copa del Rey | Real Jaen CF vs Valencia | Goles (línea segura) | Más de 1.5 | 88% | Alta | modelo | — |
-| Wed 02 Dec 14:00 | Copa del Rey | Real Jaen CF vs Valencia | Ambos anotan | Sí | 55% | Media | modelo | — |
-| Wed 02 Dec 14:00 | Copa del Rey | Atlético Paso vs Sevilla | Ganador | Sevilla | 81% | Alta | casas + modelo | — |
-| Wed 02 Dec 14:00 | Copa del Rey | Atlético Paso vs Sevilla | Doble oportunidad | Sevilla o empate | 93% | Alta | casas + modelo | — |
-| Wed 02 Dec 14:00 | Copa del Rey | Atlético Paso vs Sevilla | Goles | Más de 2.5 | 61% | Media | modelo | — |
-| Wed 02 Dec 14:00 | Copa del Rey | Atlético Paso vs Sevilla | Goles (línea segura) | Más de 1.5 | 85% | Alta | modelo | — |
-| Wed 02 Dec 14:00 | Copa del Rey | Atlético Paso vs Sevilla | Ambos anotan | Sí | 53% | Baja | modelo | — |
 | Wed 02 Dec 14:00 | Copa del Rey | Sant Andreu vs Eibar | Ganador | Eibar | 53% | Baja | casas + modelo | — |
 | Wed 02 Dec 14:00 | Copa del Rey | Sant Andreu vs Eibar | Doble oportunidad | Eibar o empate | 77% | Alta | casas + modelo | — |
 | Wed 02 Dec 14:00 | Copa del Rey | Sant Andreu vs Eibar | Goles | Más de 2.5 | 53% | Baja | casas + modelo | — |
 | Wed 02 Dec 14:00 | Copa del Rey | Sant Andreu vs Eibar | Goles (línea segura) | Más de 1.5 | 83% | Alta | modelo | — |
 | Wed 02 Dec 14:00 | Copa del Rey | Sant Andreu vs Eibar | Ambos anotan | Sí | 59% | Media | modelo | — |
+| Wed 02 Dec 14:00 | Copa del Rey | Atlético Paso vs Sevilla | Ganador | Sevilla | 81% | Alta | casas + modelo | — |
+| Wed 02 Dec 14:00 | Copa del Rey | Atlético Paso vs Sevilla | Doble oportunidad | Sevilla o empate | 93% | Alta | casas + modelo | — |
+| Wed 02 Dec 14:00 | Copa del Rey | Atlético Paso vs Sevilla | Goles | Más de 2.5 | 61% | Media | modelo | — |
+| Wed 02 Dec 14:00 | Copa del Rey | Atlético Paso vs Sevilla | Goles (línea segura) | Más de 1.5 | 85% | Alta | modelo | — |
+| Wed 02 Dec 14:00 | Copa del Rey | Atlético Paso vs Sevilla | Ambos anotan | Sí | 53% | Baja | modelo | — |
+| Wed 02 Dec 14:00 | Copa del Rey | CD Extremadura vs Real Betis | Ganador | Real Betis | 84% | Alta | casas + modelo | — |
+| Wed 02 Dec 14:00 | Copa del Rey | CD Extremadura vs Real Betis | Doble oportunidad | Real Betis o empate | 95% | Alta | casas + modelo | — |
+| Wed 02 Dec 14:00 | Copa del Rey | CD Extremadura vs Real Betis | Goles | Más de 2.5 | 79% | Alta | modelo | — |
+| Wed 02 Dec 14:00 | Copa del Rey | CD Extremadura vs Real Betis | Goles (línea segura) | Más de 1.5 | 93% | Alta | modelo | — |
+| Wed 02 Dec 14:00 | Copa del Rey | CD Extremadura vs Real Betis | Ambos anotan | Sí | 55% | Baja | modelo | — |
 | Wed 02 Dec 14:00 | Copa del Rey | Cultural Leonesa vs Castellón | Ganador | Castellón | 59% | Media | casas + modelo | — |
 | Wed 02 Dec 14:00 | Copa del Rey | Cultural Leonesa vs Castellón | Doble oportunidad | Castellón o empate | 83% | Alta | casas + modelo | — |
 | Wed 02 Dec 14:00 | Copa del Rey | Cultural Leonesa vs Castellón | Goles | Menos de 2.5 | 51% | Baja | casas + modelo | — |
@@ -412,11 +412,11 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Wed 02 Dec 14:00 | Copa del Rey | CD Sabadell vs Sporting Gijón | Goles | Menos de 2.5 | 63% | Media | casas + modelo | — |
 | Wed 02 Dec 14:00 | Copa del Rey | CD Sabadell vs Sporting Gijón | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
 | Wed 02 Dec 14:00 | Copa del Rey | CD Sabadell vs Sporting Gijón | Ambos anotan | Sí | 57% | Media | modelo | — |
-| Wed 02 Dec 14:00 | Copa del Rey | Mirandés vs Leganés | Ganador | Leganés | 39% | Baja | casas + modelo | — |
-| Wed 02 Dec 14:00 | Copa del Rey | Mirandés vs Leganés | Doble oportunidad | Mirandés o Leganés (no empate) | 73% | Alta | casas + modelo | — |
-| Wed 02 Dec 14:00 | Copa del Rey | Mirandés vs Leganés | Goles | Menos de 2.5 | 50% | Baja | casas + modelo | — |
-| Wed 02 Dec 14:00 | Copa del Rey | Mirandés vs Leganés | Goles (línea segura) | Más de 1.5 | 84% | Alta | modelo | — |
-| Wed 02 Dec 14:00 | Copa del Rey | Mirandés vs Leganés | Ambos anotan | Sí | 65% | Media | modelo | — |
+| Wed 02 Dec 14:00 | Copa del Rey | Zamora CF vs Real Valladolid | Ganador | Real Valladolid | 50% | Baja | casas + modelo | — |
+| Wed 02 Dec 14:00 | Copa del Rey | Zamora CF vs Real Valladolid | Doble oportunidad | Zamora CF o Real Valladolid (no empate) | 76% | Alta | casas + modelo | — |
+| Wed 02 Dec 14:00 | Copa del Rey | Zamora CF vs Real Valladolid | Goles | Menos de 2.5 | 52% | Baja | casas + modelo | — |
+| Wed 02 Dec 14:00 | Copa del Rey | Zamora CF vs Real Valladolid | Goles (línea segura) | Más de 1.5 | 84% | Alta | modelo | — |
+| Wed 02 Dec 14:00 | Copa del Rey | Zamora CF vs Real Valladolid | Ambos anotan | Sí | 64% | Media | modelo | — |
 | Wed 02 Dec 14:00 | Copa del Rey | Gimnástica Torrelavega vs Alavés | Ganador | Alavés | 83% | Alta | casas + modelo | — |
 | Wed 02 Dec 14:00 | Copa del Rey | Gimnástica Torrelavega vs Alavés | Doble oportunidad | Alavés o empate | 95% | Alta | casas + modelo | — |
 | Wed 02 Dec 14:00 | Copa del Rey | Gimnástica Torrelavega vs Alavés | Goles | Más de 2.5 | 70% | Alta | modelo | — |
@@ -457,16 +457,16 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Wed 02 Dec 14:00 | Copa del Rey | Arosa vs Celta Vigo | Goles | Más de 2.5 | 61% | Media | modelo | — |
 | Wed 02 Dec 14:00 | Copa del Rey | Arosa vs Celta Vigo | Goles (línea segura) | Más de 1.5 | 82% | Alta | modelo | — |
 | Wed 02 Dec 14:00 | Copa del Rey | Arosa vs Celta Vigo | Ambos anotan | Sí | 51% | Baja | modelo | — |
-| Wed 02 Dec 14:00 | Copa del Rey | CD Extremadura vs Real Betis | Ganador | Real Betis | 84% | Alta | casas + modelo | — |
-| Wed 02 Dec 14:00 | Copa del Rey | CD Extremadura vs Real Betis | Doble oportunidad | Real Betis o empate | 95% | Alta | casas + modelo | — |
-| Wed 02 Dec 14:00 | Copa del Rey | CD Extremadura vs Real Betis | Goles | Más de 2.5 | 79% | Alta | modelo | — |
-| Wed 02 Dec 14:00 | Copa del Rey | CD Extremadura vs Real Betis | Goles (línea segura) | Más de 1.5 | 93% | Alta | modelo | — |
-| Wed 02 Dec 14:00 | Copa del Rey | CD Extremadura vs Real Betis | Ambos anotan | Sí | 55% | Baja | modelo | — |
-| Wed 02 Dec 14:00 | Copa del Rey | Zamora CF vs Real Valladolid | Ganador | Real Valladolid | 50% | Baja | casas + modelo | — |
-| Wed 02 Dec 14:00 | Copa del Rey | Zamora CF vs Real Valladolid | Doble oportunidad | Zamora CF o Real Valladolid (no empate) | 76% | Alta | casas + modelo | — |
-| Wed 02 Dec 14:00 | Copa del Rey | Zamora CF vs Real Valladolid | Goles | Menos de 2.5 | 52% | Baja | casas + modelo | — |
-| Wed 02 Dec 14:00 | Copa del Rey | Zamora CF vs Real Valladolid | Goles (línea segura) | Más de 1.5 | 84% | Alta | modelo | — |
-| Wed 02 Dec 14:00 | Copa del Rey | Zamora CF vs Real Valladolid | Ambos anotan | Sí | 64% | Media | modelo | — |
+| Wed 02 Dec 14:00 | Copa del Rey | Real Jaen CF vs Valencia | Ganador | Valencia | 66% | Media | casas + modelo | — |
+| Wed 02 Dec 14:00 | Copa del Rey | Real Jaen CF vs Valencia | Doble oportunidad | Valencia o empate | 84% | Alta | casas + modelo | — |
+| Wed 02 Dec 14:00 | Copa del Rey | Real Jaen CF vs Valencia | Goles | Más de 2.5 | 53% | Baja | casas + modelo | — |
+| Wed 02 Dec 14:00 | Copa del Rey | Real Jaen CF vs Valencia | Goles (línea segura) | Más de 1.5 | 88% | Alta | modelo | — |
+| Wed 02 Dec 14:00 | Copa del Rey | Real Jaen CF vs Valencia | Ambos anotan | Sí | 55% | Media | modelo | — |
+| Wed 02 Dec 14:00 | Copa del Rey | Mirandés vs Leganés | Ganador | Leganés | 39% | Baja | casas + modelo | — |
+| Wed 02 Dec 14:00 | Copa del Rey | Mirandés vs Leganés | Doble oportunidad | Mirandés o Leganés (no empate) | 73% | Alta | casas + modelo | — |
+| Wed 02 Dec 14:00 | Copa del Rey | Mirandés vs Leganés | Goles | Menos de 2.5 | 50% | Baja | casas + modelo | — |
+| Wed 02 Dec 14:00 | Copa del Rey | Mirandés vs Leganés | Goles (línea segura) | Más de 1.5 | 84% | Alta | modelo | — |
+| Wed 02 Dec 14:00 | Copa del Rey | Mirandés vs Leganés | Ambos anotan | Sí | 65% | Media | modelo | — |
 | Wed 02 Dec 14:00 | MLS | Vancouver Whitecaps vs TBD Away | Ganador | Vancouver Whitecaps | 63% | Media | modelo | — |
 | Wed 02 Dec 14:00 | MLS | Vancouver Whitecaps vs TBD Away | Doble oportunidad | Vancouver Whitecaps o empate | 84% | Alta | modelo | — |
 | Wed 02 Dec 14:00 | MLS | Vancouver Whitecaps vs TBD Away | Goles | Más de 2.5 | 62% | Media | modelo | — |
@@ -477,36 +477,39 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Wed 02 Dec 14:00 | Coppa Italia | Como vs Cremonese | Goles | Más de 2.5 | 73% | Alta | modelo | — |
 | Wed 02 Dec 14:00 | Coppa Italia | Como vs Cremonese | Goles (línea segura) | Más de 1.5 | 90% | Alta | modelo | — |
 | Wed 02 Dec 14:00 | Coppa Italia | Como vs Cremonese | Ambos anotan | Sí | 54% | Baja | modelo | — |
-| Wed 02 Dec 14:15 | Premier League | Aston Villa vs Everton | Ganador | Aston Villa | 47% | Baja | modelo | 49¢ |
-| Wed 02 Dec 14:15 | Premier League | Aston Villa vs Everton | Doble oportunidad | Aston Villa o empate | 74% | Alta | modelo | — |
-| Wed 02 Dec 14:15 | Premier League | Aston Villa vs Everton | Goles | Menos de 2.5 | 51% | Baja | modelo | — |
-| Wed 02 Dec 14:15 | Premier League | Aston Villa vs Everton | Goles (línea segura) | Más de 1.5 | 74% | Alta | modelo | — |
-| Wed 02 Dec 14:15 | Premier League | Aston Villa vs Everton | Ambos anotan | Sí | 52% | Baja | modelo | — |
-| Wed 02 Dec 14:15 | Premier League | Brentford vs Arsenal | Ganador | Arsenal | 54% | Baja | modelo | 49¢ |
-| Wed 02 Dec 14:15 | Premier League | Brentford vs Arsenal | Doble oportunidad | Arsenal o empate | 78% | Alta | modelo | — |
-| Wed 02 Dec 14:15 | Premier League | Brentford vs Arsenal | Goles | Menos de 2.5 | 50% | Baja | modelo | — |
-| Wed 02 Dec 14:15 | Premier League | Brentford vs Arsenal | Goles (línea segura) | Más de 1.5 | 75% | Alta | modelo | — |
-| Wed 02 Dec 14:15 | Premier League | Brentford vs Arsenal | Ambos anotan | Sí | 53% | Baja | modelo | — |
-| Wed 02 Dec 14:15 | Premier League | Newcastle vs Man United | Ganador | Newcastle | 37% | Baja | modelo | — |
-| Wed 02 Dec 14:15 | Premier League | Newcastle vs Man United | Doble oportunidad | Newcastle o Man United (no empate) | 75% | Alta | modelo | — |
-| Wed 02 Dec 14:15 | Premier League | Newcastle vs Man United | Goles | Más de 2.5 | 59% | Media | modelo | — |
-| Wed 02 Dec 14:15 | Premier League | Newcastle vs Man United | Goles (línea segura) | Más de 1.5 | 81% | Alta | modelo | — |
-| Wed 02 Dec 14:15 | Premier League | Newcastle vs Man United | Ambos anotan | Sí | 57% | Media | modelo | — |
 | Wed 02 Dec 14:15 | Premier League | Bournemouth vs Brighton | Ganador | Bournemouth | 40% | Baja | modelo | 49¢ |
 | Wed 02 Dec 14:15 | Premier League | Bournemouth vs Brighton | Doble oportunidad | Bournemouth o Brighton (no empate) | 74% | Alta | modelo | — |
 | Wed 02 Dec 14:15 | Premier League | Bournemouth vs Brighton | Goles | Más de 2.5 | 52% | Baja | modelo | — |
 | Wed 02 Dec 14:15 | Premier League | Bournemouth vs Brighton | Goles (línea segura) | Más de 1.5 | 76% | Alta | modelo | — |
 | Wed 02 Dec 14:15 | Premier League | Bournemouth vs Brighton | Ambos anotan | Sí | 54% | Baja | modelo | — |
+| Wed 02 Dec 14:15 | Premier League | Newcastle vs Man United | Ganador | Newcastle | 37% | Baja | modelo | — |
+| Wed 02 Dec 14:15 | Premier League | Newcastle vs Man United | Doble oportunidad | Newcastle o Man United (no empate) | 75% | Alta | modelo | — |
+| Wed 02 Dec 14:15 | Premier League | Newcastle vs Man United | Goles | Más de 2.5 | 59% | Media | modelo | — |
+| Wed 02 Dec 14:15 | Premier League | Newcastle vs Man United | Goles (línea segura) | Más de 1.5 | 81% | Alta | modelo | — |
+| Wed 02 Dec 14:15 | Premier League | Newcastle vs Man United | Ambos anotan | Sí | 57% | Media | modelo | — |
+| Wed 02 Dec 14:15 | Premier League | Brentford vs Arsenal | Ganador | Arsenal | 54% | Baja | modelo | 49¢ |
+| Wed 02 Dec 14:15 | Premier League | Brentford vs Arsenal | Doble oportunidad | Arsenal o empate | 78% | Alta | modelo | — |
+| Wed 02 Dec 14:15 | Premier League | Brentford vs Arsenal | Goles | Menos de 2.5 | 50% | Baja | modelo | — |
+| Wed 02 Dec 14:15 | Premier League | Brentford vs Arsenal | Goles (línea segura) | Más de 1.5 | 75% | Alta | modelo | — |
+| Wed 02 Dec 14:15 | Premier League | Brentford vs Arsenal | Ambos anotan | Sí | 53% | Baja | modelo | — |
+| Wed 02 Dec 14:15 | Premier League | Aston Villa vs Everton | Ganador | Aston Villa | 47% | Baja | modelo | 49¢ |
+| Wed 02 Dec 14:15 | Premier League | Aston Villa vs Everton | Doble oportunidad | Aston Villa o empate | 74% | Alta | modelo | — |
+| Wed 02 Dec 14:15 | Premier League | Aston Villa vs Everton | Goles | Menos de 2.5 | 51% | Baja | modelo | — |
+| Wed 02 Dec 14:15 | Premier League | Aston Villa vs Everton | Goles (línea segura) | Más de 1.5 | 74% | Alta | modelo | — |
+| Wed 02 Dec 14:15 | Premier League | Aston Villa vs Everton | Ambos anotan | Sí | 52% | Baja | modelo | — |
 | Wed 02 Dec 14:30 | La Liga | Barcelona vs Ath Madrid | Ganador | Barcelona | 69% | Media | modelo | 52¢ |
 | Wed 02 Dec 14:30 | La Liga | Barcelona vs Ath Madrid | Doble oportunidad | Barcelona o empate | 88% | Alta | modelo | — |
 | Wed 02 Dec 14:30 | La Liga | Barcelona vs Ath Madrid | Goles | Más de 2.5 | 58% | Media | modelo | — |
 | Wed 02 Dec 14:30 | La Liga | Barcelona vs Ath Madrid | Goles (línea segura) | Más de 1.5 | 81% | Alta | modelo | — |
 | Wed 02 Dec 14:30 | La Liga | Barcelona vs Ath Madrid | Ambos anotan | Sí | 52% | Baja | modelo | — |
-| Wed 02 Dec 18:00 | NBA | Denver Nuggets en Philadelphia 76ers | Ganador | Denver Nuggets | 68% | Media | Kalshi + modelo | 66¢ |
-| Wed 02 Dec 18:00 | NBA | Memphis Grizzlies en Detroit Pistons | Ganador | Detroit Pistons | 71% | Alta | Kalshi + casas + modelo | 72¢ |
-| Wed 02 Dec 18:00 | NBA | Memphis Grizzlies en Detroit Pistons | Hándicap | Detroit Pistons gana por más de 7.5 | 50% | Baja | casas | 50¢ |
-| Wed 02 Dec 18:00 | NBA | Memphis Grizzlies en Detroit Pistons | Total de puntos | Menos de 218.5 | 52% | Baja | casas | 52¢ |
-| Wed 02 Dec 18:00 | NBA | Memphis Grizzlies en Detroit Pistons | Puntos (línea segura) | Más de 204.5 | 77% | Alta | casas | 74¢ |
+| Wed 02 Dec 18:00 | NBA | Denver Nuggets en Philadelphia 76ers | Ganador | Denver Nuggets | 70% | Alta | Kalshi + casas + modelo | 68¢ |
+| Wed 02 Dec 18:00 | NBA | Denver Nuggets en Philadelphia 76ers | Hándicap | Denver Nuggets gana por más de 7.5 | 50% | Baja | casas | 48¢ |
+| Wed 02 Dec 18:00 | NBA | Denver Nuggets en Philadelphia 76ers | Total de puntos | Menos de 228.5 | 52% | Baja | casas | 52¢ |
+| Wed 02 Dec 18:00 | NBA | Denver Nuggets en Philadelphia 76ers | Puntos (línea segura) | Más de 214.5 | 77% | Alta | casas | 78¢ |
+| Wed 02 Dec 18:00 | NBA | Memphis Grizzlies en Detroit Pistons | Ganador | Detroit Pistons | 68% | Media | Kalshi + casas + modelo | 68¢ |
+| Wed 02 Dec 18:00 | NBA | Memphis Grizzlies en Detroit Pistons | Hándicap | Detroit Pistons gana por más de 6.5 | 50% | Baja | casas | 50¢ |
+| Wed 02 Dec 18:00 | NBA | Memphis Grizzlies en Detroit Pistons | Total de puntos | Menos de 216.5 | 52% | Baja | casas | 50¢ |
+| Wed 02 Dec 18:00 | NBA | Memphis Grizzlies en Detroit Pistons | Puntos (línea segura) | Más de 202.5 | 77% | Alta | casas | 80¢ |
 | Wed 02 Dec 18:00 | MLS | New England Revolution vs Philadelphia Union | Ganador | Philadelphia Union | 41% | Baja | casas + modelo | — |
 | Wed 02 Dec 18:00 | MLS | New England Revolution vs Philadelphia Union | Doble oportunidad | New England Revolution o Philadelphia Union (no empate) | 73% | Alta | casas + modelo | — |
 | Wed 02 Dec 18:00 | MLS | New England Revolution vs Philadelphia Union | Goles | Más de 2.5 | 54% | Baja | casas + modelo | — |
@@ -515,8 +518,8 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Wed 02 Dec 18:30 | NBA | Charlotte Hornets en Boston Celtics | Ganador | Boston Celtics | 84% | Alta | Kalshi + casas + modelo | 84¢ |
 | Wed 02 Dec 18:30 | NBA | Charlotte Hornets en Boston Celtics | Hándicap | Boston Celtics gana por más de 12.5 | 50% | Baja | casas | 48¢ |
 | Wed 02 Dec 18:30 | NBA | Charlotte Hornets en Boston Celtics | Hándicap seguro | Boston Celtics gana por más de 4.5 | 72% | Alta | casas | 75¢ |
-| Wed 02 Dec 18:30 | NBA | Charlotte Hornets en Boston Celtics | Total de puntos | Más de 206.5 | 50% | Baja | casas | 51¢ |
-| Wed 02 Dec 18:30 | NBA | Charlotte Hornets en Boston Celtics | Puntos (línea segura) | Más de 192.5 | 78% | Alta | casas | 80¢ |
+| Wed 02 Dec 18:30 | NBA | Charlotte Hornets en Boston Celtics | Total de puntos | Más de 204.5 | 50% | Baja | casas | 52¢ |
+| Wed 02 Dec 18:30 | NBA | Charlotte Hornets en Boston Celtics | Puntos (línea segura) | Más de 190.5 | 78% | Alta | casas | 81¢ |
 | Wed 02 Dec 18:30 | Brasileirão | Athletico-PR vs São Paulo | Ganador | Athletico-PR | 66% | Media | casas + modelo | — |
 | Wed 02 Dec 18:30 | Brasileirão | Athletico-PR vs São Paulo | Doble oportunidad | Athletico-PR o empate | 87% | Alta | casas + modelo | — |
 | Wed 02 Dec 18:30 | Brasileirão | Athletico-PR vs São Paulo | Goles | Menos de 2.5 | 53% | Baja | casas + modelo | — |
@@ -572,24 +575,23 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Wed 02 Dec 18:30 | Brasileirão | Santos vs Botafogo | Goles | Menos de 2.5 | 51% | Baja | modelo | — |
 | Wed 02 Dec 18:30 | Brasileirão | Santos vs Botafogo | Goles (línea segura) | Más de 1.5 | 76% | Alta | modelo | — |
 | Wed 02 Dec 18:30 | Brasileirão | Santos vs Botafogo | Ambos anotan | Sí | 51% | Baja | modelo | — |
-| Wed 02 Dec 19:00 | NBA | New York Knicks en Milwaukee Bucks | Ganador | New York Knicks | 74% | Alta | Kalshi + casas + modelo | 73¢ |
-| Wed 02 Dec 19:00 | NBA | New York Knicks en Milwaukee Bucks | Hándicap | New York Knicks gana por más de 8.5 | 50% | Baja | casas | 48¢ |
-| Wed 02 Dec 19:00 | NBA | New York Knicks en Milwaukee Bucks | Total de puntos | Menos de 221.5 | 52% | Baja | casas | 54¢ |
-| Wed 02 Dec 19:00 | NBA | New York Knicks en Milwaukee Bucks | Puntos (línea segura) | Más de 207.5 | 77% | Alta | casas | 72¢ |
-| Wed 02 Dec 19:00 | NBA | Orlando Magic en Dallas Mavericks | Ganador | Dallas Mavericks | 51% | Baja | Kalshi + casas + modelo | 52¢ |
-| Wed 02 Dec 19:00 | NBA | Orlando Magic en Dallas Mavericks | Hándicap | Dallas Mavericks gana por más de 1.5 | 50% | Baja | casas | 50¢ |
+| Wed 02 Dec 19:00 | NBA | New York Knicks en Milwaukee Bucks | Ganador | New York Knicks | 72% | Alta | Kalshi + casas + modelo | 70¢ |
+| Wed 02 Dec 19:00 | NBA | New York Knicks en Milwaukee Bucks | Hándicap | New York Knicks gana por más de 6.5 | 50% | Baja | casas | 51¢ |
+| Wed 02 Dec 19:00 | NBA | New York Knicks en Milwaukee Bucks | Total de puntos | Menos de 221.5 | 52% | Baja | casas | 52¢ |
+| Wed 02 Dec 19:00 | NBA | New York Knicks en Milwaukee Bucks | Puntos (línea segura) | Más de 207.5 | 77% | Alta | casas | 78¢ |
+| Wed 02 Dec 19:00 | NBA | Orlando Magic en Dallas Mavericks | Ganador | Dallas Mavericks | 52% | Baja | Kalshi + casas + modelo | 52¢ |
+| Wed 02 Dec 19:00 | NBA | Orlando Magic en Dallas Mavericks | Hándicap | Dallas Mavericks gana por más de 1.5 | 50% | Baja | casas | 52¢ |
 | Wed 02 Dec 19:00 | NBA | Orlando Magic en Dallas Mavericks | Total de puntos | Menos de 220.5 | 52% | Baja | casas | 56¢ |
-| Wed 02 Dec 19:00 | NBA | Orlando Magic en Dallas Mavericks | Puntos (línea segura) | Más de 206.5 | 77% | Alta | casas | 75¢ |
-| Wed 02 Dec 19:00 | NBA | Los Angeles Lakers en New Orleans Pelicans | Ganador | Los Angeles Lakers | 78% | Alta | Kalshi + casas + modelo | 76¢ |
-| Wed 02 Dec 19:00 | NBA | Los Angeles Lakers en New Orleans Pelicans | Hándicap | Los Angeles Lakers gana por más de 9.5 | 50% | Baja | casas | 50¢ |
-| Wed 02 Dec 19:00 | NBA | Los Angeles Lakers en New Orleans Pelicans | Hándicap seguro | Los Angeles Lakers gana por más de 1.5 | 72% | Alta | casas | 72¢ |
-| Wed 02 Dec 19:00 | NBA | Los Angeles Lakers en New Orleans Pelicans | Total de puntos | Más de 230.5 | 50% | Baja | casas | 50¢ |
-| Wed 02 Dec 19:00 | NBA | Los Angeles Lakers en New Orleans Pelicans | Puntos (línea segura) | Más de 216.5 | 78% | Alta | casas | 78¢ |
+| Wed 02 Dec 19:00 | NBA | Orlando Magic en Dallas Mavericks | Puntos (línea segura) | Más de 206.5 | 77% | Alta | casas | 76¢ |
+| Wed 02 Dec 19:00 | NBA | Los Angeles Lakers en New Orleans Pelicans | Ganador | Los Angeles Lakers | 78% | Alta | Kalshi + casas + modelo | 77¢ |
+| Wed 02 Dec 19:00 | NBA | Los Angeles Lakers en New Orleans Pelicans | Hándicap | Los Angeles Lakers gana por más de 8.5 | 50% | Baja | casas | 52¢ |
+| Wed 02 Dec 19:00 | NBA | Los Angeles Lakers en New Orleans Pelicans | Total de puntos | Más de 228.5 | 50% | Baja | casas | 52¢ |
+| Wed 02 Dec 19:00 | NBA | Los Angeles Lakers en New Orleans Pelicans | Puntos (línea segura) | Más de 214.5 | 78% | Alta | casas | 80¢ |
 | Wed 02 Dec 19:00 | NBA | Brooklyn Nets en Oklahoma City Thunder | Ganador | Oklahoma City Thunder | 83% | Alta | Kalshi + casas + modelo | 82¢ |
-| Wed 02 Dec 19:00 | NBA | Brooklyn Nets en Oklahoma City Thunder | Hándicap | Oklahoma City Thunder gana por más de 11.5 | 50% | Baja | casas | 50¢ |
+| Wed 02 Dec 19:00 | NBA | Brooklyn Nets en Oklahoma City Thunder | Hándicap | Oklahoma City Thunder gana por más de 11.5 | 50% | Baja | casas | 52¢ |
 | Wed 02 Dec 19:00 | NBA | Brooklyn Nets en Oklahoma City Thunder | Hándicap seguro | Oklahoma City Thunder gana por más de 2.5 | 75% | Alta | casas | 78¢ |
-| Wed 02 Dec 19:00 | NBA | Brooklyn Nets en Oklahoma City Thunder | Total de puntos | Menos de 223.5 | 52% | Baja | casas | 55¢ |
-| Wed 02 Dec 19:00 | NBA | Brooklyn Nets en Oklahoma City Thunder | Puntos (línea segura) | Más de 209.5 | 77% | Alta | casas | 76¢ |
+| Wed 02 Dec 19:00 | NBA | Brooklyn Nets en Oklahoma City Thunder | Total de puntos | Menos de 223.5 | 52% | Baja | casas | 53¢ |
+| Wed 02 Dec 19:00 | NBA | Brooklyn Nets en Oklahoma City Thunder | Puntos (línea segura) | Más de 209.5 | 77% | Alta | casas | 78¢ |
 | Wed 02 Dec 19:00 | MLS | Nashville SC vs TBD Away | Ganador | Nashville SC | 59% | Media | modelo | — |
 | Wed 02 Dec 19:00 | MLS | Nashville SC vs TBD Away | Doble oportunidad | Nashville SC o empate | 82% | Alta | modelo | — |
 | Wed 02 Dec 19:00 | MLS | Nashville SC vs TBD Away | Goles | Más de 2.5 | 63% | Media | modelo | — |
@@ -611,10 +613,10 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Wed 02 Dec 19:00 | MLS | St. Louis CITY SC vs LAFC | Goles (línea segura) | Más de 1.5 | 83% | Alta | modelo | — |
 | Wed 02 Dec 19:00 | MLS | St. Louis CITY SC vs LAFC | Ambos anotan | Sí | 59% | Media | modelo | — |
 | Wed 02 Dec 20:00 | NBA | Sacramento Kings en Phoenix Suns | Ganador | Phoenix Suns | 78% | Alta | Kalshi + casas + modelo | 78¢ |
-| Wed 02 Dec 20:00 | NBA | Sacramento Kings en Phoenix Suns | Hándicap | Phoenix Suns gana por más de 10.5 | 50% | Baja | casas | 50¢ |
-| Wed 02 Dec 20:00 | NBA | Sacramento Kings en Phoenix Suns | Hándicap seguro | Phoenix Suns gana por más de 2.5 | 72% | Alta | casas | 72¢ |
-| Wed 02 Dec 20:00 | NBA | Sacramento Kings en Phoenix Suns | Total de puntos | Más de 225.5 | 50% | Baja | casas | 50¢ |
-| Wed 02 Dec 20:00 | NBA | Sacramento Kings en Phoenix Suns | Puntos (línea segura) | Más de 211.5 | 78% | Alta | casas | 80¢ |
+| Wed 02 Dec 20:00 | NBA | Sacramento Kings en Phoenix Suns | Hándicap | Phoenix Suns gana por más de 9.5 | 50% | Baja | casas | 51¢ |
+| Wed 02 Dec 20:00 | NBA | Sacramento Kings en Phoenix Suns | Hándicap seguro | Phoenix Suns gana por más de 1.5 | 72% | Alta | casas | 75¢ |
+| Wed 02 Dec 20:00 | NBA | Sacramento Kings en Phoenix Suns | Total de puntos | Más de 221.5 | 50% | Baja | casas | 48¢ |
+| Wed 02 Dec 20:00 | NBA | Sacramento Kings en Phoenix Suns | Puntos (línea segura) | Más de 207.5 | 78% | Alta | casas | 79¢ |
 | Wed 02 Dec 20:00 | Liga MX | Toluca vs Cruz Azul | Ganador | Toluca | 44% | Baja | casas + modelo | — |
 | Wed 02 Dec 20:00 | Liga MX | Toluca vs Cruz Azul | Doble oportunidad | Toluca o Cruz Azul (no empate) | 76% | Alta | casas + modelo | — |
 | Wed 02 Dec 20:00 | Liga MX | Toluca vs Cruz Azul | Goles | Más de 2.5 | 60% | Media | casas + modelo | — |
@@ -625,10 +627,10 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Wed 02 Dec 21:00 | MLS | San Jose Earthquakes vs Houston Dynamo FC | Goles | Menos de 2.5 | 51% | Baja | casas + modelo | — |
 | Wed 02 Dec 21:00 | MLS | San Jose Earthquakes vs Houston Dynamo FC | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
 | Wed 02 Dec 21:00 | MLS | San Jose Earthquakes vs Houston Dynamo FC | Ambos anotan | Sí | 54% | Baja | modelo | — |
-| Wed 02 Dec 21:30 | NBA | Minnesota Timberwolves en LA Clippers | Ganador | Minnesota Timberwolves | 65% | Media | Kalshi + modelo | 64¢ |
-| Wed 02 Dec 21:30 | NBA | Minnesota Timberwolves en LA Clippers | Hándicap | LA Clippers +8.5 (gana o pierde por menos de 8.5) | 50% | Baja | modelo | 60¢ |
-| Wed 02 Dec 21:30 | NBA | Minnesota Timberwolves en LA Clippers | Total de puntos | Más de 222.5 | 51% | Baja | modelo | 38¢ |
-| Wed 02 Dec 21:30 | NBA | Minnesota Timberwolves en LA Clippers | Puntos (línea segura) | Menos de 236.5 | 77% | Alta | modelo | 80¢ |
+| Wed 02 Dec 21:30 | NBA | Minnesota Timberwolves en LA Clippers | Ganador | Minnesota Timberwolves | 68% | Media | Kalshi + casas + modelo | 66¢ |
+| Wed 02 Dec 21:30 | NBA | Minnesota Timberwolves en LA Clippers | Hándicap | Minnesota Timberwolves gana por más de 5.5 | 50% | Baja | casas | 51¢ |
+| Wed 02 Dec 21:30 | NBA | Minnesota Timberwolves en LA Clippers | Total de puntos | Más de 214.5 | 50% | Baja | casas | 48¢ |
+| Wed 02 Dec 21:30 | NBA | Minnesota Timberwolves en LA Clippers | Puntos (línea segura) | Más de 200.5 | 78% | Alta | casas | 80¢ |
 | Thu 03 Dec 08:40 | Liga Saudí | Al Shabab vs Al Ettifaq | Ganador | Al Shabab | 53% | Baja | casas + modelo | — |
 | Thu 03 Dec 08:40 | Liga Saudí | Al Shabab vs Al Ettifaq | Doble oportunidad | Al Shabab o Al Ettifaq (no empate) | 77% | Alta | casas + modelo | — |
 | Thu 03 Dec 08:40 | Liga Saudí | Al Shabab vs Al Ettifaq | Goles | Más de 2.5 | 61% | Media | casas + modelo | — |
@@ -654,16 +656,19 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Thu 03 Dec 14:00 | Coppa Italia | Juventus vs Sassuolo | Goles | Más de 2.5 | 68% | Media | modelo | — |
 | Thu 03 Dec 14:00 | Coppa Italia | Juventus vs Sassuolo | Goles (línea segura) | Más de 1.5 | 86% | Alta | modelo | — |
 | Thu 03 Dec 14:00 | Coppa Italia | Juventus vs Sassuolo | Ambos anotan | Sí | 64% | Media | modelo | — |
-| Thu 03 Dec 18:00 | NBA | Indiana Pacers en Atlanta Hawks | Ganador | Atlanta Hawks | 68% | Media | Kalshi + modelo | 68¢ |
-| Thu 03 Dec 18:30 | NBA | Washington Wizards en Miami Heat | Ganador | Miami Heat | 81% | Alta | Kalshi + modelo | 81¢ |
-| Thu 03 Dec 19:00 | NBA | Toronto Raptors en San Antonio Spurs | Ganador | San Antonio Spurs | 83% | Alta | Kalshi + casas + modelo | 82¢ |
-| Thu 03 Dec 19:00 | NBA | Toronto Raptors en San Antonio Spurs | Hándicap | San Antonio Spurs gana por más de 12.5 | 50% | Baja | casas | 50¢ |
-| Thu 03 Dec 19:00 | NBA | Toronto Raptors en San Antonio Spurs | Hándicap seguro | San Antonio Spurs gana por más de 4.5 | 72% | Alta | casas | 74¢ |
-| Thu 03 Dec 19:00 | NBA | Toronto Raptors en San Antonio Spurs | Total de puntos | Más de 217.5 | 50% | Baja | casas | 48¢ |
-| Thu 03 Dec 19:00 | NBA | Toronto Raptors en San Antonio Spurs | Puntos (línea segura) | Más de 203.5 | 78% | Alta | casas | 81¢ |
-| Thu 03 Dec 19:00 | NBA | Cleveland Cavaliers en Chicago Bulls | Ganador | Cleveland Cavaliers | 59% | Media | Kalshi + modelo | 60¢ |
+| Thu 03 Dec 18:00 | NBA | Indiana Pacers en Atlanta Hawks | Ganador | Atlanta Hawks | 66% | Media | Kalshi + casas + modelo | 68¢ |
+| Thu 03 Dec 18:00 | NBA | Indiana Pacers en Atlanta Hawks | Hándicap | Atlanta Hawks gana por más de 5.5 | 50% | Baja | casas | 52¢ |
+| Thu 03 Dec 18:00 | NBA | Indiana Pacers en Atlanta Hawks | Total de puntos | Más de 227.5 | 50% | Baja | casas | 46¢ |
+| Thu 03 Dec 18:00 | NBA | Indiana Pacers en Atlanta Hawks | Puntos (línea segura) | Más de 213.5 | 78% | Alta | casas | 76¢ |
+| Thu 03 Dec 18:30 | NBA | Washington Wizards en Miami Heat | Ganador | Miami Heat | 80% | Alta | Kalshi + modelo | 80¢ |
+| Thu 03 Dec 19:00 | NBA | Toronto Raptors en San Antonio Spurs | Ganador | San Antonio Spurs | 85% | Alta | Kalshi + casas + modelo | 84¢ |
+| Thu 03 Dec 19:00 | NBA | Toronto Raptors en San Antonio Spurs | Hándicap | San Antonio Spurs gana por más de 13.5 | 50% | Baja | casas | 52¢ |
+| Thu 03 Dec 19:00 | NBA | Toronto Raptors en San Antonio Spurs | Hándicap seguro | San Antonio Spurs gana por más de 4.5 | 75% | Alta | casas | 78¢ |
+| Thu 03 Dec 19:00 | NBA | Toronto Raptors en San Antonio Spurs | Total de puntos | Más de 215.5 | 50% | Baja | casas | 50¢ |
+| Thu 03 Dec 19:00 | NBA | Toronto Raptors en San Antonio Spurs | Puntos (línea segura) | Más de 201.5 | 78% | Alta | casas | 80¢ |
+| Thu 03 Dec 19:00 | NBA | Cleveland Cavaliers en Chicago Bulls | Ganador | Cleveland Cavaliers | 60% | Media | Kalshi + modelo | 60¢ |
 | Thu 03 Dec 19:15 | NFL | Kansas City Chiefs en Los Angeles Rams | Ganador | Los Angeles Rams | 55% | Baja | modelo | — |
-| Thu 03 Dec 21:00 | NBA | Utah Jazz en Portland Trail Blazers | Ganador | Portland Trail Blazers | 79% | Alta | Kalshi + modelo | 79¢ |
+| Thu 03 Dec 21:00 | NBA | Utah Jazz en Portland Trail Blazers | Ganador | Portland Trail Blazers | 79% | Alta | Kalshi + modelo | 80¢ |
 | Thu 03 Dec 21:00 | Liga MX | Monterrey vs Guadalajara | Ganador | Monterrey | 39% | Baja | casas + modelo | — |
 | Thu 03 Dec 21:00 | Liga MX | Monterrey vs Guadalajara | Doble oportunidad | Monterrey o Guadalajara (no empate) | 72% | Alta | casas + modelo | — |
 | Thu 03 Dec 21:00 | Liga MX | Monterrey vs Guadalajara | Goles | Menos de 2.5 | 51% | Baja | casas + modelo | — |
