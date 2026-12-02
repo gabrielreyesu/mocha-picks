@@ -3188,3 +3188,5 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-02,liga,560671,Goles,Más de 2.5,0.5158,modelo,0
 2026-12-02,liga,560671,Goles (línea segura),Más de 1.5,0.7636,modelo,0
 2026-12-02,liga,560671,Ambos anotan,Sí,0.5354,modelo,0
+2026-12-02,club,401936421,Ganador,Mallorca,0.5326,casas + modelo,0
+2026-12-02,club,401936421,Doble oportunidad,Mallorca o empate,0.7835,casas + modelo,1
