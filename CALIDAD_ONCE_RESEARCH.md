@@ -50,3 +50,32 @@
   - Brier y acierto.
 
 Si no pasa, se documenta como resultado negativo en `FACTORES.md`.
+
+## Resultados
+
+Una sola ejecución (02/12/2026), `python -m kalshi_lineup.calidad_once`. El 98,8% de los partidos evaluados tiene
+once válido con historial.
+
+| Comparación | Ventana | n | Mejora log loss | IC95% por fecha |
+|---|---|---|---|---|
+| Base + tiros + `xi_q` frente a base + tiros | Desarrollo | 5.400 | +0,0001 | [−0,0004; +0,0006] |
+| **Base + tiros + `xi_q` frente a base + tiros** | **Confirmación** | 4.109 | **−0,0002** | [−0,0007; +0,0004] ❌ |
+| (descriptivo) base + `xi_q`, sin tiros | Confirmación | 4.109 | −0,0001 | [−0,0007; +0,0004] |
+| (descriptivo) base + tiros + `xi_q_abs` | Confirmación | 4.109 | +0,0001 | [−0,0002; +0,0004] |
+| (descriptivo) casas recalibradas + `xi_q` | Confirmación | 4.078 | +0,0000 | [−0,0006; +0,0006] |
+
+**Brecha con las casas** (confirmación, n = 4.078): casas 0,9666; base 0,9907; base + tiros 0,9855; base + tiros +
+`xi_q` 0,9856 (no cambia). ECE 0,018 → 0,014; acierto 52,6% en los dos.
+
+**Conclusión (resultado negativo).** Una valoración de cada jugador según cómo le va al equipo con él de titular no
+mejora el modelo: ni la diferencia con los onces habituales ni la calidad absoluta del once. Tampoco frente a las
+casas. **No entra en sombra.**
+
+**Lectura.**
+- Con solo resultados es muy difícil separar a un jugador de sus compañeros: los titulares de un equipo juegan casi
+  siempre juntos, así que el residuo se reparte entre todos y la valoración es sobre todo ruido.
+- Las casas saben quién es bueno por otras vías: valor de mercado, estadísticas individuales y seguimiento de
+  lesiones.
+- Medir «quién juega» bien exigiría una valoración externa de cada jugador con histórico, por ejemplo valor de mercado
+  o minutos en selección, y no hay una fuente gratuita y fiable a mano.
+- Queda pendiente el xG (Understat).
