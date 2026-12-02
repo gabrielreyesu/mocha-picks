@@ -3040,3 +3040,15 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-01,nba,401910070,Hándicap,Miami Heat gana por más de 3.5,0.5,casas,1
 2026-12-01,nba,401910070,Total de puntos,Más de 235.5,0.5,casas,0
 2026-12-01,nba,401910070,Puntos (línea segura),Más de 221.5,0.7829,casas,0
+2026-12-01,nba,401910071,Ganador,New York Knicks,0.754,Kalshi + casas + modelo,0
+2026-12-01,nba,401910071,Hándicap,New York Knicks gana por más de 7.5,0.5,casas,0
+2026-12-01,nba,401910071,Total de puntos,Más de 220.5,0.5,casas,1
+2026-12-01,nba,401910071,Puntos (línea segura),Más de 206.5,0.7829,casas,1
+2026-12-01,nba,401910072,Ganador,Houston Rockets,0.6617,Kalshi + casas + modelo,1
+2026-12-01,nba,401910072,Hándicap,Houston Rockets gana por más de 5.5,0.5,casas,0
+2026-12-01,nba,401910072,Total de puntos,Más de 214.5,0.5,casas,1
+2026-12-01,nba,401910072,Puntos (línea segura),Más de 200.5,0.7829,casas,1
+2026-12-01,nba,401910073,Ganador,Phoenix Suns,0.6925,Kalshi + casas + modelo,0
+2026-12-01,nba,401910073,Hándicap,Phoenix Suns gana por más de 6.5,0.5,casas,0
+2026-12-01,nba,401910073,Total de puntos,Menos de 223.5,0.5223,casas,1
+2026-12-01,nba,401910073,Puntos (línea segura),Más de 209.5,0.7662,casas,0
