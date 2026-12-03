@@ -1,4 +1,4 @@
-# Mocha Picks — predicciones actualizadas 03 Dec 2026 06:55 (hora Chicago)
+# Mocha Picks — predicciones actualizadas 03 Dec 2026 09:33 (hora Chicago)
 
 📱 **Versión para el teléfono:** https://gabrielreyesu.github.io/mocha-picks/ (tarjetas, filtros por deporte y día, buscador).
 
@@ -233,16 +233,6 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 
 | Hora (Chicago) | Competición | Partido | Mercado | Pick | Probabilidad | Confianza | Fuente | Kalshi |
 |---|---|---|---|---|---|---|---|---|
-| Thu 03 Dec 08:40 | Liga Saudí | Al Shabab vs Al Ettifaq | Ganador | Al Shabab | 49% | Baja | casas + modelo | — |
-| Thu 03 Dec 08:40 | Liga Saudí | Al Shabab vs Al Ettifaq | Doble oportunidad | Al Shabab o Al Ettifaq (no empate) | 77% | Alta | casas + modelo | — |
-| Thu 03 Dec 08:40 | Liga Saudí | Al Shabab vs Al Ettifaq | Goles | Más de 2.5 | 52% | Baja | modelo | — |
-| Thu 03 Dec 08:40 | Liga Saudí | Al Shabab vs Al Ettifaq | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
-| Thu 03 Dec 08:40 | Liga Saudí | Al Shabab vs Al Ettifaq | Ambos anotan | Sí | 56% | Media | modelo | — |
-| Thu 03 Dec 08:45 | Liga Saudí | Al Taawoun vs Abha | Ganador | Al Taawoun | 52% | Baja | casas + modelo | — |
-| Thu 03 Dec 08:45 | Liga Saudí | Al Taawoun vs Abha | Doble oportunidad | Al Taawoun o empate | 78% | Alta | casas + modelo | — |
-| Thu 03 Dec 08:45 | Liga Saudí | Al Taawoun vs Abha | Goles | Menos de 2.5 | 50% | Baja | casas + modelo | — |
-| Thu 03 Dec 08:45 | Liga Saudí | Al Taawoun vs Abha | Goles (línea segura) | Más de 1.5 | 71% | Alta | modelo | — |
-| Thu 03 Dec 08:45 | Liga Saudí | Al Taawoun vs Abha | Ambos anotan | No | 53% | Baja | modelo | — |
 | Thu 03 Dec 11:30 | Liga Saudí | Al Hilal vs Al Diriyah | Ganador | Al Hilal | 86% | Alta | casas + modelo | — |
 | Thu 03 Dec 11:30 | Liga Saudí | Al Hilal vs Al Diriyah | Doble oportunidad | Al Hilal o empate | 95% | Alta | casas + modelo | — |
 | Thu 03 Dec 11:30 | Liga Saudí | Al Hilal vs Al Diriyah | Goles | Más de 2.5 | 66% | Media | modelo | — |
@@ -253,7 +243,7 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Thu 03 Dec 14:00 | Premier League | Tottenham vs Fulham | Goles | Menos de 2.5 | 51% | Baja | modelo | — |
 | Thu 03 Dec 14:00 | Premier League | Tottenham vs Fulham | Goles (línea segura) | Más de 1.5 | 74% | Alta | modelo | — |
 | Thu 03 Dec 14:00 | Premier League | Tottenham vs Fulham | Ambos anotan | Sí | 52% | Baja | modelo | — |
-| Thu 03 Dec 14:00 | Coppa Italia | Juventus vs Sassuolo | Ganador | Juventus | 73% | Alta | casas + modelo | — |
+| Thu 03 Dec 14:00 | Coppa Italia | Juventus vs Sassuolo | Ganador | Juventus | 74% | Alta | casas + modelo | — |
 | Thu 03 Dec 14:00 | Coppa Italia | Juventus vs Sassuolo | Doble oportunidad | Juventus o empate | 89% | Alta | casas + modelo | — |
 | Thu 03 Dec 14:00 | Coppa Italia | Juventus vs Sassuolo | Goles | Más de 2.5 | 68% | Media | modelo | — |
 | Thu 03 Dec 14:00 | Coppa Italia | Juventus vs Sassuolo | Goles (línea segura) | Más de 1.5 | 86% | Alta | modelo | — |
@@ -282,9 +272,9 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Thu 03 Dec 21:00 | NBA | Utah Jazz en Portland Trail Blazers | Hándicap seguro | Portland Trail Blazers gana por más de 1.5 | 75% | Alta | casas | 76¢ |
 | Thu 03 Dec 21:00 | NBA | Utah Jazz en Portland Trail Blazers | Total de puntos | Más de 224.5 | 50% | Baja | casas | 50¢ |
 | Thu 03 Dec 21:00 | NBA | Utah Jazz en Portland Trail Blazers | Puntos (línea segura) | Más de 210.5 | 78% | Alta | casas | 80¢ |
-| Thu 03 Dec 21:00 | Liga MX | Monterrey vs Guadalajara | Ganador | Guadalajara | 37% | Baja | casas + modelo | — |
+| Thu 03 Dec 21:00 | Liga MX | Monterrey vs Guadalajara | Ganador | Guadalajara | 38% | Baja | casas + modelo | — |
 | Thu 03 Dec 21:00 | Liga MX | Monterrey vs Guadalajara | Doble oportunidad | Monterrey o Guadalajara (no empate) | 72% | Alta | casas + modelo | — |
-| Thu 03 Dec 21:00 | Liga MX | Monterrey vs Guadalajara | Goles | Menos de 2.5 | 53% | Baja | casas + modelo | — |
+| Thu 03 Dec 21:00 | Liga MX | Monterrey vs Guadalajara | Goles | Menos de 2.5 | 56% | Media | casas + modelo | — |
 | Thu 03 Dec 21:00 | Liga MX | Monterrey vs Guadalajara | Goles (línea segura) | Más de 1.5 | 75% | Alta | modelo | — |
 | Thu 03 Dec 21:00 | Liga MX | Monterrey vs Guadalajara | Ambos anotan | Sí | 55% | Baja | modelo | — |
 | Thu 03 Dec 23:00 | NBA | Philadelphia 76ers en Atlanta Hawks | Ganador | Philadelphia 76ers | 54% | Baja | Kalshi + casas + modelo | 54¢ |
@@ -296,13 +286,13 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Fri 04 Dec 06:40 | Liga Saudí | Neom SC vs Al Kholood | Goles | Más de 2.5 | 56% | Media | casas + modelo | — |
 | Fri 04 Dec 06:40 | Liga Saudí | Neom SC vs Al Kholood | Goles (línea segura) | Más de 1.5 | 79% | Alta | modelo | — |
 | Fri 04 Dec 06:40 | Liga Saudí | Neom SC vs Al Kholood | Ambos anotan | Sí | 54% | Baja | modelo | — |
-| Fri 04 Dec 06:55 | Liga Saudí | Al Khaleej vs Al Ittihad | Ganador | Al Ittihad | 60% | Media | casas + modelo | — |
+| Fri 04 Dec 06:55 | Liga Saudí | Al Khaleej vs Al Ittihad | Ganador | Al Ittihad | 61% | Media | casas + modelo | — |
 | Fri 04 Dec 06:55 | Liga Saudí | Al Khaleej vs Al Ittihad | Doble oportunidad | Al Ittihad o empate | 82% | Alta | casas + modelo | — |
 | Fri 04 Dec 06:55 | Liga Saudí | Al Khaleej vs Al Ittihad | Goles | Más de 2.5 | 53% | Baja | modelo | — |
 | Fri 04 Dec 06:55 | Liga Saudí | Al Khaleej vs Al Ittihad | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
 | Fri 04 Dec 06:55 | Liga Saudí | Al Khaleej vs Al Ittihad | Ambos anotan | Sí | 55% | Media | modelo | — |
-| Fri 04 Dec 09:15 | Liga Saudí | Al Ahli vs Al Faisaly | Ganador | Al Ahli | 80% | Alta | casas + modelo | — |
-| Fri 04 Dec 09:15 | Liga Saudí | Al Ahli vs Al Faisaly | Doble oportunidad | Al Ahli o empate | 92% | Alta | casas + modelo | — |
+| Fri 04 Dec 09:15 | Liga Saudí | Al Ahli vs Al Faisaly | Ganador | Al Ahli | 82% | Alta | casas + modelo | — |
+| Fri 04 Dec 09:15 | Liga Saudí | Al Ahli vs Al Faisaly | Doble oportunidad | Al Ahli o empate | 93% | Alta | casas + modelo | — |
 | Fri 04 Dec 09:15 | Liga Saudí | Al Ahli vs Al Faisaly | Goles | Más de 2.5 | 70% | Alta | modelo | — |
 | Fri 04 Dec 09:15 | Liga Saudí | Al Ahli vs Al Faisaly | Goles (línea segura) | Más de 1.5 | 89% | Alta | modelo | — |
 | Fri 04 Dec 09:15 | Liga Saudí | Al Ahli vs Al Faisaly | Ambos anotan | Sí | 56% | Media | modelo | — |
@@ -401,4 +391,9 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Fri 04 Dec 14:15 | Liga Portugal | Sporting CP vs Maritimo | Goles | Más de 2.5 | 71% | Alta | modelo | — |
 | Fri 04 Dec 14:15 | Liga Portugal | Sporting CP vs Maritimo | Goles (línea segura) | Más de 1.5 | 88% | Alta | modelo | — |
 | Fri 04 Dec 14:15 | Liga Portugal | Sporting CP vs Maritimo | Ambos anotan | No | 57% | Media | modelo | — |
+| Fri 04 Dec 20:30 | NBA | San Antonio Spurs en Dallas Mavericks | Ganador | San Antonio Spurs | 75% | Alta | Kalshi + casas + modelo | 74¢ |
+| Fri 04 Dec 20:30 | NBA | San Antonio Spurs en Dallas Mavericks | Hándicap | San Antonio Spurs gana por más de 9.5 | 50% | Baja | casas | 48¢ |
+| Fri 04 Dec 20:30 | NBA | San Antonio Spurs en Dallas Mavericks | Hándicap seguro | San Antonio Spurs gana por más de 1.5 | 72% | Alta | casas | 70¢ |
+| Fri 04 Dec 20:30 | NBA | San Antonio Spurs en Dallas Mavericks | Total de puntos | Más de 222.5 | 50% | Baja | casas | 49¢ |
+| Fri 04 Dec 20:30 | NBA | San Antonio Spurs en Dallas Mavericks | Puntos (línea segura) | Más de 208.5 | 78% | Alta | casas | 78¢ |
 
