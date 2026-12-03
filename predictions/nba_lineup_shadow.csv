@@ -1877,3 +1877,8 @@ snapshot_utc,event_id,kickoff_utc,home,away,p_base,p_lineup,lineup_gs,abs_gs,out
 2026-12-03T04:18:55.078878+00:00,401910086,2026-12-04T00:30Z,Miami Heat,Washington Wizards,0.8375,0.82033,-0.88,5.374,,,4,1211.0
 2026-12-03T04:18:55.078878+00:00,401910087,2026-12-04T01:00Z,Chicago Bulls,Cleveland Cavaliers,0.51042,0.47183,-0.659,-5.129,Norman Powell,Evan Mobley; Norchad Omier,2,1241.0
 2026-12-03T04:18:55.078878+00:00,401910089,2026-12-04T03:00Z,Portland Trail Blazers,Utah Jazz,0.81337,0.77629,-2.945,2.158,Yang Hansen; Damian Lillard,Svi Mykhailiuk; Josh Green,5,1361.0
+2026-12-03T17:44:50.271954+00:00,401910086,2026-12-04T00:30Z,Miami Heat,Washington Wizards,0.83759,0.82044,-0.879,5.374,,,4,405.0
+2026-12-03T17:44:50.271954+00:00,401910087,2026-12-04T01:00Z,Chicago Bulls,Cleveland Cavaliers,0.51044,0.47185,-0.659,-5.129,Norman Powell,Evan Mobley; Norchad Omier,2,435.0
+2026-12-03T17:44:50.271954+00:00,401910089,2026-12-04T03:00Z,Portland Trail Blazers,Utah Jazz,0.81345,0.77639,-2.945,2.158,Damian Lillard; Yang Hansen,Svi Mykhailiuk; Josh Green,5,555.0
+2026-12-03T17:44:50.271954+00:00,401909450,2026-12-05T00:00Z,Atlanta Hawks,Philadelphia 76ers,0.56845,0.53903,-1.852,-2.131,CJ McCollum,Jaylen Brown; Dean Wade,4,1815.0
+2026-12-03T17:44:50.271954+00:00,401909451,2026-12-05T02:30Z,Dallas Mavericks,San Antonio Spurs,0.27452,0.26534,-2.32,-7.324,Tobi Lawal,,5,1965.0
