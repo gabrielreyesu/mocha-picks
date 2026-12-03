@@ -67,3 +67,8 @@ los ven tan fuertes como resultaron en 2024–2026. Es otra vez falta de informa
 
 Una pista para el futuro: lo que las casas saben de más tiene que ver con la fuerza real de los grandes equipos, que
 mejor reflejan el xG y la calidad de la plantilla.
+
+**Nota posterior (03/12/2026).** La tabla del diagnóstico agrupa los partidos según la probabilidad de las **casas**. Así
+se eligen justo los partidos en que las casas ven al favorito más fuerte que el modelo. Por eso el modelo siempre
+parecerá «corto» en esos tramos, aunque esté bien calibrado. Para medir la calibración hay que agrupar por la
+probabilidad del propio modelo. Desde `RECALIBRAR_INTL_RESEARCH.md` los diagnósticos incluyen las dos tablas.
