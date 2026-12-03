@@ -1869,3 +1869,8 @@ snapshot_utc,event_id,kickoff_utc,home,away,p_base,p_lineup,lineup_gs,abs_gs,out
 2026-12-02T23:36:53.892306+00:00,401910086,2026-12-04T00:30Z,Miami Heat,Washington Wizards,0.83766,0.82054,-0.88,5.38,,,4,1493.0
 2026-12-02T23:36:53.892306+00:00,401910087,2026-12-04T01:00Z,Chicago Bulls,Cleveland Cavaliers,0.50977,0.47122,-0.656,-5.128,Norman Powell,Evan Mobley; Norchad Omier,2,1523.0
 2026-12-02T23:36:53.892306+00:00,401910089,2026-12-04T03:00Z,Portland Trail Blazers,Utah Jazz,0.8139,0.80198,-0.334,4.775,Damian Lillard,,5,1643.0
+2026-12-03T01:40:01.270638+00:00,401910083,2026-12-03T02:00Z,Phoenix Suns,Sacramento Kings,0.75796,0.78018,1.672,8.562,Jalen Green,Zach LaVine,2,20.0
+2026-12-03T01:40:01.270638+00:00,401910084,2026-12-03T03:30Z,LA Clippers,Minnesota Timberwolves,0.31729,0.33117,1.094,-5.428,Yanic Konan Niederhauser; Brandon Ingram,LaMelo Ball; Jaylen Clark,4,110.0
+2026-12-03T01:40:01.270638+00:00,401910086,2026-12-04T00:30Z,Miami Heat,Washington Wizards,0.83766,0.82052,-0.879,5.375,,,4,1370.0
+2026-12-03T01:40:01.270638+00:00,401910087,2026-12-04T01:00Z,Chicago Bulls,Cleveland Cavaliers,0.50977,0.47122,-0.658,-5.127,Norman Powell,Evan Mobley; Norchad Omier,2,1400.0
+2026-12-03T01:40:01.270638+00:00,401910089,2026-12-04T03:00Z,Portland Trail Blazers,Utah Jazz,0.8139,0.77679,-2.947,2.156,Damian Lillard; Yang Hansen,Svi Mykhailiuk; Josh Green,5,1520.0
