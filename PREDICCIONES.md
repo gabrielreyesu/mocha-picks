@@ -1,4 +1,4 @@
-# Mocha Picks — predicciones actualizadas 02 Dec 2026 19:52 (hora Chicago)
+# Mocha Picks — predicciones actualizadas 02 Dec 2026 20:24 (hora Chicago)
 
 📱 **Versión para el teléfono:** https://gabrielreyesu.github.io/mocha-picks/ (tarjetas, filtros por deporte y día, buscador).
 
@@ -17,8 +17,7 @@
 ## NBA
 | Fecha (hora Chicago) | Partido | Favorito del modelo | Modelo | Kalshi | Polymarket | Casas | Diferencia esperada | Total esperado | Bajas: local / visita |
 |---|---|---|---|---|---|---|---|---|---|
-| Wed 02 Dec 20:00 | Sacramento Kings en Phoenix Suns | Phoenix Suns | 83% | 76% | 76% | 75% | 11.7 pts | 230 pts | 2 / 2 |
-| Wed 02 Dec 21:30 | Minnesota Timberwolves en LA Clippers | Minnesota Timberwolves | 72% | 66% | 64% | 63% | 7.3 pts | 226 pts | 4 / 4 |
+| Wed 02 Dec 21:30 | Minnesota Timberwolves en LA Clippers | Minnesota Timberwolves | 72% | 60% | 60% | 60% | 7.3 pts | 226 pts | 4 / 4 |
 | Thu 03 Dec 18:00 | Indiana Pacers en Atlanta Hawks | Atlanta Hawks | 78% | 68% | 68% | 68% | 9.0 pts | 231 pts | 4 / 4 |
 | Thu 03 Dec 18:30 | Washington Wizards en Miami Heat | Miami Heat | 81% | 80% | 80% | 79% | 10.7 pts | 236 pts | 0 / 4 |
 | Thu 03 Dec 19:00 | Cleveland Cavaliers en Chicago Bulls | Cleveland Cavaliers | 56% | 58% | 58% | — | 1.8 pts | 240 pts | 2 / 3 |
@@ -235,24 +234,15 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 
 | Hora (Chicago) | Competición | Partido | Mercado | Pick | Probabilidad | Confianza | Fuente | Kalshi |
 |---|---|---|---|---|---|---|---|---|
-| Wed 02 Dec 20:00 | NBA | Sacramento Kings en Phoenix Suns | Ganador | Phoenix Suns | 76% | Alta | Kalshi + casas + modelo | 76¢ |
-| Wed 02 Dec 20:00 | NBA | Sacramento Kings en Phoenix Suns | Hándicap | Phoenix Suns gana por más de 8.5 | 50% | Baja | casas | 54¢ |
-| Wed 02 Dec 20:00 | NBA | Sacramento Kings en Phoenix Suns | Total de puntos | Más de 221.5 | 50% | Baja | casas | 48¢ |
-| Wed 02 Dec 20:00 | NBA | Sacramento Kings en Phoenix Suns | Puntos (línea segura) | Más de 207.5 | 78% | Alta | casas | 78¢ |
-| Wed 02 Dec 20:00 | Liga MX | Toluca vs Cruz Azul | Ganador | Toluca | 43% | Baja | casas + modelo | — |
-| Wed 02 Dec 20:00 | Liga MX | Toluca vs Cruz Azul | Doble oportunidad | Toluca o Cruz Azul (no empate) | 75% | Alta | casas + modelo | — |
-| Wed 02 Dec 20:00 | Liga MX | Toluca vs Cruz Azul | Goles | Más de 2.5 | 56% | Media | casas + modelo | — |
-| Wed 02 Dec 20:00 | Liga MX | Toluca vs Cruz Azul | Goles (línea segura) | Más de 1.5 | 84% | Alta | modelo | — |
-| Wed 02 Dec 20:00 | Liga MX | Toluca vs Cruz Azul | Ambos anotan | Sí | 65% | Media | modelo | — |
-| Wed 02 Dec 21:00 | MLS | San Jose Earthquakes vs Houston Dynamo FC | Ganador | San Jose Earthquakes | 46% | Baja | casas + modelo | — |
+| Wed 02 Dec 21:00 | MLS | San Jose Earthquakes vs Houston Dynamo FC | Ganador | San Jose Earthquakes | 47% | Baja | casas + modelo | — |
 | Wed 02 Dec 21:00 | MLS | San Jose Earthquakes vs Houston Dynamo FC | Doble oportunidad | San Jose Earthquakes o empate | 74% | Alta | casas + modelo | — |
 | Wed 02 Dec 21:00 | MLS | San Jose Earthquakes vs Houston Dynamo FC | Goles | Menos de 2.5 | 51% | Baja | casas + modelo | — |
 | Wed 02 Dec 21:00 | MLS | San Jose Earthquakes vs Houston Dynamo FC | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
 | Wed 02 Dec 21:00 | MLS | San Jose Earthquakes vs Houston Dynamo FC | Ambos anotan | Sí | 54% | Baja | modelo | — |
-| Wed 02 Dec 21:30 | NBA | Minnesota Timberwolves en LA Clippers | Ganador | Minnesota Timberwolves | 66% | Media | Kalshi + casas + modelo | 64¢ |
-| Wed 02 Dec 21:30 | NBA | Minnesota Timberwolves en LA Clippers | Hándicap | Minnesota Timberwolves gana por más de 4.5 | 50% | Baja | casas | 52¢ |
-| Wed 02 Dec 21:30 | NBA | Minnesota Timberwolves en LA Clippers | Total de puntos | Menos de 218.5 | 52% | Baja | casas | 54¢ |
-| Wed 02 Dec 21:30 | NBA | Minnesota Timberwolves en LA Clippers | Puntos (línea segura) | Más de 204.5 | 77% | Alta | casas | 77¢ |
+| Wed 02 Dec 21:30 | NBA | Minnesota Timberwolves en LA Clippers | Ganador | Minnesota Timberwolves | 61% | Media | Kalshi + casas + modelo | 60¢ |
+| Wed 02 Dec 21:30 | NBA | Minnesota Timberwolves en LA Clippers | Hándicap | Minnesota Timberwolves gana por más de 3.5 | 50% | Baja | casas | 52¢ |
+| Wed 02 Dec 21:30 | NBA | Minnesota Timberwolves en LA Clippers | Total de puntos | Más de 220.5 | 50% | Baja | casas | 48¢ |
+| Wed 02 Dec 21:30 | NBA | Minnesota Timberwolves en LA Clippers | Puntos (línea segura) | Más de 206.5 | 78% | Alta | casas | 78¢ |
 | Thu 03 Dec 08:40 | Liga Saudí | Al Shabab vs Al Ettifaq | Ganador | Al Shabab | 53% | Baja | casas + modelo | — |
 | Thu 03 Dec 08:40 | Liga Saudí | Al Shabab vs Al Ettifaq | Doble oportunidad | Al Shabab o Al Ettifaq (no empate) | 77% | Alta | casas + modelo | — |
 | Thu 03 Dec 08:40 | Liga Saudí | Al Shabab vs Al Ettifaq | Goles | Más de 2.5 | 61% | Media | casas + modelo | — |
@@ -285,8 +275,8 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Thu 03 Dec 18:30 | NBA | Washington Wizards en Miami Heat | Ganador | Miami Heat | 81% | Alta | Kalshi + casas + modelo | 80¢ |
 | Thu 03 Dec 18:30 | NBA | Washington Wizards en Miami Heat | Hándicap | Miami Heat gana por más de 10.5 | 50% | Baja | casas | 50¢ |
 | Thu 03 Dec 18:30 | NBA | Washington Wizards en Miami Heat | Hándicap seguro | Miami Heat gana por más de 2.5 | 72% | Alta | casas | 74¢ |
-| Thu 03 Dec 18:30 | NBA | Washington Wizards en Miami Heat | Total de puntos | Menos de 233.5 | 52% | Baja | casas | 55¢ |
-| Thu 03 Dec 18:30 | NBA | Washington Wizards en Miami Heat | Puntos (línea segura) | Más de 219.5 | 77% | Alta | casas | 73¢ |
+| Thu 03 Dec 18:30 | NBA | Washington Wizards en Miami Heat | Total de puntos | Menos de 233.5 | 52% | Baja | casas | 54¢ |
+| Thu 03 Dec 18:30 | NBA | Washington Wizards en Miami Heat | Puntos (línea segura) | Más de 219.5 | 77% | Alta | casas | 74¢ |
 | Thu 03 Dec 19:00 | NBA | Cleveland Cavaliers en Chicago Bulls | Ganador | Cleveland Cavaliers | 59% | Media | Kalshi + modelo | 57¢ |
 | Thu 03 Dec 19:00 | NBA | Toronto Raptors en San Antonio Spurs | Ganador | San Antonio Spurs | 89% | Alta | Kalshi + casas + modelo | 90¢ |
 | Thu 03 Dec 19:00 | NBA | Toronto Raptors en San Antonio Spurs | Hándicap | San Antonio Spurs gana por más de 15.5 | 50% | Baja | casas | 52¢ |
