@@ -1,4 +1,4 @@
-# Mocha Picks — predicciones actualizadas 03 Dec 2026 03:43 (hora Chicago)
+# Mocha Picks — predicciones actualizadas 03 Dec 2026 06:55 (hora Chicago)
 
 📱 **Versión para el teléfono:** https://gabrielreyesu.github.io/mocha-picks/ (tarjetas, filtros por deporte y día, buscador).
 
@@ -233,17 +233,17 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 
 | Hora (Chicago) | Competición | Partido | Mercado | Pick | Probabilidad | Confianza | Fuente | Kalshi |
 |---|---|---|---|---|---|---|---|---|
-| Thu 03 Dec 08:40 | Liga Saudí | Al Shabab vs Al Ettifaq | Ganador | Al Shabab | 51% | Baja | casas + modelo | — |
+| Thu 03 Dec 08:40 | Liga Saudí | Al Shabab vs Al Ettifaq | Ganador | Al Shabab | 49% | Baja | casas + modelo | — |
 | Thu 03 Dec 08:40 | Liga Saudí | Al Shabab vs Al Ettifaq | Doble oportunidad | Al Shabab o Al Ettifaq (no empate) | 77% | Alta | casas + modelo | — |
 | Thu 03 Dec 08:40 | Liga Saudí | Al Shabab vs Al Ettifaq | Goles | Más de 2.5 | 52% | Baja | modelo | — |
 | Thu 03 Dec 08:40 | Liga Saudí | Al Shabab vs Al Ettifaq | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
 | Thu 03 Dec 08:40 | Liga Saudí | Al Shabab vs Al Ettifaq | Ambos anotan | Sí | 56% | Media | modelo | — |
-| Thu 03 Dec 08:45 | Liga Saudí | Al Taawoun vs Abha | Ganador | Al Taawoun | 55% | Baja | casas + modelo | — |
-| Thu 03 Dec 08:45 | Liga Saudí | Al Taawoun vs Abha | Doble oportunidad | Al Taawoun o empate | 79% | Alta | casas + modelo | — |
-| Thu 03 Dec 08:45 | Liga Saudí | Al Taawoun vs Abha | Goles | Más de 2.5 | 51% | Baja | casas + modelo | — |
+| Thu 03 Dec 08:45 | Liga Saudí | Al Taawoun vs Abha | Ganador | Al Taawoun | 52% | Baja | casas + modelo | — |
+| Thu 03 Dec 08:45 | Liga Saudí | Al Taawoun vs Abha | Doble oportunidad | Al Taawoun o empate | 78% | Alta | casas + modelo | — |
+| Thu 03 Dec 08:45 | Liga Saudí | Al Taawoun vs Abha | Goles | Menos de 2.5 | 50% | Baja | casas + modelo | — |
 | Thu 03 Dec 08:45 | Liga Saudí | Al Taawoun vs Abha | Goles (línea segura) | Más de 1.5 | 71% | Alta | modelo | — |
 | Thu 03 Dec 08:45 | Liga Saudí | Al Taawoun vs Abha | Ambos anotan | No | 53% | Baja | modelo | — |
-| Thu 03 Dec 11:30 | Liga Saudí | Al Hilal vs Al Diriyah | Ganador | Al Hilal | 85% | Alta | casas + modelo | — |
+| Thu 03 Dec 11:30 | Liga Saudí | Al Hilal vs Al Diriyah | Ganador | Al Hilal | 86% | Alta | casas + modelo | — |
 | Thu 03 Dec 11:30 | Liga Saudí | Al Hilal vs Al Diriyah | Doble oportunidad | Al Hilal o empate | 95% | Alta | casas + modelo | — |
 | Thu 03 Dec 11:30 | Liga Saudí | Al Hilal vs Al Diriyah | Goles | Más de 2.5 | 66% | Media | modelo | — |
 | Thu 03 Dec 11:30 | Liga Saudí | Al Hilal vs Al Diriyah | Goles (línea segura) | Más de 1.5 | 88% | Alta | modelo | — |
@@ -253,8 +253,8 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Thu 03 Dec 14:00 | Premier League | Tottenham vs Fulham | Goles | Menos de 2.5 | 51% | Baja | modelo | — |
 | Thu 03 Dec 14:00 | Premier League | Tottenham vs Fulham | Goles (línea segura) | Más de 1.5 | 74% | Alta | modelo | — |
 | Thu 03 Dec 14:00 | Premier League | Tottenham vs Fulham | Ambos anotan | Sí | 52% | Baja | modelo | — |
-| Thu 03 Dec 14:00 | Coppa Italia | Juventus vs Sassuolo | Ganador | Juventus | 76% | Alta | casas + modelo | — |
-| Thu 03 Dec 14:00 | Coppa Italia | Juventus vs Sassuolo | Doble oportunidad | Juventus o empate | 91% | Alta | casas + modelo | — |
+| Thu 03 Dec 14:00 | Coppa Italia | Juventus vs Sassuolo | Ganador | Juventus | 73% | Alta | casas + modelo | — |
+| Thu 03 Dec 14:00 | Coppa Italia | Juventus vs Sassuolo | Doble oportunidad | Juventus o empate | 89% | Alta | casas + modelo | — |
 | Thu 03 Dec 14:00 | Coppa Italia | Juventus vs Sassuolo | Goles | Más de 2.5 | 68% | Media | modelo | — |
 | Thu 03 Dec 14:00 | Coppa Italia | Juventus vs Sassuolo | Goles (línea segura) | Más de 1.5 | 86% | Alta | modelo | — |
 | Thu 03 Dec 14:00 | Coppa Italia | Juventus vs Sassuolo | Ambos anotan | Sí | 64% | Media | modelo | — |
@@ -291,7 +291,7 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Thu 03 Dec 23:00 | NBA | Philadelphia 76ers en Atlanta Hawks | Hándicap | Philadelphia 76ers gana por más de 2.5 | 50% | Baja | casas | 49¢ |
 | Thu 03 Dec 23:00 | NBA | Philadelphia 76ers en Atlanta Hawks | Total de puntos | Menos de 228.5 | 52% | Baja | casas | 54¢ |
 | Thu 03 Dec 23:00 | NBA | Philadelphia 76ers en Atlanta Hawks | Puntos (línea segura) | Más de 214.5 | 77% | Alta | casas | 78¢ |
-| Fri 04 Dec 06:40 | Liga Saudí | Neom SC vs Al Kholood | Ganador | Neom SC | 61% | Media | casas + modelo | — |
+| Fri 04 Dec 06:40 | Liga Saudí | Neom SC vs Al Kholood | Ganador | Neom SC | 62% | Media | casas + modelo | — |
 | Fri 04 Dec 06:40 | Liga Saudí | Neom SC vs Al Kholood | Doble oportunidad | Neom SC o empate | 83% | Alta | casas + modelo | — |
 | Fri 04 Dec 06:40 | Liga Saudí | Neom SC vs Al Kholood | Goles | Más de 2.5 | 56% | Media | casas + modelo | — |
 | Fri 04 Dec 06:40 | Liga Saudí | Neom SC vs Al Kholood | Goles (línea segura) | Más de 1.5 | 79% | Alta | modelo | — |
