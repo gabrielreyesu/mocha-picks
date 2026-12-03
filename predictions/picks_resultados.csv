@@ -3199,3 +3199,93 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-02,liga,401933719,Goles,Más de 2.5,0.5366,casas + modelo,1
 2026-12-02,liga,401933719,Goles (línea segura),Más de 1.5,0.7935,modelo,1
 2026-12-02,liga,401933719,Ambos anotan,Sí,0.6239,modelo,1
+2026-12-02,nba,401910076,Ganador,Detroit Pistons,0.5895,Kalshi + casas + modelo,1
+2026-12-02,nba,401910076,Hándicap,Detroit Pistons gana por más de 3.5,0.5,casas,1
+2026-12-02,nba,401910076,Total de puntos,Menos de 216.5,0.5223,casas,1
+2026-12-02,nba,401910076,Puntos (línea segura),Más de 202.5,0.7662,casas,0
+2026-12-02,nba,401910078,Ganador,Boston Celtics,0.8389,Kalshi + casas + modelo,1
+2026-12-02,nba,401910078,Hándicap,Boston Celtics gana por más de 12.5,0.5,casas,0
+2026-12-02,nba,401910078,Hándicap seguro,Boston Celtics gana por más de 4.5,0.7248,casas,1
+2026-12-02,nba,401910078,Total de puntos,Más de 204.5,0.5,casas,0
+2026-12-02,nba,401910078,Puntos (línea segura),Más de 190.5,0.7829,casas,1
+2026-12-02,liga,401841342,Ganador,Vasco da Gama,0.6888,casas + modelo,1
+2026-12-02,liga,401841342,Doble oportunidad,Vasco da Gama o empate,0.8707,casas + modelo,1
+2026-12-02,liga,401841342,Goles,Más de 2.5,0.6218,casas + modelo,1
+2026-12-02,liga,401841342,Goles (línea segura),Más de 1.5,0.7847,modelo,1
+2026-12-02,liga,401841342,Ambos anotan,Sí,0.526,modelo,0
+2026-12-02,liga,401841341,Ganador,Flamengo,0.931,casas + modelo,0
+2026-12-02,liga,401841341,Doble oportunidad,Flamengo o empate,0.9789,casas + modelo,1
+2026-12-02,liga,401841341,Goles,Más de 2.5,0.7383,modelo,0
+2026-12-02,liga,401841341,Goles (línea segura),Más de 1.5,0.8862,modelo,0
+2026-12-02,liga,401841341,Ambos anotan,No,0.5938,modelo,1
+2026-12-02,liga,401841340,Ganador,Cruzeiro,0.5308,casas + modelo,1
+2026-12-02,liga,401841340,Doble oportunidad,Cruzeiro o Internacional (no empate),0.772,casas + modelo,1
+2026-12-02,liga,401841340,Goles,Más de 2.5,0.578,modelo,1
+2026-12-02,liga,401841340,Goles (línea segura),Más de 1.5,0.8233,modelo,1
+2026-12-02,liga,401841340,Ambos anotan,Sí,0.5439,modelo,1
+2026-12-02,liga,401841339,Ganador,Bahia,0.4726,casas + modelo,1
+2026-12-02,liga,401841339,Doble oportunidad,Bahia o Atlético-MG (no empate),0.7475,casas + modelo,1
+2026-12-02,liga,401841339,Goles,Menos de 2.5,0.514,modelo,0
+2026-12-02,liga,401841339,Goles (línea segura),Más de 1.5,0.7202,modelo,1
+2026-12-02,liga,401841339,Ambos anotan,Sí,0.5368,modelo,1
+2026-12-02,liga,401841344,Ganador,Red Bull Bragantino,0.565,casas + modelo,1
+2026-12-02,liga,401841344,Doble oportunidad,Red Bull Bragantino o empate,0.7877,casas + modelo,1
+2026-12-02,liga,401841344,Goles,Menos de 2.5,0.5027,modelo,0
+2026-12-02,liga,401841344,Goles (línea segura),Más de 1.5,0.7166,modelo,1
+2026-12-02,liga,401841344,Ambos anotan,Sí,0.5515,modelo,1
+2026-12-02,liga,401841346,Ganador,Santos,0.5817,casas + modelo,1
+2026-12-02,liga,401841346,Doble oportunidad,Santos o empate,0.8026,casas + modelo,1
+2026-12-02,liga,401841346,Goles,Menos de 2.5,0.5115,modelo,0
+2026-12-02,liga,401841346,Goles (línea segura),Más de 1.5,0.759,modelo,1
+2026-12-02,liga,401841346,Ambos anotan,Sí,0.5082,modelo,0
+2026-12-02,liga,401841347,Ganador,Grêmio,0.5093,casas + modelo,1
+2026-12-02,liga,401841347,Doble oportunidad,Grêmio o empate,0.769,casas + modelo,1
+2026-12-02,liga,401841347,Goles,Menos de 2.5,0.5012,casas + modelo,1
+2026-12-02,liga,401841347,Goles (línea segura),Más de 1.5,0.7093,modelo,0
+2026-12-02,liga,401841347,Ambos anotan,No,0.5004,modelo,1
+2026-12-02,liga,401841338,Ganador,Athletico-PR,0.6491,casas + modelo,0
+2026-12-02,liga,401841338,Doble oportunidad,Athletico-PR o empate,0.864,casas + modelo,1
+2026-12-02,liga,401841338,Goles,Más de 2.5,0.5059,casas + modelo,0
+2026-12-02,liga,401841338,Goles (línea segura),Más de 1.5,0.7644,modelo,1
+2026-12-02,liga,401841338,Ambos anotan,Sí,0.5571,modelo,1
+2026-12-02,liga,401841343,Ganador,Palmeiras,0.5189,casas + modelo,0
+2026-12-02,liga,401841343,Doble oportunidad,Palmeiras o Coritiba (no empate),0.7644,casas + modelo,0
+2026-12-02,liga,401841343,Goles,Más de 2.5,0.5777,casas + modelo,0
+2026-12-02,liga,401841343,Goles (línea segura),Más de 1.5,0.7846,modelo,1
+2026-12-02,liga,401841343,Ambos anotan,No,0.5231,modelo,0
+2026-12-02,liga,401841345,Ganador,Corinthians,0.5433,casas + modelo,1
+2026-12-02,liga,401841345,Doble oportunidad,Corinthians o empate,0.805,casas + modelo,1
+2026-12-02,liga,401841345,Goles,Menos de 2.5,0.5503,casas + modelo,0
+2026-12-02,liga,401841345,Goles (línea segura),Más de 1.5,0.7522,modelo,1
+2026-12-02,liga,401841345,Ambos anotan,Sí,0.5355,modelo,0
+2026-12-02,nba,401910082,Ganador,Oklahoma City Thunder,0.8232,Kalshi + casas + modelo,0
+2026-12-02,nba,401910082,Hándicap,Oklahoma City Thunder gana por más de 12.5,0.5,casas,0
+2026-12-02,nba,401910082,Hándicap seguro,Oklahoma City Thunder gana por más de 4.5,0.7248,casas,0
+2026-12-02,nba,401910082,Total de puntos,Más de 223.5,0.5,casas,1
+2026-12-02,nba,401910082,Puntos (línea segura),Más de 209.5,0.7829,casas,1
+2026-12-02,nba,401910081,Ganador,Los Angeles Lakers,0.7604,Kalshi + casas + modelo,1
+2026-12-02,nba,401910081,Hándicap,Los Angeles Lakers gana por más de 8.5,0.5,casas,0
+2026-12-02,nba,401910081,Total de puntos,Más de 230.5,0.5,casas,1
+2026-12-02,nba,401910081,Puntos (línea segura),Más de 216.5,0.7829,casas,1
+2026-12-02,nba,401910079,Ganador,Orlando Magic,0.5041,Kalshi + casas + modelo,1
+2026-12-02,nba,401910079,Hándicap,Dallas Mavericks gana por más de 1.5,0.5,casas,0
+2026-12-02,nba,401910079,Total de puntos,Más de 218.5,0.5,casas,0
+2026-12-02,nba,401910079,Puntos (línea segura),Más de 204.5,0.7829,casas,0
+2026-12-02,nba,401910080,Ganador,New York Knicks,0.6751,Kalshi + casas + modelo,0
+2026-12-02,nba,401910080,Hándicap,New York Knicks gana por más de 5.5,0.5,casas,0
+2026-12-02,nba,401910080,Total de puntos,Más de 221.5,0.5,casas,0
+2026-12-02,nba,401910080,Puntos (línea segura),Más de 207.5,0.7829,casas,1
+2026-12-02,liga,401933735,Ganador,LAFC,0.39,casas + modelo,0
+2026-12-02,liga,401933735,Doble oportunidad,St. Louis CITY SC o LAFC (no empate),0.7239,casas + modelo,1
+2026-12-02,liga,401933735,Goles,Más de 2.5,0.5261,casas + modelo,0
+2026-12-02,liga,401933735,Goles (línea segura),Más de 1.5,0.8252,modelo,0
+2026-12-02,liga,401933735,Ambos anotan,Sí,0.5923,modelo,0
+2026-12-02,nba,401910083,Ganador,Phoenix Suns,0.7565,Kalshi + casas + modelo,1
+2026-12-02,nba,401910083,Hándicap,Phoenix Suns gana por más de 8.5,0.5,casas,1
+2026-12-02,nba,401910083,Total de puntos,Más de 221.5,0.5,casas,0
+2026-12-02,nba,401910083,Puntos (línea segura),Más de 207.5,0.7829,casas,1
+2026-12-02,liga,401931984,Ganador,Toluca,0.4292,casas + modelo,1
+2026-12-02,liga,401931984,Doble oportunidad,Toluca o Cruz Azul (no empate),0.7528,casas + modelo,1
+2026-12-02,liga,401931984,Goles,Más de 2.5,0.5609,casas + modelo,1
+2026-12-02,liga,401931984,Goles (línea segura),Más de 1.5,0.8398,modelo,1
+2026-12-02,liga,401931984,Ambos anotan,Sí,0.6485,modelo,1
