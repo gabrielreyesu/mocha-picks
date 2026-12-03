@@ -1,4 +1,4 @@
-# Mocha Picks — predicciones actualizadas 03 Dec 2026 16:33 (hora Chicago)
+# Mocha Picks — predicciones actualizadas 03 Dec 2026 17:50 (hora Chicago)
 
 📱 **Versión para el teléfono:** https://gabrielreyesu.github.io/mocha-picks/ (tarjetas, filtros por deporte y día, buscador).
 
@@ -19,7 +19,7 @@
 |---|---|---|---|---|---|---|---|---|---|
 | Thu 03 Dec 18:00 | Indiana Pacers en Atlanta Hawks | Atlanta Hawks | 78% | 68% | 68% | 68% | 9.0 pts | 231 pts | 4 / 4 |
 | Thu 03 Dec 18:30 | Washington Wizards en Miami Heat | Miami Heat | 81% | 80% | 80% | 79% | 10.7 pts | 236 pts | 0 / 4 |
-| Thu 03 Dec 19:00 | Cleveland Cavaliers en Chicago Bulls | Cleveland Cavaliers | 56% | 60% | 62% | 62% | 1.8 pts | 240 pts | 2 / 3 |
+| Thu 03 Dec 19:00 | Cleveland Cavaliers en Chicago Bulls | Cleveland Cavaliers | 56% | 62% | 62% | 62% | 1.8 pts | 240 pts | 2 / 3 |
 | Thu 03 Dec 19:00 | Toronto Raptors en San Antonio Spurs | San Antonio Spurs | 83% | 90% | 88% | 86% | 12.0 pts | 225 pts | 3 / 5 |
 | Thu 03 Dec 21:00 | Utah Jazz en Portland Trail Blazers | Portland Trail Blazers | 84% | 78% | 78% | 78% | 11.9 pts | 224 pts | 5 / 4 |
 | Thu 03 Dec 23:00 | Philadelphia 76ers en Atlanta Hawks | Atlanta Hawks | 55% | 50% | 48% | 48% | 1.5 pts | 230 pts | 4 / 6 |
@@ -237,14 +237,14 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Thu 03 Dec 18:00 | NBA | Indiana Pacers en Atlanta Hawks | Total de puntos | Más de 227.5 | 50% | Baja | casas | 50¢ |
 | Thu 03 Dec 18:00 | NBA | Indiana Pacers en Atlanta Hawks | Puntos (línea segura) | Más de 213.5 | 78% | Alta | casas | 80¢ |
 | Thu 03 Dec 18:30 | NBA | Washington Wizards en Miami Heat | Ganador | Miami Heat | 80% | Alta | Kalshi + casas + modelo | 80¢ |
-| Thu 03 Dec 18:30 | NBA | Washington Wizards en Miami Heat | Hándicap | Miami Heat gana por más de 10.5 | 50% | Baja | casas | 50¢ |
-| Thu 03 Dec 18:30 | NBA | Washington Wizards en Miami Heat | Hándicap seguro | Miami Heat gana por más de 2.5 | 72% | Alta | casas | 76¢ |
-| Thu 03 Dec 18:30 | NBA | Washington Wizards en Miami Heat | Total de puntos | Más de 231.5 | 50% | Baja | casas | 48¢ |
-| Thu 03 Dec 18:30 | NBA | Washington Wizards en Miami Heat | Puntos (línea segura) | Más de 217.5 | 78% | Alta | casas | 78¢ |
+| Thu 03 Dec 18:30 | NBA | Washington Wizards en Miami Heat | Hándicap | Miami Heat gana por más de 10.5 | 50% | Baja | casas | 48¢ |
+| Thu 03 Dec 18:30 | NBA | Washington Wizards en Miami Heat | Hándicap seguro | Miami Heat gana por más de 2.5 | 72% | Alta | casas | 74¢ |
+| Thu 03 Dec 18:30 | NBA | Washington Wizards en Miami Heat | Total de puntos | Menos de 233.5 | 52% | Baja | casas | 56¢ |
+| Thu 03 Dec 18:30 | NBA | Washington Wizards en Miami Heat | Puntos (línea segura) | Más de 219.5 | 77% | Alta | casas | 75¢ |
 | Thu 03 Dec 19:00 | NBA | Cleveland Cavaliers en Chicago Bulls | Ganador | Cleveland Cavaliers | 63% | Media | Kalshi + casas + modelo | 62¢ |
-| Thu 03 Dec 19:00 | NBA | Cleveland Cavaliers en Chicago Bulls | Hándicap | Cleveland Cavaliers gana por más de 4.5 | 50% | Baja | casas | 48¢ |
-| Thu 03 Dec 19:00 | NBA | Cleveland Cavaliers en Chicago Bulls | Total de puntos | Menos de 236.5 | 52% | Baja | casas | 54¢ |
-| Thu 03 Dec 19:00 | NBA | Cleveland Cavaliers en Chicago Bulls | Puntos (línea segura) | Más de 222.5 | 77% | Alta | casas | 78¢ |
+| Thu 03 Dec 19:00 | NBA | Cleveland Cavaliers en Chicago Bulls | Hándicap | Cleveland Cavaliers gana por más de 4.5 | 50% | Baja | casas | 50¢ |
+| Thu 03 Dec 19:00 | NBA | Cleveland Cavaliers en Chicago Bulls | Total de puntos | Más de 236.5 | 50% | Baja | casas | 50¢ |
+| Thu 03 Dec 19:00 | NBA | Cleveland Cavaliers en Chicago Bulls | Puntos (línea segura) | Más de 222.5 | 78% | Alta | casas | 78¢ |
 | Thu 03 Dec 19:00 | NBA | Toronto Raptors en San Antonio Spurs | Ganador | San Antonio Spurs | 89% | Alta | Kalshi + casas + modelo | 90¢ |
 | Thu 03 Dec 19:00 | NBA | Toronto Raptors en San Antonio Spurs | Hándicap | San Antonio Spurs gana por más de 15.5 | 50% | Baja | casas | 52¢ |
 | Thu 03 Dec 19:00 | NBA | Toronto Raptors en San Antonio Spurs | Hándicap seguro | San Antonio Spurs gana por más de 7.5 | 72% | Alta | casas | 76¢ |
@@ -253,9 +253,9 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Thu 03 Dec 19:15 | NFL | Kansas City Chiefs en Los Angeles Rams | Ganador | Los Angeles Rams | 55% | Baja | modelo | — |
 | Thu 03 Dec 21:00 | NBA | Utah Jazz en Portland Trail Blazers | Ganador | Portland Trail Blazers | 79% | Alta | Kalshi + casas + modelo | 78¢ |
 | Thu 03 Dec 21:00 | NBA | Utah Jazz en Portland Trail Blazers | Hándicap | Portland Trail Blazers gana por más de 10.5 | 50% | Baja | casas | 50¢ |
-| Thu 03 Dec 21:00 | NBA | Utah Jazz en Portland Trail Blazers | Hándicap seguro | Portland Trail Blazers gana por más de 1.5 | 75% | Alta | casas | 78¢ |
-| Thu 03 Dec 21:00 | NBA | Utah Jazz en Portland Trail Blazers | Total de puntos | Menos de 226.5 | 52% | Baja | casas | 52¢ |
-| Thu 03 Dec 21:00 | NBA | Utah Jazz en Portland Trail Blazers | Puntos (línea segura) | Más de 212.5 | 77% | Alta | casas | 78¢ |
+| Thu 03 Dec 21:00 | NBA | Utah Jazz en Portland Trail Blazers | Hándicap seguro | Portland Trail Blazers gana por más de 1.5 | 75% | Alta | casas | 76¢ |
+| Thu 03 Dec 21:00 | NBA | Utah Jazz en Portland Trail Blazers | Total de puntos | Más de 226.5 | 50% | Baja | casas | 50¢ |
+| Thu 03 Dec 21:00 | NBA | Utah Jazz en Portland Trail Blazers | Puntos (línea segura) | Más de 212.5 | 78% | Alta | casas | 78¢ |
 | Thu 03 Dec 21:00 | Liga MX | Monterrey vs Guadalajara | Ganador | Guadalajara | 38% | Baja | casas + modelo | — |
 | Thu 03 Dec 21:00 | Liga MX | Monterrey vs Guadalajara | Doble oportunidad | Monterrey o Guadalajara (no empate) | 72% | Alta | casas + modelo | — |
 | Thu 03 Dec 21:00 | Liga MX | Monterrey vs Guadalajara | Goles | Menos de 2.5 | 56% | Media | casas + modelo | — |
