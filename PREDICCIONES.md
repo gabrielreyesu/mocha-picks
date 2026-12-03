@@ -1,4 +1,4 @@
-# Mocha Picks — predicciones actualizadas 03 Dec 2026 10:55 (hora Chicago)
+# Mocha Picks — predicciones actualizadas 03 Dec 2026 11:40 (hora Chicago)
 
 📱 **Versión para el teléfono:** https://gabrielreyesu.github.io/mocha-picks/ (tarjetas, filtros por deporte y día, buscador).
 
@@ -233,18 +233,13 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 
 | Hora (Chicago) | Competición | Partido | Mercado | Pick | Probabilidad | Confianza | Fuente | Kalshi |
 |---|---|---|---|---|---|---|---|---|
-| Thu 03 Dec 11:30 | Liga Saudí | Al Hilal vs Al Diriyah | Ganador | Al Hilal | 86% | Alta | casas + modelo | — |
-| Thu 03 Dec 11:30 | Liga Saudí | Al Hilal vs Al Diriyah | Doble oportunidad | Al Hilal o empate | 95% | Alta | casas + modelo | — |
-| Thu 03 Dec 11:30 | Liga Saudí | Al Hilal vs Al Diriyah | Goles | Más de 2.5 | 66% | Media | modelo | — |
-| Thu 03 Dec 11:30 | Liga Saudí | Al Hilal vs Al Diriyah | Goles (línea segura) | Más de 1.5 | 88% | Alta | modelo | — |
-| Thu 03 Dec 11:30 | Liga Saudí | Al Hilal vs Al Diriyah | Ambos anotan | No | 54% | Baja | modelo | — |
 | Thu 03 Dec 14:00 | Premier League | Tottenham vs Fulham | Ganador | Tottenham | 39% | Baja | modelo | 7¢ |
 | Thu 03 Dec 14:00 | Premier League | Tottenham vs Fulham | Doble oportunidad | Tottenham o Fulham (no empate) | 73% | Alta | modelo | — |
 | Thu 03 Dec 14:00 | Premier League | Tottenham vs Fulham | Goles | Menos de 2.5 | 51% | Baja | modelo | — |
 | Thu 03 Dec 14:00 | Premier League | Tottenham vs Fulham | Goles (línea segura) | Más de 1.5 | 74% | Alta | modelo | — |
 | Thu 03 Dec 14:00 | Premier League | Tottenham vs Fulham | Ambos anotan | Sí | 52% | Baja | modelo | — |
-| Thu 03 Dec 14:00 | Coppa Italia | Juventus vs Sassuolo | Ganador | Juventus | 74% | Alta | casas + modelo | — |
-| Thu 03 Dec 14:00 | Coppa Italia | Juventus vs Sassuolo | Doble oportunidad | Juventus o empate | 89% | Alta | casas + modelo | — |
+| Thu 03 Dec 14:00 | Coppa Italia | Juventus vs Sassuolo | Ganador | Juventus | 75% | Alta | casas + modelo | — |
+| Thu 03 Dec 14:00 | Coppa Italia | Juventus vs Sassuolo | Doble oportunidad | Juventus o empate | 90% | Alta | casas + modelo | — |
 | Thu 03 Dec 14:00 | Coppa Italia | Juventus vs Sassuolo | Goles | Más de 2.5 | 68% | Media | modelo | — |
 | Thu 03 Dec 14:00 | Coppa Italia | Juventus vs Sassuolo | Goles (línea segura) | Más de 1.5 | 86% | Alta | modelo | — |
 | Thu 03 Dec 14:00 | Coppa Italia | Juventus vs Sassuolo | Ambos anotan | Sí | 64% | Media | modelo | — |
@@ -302,7 +297,7 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Fri 04 Dec 11:00 | Superliga de Turquía | Galatasaray vs Caykur Rizespor | Goles (línea segura) | Más de 1.5 | 85% | Alta | modelo | — |
 | Fri 04 Dec 11:00 | Superliga de Turquía | Galatasaray vs Caykur Rizespor | Ambos anotan | Sí | 53% | Baja | modelo | — |
 | Fri 04 Dec 11:30 | 2. Bundesliga | Energie Cottbus vs VfL Osnabruck | Ganador | Energie Cottbus | 38% | Baja | casas + modelo | — |
-| Fri 04 Dec 11:30 | 2. Bundesliga | Energie Cottbus vs VfL Osnabruck | Doble oportunidad | Energie Cottbus o VfL Osnabruck (no empate) | 73% | Alta | casas + modelo | — |
+| Fri 04 Dec 11:30 | 2. Bundesliga | Energie Cottbus vs VfL Osnabruck | Doble oportunidad | Energie Cottbus o VfL Osnabruck (no empate) | 74% | Alta | casas + modelo | — |
 | Fri 04 Dec 11:30 | 2. Bundesliga | Energie Cottbus vs VfL Osnabruck | Goles | Más de 2.5 | 58% | Media | casas + modelo | — |
 | Fri 04 Dec 11:30 | 2. Bundesliga | Energie Cottbus vs VfL Osnabruck | Goles (línea segura) | Más de 1.5 | 76% | Alta | modelo | — |
 | Fri 04 Dec 11:30 | 2. Bundesliga | Energie Cottbus vs VfL Osnabruck | Ambos anotan | Sí | 57% | Media | modelo | — |
