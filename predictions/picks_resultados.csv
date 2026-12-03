@@ -3313,3 +3313,13 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-03,liga,401900867,Goles,Más de 2.5,0.6558,modelo,1
 2026-12-03,liga,401900867,Goles (línea segura),Más de 1.5,0.8751,modelo,1
 2026-12-03,liga,401900867,Ambos anotan,No,0.5356,modelo,1
+2026-12-03,liga,560662,Ganador,Tottenham,0.3859,modelo,0
+2026-12-03,liga,560662,Doble oportunidad,Tottenham o Fulham (no empate),0.7333,modelo,0
+2026-12-03,liga,560662,Goles,Menos de 2.5,0.5127,modelo,1
+2026-12-03,liga,560662,Goles (línea segura),Más de 1.5,0.7406,modelo,1
+2026-12-03,liga,560662,Ambos anotan,Sí,0.5174,modelo,1
+2026-12-03,club,401912261,Ganador,Juventus,0.7507,casas + modelo,1
+2026-12-03,club,401912261,Doble oportunidad,Juventus o empate,0.9005,casas + modelo,1
+2026-12-03,club,401912261,Goles,Más de 2.5,0.6817,modelo,1
+2026-12-03,club,401912261,Goles (línea segura),Más de 1.5,0.8632,modelo,1
+2026-12-03,club,401912261,Ambos anotan,Sí,0.6428,modelo,1
