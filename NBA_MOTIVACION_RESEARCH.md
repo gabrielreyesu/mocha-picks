@@ -55,3 +55,33 @@ está disponible. Aquí se prueba si queda algo más: el esfuerzo.
   - la brecha con el mercado antes y después.
 
 Si no pasa, se documenta como resultado negativo en `FACTORES.md`.
+
+## Resultados
+
+Una sola ejecución (03/12/2026), `python -m kalshi_lineup.nba_motivacion`. Hay 1.493 partidos con algún equipo
+eliminado o clasificado.
+
+| Comparación | Ventana | n | Mejora log loss | IC95% por fecha |
+|---|---|---|---|---|
+| Base + alineación + motivación frente a base + alineación | Desarrollo | 7.413 | −0,0000 | [−0,0006; +0,0006] |
+| **Base + alineación + motivación frente a base + alineación** | **Confirmación** | 2.894 | **+0,0001** | [−0,0007; +0,0008] ❌ |
+| (descriptivo) solo partidos con algo decidido | Confirmación | 289 | +0,0016 | [−0,0059; +0,0087] |
+| (descriptivo) mercado + motivación frente a mercado recalibrado | Confirmación | — | −0,0006 | [−0,0009; −0,0002] (empeora) |
+
+Brier: 0,2051 → 0,2052. ECE: 0,021 → 0,023. Acierto: 67,2% → 67,1%.
+
+**Brecha con el mercado en confirmación** (n = 2.893): mercado 0,5802; modelo con alineaciones 0,5951; con motivación
+0,5950. La brecha sigue en 0,015.
+
+**Conclusión (resultado negativo).**
+- Saber si un equipo ya está eliminado o clasificado no mejora el modelo propio.
+- La dirección es la esperada en los partidos con algo decidido, pero el efecto es demasiado pequeño para
+  distinguirlo del azar.
+- La parte medible de la motivación (que las estrellas descansan) ya la recoge la variable de alineaciones.
+- Frente al mercado empeora: el mercado ya lo tiene en cuenta.
+- **No entra en sombra.**
+- Se repite lo de las ligas de fútbol (`STAKES_RESEARCH.md`).
+
+**Lectura para el modelo propio NBA.** Con alineaciones, la brecha es de 0,015 y está repartida por toda la
+temporada, sin un hueco concreto. El paso más importante ya está en marcha: activar las alineaciones, cuya sombra va
+por 148 de 200 con +0,024 [+0,007; +0,038].
