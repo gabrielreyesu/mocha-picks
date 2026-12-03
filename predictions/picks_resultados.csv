@@ -3308,3 +3308,8 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-03,liga,401900864,Goles,Menos de 2.5,0.5019,casas + modelo,0
 2026-12-03,liga,401900864,Goles (línea segura),Más de 1.5,0.7125,modelo,1
 2026-12-03,liga,401900864,Ambos anotan,No,0.529,modelo,0
+2026-12-03,liga,401900867,Ganador,Al Hilal,0.8587,casas + modelo,1
+2026-12-03,liga,401900867,Doble oportunidad,Al Hilal o empate,0.9519,casas + modelo,1
+2026-12-03,liga,401900867,Goles,Más de 2.5,0.6558,modelo,1
+2026-12-03,liga,401900867,Goles (línea segura),Más de 1.5,0.8751,modelo,1
+2026-12-03,liga,401900867,Ambos anotan,No,0.5356,modelo,1
