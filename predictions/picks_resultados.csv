@@ -3190,3 +3190,12 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-02,liga,560671,Ambos anotan,Sí,0.5354,modelo,0
 2026-12-02,club,401936421,Ganador,Mallorca,0.5326,casas + modelo,0
 2026-12-02,club,401936421,Doble oportunidad,Mallorca o empate,0.7835,casas + modelo,1
+2026-12-02,nba,401910077,Ganador,Denver Nuggets,0.7346,Kalshi + casas + modelo,0
+2026-12-02,nba,401910077,Hándicap,Denver Nuggets gana por más de 8.5,0.5,casas,0
+2026-12-02,nba,401910077,Total de puntos,Más de 228.5,0.5,casas,0
+2026-12-02,nba,401910077,Puntos (línea segura),Más de 214.5,0.7829,casas,1
+2026-12-02,liga,401933719,Ganador,Philadelphia Union,0.4208,casas + modelo,0
+2026-12-02,liga,401933719,Doble oportunidad,New England Revolution o Philadelphia Union (no empate),0.7336,casas + modelo,1
+2026-12-02,liga,401933719,Goles,Más de 2.5,0.5366,casas + modelo,1
+2026-12-02,liga,401933719,Goles (línea segura),Más de 1.5,0.7935,modelo,1
+2026-12-02,liga,401933719,Ambos anotan,Sí,0.6239,modelo,1
