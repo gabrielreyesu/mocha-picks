@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import json
+import sys
 from collections import defaultdict, deque
 from pathlib import Path
 
@@ -47,7 +48,7 @@ def main():
     for s in [x for x in sorted(sc["season"].unique()) if x >= DEV[0]]:
         tr, te = sc[sc["season"] < s], sc[sc["season"] == s]
         b, v = Soccer1X2().fit(tr), Soccer1X2(num_cols=NUM_1X2 + EXTRA).fit(tr)
-        rec = te[["date", "season", "y"] + [f"mkt_{c}" for c in CLASSES] + EXTRA].copy()
+        rec = te[["date", "season", "competition", "y"] + [f"mkt_{c}" for c in CLASSES] + EXTRA].copy()
         rec[["b_A", "b_D", "b_H"]] = b.predict_proba(te); rec[["v_A", "v_D", "v_H"]] = v.predict_proba(te)
         rows.append(rec)
     r = pd.concat(rows)
@@ -61,6 +62,10 @@ def main():
                      "brier_localia": round(float(((P(x, "v") - np.eye(3)[y]) ** 2).sum(1).mean()), 5),
                      "acierto_base": round(float((P(x, "b").argmax(1) == y).mean()), 4),
                      "acierto_localia": round(float((P(x, "v").argmax(1) == y).mean()), 4)}
+    if "--por-liga" in sys.argv:              # DESGLOSE_LIGAS.md: mismas predicciones, agrupadas por liga
+        from kalshi_lineup.desglose import por_liga
+        yy = r["y"].to_numpy(); cf = (r["season"] > DEV[1]).to_numpy()
+        res["por_liga"] = por_liga(_ll(P(r, "b"), yy), _ll(P(r, "v"), yy), r["date"], r["competition"], ~cf, cf)
     c = res["confirmacion"]
     pasa = c["mejora"]["ic95_inf"] > 0 and c["ece_localia"] <= c["ece_base"] + 0.005
     m = sc.dropna(subset=[f"mkt_{c}" for c in CLASSES]).copy()
