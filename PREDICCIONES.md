@@ -1,4 +1,4 @@
-# Mocha Picks — predicciones actualizadas 4 dic 2026 15:45 (hora Chicago)
+# Mocha Picks — predicciones actualizadas 4 dic 2026 16:58 (hora Chicago)
 
 📱 **Versión para el teléfono:** https://gabrielreyesu.github.io/mocha-picks/ (tarjetas, filtros por deporte y día, buscador).
 
@@ -257,11 +257,11 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 |---|---|---|---|---|---|---|---|---|
 | vie 4 dic 18:00 | NBA | Philadelphia 76ers en Atlanta Hawks | Ganador | Philadelphia 76ers | 52% | Baja | Kalshi + casas + modelo | 52¢ |
 | vie 4 dic 18:00 | NBA | Philadelphia 76ers en Atlanta Hawks | Hándicap | Philadelphia 76ers gana por más de 1.5 | 50% | Baja | casas | 48¢ |
-| vie 4 dic 18:00 | NBA | Philadelphia 76ers en Atlanta Hawks | Total de puntos | Más de 226.5 | 50% | Baja | casas | 50¢ |
-| vie 4 dic 18:00 | NBA | Philadelphia 76ers en Atlanta Hawks | Puntos (línea segura) | Más de 212.5 | 78% | Alta | casas | 80¢ |
+| vie 4 dic 18:00 | NBA | Philadelphia 76ers en Atlanta Hawks | Total de puntos | Más de 226.5 | 50% | Baja | casas | 48¢ |
+| vie 4 dic 18:00 | NBA | Philadelphia 76ers en Atlanta Hawks | Puntos (línea segura) | Más de 212.5 | 78% | Alta | casas | 79¢ |
 | vie 4 dic 20:30 | NBA | San Antonio Spurs en Dallas Mavericks | Ganador | San Antonio Spurs | 76% | Alta | Kalshi + casas + modelo | 74¢ |
-| vie 4 dic 20:30 | NBA | San Antonio Spurs en Dallas Mavericks | Hándicap | San Antonio Spurs gana por más de 8.5 | 50% | Baja | casas | 51¢ |
-| vie 4 dic 20:30 | NBA | San Antonio Spurs en Dallas Mavericks | Total de puntos | Más de 224.5 | 50% | Baja | casas | 50¢ |
+| vie 4 dic 20:30 | NBA | San Antonio Spurs en Dallas Mavericks | Hándicap | San Antonio Spurs gana por más de 8.5 | 50% | Baja | casas | 52¢ |
+| vie 4 dic 20:30 | NBA | San Antonio Spurs en Dallas Mavericks | Total de puntos | Más de 224.5 | 50% | Baja | casas | 51¢ |
 | vie 4 dic 20:30 | NBA | San Antonio Spurs en Dallas Mavericks | Puntos (línea segura) | Más de 210.5 | 78% | Alta | casas | 80¢ |
 | sáb 5 dic 04:30 | Superliga de Turquía | Konyaspor vs Gaziantep FK | Ganador | Konyaspor | 51% | Baja | casas + modelo | — |
 | sáb 5 dic 04:30 | Superliga de Turquía | Konyaspor vs Gaziantep FK | Doble oportunidad | Konyaspor o empate | 77% | Alta | casas + modelo | — |
@@ -683,4 +683,9 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | sáb 5 dic 21:00 | Liga MX | Cruz Azul vs Toluca | Goles | Más de 2.5 | 64% | Media | modelo | — |
 | sáb 5 dic 21:00 | Liga MX | Cruz Azul vs Toluca | Goles (línea segura) | Más de 1.5 | 84% | Alta | modelo | — |
 | sáb 5 dic 21:00 | Liga MX | Cruz Azul vs Toluca | Ambos anotan | Sí | 64% | Media | modelo | — |
+| dom 6 dic 04:30 | Superliga de Turquía | Erzurum BB vs Kocaelispor | Ganador | Kocaelispor | 36% | Baja | casas + modelo | — |
+| dom 6 dic 04:30 | Superliga de Turquía | Erzurum BB vs Kocaelispor | Doble oportunidad | Erzurum BB o Kocaelispor (no empate) | 69% | Media | casas + modelo | — |
+| dom 6 dic 04:30 | Superliga de Turquía | Erzurum BB vs Kocaelispor | Goles | Menos de 2.5 | 59% | Media | casas + modelo | — |
+| dom 6 dic 04:30 | Superliga de Turquía | Erzurum BB vs Kocaelispor | Goles (línea segura) | Más de 1.5 | 70% | Media | modelo | — |
+| dom 6 dic 04:30 | Superliga de Turquía | Erzurum BB vs Kocaelispor | Ambos anotan | No | 51% | Baja | modelo | — |
 
