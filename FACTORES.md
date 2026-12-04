@@ -35,7 +35,8 @@ Estados: ✅ en producción · 🟡 aporta al modelo / en sombra · ⚪ no concl
 | Factor | Deporte | Estado | Resultado | Dónde |
 |---|---|---|---|---|
 | Localía | todos | ✅ | En los modelos base | motores |
-| Sede neutral inferida | selecciones | ⚪ | Pocos partidos; repetir tras torneos | `research/intl-neutral-venues` |
+| Sede real (ESPN no marca el campo neutral; se deduce del país de la sede) | selecciones | 🟡 | +0,0050 [+0,0001; +0,0097]; brecha −7,5%. Pendiente de autorización para producción | `SEDE_RESEARCH.md` |
+| Sede real | copas europeas | ⚪ | +0,0017 [−0,0020; +0,0052]: solo cambia el 4% de partidos; repetir con más finales | `SEDE_RESEARCH.md` |
 | Qué se juega cada equipo (clasificación) | ligas | ⚪ | +0,0003, no significativo; aviso informativo | `STAKES_RESEARCH.md` |
 | Qué se juega cada equipo | Nations League | ❌ | Sin efecto | `STAKES_RESEARCH.md` |
 | Racha / forma reciente | todos | ✅/❌ | En el modelo base; variantes extra solo ayudan en NCAA y selecciones | `reports/variables_extra*.txt` |
