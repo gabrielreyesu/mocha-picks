@@ -83,6 +83,103 @@ def rest(past: pd.DataFrame, kick: pd.Timestamp) -> dict | None:
             "d": r["t"].strftime("%Y-%m-%d")}
 
 
+DEAD = {"STATUS_CANCELED", "STATUS_POSTPONED", "STATUS_ABANDONED", "STATUS_SUSPENDED", "STATUS_FORFEIT"}
+
+
+def siguiente(events: list, team: str, kick: pd.Timestamp) -> dict | None:
+    """Próximo partido del equipo DESPUÉS de este (el calendario se conoce antes del inicio: no es una fuga)."""
+    lim = kick + pd.Timedelta(hours=1)
+    for e in events:                                               # events está ordenado por fecha
+        if team not in (e["h"]["id"], e["a"]["id"]) or e.get("status") in DEAD:
+            continue
+        t = pd.Timestamp(e["t"])
+        if t <= lim:
+            continue
+        me, op = ("h", "a") if e["h"]["id"] == team else ("a", "h")
+        return {"dias": int((t - kick).total_seconds() // 86400), "rival": e[op].get("n", ""), "c": e.get("code"),
+                "ha": "L" if me == "h" else "V", "d": t.strftime("%Y-%m-%d")}
+    return None
+
+
+def carga(past: pd.DataFrame, kick: pd.Timestamp, days=7) -> int:
+    """Partidos jugados en los últimos `days` días antes de este."""
+    return int((past["t"] >= kick - pd.Timedelta(days=days)).sum()) if len(past) else 0
+
+
+def _line(x: pd.Series) -> float | None:
+    """Línea «tipo casa» cerca de la mediana: x,5 por debajo de la mediana redondeada."""
+    x = pd.to_numeric(x, errors="coerce").dropna()
+    return None if len(x) < 20 else float(np.round(x.median()) - 0.5)
+
+
+def _f(v: float) -> str:
+    return f"{v:.1f}".replace(".", ",")
+
+
+def habitos(season: pd.DataFrame, hid: str, aid: str, soccer=True) -> dict | None:
+    """Cuántas veces pasó cada cosa esta temporada (todas y como local / visitante), al estilo «pasó de 11 tiros en 3
+    de 14 partidos». Líneas fijas o cerca de la mediana de la competición."""
+    if season.empty:
+        return None
+    s = season.assign(tot=season["gf"] + season["ga"])
+    if soccer:
+        ls, lc = _line(s["sh_f"]) if "sh_f" in s else None, _line(s["car_f"]) if "car_f" in s else None
+        defs = [("o25", "Más de 2,5 goles en el partido", lambda d: d["tot"] > 2.5),
+                ("btts", "Marcan los dos", lambda d: (d["gf"] > 0) & (d["ga"] > 0)),
+                ("marca", "Marca al menos un gol", lambda d: d["gf"] > 0),
+                ("cero", "Deja la portería a cero", lambda d: d["ga"] == 0)]
+        if ls is not None:
+            defs += [("shf", f"Más de {_f(ls)} remates a favor", lambda d: d["sh_f"] > ls, "sh_f"),
+                     ("sha", f"Más de {_f(ls)} remates concedidos", lambda d: d["sh_a"] > ls, "sh_a")]
+        if "cor_f" in s:
+            defs += [("cor", "Más de 9,5 córners en el partido", lambda d: (d["cor_f"] + d["cor_a"]) > 9.5, "cor_f")]
+        if lc is not None:
+            defs += [("car", f"Más de {_f(lc)} tarjetas propias", lambda d: d["car_f"] > lc, "car_f")]
+    else:
+        lt, lp = _line(s["tot"]), _line(s["gf"])
+        defs = []
+        if lt is not None:
+            defs += [("tot", f"Más de {_f(lt)} puntos en el partido", lambda d: d["tot"] > lt),
+                     ("pf", f"Anota más de {_f(lp)}", lambda d: d["gf"] > lp),
+                     ("pa", f"Recibe más de {_f(lp)}", lambda d: d["ga"] > lp)]
+        defs += [("w10", "Gana por más de 10", lambda d: (d["gf"] - d["ga"]) > 10),
+                 ("l10", "Pierde por más de 10", lambda d: (d["ga"] - d["gf"]) > 10)]
+    out = {"items": []}
+    for k, team, venue in (("h", hid, "L"), ("a", aid, "V")):
+        out[k] = {}
+    for d in defs:
+        key, label, fn = d[0], d[1], d[2]
+        col = d[3] if len(d) > 3 else None
+        row = {"k": key, "lab": label}
+        for k, team, venue in (("h", hid, "L"), ("a", aid, "V")):
+            t = s[s["team"] == team]
+            if col:
+                t = t[t[col].notna()]
+            v = t[t["ha"] == venue]
+            row[k] = [int(fn(t).sum()), int(len(t)), int(fn(v).sum()), int(len(v))] if len(t) else None
+        if row["h"] or row["a"]:
+            out["items"].append(row)
+    return out if out["items"] else None
+
+
+def datos_habitos(hab: dict | None, name_h: str, name_a: str, min_n=6) -> list:
+    """Los hábitos más marcados (≥ 80% o ≤ 20% en casa / fuera, con al menos `min_n` partidos), en frases."""
+    if not hab:
+        return []
+    out = []
+    for it in hab["items"]:
+        for k, name, sede in (("h", name_h, "en casa"), ("a", name_a, "fuera")):
+            r = it.get(k)
+            if not r or r[3] < min_n:
+                continue
+            x, n = r[2], r[3]
+            share = x / n
+            tag = " (siempre)" if x == n else (" (nunca)" if x == 0 else "")
+            if share >= 0.8 or share <= 0.2:
+                out.append((abs(share - 0.5), f"{name} {sede}: «{it['lab']}» en {x} de {n} partidos{tag}."))
+    return [t for _, t in sorted(out, key=lambda z: -z[0])[:5]]
+
+
 def scorers(events: list, team: str, code: str, start, kick) -> list:
     c = Counter()
     for e in events:
@@ -123,7 +220,9 @@ def previa(rows: pd.DataFrame, events: list, hid: str, aid: str, kick, code: str
     kick = kick if kick.tzinfo else kick.tz_localize("UTC")
     past = rows[rows["t"] < kick]
     th, ta = past[past["team"] == hid], past[past["team"] == aid]
-    out = {"comp": comp_name, "descanso": {"h": rest(th, kick), "a": rest(ta, kick)}}
+    out = {"comp": comp_name, "descanso": {"h": rest(th, kick), "a": rest(ta, kick)},
+           "siguiente": {"h": siguiente(events, hid, kick), "a": siguiente(events, aid, kick)},
+           "carga7": {"h": carga(th, kick), "a": carga(ta, kick)}}
     if not code:
         return out
     start = season_start(kick, code)
@@ -155,4 +254,6 @@ def previa(rows: pd.DataFrame, events: list, hid: str, aid: str, kick, code: str
             out["tabla"]["n"] = int(len(tb))
     name = lambda t: (th if t == hid else ta)["name"].iloc[-1] if len(th if t == hid else ta) else ""
     out["datos"] = datos(name(hid), name(aid), rk, n_teams, metrics, hid, aid, comp_name)
+    out["habitos"] = habitos(season, hid, aid, soccer)
+    out["datos_hab"] = datos_habitos(out["habitos"], name(hid), name(aid))
     return out
