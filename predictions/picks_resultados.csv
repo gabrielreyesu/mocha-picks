@@ -3353,3 +3353,8 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-04,liga,401900866,Goles,Más de 2.5,0.5261,modelo,1
 2026-12-04,liga,401900866,Goles (línea segura),Más de 1.5,0.7749,modelo,1
 2026-12-04,liga,401900866,Ambos anotan,Sí,0.5511,modelo,1
+2026-12-04,liga,401900869,Ganador,Al Ahli,0.809,casas + modelo,1
+2026-12-04,liga,401900869,Doble oportunidad,Al Ahli o empate,0.9228,casas + modelo,1
+2026-12-04,liga,401900869,Goles,Más de 2.5,0.7027,modelo,1
+2026-12-04,liga,401900869,Goles (línea segura),Más de 1.5,0.888,modelo,1
+2026-12-04,liga,401900869,Ambos anotan,Sí,0.5648,modelo,1
