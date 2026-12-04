@@ -6,6 +6,9 @@ no hay mercado) y frente al **mercado** (Kalshi/casas: la vara más alta, porque
 
 Estados: ✅ en producción · 🟡 aporta al modelo / en sombra · ⚪ no concluyente · ❌ descartado · ⏳ pendiente.
 
+**❌ solo si** hay suficientes partidos, el extremo superior del IC95% está por debajo de +0,002 y se revisó también
+por liga o competición. Si no, ⚪ y se vuelve a probar (`AUDITORIA_DESCARTES.md`, 04/12/2026).
+
 ## Mercados y combinación
 | Factor | Deporte | Estado | Resultado | Dónde |
 |---|---|---|---|---|
@@ -15,7 +18,7 @@ Estados: ✅ en producción · 🟡 aporta al modelo / en sombra · ⚪ no concl
 | Pick final combinado Kalshi + casas + modelo | fútbol | ✅ | +0,0147 [+0,0054; +0,0240] en 1.794 partidos (acierto 55,5% → 57,1%); ligas +0,0168 vs modelo; selecciones +0,0205; copas empata | `KALSHI_BENCHMARK.md` |
 | Polymarket | NBA/NFL | ⏳ | Se guarda junto a cada pick final (`poly_H` en final_shadow.csv) para entrenar el combinador cuando haya ~200 partidos | `final_shadow.py` |
 | Línea de goles de las casas (más/menos de 2,5) + modelo | fútbol | ✅ | Empata con las casas (+0,0001); mejora al modelo solo +0,0113 [0,0079; 0,0145] en 7.769 partidos; picks de goles en copas y selecciones | `goals_bench.py` |
-| Movimiento del precio de Kalshi (T-24 h → T-60 min) | NBA/NFL | ❌ | NBA −0,0001 [−0,0020; +0,0021]; NFL −0,0012: el precio final ya lo incluye | `KALSHI_BENCHMARK.md` |
+| Movimiento del precio de Kalshi (T-24 h → T-60 min) | NBA/NFL | ⚪ | NBA −0,0001 [−0,0020; +0,0021]; NFL −0,0012: el precio final ya lo incluye — **Auditoría 04/12: no concluyente** (NBA: extremo superior +0,0021 (≥ +0,002); NFL sin IC) | `KALSHI_BENCHMARK.md` |
 
 ## Jugadores
 | Factor | Deporte | Estado | Resultado | Dónde |
@@ -23,13 +26,13 @@ Estados: ✅ en producción · 🟡 aporta al modelo / en sombra · ⚪ no concl
 | Jugadores disponibles (lesiones) | NBA | 🟡 | Backtest −0,0098 log loss; sombra en curso; no supera a Kalshi ni aporta en el combinador (peso −0,15) | `LINEUP_RESEARCH.md` |
 | Quarterback titular | NFL | 🟡 | Backtest −0,0133; sombra en curso; ≈ Kalshi. En el combinador sube el peso del modelo a 0,44 y mejora el pick +0,0014 [−0,0035; +0,0062] (no significativo, 246 partidos): activar si la sombra lo confirma | `LINEUP_RESEARCH.md` |
 | Once titular (continuidad) | copas | 🟡 | Backtest −0,0030 (débil); sombra en curso | `LINEUP_RESEARCH.md` |
-| Once titular | selecciones | ❌ | Sin efecto | `LINEUP_RESEARCH.md` |
-| Once titular (continuidad) | 5 grandes ligas | ❌ | Modelo +0,0011 [−0,0004; +0,0026], ECE empeora; frente a casas −0,0001 (nada) | `XI_LIGAS_RESEARCH.md` |
+| Once titular | selecciones | ⚪ | Sin efecto — **Auditoría 04/12: no concluyente** (sin IC publicado) | `LINEUP_RESEARCH.md` |
+| Once titular (continuidad) | 5 grandes ligas | ⚪ | Modelo +0,0011 [−0,0004; +0,0026], ECE empeora; frente a casas −0,0001 (nada) — **Auditoría 04/12: no concluyente** (extremo superior +0,0026) | `XI_LIGAS_RESEARCH.md` |
 | Empate ajustado por liga | ligas | ❌ | Confirmación −0,00001 [−0,00045; +0,00044]; el modelo ya acierta el % de empates | `EMPATES_RESEARCH.md` |
 | Suspensiones (tarjetas) | fútbol | ⏳ | — | — |
 | Valor individual de jugador (no solo presencia) | fútbol | ⏳ | — | — |
 | Descanso / back-to-back | NBA | ✅ | En el modelo base | `engine.py` |
-| Viajes, husos horarios y reloj del visitante | NBA/NFL | ❌ | NBA −0,0002 (vs mercado −0,0004); NFL −0,0005: el descanso ya está en el modelo y el mercado lo incorpora | `TRAVEL_RESEARCH.md` |
+| Viajes, husos horarios y reloj del visitante | NBA/NFL | ⚪ | NBA −0,0002 (vs mercado −0,0004); NFL −0,0005: el descanso ya está en el modelo y el mercado lo incorpora — **Auditoría 04/12: no concluyente** (NBA ❌ se mantiene ([−0,0010; +0,0006]); NFL ⚪: [−0,0046; +0,0037], muestra pequeña) | `TRAVEL_RESEARCH.md` |
 
 ## Contexto del partido
 | Factor | Deporte | Estado | Resultado | Dónde |
@@ -40,10 +43,10 @@ Estados: ✅ en producción · 🟡 aporta al modelo / en sombra · ⚪ no concl
 | Qué se juega cada equipo | Nations League | ❌ | Sin efecto | `STAKES_RESEARCH.md` |
 | Racha / forma reciente | todos | ✅/❌ | En el modelo base; variantes extra solo ayudan en NCAA y selecciones | `reports/variables_extra*.txt` |
 | Bloque del modelo de fútbol (Elo, goles, descanso, carga 21 días, H2H, casa/fuera, puntos últimos 5) **frente a las casas 1X2** | fútbol | ❌ | −0,0012 [−0,0023; −0,0001] en 5.200 partidos: empeora; el mercado ya lo incorpora | `market_residual_soccer.py` |
-| Todo el bloque del modelo (Elo, descanso, back-to-back, forma, racha, H2H, casa/fuera, carga) **frente al mercado** | NBA/NFL | ❌ | NBA −0,0006 [−0,0017; +0,0006] (2.816); NFL −0,0007 [−0,0059; +0,0046] (704): el mercado ya lo incorpora todo | `market_residual.py` |
+| Todo el bloque del modelo (Elo, descanso, back-to-back, forma, racha, H2H, casa/fuera, carga) **frente al mercado** | NBA/NFL | ⚪ | NBA −0,0006 [−0,0017; +0,0006] (2.816); NFL −0,0007 [−0,0059; +0,0046] (704): el mercado ya lo incorpora todo — **Auditoría 04/12: no concluyente** (NBA ❌ se mantiene; NFL ⚪: extremo superior +0,0046) | `market_residual.py` |
 | Enfrentamientos directos | todos | ✅/❌ | Solo aporta en selecciones (activo) | `kalshi_intl/model.py` |
 | Clima (viento, lluvia, frío) | NFL | ⚪ | Totales +1,47 [−0,13; +3,14] puntos² frente a solo corregir el sesgo (no significativo); con viento fuerte la línea ya se ajusta; ganador empeora. Probar frente a la línea de apertura | `WEATHER_RESEARCH.md` |
-| Hora del partido / zona horaria (reloj biológico del visitante) | NBA/NFL | ❌ | Incluido en la prueba de viajes (variante B) | `TRAVEL_RESEARCH.md` |
+| Hora del partido / zona horaria (reloj biológico del visitante) | NBA/NFL | ⚪ | Incluido en la prueba de viajes (variante B) — **Auditoría 04/12: no concluyente** (NFL ⚪ (igual que viajes)) | `TRAVEL_RESEARCH.md` |
 | Árbitros (tendencia del trío) | NBA | ⚪ | Totales +0,50 [−0,30; +1,31] puntos² (misma dirección en desarrollo); ganador sin efecto. Repetir con más temporadas | `REFEREES_RESEARCH.md` |
 | Árbitros (tendencia del trío) | NFL | ⚪ | Totales: desarrollo −0,22, confirmación +0,58 (signo inestable); ganador sin efecto | `REFEREES_RESEARCH.md` |
 | Árbitro principal | fútbol | ❌ | Goles +0,0002 [−0,0001; +0,0005], local +0,0001 (3.396 partidos): el mercado ya lo incorpora | `REFEREES_RESEARCH.md` |
@@ -56,7 +59,7 @@ Estados: ✅ en producción · 🟡 aporta al modelo / en sombra · ⚪ no concl
 | Cuotas de The Odds API para copas y ligas nuevas | fútbol | ⏳ | Conectado; se activa con el secreto ODDS_API_KEY | `kalshi_intl/odds_api.py` |
 | Eliminatorias con prórroga = empate a 90' (copas europeas y selecciones) | fútbol | ✅ | Revisado: 2% de partidos afectados; el modelo sigue pasando (ECE 0,028/0,030); etiquetas corregidas en aciertos y evaluación | `CORRECCION_90MIN.md` |
 | Suspensiones (rojas y 5.ª amarilla) frente a las casas | fútbol | ❌ | -0.0000 [-0.0003; +0.0003] en 5,477 partidos: el mercado ya las incorpora | `SUSPENSIONES_RESEARCH.md` |
-| Ponderar casas (por casa) frente a la mediana | NBA/NFL | ❌ | NBA -0.0011, NFL -0.0010 (IC con 0). Lo que importa es el momento: la cuota de cierre gana a la de apertura | `CASAS_RESEARCH.md` |
+| Ponderar casas (por casa) frente a la mediana | NBA/NFL | ⚪ | NBA -0.0011, NFL -0.0010 (IC con 0). Lo que importa es el momento: la cuota de cierre gana a la de apertura — **Auditoría 04/12: no concluyente** (NBA ❌ se mantiene; NFL ⚪: [−0,0047; +0,0024]) | `CASAS_RESEARCH.md` |
 | Precios tomados justo antes del partido (flujo prepartido) | todos | ⏳ | Activado: foto cada 30 min en las 2,5 h previas; se medirá frente a la foto diaria | `.github/workflows/prepartido.yml` |
 | Eficiencia ofensiva/defensiva y ritmo (box score) en el modelo | NBA | ❌ | Confirmación +0.0005 [-0.0001; +0.0012]: el Elo y la forma ya lo recogen | `EFICIENCIA_RESEARCH.md` |
 | Tiros y tiros a puerta (promedio exponencial) en el modelo | fútbol | 🟡 sombra | Confirmación +0.0050 [+0.0037; +0.0062] en 17,254 partidos; brecha con las casas −18%; frente al mercado no aporta | `TIROS_RESEARCH.md` |
@@ -66,9 +69,9 @@ Estados: ✅ en producción · 🟡 aporta al modelo / en sombra · ⚪ no concl
 | Calidad del once (valoración de cada titular por el residuo del Elo de su equipo) en las 5 grandes | fútbol | ❌ | Confirmación −0,0002 [−0,0007; +0,0004] encima de los tiros; calidad absoluta +0,0001; frente a casas nada; con solo resultados la valoración individual es ruido | `CALIDAD_ONCE_RESEARCH.md` |
 | Escala logit de Poisson/DC para los favoritos claros (5 grandes) | fútbol | ❌ | El modelo se queda corto con favoritos de >75% (0,774 frente a 0,802 de las casas y 0,848 real), pero no es por la escala: −0,0001 [−0,0003; +0,0001]; es falta de información | `EXTREMOS_RESEARCH.md` |
 | Recalibración sin fugas del modelo en copas europeas | fútbol | ✅ propuesto | Confirmación +0,0025 [+0,0004; +0,0044], ECE 0,039 → 0,026, brecha −9% (en desarrollo −0,0002); activación propuesta en PR con autorización del dueño (04/12/2026) | `RECALIBRAR_INTL_RESEARCH.md` |
-| Recalibración sin fugas del modelo en selecciones | fútbol | ❌ | Confirmación +0,0004 [−0,0050; +0,0057]; el exceso de seguridad era de temporadas anteriores | `RECALIBRAR_INTL_RESEARCH.md` |
+| Recalibración sin fugas del modelo en selecciones | fútbol | ⚪ | Confirmación +0,0004 [−0,0050; +0,0057]; el exceso de seguridad era de temporadas anteriores — **Auditoría 04/12: no concluyente** (extremo superior +0,0057) | `RECALIBRAR_INTL_RESEARCH.md` |
 | Motivación de final de temporada (eliminados / ya clasificados) | NBA | ❌ | Confirmación +0,0001 [−0,0007; +0,0008] sobre modelo + alineación; frente al mercado empeora (−0,0006); los descansos ya los recoge la alineación | `NBA_MOTIVACION_RESEARCH.md` |
-| Tiros y tiros a puerta en copas europeas y selecciones | fútbol | ❌ | Copas −0,0007 [−0,0044; +0,0031]; selecciones −0,0005 [−0,0021; +0,0011]; frente a casas en copas empeora | `TIROS_COPAS_RESEARCH.md` |
+| Tiros y tiros a puerta en copas europeas y selecciones | fútbol | ⚪ | Copas −0,0007 [−0,0044; +0,0031]; selecciones −0,0005 [−0,0021; +0,0011]; frente a casas en copas empeora — **Auditoría 04/12: no concluyente** (selecciones ❌ se mantiene; copas ⚪: extremo superior +0,0031) | `TIROS_COPAS_RESEARCH.md` |
 | Proyección propia de jugadores (media de 10 partidos) junto a Kalshi | NBA | ❌ | Kalshi + proyección -0.0005 (IC con 0); la proyección sola es mucho peor (log loss 0.686 frente a 0.547) | `JUGADORES_RESEARCH.md` |
 | Modelo de jugadores NBA con minutos, ritmo y rival (idea 18) | NBA | ❌ | Frente a la media de 10: +0,012 [−0,005; +0,024]; brecha con Kalshi −0,111; combinado con Kalshi −0,0012 | `JUGADORES2_RESEARCH.md` |
 | Ventaja de local reciente por liga (post-COVID) | 5 grandes | ❌ | Confirmación −0,0005 [−0,0012; +0,0003]; el modelo ya la sigue con los goles medios de los últimos 300 partidos | `LOCALIA_RESEARCH.md` |
@@ -77,4 +80,4 @@ Estados: ✅ en producción · 🟡 aporta al modelo / en sombra · ⚪ no concl
 | Probabilidades de líneas de remates y remates a puerta (esperado de la página + binomial negativa) | fútbol | ✅ página | Confirmación frente a la media de la liga: remates +0,0110 [+0,0091; +0,0131], ECE 0,022; a puerta +0,0034 [+0,0018; +0,0052], ECE 0,017; sin cuotas históricas para comparar con casas; descriptivo, no entra en picks | `LINEAS_RESEARCH.md` |
 | Probabilidades de líneas de córners (mismo método) | fútbol | ❌ | Confirmación −0,0040 [−0,0057; −0,0023] frente a la media de la liga: los promedios de los equipos no predicen mejor; no se muestran | `LINEAS_RESEARCH.md` |
 | Líneas de remates: calibrador reciente + nivel de cada liga (365 días) | fútbol | ✅ página | Segunda prueba, confirmación 2025/26+: +0,0015 [+0,0001; +0,0028] frente al calibrador anterior, ECE 0,041 → 0,026 | `LINEAS_RESEARCH.md` |
-| Líneas de remates a puerta: mismo ajuste | fútbol | ❌ | +0,0011 [−0,0003; +0,0027]; aviso: desde 2025/26 ya no bate a la media de la liga, a revisar | `LINEAS_RESEARCH.md` |
+| Líneas de remates a puerta: mismo ajuste | fútbol | ⚪ | +0,0011 [−0,0003; +0,0027]; aviso: desde 2025/26 ya no bate a la media de la liga, a revisar — **Auditoría 04/12: no concluyente** (extremo superior +0,0027) | `LINEAS_RESEARCH.md` |
