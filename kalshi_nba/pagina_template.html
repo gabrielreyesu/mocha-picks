@@ -469,6 +469,17 @@ function formList(g, k) {
   return `<div class="games">${f.map(x => `<div class="gl"><i class="f${x.r}" style="font-style:normal;width:20px;height:20px;border-radius:5px;display:grid;place-items:center;font-size:10px;font-weight:800;color:#04110a">${x.r}</i>
     <div style="min-width:0"><div class="o">${x.ha === "L" ? "vs" : x.ha === "V" ? "en" : "vs"} ${esc(x.o)}</div><div class="m">${esc(x.d)} · ${esc(CN(x.c))}${x.ha === "N" ? " · neutral" : ""}</div></div><b>${esc(x.s)}</b></div>`).join("")}</div>`;
 }
+function histCard(g) {
+  const H = (g.st || {}).hist; if (!H || !H.n) return "";
+  const us = isUS(g), c = H.casa || {};
+  const ult = (H.ult || []).map(x => `<div class="gl"><span></span><div><div class="o">${x.loc ? esc(g.home) + " en casa" : esc(g.home) + " de visita"}</div><div class="m">${esc(x.d)} · ${esc(CN(x.c))}</div></div><b>${esc(x.s)}</b></div>`).join("");
+  return `<div class="card"><h4>Historial desde ${H.desde} · todas las competiciones</h4>
+    <div class="two2" style="grid-template-columns:${us ? "1fr 1fr" : "1fr auto 1fr"}"><div><b>${esc(g.home)}</b><div class="big">${H.w}<small> ${H.w === 1 ? "victoria" : "victorias"}</small></div></div>
+    ${us ? "" : `<div><b>Empates</b><div class="big">${H.d}</div></div>`}<div><b>${esc(g.away)}</b><div class="big">${H.l}<small> ${H.l === 1 ? "victoria" : "victorias"}</small></div></div></div>
+    <div class="lbl" style="margin-top:6px">${H.n} ${H.n === 1 ? "partido" : "partidos"} · media ${n1(H.gf)}-${n1(H.ga)}${c.n ? ` · ${esc(g.home)} como local: ${c.w} de ${c.n} ganados` : ""}${H.max && H.n >= 3 ? ` · mayor diferencia ${esc(H.max.s)} (${esc(H.max.d.slice(0, 4))})` : ""}</div>
+    <div class="games" style="margin-top:6px">${ult}</div>
+    ${us ? "" : `<div class="lbl">Prórroga y penales cuentan como empate.</div>`}</div>`;
+}
 function formTab(g) {
   const s = sides(g), st = g.st || {}, h2h = st.h2h || [];
   let h = `<div class="two"><div><div class="sec"><span class="sm">${badge(s.L, s.Lg)}</span>${esc(s.L)}</div>${formList(g, s.lk)}</div>
@@ -476,6 +487,7 @@ function formTab(g) {
   h += `<div class="sec">Enfrentamientos directos<span class="n">resultado de ${esc(g.home)}</span></div>`;
   h += h2h.length ? `<div class="games">${h2h.map(x => `<div class="gl"><span></span><div><div class="o">${x.ha === "L" ? esc(g.home) + " en casa" : x.ha === "V" ? esc(g.home) + " de visita" : "Sede neutral"}</div><div class="m">${esc(x.d)} · ${esc(CN(x.c))}</div></div><b>${esc(x.s)}</b></div>`).join("")}</div>`
     : `<div class="pre">Sin enfrentamientos en los datos recientes.</div>`;
+  h += histCard(g);
   const rec = st.rec;
   if (rec && (rec[0] || rec[1])) h += `<div class="pre">Récord de la temporada: ${esc(g.home)} ${esc(rec[0] || "—")} · ${esc(g.away)} ${esc(rec[1] || "—")}</div>`;
   return h;
@@ -629,6 +641,7 @@ function previaTab(g) {
       ${!us && x.ga_rk <= 3 ? `<div class="lbl" style="color:var(--good)">${x.ga_rk}.º menos goleado</div>` : ""}` : `<div class="lbl">—</div>`; };
     h += `<div class="card"><h4>Clasificación · ${esc(P.comp)}</h4><div class="two2"><div><b>${esc(name(s.lk))}</b>${tb(s.lk)}</div><div><b>${esc(name(s.rk))}</b>${tb(s.rk)}</div></div></div>`;
   }
+  h += histCard(g);
   if (L.u5 || R.u5) {
     const f5 = x => x && x.u5 ? `<div class="big">${x.u5_pts}<small> /${us ? x.u5.length + " victorias" : 3 * x.u5.length + " puntos"}</small></div>
       <div class="form" style="justify-content:flex-start">${x.u5.map(m => `<i class="f${m.r}" title="${esc(m.s + " vs " + m.o)}">${m.r}</i>`).join("")}</div>` : "";
