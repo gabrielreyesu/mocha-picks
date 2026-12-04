@@ -53,3 +53,35 @@ el diseño original calienta con el 40 % inicial, así que el «desarrollo» aqu
 | **Todas** | | −0,0000 [−0,0003; +0,0002] (5.568) |
 
 Ninguna liga cumple la regla y el conjunto queda muy por debajo de +0,002. El mercado ya descuenta las sanciones.
+
+### 3. Localía reciente (04/12/2026) — ❌ **firme**
+`python -m kalshi_soccer.localia --por-liga` (frente al modelo propio de las 5 grandes).
+
+| Liga | Desarrollo | Confirmación 2024/25+ (IC95 %) |
+|---|---|---|
+| Premier | −0,0002 (1.140) | +0,0002 [−0,0013; +0,0016] (890) |
+| LaLiga | −0,0023 (1.140) | −0,0012 [−0,0023; −0,0001] (901) |
+| Ligue 1 | +0,0005 (1.066) | −0,0009 [−0,0025; +0,0006] (720) |
+| Bundesliga | −0,0010 (918) | +0,0006 [−0,0016; +0,0030] (711) |
+| Serie A | +0,0008 (1.140) | −0,0010 [−0,0026; +0,0005] (890) |
+| **Todas** | | −0,0005 [−0,0012; +0,0002] (4.112) |
+
+Ninguna liga cumple la regla (en LaLiga incluso empeora con IC < 0) y el conjunto queda por debajo de +0,002.
+
+### 4. Elo por liga (04/12/2026) — ❌ **firme por la regla, con Serie A al límite**
+`python -m kalshi_soccer.elo_liga --por-liga` (k y ventaja local elegidos por liga, frente al Elo común).
+
+| Liga | Desarrollo | Confirmación 2024/25+ (IC95 %) |
+|---|---|---|
+| Premier | −0,0001 (1.140) | −0,0019 [−0,0039; +0,0000] (890) |
+| LaLiga | +0,0021 (1.140) | +0,0009 [−0,0021; +0,0042] (901) |
+| Ligue 1 | +0,0013 (1.066) | +0,0019 [−0,0021; +0,0057] (720) |
+| Bundesliga | −0,0028 (918) | −0,0022 [−0,0064; +0,0024] (711) |
+| Serie A | +0,0005 (1.140) | +0,0019 [−0,0001; +0,0039] (890) |
+| **Todas** | | +0,0001 [−0,0012; +0,0014] (4.112) |
+
+- Ninguna liga cumple la regla y el conjunto queda por debajo de +0,002, así que el ❌ queda firme tal como se
+  pre-registró.
+- Aviso honesto: en LaLiga, Ligue 1 y Serie A el signo es positivo en las dos etapas, y Serie A se queda a −0,0001
+  del IC > 0. Las ligas que empeoran (Premier, Bundesliga) tapan a las que mejoran. Se anota en `IDEAS.md` una prueba
+  nueva y pre-registrada: Elo propio **solo** en LaLiga, Ligue 1 y Serie A, en sombra durante 2026/27.
