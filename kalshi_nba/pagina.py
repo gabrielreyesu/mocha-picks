@@ -168,12 +168,13 @@ CASAS_LIGAS = "liga_casas.csv"          # fotos de las cuotas de las casas en li
 CASAS_COLS = ["match_id", "snapshot_utc", "eid", "mkt_H", "mkt_D", "mkt_A", "mkt_over", "n_books"]
 
 
-def _ligas_casas(r: pd.DataFrame, now, getter=None, path: Path | None = None) -> dict:
+def _ligas_casas(r: pd.DataFrame, now, getter=None, path: Path | None = None, *, clock=None) -> dict:
     """Cuotas de las casas (ESPN, mediana sin margen) para las 5 grandes ligas. El registro usa IDs de otra fuente;
     el evento de ESPN sale de stats.json (`eid`).
     - Partido por empezar: se descargan, y si cambiaron se apuntan en predictions/liga_casas.csv.
     - Partido empezado: solo la última foto apuntada ANTES del inicio (nunca cuotas en vivo).
     Solo se escribe con la hora real (no en simulaciones ni pruebas con otra fecha)."""
+    clock = clock or (lambda: pd.Timestamp.now(tz="UTC"))
     path = path or P / CASAS_LIGAS
     hist = pd.read_csv(path) if path.exists() else pd.DataFrame(columns=CASAS_COLS)
     hist["_t"] = pd.to_datetime(hist["snapshot_utc"], utc=True, format="ISO8601")
@@ -202,25 +203,28 @@ def _ligas_casas(r: pd.DataFrame, now, getter=None, path: Path | None = None) ->
     def one(j):
         mid, code, eid = j
         try:
-            return mid, eid, consensus((getter(f"https://sports.core.api.espn.com/v2/sports/soccer/leagues/{code}/events/{eid}/competitions/{eid}/odds") or {}).get("items", []))
+            payload = getter(f"https://sports.core.api.espn.com/v2/sports/soccer/leagues/{code}/events/{eid}/competitions/{eid}/odds")
         except Exception:  # noqa: BLE001 - sin cuotas si ESPN falla
-            return mid, eid, {}
+            return mid, eid, None, {}
+        received = clock()
+        odds = consensus((payload or {}).get("items", [])) if received < kick[mid] else {}
+        return mid, eid, received, odds
     from concurrent.futures import ThreadPoolExecutor
     with ThreadPoolExecutor(8) as ex:
         fresh = list(ex.map(one, jobs))
     out = {m: d for m, d in last.items() if d and kick[m] <= now}      # empezados: la última foto previa
     new = []
-    for mid, eid, o in fresh:
+    for mid, eid, received, o in fresh:
         if not o:
             o = last.get(mid) or {}                                       # ESPN sin cuotas ahora: la última apuntada
         else:
             same = last.get(mid) and all(abs((last[mid].get(c) or 0) - (o.get(c) or 0)) < 5e-4 for c in ("mkt_H", "mkt_D", "mkt_A", "mkt_over"))
             if not same:
-                new.append({"match_id": mid, "snapshot_utc": pd.Timestamp.now(tz="UTC").isoformat(), "eid": eid,
+                new.append({"match_id": mid, "snapshot_utc": received.isoformat(), "eid": eid,
                             **{c: o.get(c) for c in CASAS_COLS[3:]}})
         if o:
             out[mid] = o
-    real = abs(now - pd.Timestamp.now(tz="UTC")) < pd.Timedelta(minutes=30)
+    real = abs(now - clock()) < pd.Timedelta(minutes=30)
     if new and real:
         path.parent.mkdir(parents=True, exist_ok=True)
         pd.DataFrame(new, columns=CASAS_COLS).to_csv(path, mode="a", header=not path.exists(), index=False)
