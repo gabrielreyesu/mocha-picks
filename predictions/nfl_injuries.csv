@@ -4987,3 +4987,281 @@ team_id,team,player,position,status,type,reported,day
 28,Washington Commanders,Antonio Williams,WR,Out,Knee - Meniscus,2026-12-02T17:42Z,2026-12-03
 28,Washington Commanders,Amik Robertson,CB,Questionable,Ankle,2026-12-01T12:33Z,2026-12-03
 28,Washington Commanders,Ale Kaho,LB,Questionable,Hamstring,2026-11-30T01:38Z,2026-12-03
+22,Arizona Cardinals,Harrison Wallace III,WR,Questionable,Quadriceps,2026-12-03T23:47Z,2026-12-04
+22,Arizona Cardinals,Jeremiyah Love,RB,Injured Reserve,Ankle,2026-12-03T23:43Z,2026-12-04
+22,Arizona Cardinals,Max Melton,CB,Questionable,Foot,2026-12-03T22:50Z,2026-12-04
+22,Arizona Cardinals,Zaven Collins,LB,Questionable,Groin,2026-12-03T20:51Z,2026-12-04
+22,Arizona Cardinals,Bam Knight,RB,Doubtful,Back,2026-12-03T20:26Z,2026-12-04
+22,Arizona Cardinals,Carson Beck,QB,Doubtful,Back,2026-12-03T20:07Z,2026-12-04
+22,Arizona Cardinals,Eku Leota,LB,Questionable,Ribs,2026-12-02T23:31Z,2026-12-04
+22,Arizona Cardinals,Jon Gaines II,G,Questionable,Ankle,2026-12-01T12:33Z,2026-12-04
+22,Arizona Cardinals,Cody Simon,LB,Out,Shoulder,2026-12-01T01:32Z,2026-12-04
+1,Atlanta Falcons,Zachariah Branch,WR,Questionable,Hamstring,2026-12-03T20:56Z,2026-12-04
+1,Atlanta Falcons,Jahan Dotson,WR,Questionable,Hamstring,2026-12-03T20:52Z,2026-12-04
+1,Atlanta Falcons,Cameron Thomas,DE,Questionable,Groin,2026-12-03T20:34Z,2026-12-04
+1,Atlanta Falcons,James Pearce Jr.,LB,Questionable,Back,2026-12-03T20:34Z,2026-12-04
+1,Atlanta Falcons,Kendal Daniels,LB,Questionable,Achilles,2026-12-03T20:34Z,2026-12-04
+1,Atlanta Falcons,DeMarcco Hellams,S,Questionable,Foot,2026-12-03T01:10Z,2026-12-04
+1,Atlanta Falcons,Matthew Bergeron,G,Questionable,Back,2026-12-01T12:33Z,2026-12-04
+1,Atlanta Falcons,Billy Bowman Jr.,CB,Questionable,Hamstring,2026-12-01T12:33Z,2026-12-04
+1,Atlanta Falcons,Delarrin Turner-Yell,S,Injured Reserve,Wrist,2026-12-01T01:27Z,2026-12-04
+33,Baltimore Ravens,Nnamdi Madubuike,DT,Out,Hamstring,2026-12-01T12:35Z,2026-12-04
+33,Baltimore Ravens,Olaivavega Ioane,G,Out,Hand,2026-12-01T12:35Z,2026-12-04
+33,Baltimore Ravens,Jaylinn Hawkins,S,Out,Knee,2026-12-01T12:34Z,2026-12-04
+33,Baltimore Ravens,Tyler Loop,PK,Injured Reserve,Groin,2026-12-01T00:28Z,2026-12-04
+33,Baltimore Ravens,Lamar Jackson,QB,Injured Reserve,Thumb,2026-11-30T20:50Z,2026-12-04
+2,Buffalo Bills,James Cook III,RB,Questionable,Illness,2026-12-03T20:03Z,2026-12-04
+2,Buffalo Bills,T.J. Sanders,DT,Questionable,Shoulder,2026-12-03T01:38Z,2026-12-04
+2,Buffalo Bills,Christian Benford,CB,Questionable,Groin,2026-12-03T01:32Z,2026-12-04
+2,Buffalo Bills,Joshua Palmer,WR,Injured Reserve,Hamstring,2026-12-02T19:21Z,2026-12-04
+29,Carolina Panthers,Tommy Tremble,TE,Questionable,Knee,2026-12-03T20:29Z,2026-12-04
+29,Carolina Panthers,Darren Waller,TE,Questionable,Knee,2026-12-03T20:11Z,2026-12-04
+29,Carolina Panthers,Rasheed Walker,OT,Questionable,Groin,2026-12-03T19:42Z,2026-12-04
+29,Carolina Panthers,Jaelan Phillips,LB,Questionable,Knee,2026-12-03T19:41Z,2026-12-04
+29,Carolina Panthers,Bobby Okereke,LB,Questionable,Foot,2026-12-03T00:18Z,2026-12-04
+29,Carolina Panthers,Monroe Freeling,OT,Questionable,Knee,2026-12-02T20:27Z,2026-12-04
+29,Carolina Panthers,Xavier Legette,WR,Injured Reserve,Knee,2026-12-02T19:59Z,2026-12-04
+29,Carolina Panthers,Jaycee Horn,CB,Injured Reserve,Quadriceps,2026-12-01T20:12Z,2026-12-04
+3,Chicago Bears,Kyler Gordon,CB,Questionable,Shoulder,2026-12-03T20:41Z,2026-12-04
+3,Chicago Bears,Darnell Wright,OT,Questionable,Calf,2026-12-03T20:36Z,2026-12-04
+3,Chicago Bears,Elijah Hicks,S,Questionable,Concussion,2026-12-03T02:56Z,2026-12-04
+3,Chicago Bears,Hayden Large,TE,Injured Reserve,Abdomen,2026-12-03T00:46Z,2026-12-04
+3,Chicago Bears,Coby Bryant,S,Injured Reserve,Knee,2026-12-01T18:51Z,2026-12-04
+3,Chicago Bears,Colston Loveland,TE,Out,Knee,2026-11-30T18:01Z,2026-12-04
+4,Cincinnati Bengals,Tee Higgins,WR,Questionable,Hamstring,2026-12-03T21:29Z,2026-12-04
+4,Cincinnati Bengals,B.J. Hill,DT,Questionable,Ankle,2026-12-02T21:29Z,2026-12-04
+4,Cincinnati Bengals,Oren Burks,LB,Injured Reserve,Groin,2026-11-21T19:53Z,2026-12-04
+5,Cleveland Browns,Jerry Jeudy,WR,Questionable,Hip,2026-12-04T00:29Z,2026-12-04
+5,Cleveland Browns,Mason Graham,DT,Questionable,Shoulder,2026-12-03T21:44Z,2026-12-04
+5,Cleveland Browns,KC Concepcion,WR,Questionable,Hamstring,2026-12-03T21:38Z,2026-12-04
+5,Cleveland Browns,Harold Fannin Jr.,TE,Questionable,Concussion,2026-12-03T21:33Z,2026-12-04
+5,Cleveland Browns,Malachi Corley,WR,Questionable,Quadriceps,2026-12-03T20:02Z,2026-12-04
+5,Cleveland Browns,Denzel Boston,WR,Questionable,Quadriceps,2026-12-03T18:28Z,2026-12-04
+5,Cleveland Browns,Elgton Jenkins,C,Questionable,Knee,2026-12-02T21:34Z,2026-12-04
+5,Cleveland Browns,Austin Barber,OT,Questionable,Knee,2026-12-02T21:33Z,2026-12-04
+5,Cleveland Browns,Deshaun Watson,QB,Injured Reserve,Knee - ACL,2026-12-01T20:57Z,2026-12-04
+5,Cleveland Browns,Derek Barnett,DE,Questionable,Hamstring,2026-12-01T12:33Z,2026-12-04
+6,Dallas Cowboys,Tyler Booker,G,Questionable,Ankle,2026-12-04T01:19Z,2026-12-04
+6,Dallas Cowboys,P.J. Locke,S,Questionable,Concussion,2026-12-04T01:15Z,2026-12-04
+6,Dallas Cowboys,Quinnen Williams,DT,Questionable,Oblique,2026-12-04T00:42Z,2026-12-04
+6,Dallas Cowboys,Jonathan Mingo,WR,Questionable,Ankle,2026-12-04T00:37Z,2026-12-04
+6,Dallas Cowboys,Malachi Lawrence,LB,Injured Reserve,Ankle,2026-12-04T00:33Z,2026-12-04
+6,Dallas Cowboys,Jake Ferguson,TE,Questionable,Knee,2026-12-03T22:06Z,2026-12-04
+6,Dallas Cowboys,KaVontae Turpin,WR,Questionable,Toe,2026-12-03T22:02Z,2026-12-04
+6,Dallas Cowboys,LT Overton,DT,Questionable,Shoulder,2026-12-03T22:00Z,2026-12-04
+6,Dallas Cowboys,T.J. Bass,G,Out,Knee,2026-12-03T02:33Z,2026-12-04
+7,Denver Broncos,RJ Harvey,RB,Injured Reserve,Knee,2026-12-02T23:50Z,2026-12-04
+7,Denver Broncos,Sai'vion Jones,DE,Injured Reserve,Hamstring,2026-11-27T02:24Z,2026-12-04
+7,Denver Broncos,Caleb Lohner,TE,Injured Reserve,Foot,2026-11-26T23:03Z,2026-12-04
+8,Detroit Lions,Derrick Moore,DE,Questionable,Ankle,2026-12-03T22:27Z,2026-12-04
+8,Detroit Lions,Malcolm Rodriguez,LB,Questionable,Ankle,2026-12-03T00:35Z,2026-12-04
+8,Detroit Lions,Isiah Pacheco,RB,Injured Reserve,Back,2026-12-02T21:14Z,2026-12-04
+8,Detroit Lions,Brian Branch,S,Questionable,Shoulder,2026-12-02T21:10Z,2026-12-04
+8,Detroit Lions,Tate Ratledge,G,Questionable,Knee,2026-12-02T21:08Z,2026-12-04
+8,Detroit Lions,DJ Wonnum,LB,Questionable,Back,2026-12-01T12:33Z,2026-12-04
+8,Detroit Lions,Ennis Rakestraw Jr.,CB,Questionable,Shoulder,2026-12-01T12:33Z,2026-12-04
+8,Detroit Lions,Jack Campbell,LB,Injured Reserve,Neck,2026-12-01T00:33Z,2026-12-04
+8,Detroit Lions,Skyler Gill-Howard,DT,Injured Reserve,Knee,2026-11-26T03:23Z,2026-12-04
+9,Green Bay Packers,Jonnu Smith,TE,Questionable,,2026-12-04T00:52Z,2026-12-04
+9,Green Bay Packers,Josh Jacobs,RB,Questionable,Finger,2026-12-03T22:28Z,2026-12-04
+9,Green Bay Packers,Keisean Nixon,CB,Questionable,Foot,2026-12-03T22:18Z,2026-12-04
+9,Green Bay Packers,Javon Bullard,S,Questionable,Neck,2026-12-03T22:16Z,2026-12-04
+9,Green Bay Packers,Matthew Golden,WR,Questionable,Ankle,2026-12-03T22:00Z,2026-12-04
+9,Green Bay Packers,Christian Watson,WR,Questionable,Concussion,2026-12-03T21:54Z,2026-12-04
+9,Green Bay Packers,Jonathan Ford,DT,Injured Reserve,Calf,2026-12-03T01:12Z,2026-12-04
+9,Green Bay Packers,Micah Parsons,DE,Questionable,Knee,2026-12-02T21:52Z,2026-12-04
+9,Green Bay Packers,Chris McClellan,DT,Questionable,Ankle,2026-12-02T21:52Z,2026-12-04
+9,Green Bay Packers,Kevin Zeitler,G,Questionable,Back,2026-12-02T21:51Z,2026-12-04
+9,Green Bay Packers,Lukas Van Ness,DE,Questionable,Toe,2026-12-02T21:51Z,2026-12-04
+9,Green Bay Packers,Zaire Franklin,LB,Questionable,Shin,2026-12-01T12:33Z,2026-12-04
+34,Houston Texans,Kayshon Boutte,WR,Questionable,Hip,2026-12-03T22:36Z,2026-12-04
+34,Houston Texans,David Montgomery,RB,Questionable,Foot,2026-12-03T21:49Z,2026-12-04
+34,Houston Texans,Marvin Harrison Jr.,WR,Questionable,Hamstring,2026-12-03T21:41Z,2026-12-04
+34,Houston Texans,Nikko Remigio,WR,Questionable,Concussion,2026-12-03T01:52Z,2026-12-04
+34,Houston Texans,Brevin Jordan,TE,Questionable,Finger,2026-12-02T23:01Z,2026-12-04
+34,Houston Texans,Jake Hummel,LB,Questionable,Abdomen,2026-12-02T22:54Z,2026-12-04
+34,Houston Texans,Danielle Hunter,DE,Doubtful,Hamstring,2026-12-02T20:49Z,2026-12-04
+34,Houston Texans,Azeez Al-Shaair,LB,Injured Reserve,Groin,2026-12-01T00:22Z,2026-12-04
+34,Houston Texans,Jake Hansen,LB,Questionable,Back,2026-11-29T19:43Z,2026-12-04
+11,Indianapolis Colts,Jerry Tillery,DT,Out,Calf,2026-12-01T12:40Z,2026-12-04
+11,Indianapolis Colts,Jalen Travis,OT,Out,Knee,2026-12-01T12:40Z,2026-12-04
+11,Indianapolis Colts,Charvarius Ward,CB,Out,Knee,2026-12-01T12:40Z,2026-12-04
+11,Indianapolis Colts,Will Mallory,TE,Out,Hamstring,2026-12-01T12:37Z,2026-12-04
+11,Indianapolis Colts,Seth McGowan,RB,Out,Hamstring,2026-12-01T12:37Z,2026-12-04
+11,Indianapolis Colts,Arden Key,DE,Questionable,Calf,2026-11-29T20:39Z,2026-12-04
+11,Indianapolis Colts,Caden Curry,LB,Injured Reserve,Wrist,2026-11-26T02:48Z,2026-12-04
+11,Indianapolis Colts,Alec Pierce,WR,Injured Reserve,Heel,2026-11-25T18:36Z,2026-12-04
+30,Jacksonville Jaguars,Jakobi Meyers,WR,Questionable,Ankle,2026-12-03T22:49Z,2026-12-04
+30,Jacksonville Jaguars,Parker Washington,WR,Questionable,Shoulder,2026-12-03T21:06Z,2026-12-04
+30,Jacksonville Jaguars,Bhayshul Tuten,RB,Questionable,Ankle,2026-12-03T21:03Z,2026-12-04
+30,Jacksonville Jaguars,Brenton Strange,TE,Questionable,Concussion,2026-12-03T17:46Z,2026-12-04
+30,Jacksonville Jaguars,Kaevon Merriweather,S,Questionable,Foot,2026-12-03T02:57Z,2026-12-04
+30,Jacksonville Jaguars,Wyatt Milum,G,Questionable,Concussion,2026-12-03T02:33Z,2026-12-04
+30,Jacksonville Jaguars,B.J. Green II,DE,Injured Reserve,Forearm,2026-12-03T02:29Z,2026-12-04
+30,Jacksonville Jaguars,Quintin Morris,TE,Questionable,Ankle,2026-12-03T00:41Z,2026-12-04
+30,Jacksonville Jaguars,Jarrian Jones,CB,Out,Knee - ACL,2026-12-03T00:10Z,2026-12-04
+30,Jacksonville Jaguars,Caleb Ransaw,S,Injured Reserve,Knee,2026-12-02T18:40Z,2026-12-04
+30,Jacksonville Jaguars,Walker Little,OT,Out,Knee,2026-11-30T15:00Z,2026-12-04
+12,Kansas City Chiefs,Joshua Ezeudu,G,Out,Foot,2026-12-04T00:20Z,2026-12-04
+12,Kansas City Chiefs,Harrison Butker,PK,Out,Coach's Decision,2026-12-04T00:18Z,2026-12-04
+12,Kansas City Chiefs,Peter Woods,DT,Out,Ankle,2026-12-04T00:16Z,2026-12-04
+12,Kansas City Chiefs,Garrett Nussmeier,QB,Out,Coach's Decision,2026-12-03T23:56Z,2026-12-04
+12,Kansas City Chiefs,Jaylon Moore,OT,Out,Ankle,2026-12-03T02:45Z,2026-12-04
+12,Kansas City Chiefs,Trey Smith,G,Out,Ankle,2026-12-03T02:40Z,2026-12-04
+12,Kansas City Chiefs,Omarr Norman-Lott,DT,Out,Knee,2026-12-03T02:40Z,2026-12-04
+12,Kansas City Chiefs,Jalen Royals,WR,Injured Reserve,Ankle,2026-12-03T01:23Z,2026-12-04
+13,Las Vegas Raiders,Darrell Luter Jr.,CB,Out,Knee,2026-12-01T12:35Z,2026-12-04
+13,Las Vegas Raiders,JJ Pegues,DT,Out,Elbow,2026-12-01T12:35Z,2026-12-04
+13,Las Vegas Raiders,Tonka Hemingway,DT,Out,Upper Body,2026-12-01T12:35Z,2026-12-04
+13,Las Vegas Raiders,Adam Butler,DT,Out,Concussion,2026-12-01T12:35Z,2026-12-04
+13,Las Vegas Raiders,Brock Bowers,TE,Out,Ankle,2026-12-01T12:34Z,2026-12-04
+13,Las Vegas Raiders,Jackson Powers-Johnson,G,Injured Reserve,Achilles,2026-12-01T01:51Z,2026-12-04
+13,Las Vegas Raiders,Jermod McCoy,CB,Questionable,Knee,2026-12-01T00:13Z,2026-12-04
+13,Las Vegas Raiders,Ian Thomas,TE,Questionable,Ankle,2026-11-30T02:53Z,2026-12-04
+13,Las Vegas Raiders,Tim Keenan III,DT,Injured Reserve,Knee,2026-11-29T01:46Z,2026-12-04
+24,Los Angeles Chargers,Akheem Mesidor,LB,Questionable,Ankle,2026-12-04T00:47Z,2026-12-04
+24,Los Angeles Chargers,Tarheeb Still,CB,Questionable,Ankle,2026-12-04T00:43Z,2026-12-04
+24,Los Angeles Chargers,Keaton Mitchell,RB,Questionable,Knee,2026-12-04T00:28Z,2026-12-04
+24,Los Angeles Chargers,David Njoku,TE,Questionable,Shoulder,2026-12-04T00:20Z,2026-12-04
+24,Los Angeles Chargers,Kimani Vidal,RB,Doubtful,Knee - MCL,2026-12-04T00:13Z,2026-12-04
+24,Los Angeles Chargers,Tre' Harris,WR,Questionable,Back,2026-12-03T23:12Z,2026-12-04
+24,Los Angeles Chargers,Justin Herbert,QB,Questionable,Concussion,2026-12-03T22:13Z,2026-12-04
+24,Los Angeles Chargers,Brenen Thompson,WR,Questionable,Hamstring,2026-12-03T01:43Z,2026-12-04
+24,Los Angeles Chargers,Daiyan Henley,LB,Questionable,Knee,2026-12-03T00:27Z,2026-12-04
+24,Los Angeles Chargers,Derius Davis,WR,Questionable,Concussion,2026-12-03T00:20Z,2026-12-04
+24,Los Angeles Chargers,Dalvin Tomlinson,DT,Questionable,Knee,2026-12-03T00:00Z,2026-12-04
+24,Los Angeles Chargers,Travis Burke,OT,Questionable,Shoulder,2026-12-03T00:00Z,2026-12-04
+24,Los Angeles Chargers,Bud Dupree,LB,Questionable,Illness,2026-12-02T23:59Z,2026-12-04
+24,Los Angeles Chargers,Rashawn Slater,OT,Injured Reserve,Ankle,2026-12-01T01:45Z,2026-12-04
+24,Los Angeles Chargers,Isas Waxter,CB,Suspension,Personal,2026-12-01T01:40Z,2026-12-04
+24,Los Angeles Chargers,Derwin James Jr.,S,Injured Reserve,Hamstring,2026-12-01T00:55Z,2026-12-04
+14,Los Angeles Rams,Ty Simpson,QB,Out,Coach's Decision,2026-12-04T00:09Z,2026-12-04
+14,Los Angeles Rams,Coleman Shelton,C,Out,Hamstring,2026-12-03T23:54Z,2026-12-04
+14,Los Angeles Rams,Desjuan Johnson,DE,Out,Coach's Decision,2026-12-03T23:54Z,2026-12-04
+14,Los Angeles Rams,Larrell Murchison,DE,Out,Coach's Decision,2026-12-03T23:54Z,2026-12-04
+14,Los Angeles Rams,Darryl Peterson III,LB,Out,Coach's Decision,2026-12-03T23:54Z,2026-12-04
+14,Los Angeles Rams,Bill Murray,G,Injured Reserve,Achilles,2026-11-29T01:39Z,2026-12-04
+14,Los Angeles Rams,Davis Allen,TE,Injured Reserve,Ankle,2026-11-28T20:47Z,2026-12-04
+14,Los Angeles Rams,Davante Adams,WR,Injured Reserve,Hamstring,2026-11-28T16:40Z,2026-12-04
+15,Miami Dolphins,Greg Dulcich,TE,Questionable,Knee,2026-12-04T00:26Z,2026-12-04
+15,Miami Dolphins,Austin Jackson,OT,Questionable,Knee,2026-12-03T02:34Z,2026-12-04
+15,Miami Dolphins,Jason Marshall Jr.,CB,Questionable,Shoulder,2026-12-03T02:11Z,2026-12-04
+15,Miami Dolphins,JuJu Brents,CB,Questionable,Neck,2026-12-03T02:10Z,2026-12-04
+15,Miami Dolphins,Chris Johnson,CB,Questionable,Toe,2026-12-03T02:06Z,2026-12-04
+15,Miami Dolphins,Willie Gay Jr.,LB,Questionable,Neck,2026-12-03T02:03Z,2026-12-04
+15,Miami Dolphins,Jacob Rodriguez,LB,Questionable,Hand,2026-12-03T02:02Z,2026-12-04
+15,Miami Dolphins,Jared Wayne,WR,Questionable,Quadriceps,2026-12-03T01:55Z,2026-12-04
+15,Miami Dolphins,Jaylin Simpson,S,Questionable,Knee,2026-12-02T23:28Z,2026-12-04
+15,Miami Dolphins,Dante Trader Jr.,S,Questionable,Groin,2026-12-02T23:28Z,2026-12-04
+15,Miami Dolphins,Zayne Anderson,S,Questionable,Neck,2026-12-02T23:28Z,2026-12-04
+15,Miami Dolphins,Aaron Brewer,C,Questionable,Shoulder,2026-12-02T23:28Z,2026-12-04
+15,Miami Dolphins,Ronnie Harrison Jr.,LB,Injured Reserve,Wrist,2026-12-01T21:38Z,2026-12-04
+15,Miami Dolphins,Malik Washington,WR,Injured Reserve,Knee - ACL,2026-12-01T21:10Z,2026-12-04
+15,Miami Dolphins,Bradley Pinion,P,Questionable,Groin,2026-12-01T12:33Z,2026-12-04
+15,Miami Dolphins,Malik Willis,QB,Injured Reserve,Abdomen,2026-11-30T17:26Z,2026-12-04
+16,Minnesota Vikings,Myles Price,WR,Questionable,Groin,2026-12-03T22:50Z,2026-12-04
+16,Minnesota Vikings,Jordan Addison,WR,Questionable,Thumb,2026-12-03T21:57Z,2026-12-04
+16,Minnesota Vikings,Isaiah Rodgers,CB,Questionable,Thigh,2026-12-02T20:41Z,2026-12-04
+16,Minnesota Vikings,Blake Cashman,LB,Questionable,Back,2026-12-02T20:28Z,2026-12-04
+16,Minnesota Vikings,Christian Darrisaw,OT,Questionable,Shoulder,2026-12-01T12:33Z,2026-12-04
+17,New England Patriots,Carlton Davis III,CB,Questionable,Knee,2026-12-04T00:49Z,2026-12-04
+17,New England Patriots,Mack Hollins,WR,Questionable,Ankle,2026-12-04T00:25Z,2026-12-04
+17,New England Patriots,Jared Wilson,C,Questionable,Elbow,2026-12-03T22:16Z,2026-12-04
+17,New England Patriots,A.J. Brown,WR,Injured Reserve,Hamstring,2026-12-03T15:32Z,2026-12-04
+17,New England Patriots,Christian Elliss,LB,Questionable,Foot,2026-12-03T01:27Z,2026-12-04
+17,New England Patriots,Christian Barmore,DT,Questionable,Knee,2026-12-03T01:23Z,2026-12-04
+17,New England Patriots,Romeo Doubs,WR,Injured Reserve,Shoulder,2026-12-02T22:37Z,2026-12-04
+17,New England Patriots,Alijah Vera-Tucker,G,Questionable,Hamstring,2026-12-02T22:09Z,2026-12-04
+17,New England Patriots,Morgan Moses,OT,Questionable,Foot,2026-12-02T22:09Z,2026-12-04
+17,New England Patriots,Reggie Gilliam,FB,Questionable,Knee,2026-12-02T22:09Z,2026-12-04
+17,New England Patriots,Will Campbell,OT,Questionable,Ankle,2026-12-02T22:07Z,2026-12-04
+17,New England Patriots,TreVeyon Henderson,RB,Injured Reserve,Illness,2026-12-02T18:44Z,2026-12-04
+17,New England Patriots,Drake Maye,QB,Out,Lower Leg,2026-11-30T16:30Z,2026-12-04
+18,New Orleans Saints,Noah Fant,TE,Questionable,Calf,2026-12-03T22:14Z,2026-12-04
+18,New Orleans Saints,Juwan Johnson,TE,Questionable,Hamstring,2026-12-03T22:13Z,2026-12-04
+18,New Orleans Saints,Martin Emerson Jr.,CB,Questionable,Shin,2026-12-03T22:08Z,2026-12-04
+18,New Orleans Saints,David Edwards,G,Questionable,Hamstring,2026-12-02T21:48Z,2026-12-04
+18,New Orleans Saints,Tyler Shough,QB,Out,Shoulder - AC Joint,2026-12-02T21:37Z,2026-12-04
+18,New Orleans Saints,Asim Richards,OT,Questionable,Knee,2026-12-01T12:33Z,2026-12-04
+18,New Orleans Saints,Taliese Fuaga,OT,Questionable,Knee,2026-12-01T12:33Z,2026-12-04
+18,New Orleans Saints,Quincy Riley,CB,Questionable,Back,2026-11-29T19:48Z,2026-12-04
+19,New York Giants,Francis Mauigoa,OT,Questionable,Neck,2026-12-04T01:09Z,2026-12-04
+19,New York Giants,Korie Black,CB,Injured Reserve,Groin,2026-12-04T01:05Z,2026-12-04
+19,New York Giants,Tyrone Tracy Jr.,RB,Injured Reserve,Hamstring,2026-12-03T21:28Z,2026-12-04
+19,New York Giants,Jameis Winston,QB,Questionable,Hamstring,2026-12-03T21:24Z,2026-12-04
+19,New York Giants,Jordan Stout,P,Questionable,Groin,2026-12-03T21:17Z,2026-12-04
+19,New York Giants,Cam Skattebo,RB,Questionable,Calf,2026-12-03T21:14Z,2026-12-04
+19,New York Giants,Malik Nabers,WR,Questionable,Heel,2026-12-03T21:06Z,2026-12-04
+19,New York Giants,Tavierre Thomas,S,Questionable,Hamstring,2026-12-03T03:01Z,2026-12-04
+19,New York Giants,Abdul Carter,LB,Questionable,Neck,2026-12-03T00:54Z,2026-12-04
+19,New York Giants,Deonte Banks,CB,Questionable,Hamstring,2026-12-02T21:46Z,2026-12-04
+19,New York Giants,Elijah Campbell,S,Questionable,Hamstring,2026-12-01T12:33Z,2026-12-04
+20,New York Jets,Omar Cooper Jr.,WR,Out,Ankle,2026-12-01T12:34Z,2026-12-04
+20,New York Jets,David Bailey,LB,Questionable,Knee,2026-12-01T00:14Z,2026-12-04
+20,New York Jets,David Onyemata,DT,Injured Reserve,Abdomen,2026-11-29T00:43Z,2026-12-04
+21,Philadelphia Eagles,Tank Bigsby,RB,Injured Reserve,Abdomen,2026-12-03T23:39Z,2026-12-04
+21,Philadelphia Eagles,Will Shipley,RB,Questionable,Foot,2026-12-03T23:37Z,2026-12-04
+21,Philadelphia Eagles,DeVonta Smith,WR,Questionable,,2026-12-03T22:45Z,2026-12-04
+21,Philadelphia Eagles,Saquon Barkley,RB,Questionable,Neck,2026-12-03T22:42Z,2026-12-04
+21,Philadelphia Eagles,Dallas Goedert,TE,Doubtful,Shoulder,2026-12-03T20:00Z,2026-12-04
+21,Philadelphia Eagles,Jonathan Jones,CB,Questionable,Ankle,2026-12-03T01:59Z,2026-12-04
+21,Philadelphia Eagles,Cooper DeJean,CB,Questionable,Concussion,2026-12-03T01:58Z,2026-12-04
+21,Philadelphia Eagles,Marcus Epps,S,Questionable,Foot,2026-12-03T01:54Z,2026-12-04
+21,Philadelphia Eagles,Drew Kendall,C,Questionable,Heel,2026-12-02T22:53Z,2026-12-04
+21,Philadelphia Eagles,Smael Mondon Jr.,LB,Questionable,Ankle,2026-12-02T22:53Z,2026-12-04
+21,Philadelphia Eagles,Markel Bell,OT,Questionable,Illness,2026-12-02T22:52Z,2026-12-04
+21,Philadelphia Eagles,Arnold Ebiketie,LB,Questionable,Oblique,2026-12-01T12:33Z,2026-12-04
+23,Pittsburgh Steelers,Michael Pittman Jr.,WR,Questionable,Foot,2026-12-03T20:57Z,2026-12-04
+23,Pittsburgh Steelers,Pat Freiermuth,TE,Questionable,Illness,2026-12-03T20:44Z,2026-12-04
+23,Pittsburgh Steelers,DK Metcalf,WR,Questionable,Groin,2026-12-03T20:43Z,2026-12-04
+23,Pittsburgh Steelers,DeShon Elliott,S,Injured Reserve,Knee,2026-12-03T19:46Z,2026-12-04
+23,Pittsburgh Steelers,Brandin Echols,CB,Questionable,Quadriceps,2026-12-02T22:35Z,2026-12-04
+23,Pittsburgh Steelers,Derrick Harmon,DT,Injured Reserve,Foot,2026-12-01T17:40Z,2026-12-04
+25,San Francisco 49ers,Siran Neal,S,Questionable,Knee,2026-12-04T01:24Z,2026-12-04
+25,San Francisco 49ers,Renardo Green,CB,Questionable,Knee,2026-12-04T00:54Z,2026-12-04
+25,San Francisco 49ers,Jordan Watkins,WR,Questionable,Groin,2026-12-03T23:34Z,2026-12-04
+25,San Francisco 49ers,Mac Jones,QB,Questionable,Ankle,2026-12-03T23:21Z,2026-12-04
+25,San Francisco 49ers,Mike Evans,WR,Questionable,Achilles,2026-12-03T23:01Z,2026-12-04
+25,San Francisco 49ers,Brock Purdy,QB,Questionable,Ankle,2026-12-03T22:59Z,2026-12-04
+25,San Francisco 49ers,Ji'Ayir Brown,S,Questionable,Illness,2026-12-03T22:41Z,2026-12-04
+25,San Francisco 49ers,Dre Greenlaw,LB,Questionable,Neck,2026-12-03T21:52Z,2026-12-04
+25,San Francisco 49ers,Deebo Samuel Sr.,WR,Questionable,Shoulder,2026-12-03T21:50Z,2026-12-04
+25,San Francisco 49ers,DeForest Buckner,DT,Questionable,Neck,2026-12-03T02:02Z,2026-12-04
+25,San Francisco 49ers,C.J. West,DT,Questionable,Knee,2026-12-02T23:15Z,2026-12-04
+25,San Francisco 49ers,Upton Stout,CB,Questionable,Shoulder,2026-12-02T23:15Z,2026-12-04
+25,San Francisco 49ers,De'Zhaun Stribling,WR,Injured Reserve,Ankle,2026-12-02T19:36Z,2026-12-04
+25,San Francisco 49ers,Dominick Puni,G,Doubtful,Knee,2026-12-01T01:17Z,2026-12-04
+26,Seattle Seahawks,Uchenna Nwosu,LB,Questionable,Ankle,2026-12-04T01:04Z,2026-12-04
+26,Seattle Seahawks,DeMarcus Lawrence,LB,Questionable,Shoulder,2026-12-04T01:03Z,2026-12-04
+26,Seattle Seahawks,Jarran Reed,DT,Questionable,Toe,2026-12-04T00:59Z,2026-12-04
+26,Seattle Seahawks,Ernest Jones IV,LB,Questionable,Knee,2026-12-04T00:59Z,2026-12-04
+26,Seattle Seahawks,Cooper Kupp,WR,Questionable,Hip,2026-12-04T00:31Z,2026-12-04
+26,Seattle Seahawks,Jadarian Price,RB,Questionable,Knee,2026-12-03T23:50Z,2026-12-04
+26,Seattle Seahawks,Leonard Williams,DT,Questionable,Upper Body,2026-12-03T23:39Z,2026-12-04
+26,Seattle Seahawks,Rylie Mills,DT,Questionable,Groin,2026-12-03T23:39Z,2026-12-04
+26,Seattle Seahawks,Anthony Bradford,G,Questionable,Knee,2026-12-03T23:37Z,2026-12-04
+26,Seattle Seahawks,Drew Lock,QB,Injured Reserve,Elbow,2026-12-03T20:43Z,2026-12-04
+26,Seattle Seahawks,Chris Stoll,LS,Injured Reserve,Neck,2026-12-03T20:22Z,2026-12-04
+26,Seattle Seahawks,Abraham Lucas,OT,Questionable,Ankle,2026-12-01T12:33Z,2026-12-04
+26,Seattle Seahawks,Quenton Nelson,G,Questionable,Knee,2026-12-01T01:47Z,2026-12-04
+27,Tampa Bay Buccaneers,Antoine Winfield Jr.,S,Questionable,Ankle,2026-12-03T01:49Z,2026-12-04
+27,Tampa Bay Buccaneers,Jalen McMillan,WR,Injured Reserve,Knee - PCL,2026-12-02T23:20Z,2026-12-04
+27,Tampa Bay Buccaneers,Kenny Gainwell,RB,Injured Reserve,Shoulder,2026-12-02T21:06Z,2026-12-04
+27,Tampa Bay Buccaneers,Josh Hayes,CB,Injured Reserve,Knee,2026-11-29T01:35Z,2026-12-04
+27,Tampa Bay Buccaneers,Benjamin Morrison,CB,Injured Reserve,Hamstring,2026-11-29T00:07Z,2026-12-04
+10,Tennessee Titans,Carnell Tate,WR,Questionable,Shoulder,2026-12-03T21:06Z,2026-12-04
+10,Tennessee Titans,Chimere Dike,WR,Questionable,Shoulder,2026-12-03T20:15Z,2026-12-04
+10,Tennessee Titans,Jackson Slater,G,Injured Reserve,Foot,2026-12-03T02:41Z,2026-12-04
+10,Tennessee Titans,John Franklin-Myers,DE,Questionable,Back,2026-12-03T00:57Z,2026-12-04
+10,Tennessee Titans,Dan Moore Jr.,OT,Questionable,Biceps,2026-12-02T21:19Z,2026-12-04
+10,Tennessee Titans,Terrell Burgess,S,Questionable,Knee,2026-12-01T12:33Z,2026-12-04
+10,Tennessee Titans,Chandler Zavala,G,Questionable,Hamstring,2026-11-29T20:44Z,2026-12-04
+10,Tennessee Titans,Fernando Carmona,G,Injured Reserve,Ankle,2026-11-29T01:56Z,2026-12-04
+28,Washington Commanders,Amik Robertson,CB,Questionable,Ankle,2026-12-03T22:03Z,2026-12-04
+28,Washington Commanders,Luke McCaffrey,WR,Questionable,Neck,2026-12-03T21:55Z,2026-12-04
+28,Washington Commanders,Austin Ekeler,RB,Questionable,Knee,2026-12-03T21:37Z,2026-12-04
+28,Washington Commanders,Treylon Burks,WR,Questionable,Hip,2026-12-03T21:35Z,2026-12-04
+28,Washington Commanders,Dyami Brown,WR,Injured Reserve,Calf,2026-12-02T21:27Z,2026-12-04
+28,Washington Commanders,Lucas Patrick,G,Questionable,Back,2026-12-02T21:23Z,2026-12-04
+28,Washington Commanders,Antonio Williams,WR,Out,Knee - Meniscus,2026-12-02T17:42Z,2026-12-04
+28,Washington Commanders,Ale Kaho,LB,Questionable,Hamstring,2026-11-30T01:38Z,2026-12-04
