@@ -27,13 +27,14 @@ El pick final debe salir de combinar todas las fuentes disponibles, no de una so
 Vale para **todos los deportes, todas las ligas y todas las copas**: NBA, NFL, fútbol de clubes y selecciones, y
 cualquier deporte que se agregue en el futuro. Un deporte nuevo se construye desde el inicio con estos tres puntos.
 
-1. **Más información de cada liga y cada copa.** Hay mucha información pública e histórica que aún no usamos.
+1. **Más información de cada deporte, liga y copa.** Hay mucha información pública e histórica que aún no usamos.
    Hay que buscarla y aprovecharla. Lo que sea útil para entender un partido se muestra en **Análisis** o
    **Previa**, donde quede mejor, **aunque no entre en el modelo**.
-2. **Estar muy seguro antes de decir «no aporta».** En el fútbol influyen muchísimas variables. Un factor solo se
+2. **Estar muy seguro antes de decir «no aporta».** En cada deporte influyen muchísimas variables. Un factor solo se
    marca ❌ si la prueba tenía potencia para verlo:
    - suficientes partidos;
-   - un IC95% estrecho alrededor de 0;
+   - un IC95% estrecho alrededor de 0: el extremo superior de la mejora de log loss por debajo de +0,002 (un efecto
+     menor que ese no movería el pick);
    - revisado también por liga o competición, no solo en conjunto.
 
    Si no, el resultado es **«no concluyente»**: se dice así y se vuelve a probar con más datos o de otra forma.
