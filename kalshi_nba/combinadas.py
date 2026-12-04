@@ -13,6 +13,7 @@ import json
 from itertools import combinations
 from pathlib import Path
 
+import numpy as np
 import pandas as pd
 
 FILE_NAME = "combinadas.jsonl"
@@ -25,6 +26,7 @@ SPECS = [
     {"n": "Máxima", "k": (6,), "min_odds": 6.0, "obj": "p"},
 ]
 POOL = 22
+SANE = 0.12             # diferencia máxima entre el precio de Kalshi y nuestra probabilidad para usar ese precio
 
 
 def legs(games: list) -> list:
@@ -42,18 +44,44 @@ def legs(games: list) -> list:
             if g["sport"] in ("nba", "nfl") and src == "modelo":   # en NBA/NFL el modelo solo es peor que el mercado
                 continue
             price = p.get("precio")
-            real = price is not None and 0.02 < price < 0.99
-            out.append({"mkt": ("casas" in src or "Kalshi" in src), "sport": g["sport"], "id": str(g["id"]), "partido": f"{g['home']} vs {g['away']}", "comp": g.get("comp"),
+            mkt = "casas" in src or "Kalshi" in src
+            # precio de Kalshi solo si es fiable: con información de mercado en el pick y coherente con él (un libro
+            # vacío da un punto medio sin sentido, p. ej. 53¢ para un 77%)
+            real = price is not None and 0.02 < price < 0.99 and mkt and abs(price - float(pr)) <= SANE
+            out.append({"mkt": mkt, "sport": g["sport"], "id": str(g["id"]), "partido": f"{g['home']} vs {g['away']}", "comp": g.get("comp"),
                         "t": g["t"], "mercado": p["mercado"], "pick": p["pick"], "prob": float(pr),
                         "odds": round(1 / price if real else 1 / pr, 4), "real": bool(real)})
     return sorted(out, key=lambda l: -l["prob"])
 
 
+def _spread(cands: list, per_game: int = 2) -> list:
+    """Como mucho `per_game` jugadas por partido entre las candidatas (si no, las dobles oportunidades de 2–3 partidos
+    llenan la lista y no se llega a la cuota mínima)."""
+    n, out = {}, []
+    for l in cands:
+        k = (l["sport"], l["id"])
+        if n.get(k, 0) < per_game:
+            out.append(l); n[k] = n.get(k, 0) + 1
+    return out
+
+
 def build(cands: list) -> list:
     tickets, seen = [], set()
+    fair = lambda l: l["odds"]
+    dp = None
     for sp in SPECS:
+        if sp["obj"] == "p":                                   # la más probable con k jugadas que paga al menos min_odds
+            if dp is None:
+                dp = _dp(cands, fair, max(max(s["k"]) for s in SPECS), 200.0) if cands else None
+            c = _best(dp[0], dp[1], fair, sp["k"], sp["min_odds"], None, seen) if dp else None
+            if c:
+                _, legs_, O, sig = c
+                seen.add(sig)
+                tickets.append({"perfil": sp["n"], "legs": sorted(legs_, key=lambda l: -l["prob"]),
+                                "P": round(float(np.prod([l["prob"] for l in legs_])), 4), "O": round(O, 4)})
+            continue
         pool = [l for l in cands if l["real"] and l.get("mkt") and l["prob"] * l["odds"] > 1.02] if sp.get("real") else cands
-        pool = pool[:POOL]
+        pool = _spread(pool)[:POOL]
         best = None
         for k in sp["k"]:
             for c in combinations(pool, k):
@@ -67,14 +95,97 @@ def build(cands: list) -> list:
                 sig = "|".join(sorted(f"{l['sport']}{l['id']}{l['mercado']}{l['pick']}" for l in c))
                 if sig in seen:
                     continue
-                score = P * O if sp["obj"] == "ev" else P
+                score = P * O
                 if best is None or score > best["score"]:
                     best = {"perfil": sp["n"], "legs": list(c), "P": round(P, 4), "O": round(O, 4), "score": score, "sig": sig}
         if best:
             seen.add(best["sig"])
             best.pop("score"); best.pop("sig")
             tickets.append(best)
-    return tickets
+    order = {sp["n"]: i for i, sp in enumerate(SPECS)}
+    return sorted(tickets, key=lambda t: order[t["perfil"]])
+
+
+SUENOS = (2, 3, 5, 10, 25, 50, 100)
+MARGIN = 0.95            # sin precio real, la cuota se estima como 0,95/prob (las casas pagan menos que la cuota justa)
+MAX_LEGS, STEP, OVER = 12, 0.01, 1.35
+
+
+def _sueno_odds(l: dict) -> float:
+    return l["odds"] if l["real"] else MARGIN / l["prob"]
+
+
+def _dp(cands: list, odds, max_legs: int, top: float) -> tuple:
+    """Programación dinámica: best[k][b] = (log P máx., jugadas) con k jugadas de partidos distintos y log(cuota) en el
+    cubo b (de 0,01). Exacta en esa rejilla (no prueba combinaciones al azar)."""
+    by_game: dict = {}
+    for l in cands:
+        o = odds(l)
+        if o > 1.01:
+            by_game.setdefault((l["sport"], l["id"]), []).append((l, o))
+    nb = int(np.ceil(np.log(top) / STEP)) + 1
+    best = [[None] * nb for _ in range(max_legs + 1)]
+    best[0][0] = (0.0, ())
+    for opts in by_game.values():
+        new = [row[:] for row in best]
+        for k in range(max_legs):
+            for b, cur in enumerate(best[k]):
+                if cur is None:
+                    continue
+                for l, o in opts:
+                    b2 = b + int(round(np.log(o) / STEP))
+                    if b2 >= nb:
+                        continue
+                    lp = cur[0] + np.log(l["prob"])
+                    x = new[k + 1][b2]
+                    if x is None or lp > x[0]:
+                        new[k + 1][b2] = (lp, cur[1] + (l,))
+        best = new
+    return best, nb
+
+
+def _best(best, nb, odds, ks, lo_x: float, hi_x: float | None, exclude: set) -> tuple | None:
+    """La combinación más probable con k en ks jugadas y cuota en [lo_x, hi_x] que no esté en `exclude`."""
+    lo = int(np.floor(np.log(lo_x) / STEP)) - 1
+    hi = nb - 1 if hi_x is None else min(nb - 1, int(np.ceil(np.log(hi_x) / STEP)) + 1)
+    cand = None
+    for k in ks:
+        for b in range(max(lo, 0), hi + 1):
+            c = best[k][b] if k < len(best) else None
+            if c is None:
+                continue
+            legs_ = list(c[1])
+            O = float(np.prod([odds(l) for l in legs_]))
+            if O < lo_x or (hi_x is not None and O > hi_x):
+                continue
+            sig = "|".join(sorted(f"{l['sport']}{l['id']}{l['mercado']}{l['pick']}" for l in legs_))
+            if sig in exclude:
+                continue
+            score = c[0] - 0.002 * k                              # a igual probabilidad, menos jugadas
+            if cand is None or score > cand[0]:
+                cand = (score, legs_, O, sig)
+    return cand
+
+
+def build_suenos(cands: list, targets=SUENOS) -> list:
+    """Para cada pago objetivo x, la combinación de partidos distintos con MÁS probabilidad de acertar entre las que
+    pagan al menos x (y no más de 1,35·x). Probabilidades: las de cada pick (independientes entre partidos).
+    Cuota: precio real de Kalshi si es fiable; si no, estimada con margen de casa (0,95/prob)."""
+    if not cands:
+        return []
+    best, nb = _dp(cands, _sueno_odds, MAX_LEGS, max(targets) * OVER)
+    out, seen = [], set()
+    for x in targets:
+        c = _best(best, nb, _sueno_odds, range(2, MAX_LEGS + 1), x, x * OVER, seen)
+        if c is None:
+            continue
+        _, legs_, O, sig = c
+        seen.add(sig)
+        legs_ = sorted(legs_, key=lambda l: l["t"])
+        P = float(np.prod([l["prob"] for l in legs_]))
+        out.append({"perfil": f"Soñadora {x}x", "legs": [{**l, "odds": round(_sueno_odds(l), 4)} for l in legs_],
+                    "P": round(P, 5), "O": round(O, 3)})
+    return out
 
 
 def _day(t: str, tz: str) -> str:
@@ -118,7 +229,8 @@ def update(games: list, now, folder: Path, tz: str, write: bool = True) -> dict:
         frozen = now >= first
         if frozen:
             continue
-        tk = build(legs(gs))
+        cand = legs(gs)
+        tk = build(cand) + build_suenos([l for l in cand if l["mkt"]])
         old = cur.get(day)
         sig = lambda ts: [[(l["sport"], l["id"], l["mercado"], l["pick"]) for l in t["legs"]] for t in ts]
         if tk and (old is None or sig(old["tickets"]) != sig(tk)):            # solo si cambian las jugadas
@@ -177,7 +289,7 @@ def summary(folder: Path) -> dict:
     for b in by.values():
         b["prob_media"] = round(b["prob_media"] / b["n"], 4); b["cuota_media"] = round(b["cuota_media"] / b["n"], 2)
         b["acierto"] = round(b["aciertos"] / b["n"], 4)
-    order = [s["n"] for s in SPECS]
+    order = [s["n"] for s in SPECS] + [f"Soñadora {x}x" for x in SUENOS]
     return {"dias": len(last), "por_perfil": [{"perfil": k, **by[k]} for k in order if k in by]}
 
 

@@ -98,6 +98,8 @@ dl{display:grid;grid-template-columns:auto 1fr;gap:4px 10px;font-size:13px;margi
 .tk .sum div{background:var(--panel2);border-radius:10px;padding:8px;text-align:center}.tk .sum small{display:block;font-size:11px;color:var(--muted)}
 .tk .sum b{font:italic 800 24px var(--disp);font-variant-numeric:tabular-nums}.tk .v-good{color:var(--good)}.tk .v-mid{color:var(--mid)}
 .tgl{display:flex;gap:6px;margin:12px 4px 4px;flex-wrap:wrap}.tgl .chip{padding:7px 12px}
+.tk.dream{background:radial-gradient(120% 60% at 100% 0%,rgba(58,109,240,.18),transparent 60%),var(--panel)}.tk.dream .tn{font:italic 800 26px var(--disp);color:var(--accent)}
+.odds1{display:inline-block;margin-top:4px;font:700 13px var(--disp);letter-spacing:.05em;text-transform:uppercase;color:var(--mid)}
 /* ---- ligas por país ---- */
 .lsearch{width:100%;max-width:420px;padding:11px 14px;border-radius:12px;border:1px solid var(--line);background:var(--panel);color:var(--ink);font:inherit;margin:4px 0 6px}
 .ctry{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:12px;margin:10px 0}
@@ -681,8 +683,8 @@ function legs(gs) {
       if (p.prob == null || p.prob < 0.55 || !COMBI_MKTS.test(p.mercado)) continue;
       if (/modelo en validación/.test(p.fuente || "")) continue;
       if (isUS(g) && p.fuente === "modelo") continue;                 // NBA/NFL: el modelo solo es peor que el mercado
-      const real = p.precio != null && p.precio > 0.02 && p.precio < 0.99;
-      out.push({g, i, p, prob: p.prob, odds: real ? 1 / p.precio : 1 / p.prob, real, mkt: /casas|Kalshi/.test(p.fuente || "")});
+      const mkt = /casas|Kalshi/.test(p.fuente || ""), real = mkt && p.precio != null && p.precio > 0.02 && p.precio < 0.99 && Math.abs(p.precio - p.prob) <= 0.12;
+      out.push({g, i, p, prob: p.prob, odds: real ? 1 / p.precio : 1 / p.prob, real, mkt});
     }
   }
   return out.sort((a, b) => b.prob - a.prob);
@@ -707,7 +709,9 @@ const SPECS = [
 function combis(gs) {
   const all = legs(gs), out = [], seen = new Set();
   for (const sp of SPECS) {
-    let pool = (sp.real ? all.filter(l => l.real && l.mkt && l.prob * l.odds > 1.02) : all).slice(0, 22);
+    const cnt = {};
+    let pool = (sp.real ? all.filter(l => l.real && l.mkt && l.prob * l.odds > 1.02) : all)
+      .filter(l => { const k = l.g.sport + l.g.id; cnt[k] = (cnt[k] || 0) + 1; return cnt[k] <= 2; }).slice(0, 22);
     let best = null;
     for (const k of sp.k) {
       for (const c of choose(pool, k)) {
@@ -726,7 +730,8 @@ function combis(gs) {
 const mark = h => h === true ? " ✅" : h === false ? " ❌" : "";
 function storedTickets(day) {
   return day.tickets.map(t => {
-    const sp = SPECS.find(x => x.n === t.perfil) || {n: t.perfil, d: ""};
+    const x = (t.perfil.match(/Soñadora (\d+)x/) || [])[1];
+    const sp = SPECS.find(y => y.n === t.perfil) || (x ? {n: `Paga ×${x}`, d: `La combinación más probable que encontramos que paga al menos ${x} veces lo apostado.`, sueno: +x} : {n: t.perfil, d: ""});
     const legs = t.legs.map(l => {
       const i = DATA.games.findIndex(g => g.sport === l.sport && String(g.id) === String(l.id));
       const [h, a] = String(l.partido || "").split(" vs ");
@@ -739,14 +744,15 @@ function storedTickets(day) {
 function ticketHTML(t, n) {
   const ev = t.P * t.O, real = t.legs.every(l => l.real);
   const res = t.acierto === true ? "✅ Acertada" : t.acierto === false ? "❌ Fallada" : "";
-  return `<div class="tk"><div class="th"><div><div class="tn">#${n} · ${esc(t.n)}</div><div class="ts">${esc(t.d)}</div></div>${res ? `<span class="res ${res.startsWith("✅") ? "ok" : "ko"}">${res}</span>` : ""}</div>
+  const one = t.sueno && t.P > 0 ? `<div class="odds1">1 de cada ${Math.max(1, Math.round(1 / t.P)).toLocaleString("es")}</div>` : "";
+  return `<div class="tk${t.sueno ? " dream" : ""}"><div class="th"><div><div class="tn">${n != null ? `#${n} · ` : ""}${esc(t.n)}</div><div class="ts">${esc(t.d)}</div>${one}</div>${res ? `<span class="res ${res.startsWith("✅") ? "ok" : "ko"}">${res}</span>` : ""}</div>
     ${t.legs.map(l => `<button class="lg2" ${l.i >= 0 ? `data-open="${l.i}"` : ""}><span><span class="m">${ICON[l.g.sport] || ""} ${esc(l.g.comp)} · ${hhmm(l.g.t)} · ${esc(isUS(l.g) ? l.g.away + " en " + l.g.home : l.g.home + " vs " + l.g.away)}</span><br>
       <span class="m">${esc(l.p.mercado)}</span> <b>${esc(l.p.pick)}</b>${mark(l.p.hit)}</span>
       <span class="r"><b>${pc(l.prob)}</b><br><span class="m">cuota ${l.odds.toFixed(2)}${l.real ? " K" : ""}</span></span></button>`).join("")}
-    <div class="sum"><div><small>Prob. de acertar todas</small><b>${pc(t.P)}</b></div><div><small>Cuota total${real ? "" : " (aprox.)"}</small><b>${t.O.toFixed(2)}</b></div>
+    <div class="sum"><div><small>Prob. de acertar todas</small><b>${t.P < 0.01 ? (Math.round(t.P * 1000) / 10).toLocaleString("es") + "%" : pc(t.P)}</b></div><div><small>Cuota total${real ? "" : " (aprox.)"}</small><b>${t.O.toFixed(2)}</b></div>
       <div><small>Valor (prob × cuota)</small><b class="${ev > 1.02 ? "v-good" : "v-mid"}">${(Math.round(ev * 100) / 100).toFixed(2)}</b></div></div></div>`;
 }
-const topToggle = () => `<div class="tgl"><button class="chip" data-topmode="picks" aria-pressed="${S.topmode === "picks" || !S.topmode}">Mejores picks</button><button class="chip" data-topmode="combis" aria-pressed="${S.topmode === "combis"}">🎟️ Combinadas</button><button class="chip" data-topmode="players" aria-pressed="${S.topmode === "players"}">👤 Jugadores</button></div>`;
+const topToggle = () => `<div class="tgl"><button class="chip" data-topmode="picks" aria-pressed="${S.topmode === "picks" || !S.topmode}">Mejores picks</button><button class="chip" data-topmode="combis" aria-pressed="${S.topmode === "combis"}">🎟️ Combinadas</button><button class="chip" data-topmode="suenos" aria-pressed="${S.topmode === "suenos"}">💭 Soñadoras</button><button class="chip" data-topmode="players" aria-pressed="${S.topmode === "players"}">👤 Jugadores</button></div>`;
 /* ---- jugadores ---- */
 const STAT_TXT = {"Puntos": "puntos", "Rebotes": "rebotes", "Asistencias": "asistencias", "Triples": "triples", "Yardas de pase": "yardas de pase",
   "Yardas de carrera": "yardas de carrera", "Yardas de recepción": "yardas de recepción", "Anota touchdown": "touchdown", "Marca gol": "gol"};
@@ -802,9 +808,23 @@ function playersView() {
   return h + `<div class="src">Probabilidad = precio de Kalshi (punto medio, solo con diferencia compra-venta ≤ 10¢). Para cada jugador y estadística se muestra la línea más útil (entre 55% y 92%).
     La proyección propia es informativa y se está probando en sombra. En fútbol, los mercados de goleadores aparecen cerca de cada jornada. No es una recomendación de apuesta.</div>`;
 }
+function suenosView() {
+  const day = (DATA.combis || {})[dayKey(selDate())];
+  let h = `<div class="sthead"><h2>Soñadoras</h2><p>Combinadas de pago alto: ×2, ×3, ×5, ×10, ×25, ×50 y ×100. Son poco probables, pero cada una es la combinación
+    <b>más probable</b> que encontramos para ese pago, solo con jugadas que ya tienen información de las casas o de Kalshi.</p></div>`;
+  const ts = day ? storedTickets(day).filter(t => t.sueno) : [];
+  if (day) h += `<div class="note" style="padding-left:2px">${day.congelada ? "🔒 Fijadas antes del primer partido del día: ya no cambian y se registran para medir su acierto." : "Se recalculan hasta que empiece el primer partido del día; entonces quedan fijadas y registradas."}</div>`;
+  if (!ts.length) return h + emptyMsg("Todavía no hay soñadoras para este día (hacen falta líneas de las casas o de Kalshi).");
+  h += ts.map(t => ticketHTML(t, null)).join("");
+  return h + `<div class="src"><b>Cómo leerlas.</b> «1 de cada N» = cuántas veces habría que jugarla para acertar una, según nuestras probabilidades
+    (producto de las de cada jugada; partidos distintos). Cuota: precio de Kalshi cuando es fiable («K»); si no, estimada con el margen típico de las casas (0,95/prob.),
+    así que el pago real puede variar algo. Con cuotas de casa, el valor (prob. × cuota) baja con cada jugada: a más pago, peor relación riesgo/premio.
+    En las pruebas con los 20 días registrados, las jugadas sueltas acertaron un poco menos de lo previsto (71,8% frente a 74%), así que la probabilidad real
+    de las soñadoras largas puede ser algo menor. Es para tenerlas de referencia: no es una recomendación de apuesta.</div>`;
+}
 function combisView(gs) {
   const day = (DATA.combis || {})[dayKey(selDate())];
-  const ts = day ? storedTickets(day) : combis(gs);
+  const ts = day ? storedTickets(day).filter(t => !t.sueno) : combis(gs);
   let h = `<div class="sthead"><h2>Combinadas del día</h2><p>De 1 a 5 combinadas de 3 a 6 jugadas de partidos distintos, ordenadas de más segura a más arriesgada.</p></div>`;
   if (day) h += `<div class="note" style="padding-left:2px">${day.congelada ? "🔒 Fijadas antes del primer partido del día: ya no cambian y se registran para medir su acierto." : "Se recalculan hasta que empiece el primer partido del día; entonces quedan fijadas y registradas."}</div>`;
   if (!ts.length) return h + emptyMsg("No hay suficientes jugadas próximas de alta probabilidad este día.");
@@ -891,7 +911,7 @@ function drawHeader() {
     .map(([v, l]) => `<button class="chip small" data-v="${v}" aria-pressed="${S.sport === v}">${v === "all" ? "" : ICON[v] + " "}${l}</button>`).join("");
   document.getElementById("mkts").style.display = S.view === "top" && (S.topmode || "picks") === "picks" ? "flex" : "none";
   document.getElementById("status").style.display = S.view === "games" ? "flex" : "none";
-  const sb = S.view === "games" || (S.view === "top" && S.topmode !== "combis");
+  const sb = S.view === "games" || (S.view === "top" && S.topmode !== "combis" && S.topmode !== "suenos");
   document.getElementById("sortbar").style.display = sb ? "flex" : "none";
   document.getElementById("sort").value = S.sort || "hora";
   document.getElementById("grp").checked = S.grp !== false;
@@ -916,6 +936,8 @@ function draw() {
     el.innerHTML = statsView(gs);
   } else if (S.view === "top" && S.topmode === "players") {
     el.innerHTML = topToggle() + playersView();
+  } else if (S.view === "top" && S.topmode === "suenos") {
+    el.innerHTML = topToggle() + suenosView();
   } else if (S.view === "top" && S.topmode === "combis") {
     el.innerHTML = topToggle() + combisView(gs);
   } else if (S.view === "top") {
