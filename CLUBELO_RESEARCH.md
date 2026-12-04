@@ -45,4 +45,15 @@ comparar equipos de ligas distintas que casi nunca se cruzan.
 - Se informa el resultado sea cual sea.
 
 ## Resultados
-_(pendiente: se rellenan tras la ejecución)_
+_Sin resultados todavía: la fuente no responde._
+
+**Estado 04/12/2026 — bloqueado por la fuente, no por el modelo.** Tres corridas en GitHub:
+- La web `https://clubelo.com/` responde bien (HTTP 200 en 0,1 s).
+- La API de datos `api.clubelo.com` **no acepta la conexión**, ni por HTTP ni por HTTPS: se agota el tiempo de conexión
+  (30-60 s) en todas las peticiones.
+- Desde la sesión de Claude tampoco hay acceso, porque la red de la sesión solo permite HTTPS y no incluye esa web.
+- No se ha descargado ningún dato, así que el protocolo sigue intacto: no se ha visto ningún resultado.
+
+Siguientes pasos: reintentar la API más adelante (puede ser una caída temporal o un bloqueo a servidores en la nube). Si
+sigue sin responder, valorar con el dueño otra fuente de Elo de clubes con histórico. No se usará la web en HTML sin
+su visto bueno.
