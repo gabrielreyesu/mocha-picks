@@ -60,3 +60,24 @@ modelo actual con IC 95% > 0, y autorización del dueño.
   - la brecha frente a las casas en los partidos con cuotas;
   - el resultado sin Libertadores y Sudamericana. En producción el modelo de esas dos copas lleva una recalibración
     que la sombra no tiene, así que la comparación ahí no es igual.
+
+### Resultado (una sola ejecución, 04/12/2026, `python -m kalshi_intl.sombra_tiros`)
+
+Partidos jugados con sombra y resultado: **399** (desde el 17/11/2026).
+
+| | Modelo actual | Sombra con tiros |
+|---|---|---|
+| Log loss | 0,99740 | **0,99048** |
+| Mejora de la sombra | | +0,0069 [−0,0019; +0,0134] |
+| ECE | 0,036 | 0,047 |
+| Acierto | 51,1% | 51,6% |
+| Brecha frente a las casas (362 partidos con cuotas) | 0,0358 | **0,0285 (−20%)** |
+
+Sin Libertadores ni Sudamericana: +0,0060 [−0,0029; +0,0129], prácticamente igual.
+
+**Conclusión: todavía no cumple la regla.**
+- La mejora va en la dirección de la prueba histórica, y algo mayor: la brecha baja un 20%. Pero con 399 partidos el
+  IC95% aún incluye 0, y el ECE de la sombra es algo peor.
+- **No se activa.** La sombra sigue registrándose.
+- **Siguiente evaluación, una sola vez:** con 800 partidos jugados con sombra, con la misma regla. Repetir la prueba
+  cada pocos partidos aumentaría la probabilidad de aprobarla por azar. El informe semanal avisará al llegar a 800.
