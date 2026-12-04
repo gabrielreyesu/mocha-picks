@@ -13,6 +13,16 @@ P = Path("predictions")
 pct = lambda x: "—" if x is None or pd.isna(x) else f"{100 * float(x):.0f}%"
 
 
+MESES = ("ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic")
+DIAS = ("lun", "mar", "mié", "jue", "vie", "sáb", "dom")
+
+
+def fecha(t, dia=True) -> str:
+    """«jue 4 dic 19:30» en español (strftime pondría el día y el mes en inglés)."""
+    t = pd.Timestamp(t)
+    return (f"{DIAS[t.weekday()]} " if dia else "") + f"{t.day} {MESES[t.month - 1]} {t:%H:%M}"
+
+
 def _when(s):
     return pd.to_datetime(s, utc=True).dt.tz_convert(TZ)
 
@@ -51,7 +61,7 @@ def liga_us(lg: str, now) -> str:
         fav_home = x.p_home >= 0.5
         pk, pc, pp = k.get(x.event_id, np.nan), c.get(x.event_id, np.nan), pm.get(x.event_id, np.nan)
         flip = lambda v: v if fav_home or pd.isna(v) else 1 - v
-        rows.append({"Fecha (hora Chicago)": x.t.strftime("%a %d %b %H:%M"), "Partido": f"{x.away} en {x.home}",
+        rows.append({"Fecha (hora Chicago)": fecha(x.t), "Partido": f"{x.away} en {x.home}",
                      "Favorito del modelo": x.home if fav_home else x.away,
                      "Modelo": pct(flip(x.p_home)), "Kalshi": pct(flip(pk)), "Polymarket": pct(flip(pp)), "Casas": pct(flip(pc)),
                      "Diferencia esperada": f"{abs(x.mu_margin):.1f} pts", "Total esperado": f"{x.mu_total:.0f} pts",
@@ -87,7 +97,7 @@ def futbol(now) -> str:
         for s in "HDA":
             b, a = num(x, f"k_bid_{s}"), num(x, f"k_ask_{s}")
             kal.append((b + a) / 2 if not (pd.isna(b) or pd.isna(a)) else np.nan)
-        rows.append({"Fecha (hora Chicago)": x.t.strftime("%a %d %b %H:%M"), "Liga": x.competition, "Partido": f"{x.home} vs {x.away}",
+        rows.append({"Fecha (hora Chicago)": fecha(x.t), "Liga": x.competition, "Partido": f"{x.home} vs {x.away}",
                      "Modelo: local / empate / visita": f"{pct(x.p_H)} / {pct(x.p_D)} / {pct(x.p_A)}",
                      "Kalshi: local / empate / visita": " / ".join(pct(v) for v in kal),
                      "Goles: +1.5 / +2.5 / +3.5": " / ".join(pct(getattr(x, f"p_over_{k}_cal", np.nan)) for k in ("1_5", "2_5", "3_5")),
@@ -112,7 +122,7 @@ def internacional(now, grupo: str) -> str:
     r = r[r["t"] > now].sort_values("t")
     lat = _lat()
     tri = lambda x, cols: " / ".join(pct(pd.to_numeric(pd.Series([getattr(x, c, np.nan)]), errors="coerce").iloc[0]) for c in cols)
-    rows = [{"Fecha (hora Chicago)": x.t.strftime("%a %d %b %H:%M"), "Competición": x.competicion,
+    rows = [{"Fecha (hora Chicago)": fecha(x.t), "Competición": x.competicion,
              "Partido": f"{x.home} vs {x.away}" + (" (sede neutral)" if x.neutral else ""),
              "Modelo: local / empate / visita": tri(x, ["p_H", "p_D", "p_A"]),
              "Kalshi": tri(x, ["k_mid_H", "k_mid_D", "k_mid_A"]), "Casas": tri(x, ["mkt_H", "mkt_D", "mkt_A"]),
@@ -137,7 +147,7 @@ def final_prueba(now) -> str:
     for x in d.itertuples():
         opts = [(x.home, x.final_H), ("Empate", x.final_D), (x.away, x.final_A)]
         pick, prob = max([(n, v) for n, v in opts if pd.notna(v)], key=lambda z: z[1])
-        rows.append({"Fecha (hora Chicago)": x.t.strftime("%a %d %b %H:%M"), "Deporte": names.get(x.sport, x.sport),
+        rows.append({"Fecha (hora Chicago)": fecha(x.t), "Deporte": names.get(x.sport, x.sport),
                      "Partido": f"{x.away} en {x.home}" if x.sport in ("nba", "nfl") else f"{x.home} vs {x.away}",
                      "Pick final": pick, "Probabilidad": pct(prob),
                      "Origen": source_label(x.final_source)})
@@ -158,7 +168,7 @@ def picks_hoy(now, horas: int = 36) -> str:
         for p in g.get("picks") or []:
             if p["prob"] is None:
                 continue
-            rows.append({"Hora (Chicago)": t.strftime("%a %d %b %H:%M"), "Competición": g["comp"], "Partido": partido,
+            rows.append({"Hora (Chicago)": fecha(t), "Competición": g["comp"], "Partido": partido,
                          "Mercado": p["mercado"], "Pick": p["pick"], "Probabilidad": pct(p["prob"]), "Confianza": nivel(p["prob"]),
                          "Fuente": p["fuente"], "Kalshi": "—" if p["precio"] is None else f"{100 * p['precio']:.0f}¢"})
     if not rows:
@@ -168,7 +178,7 @@ def picks_hoy(now, horas: int = 36) -> str:
 
 def build(now=None) -> str:
     now = now or pd.Timestamp.now(tz=TZ)
-    return f"""# Mocha Picks — predicciones actualizadas {now.strftime('%d %b %Y %H:%M')} (hora Chicago)
+    return f"""# Mocha Picks — predicciones actualizadas {now.day} {MESES[now.month - 1]} {now.year} {now:%H:%M} (hora Chicago)
 
 📱 **Versión para el teléfono:** https://gabrielreyesu.github.io/mocha-picks/ (tarjetas, filtros por deporte y día, buscador).
 

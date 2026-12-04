@@ -274,6 +274,15 @@ def catalog(logos) -> list:
     return out
 
 
+MESES = ("ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic")
+
+
+def _fecha(t) -> str:
+    """«4 dic 2026, 00:19» (en español; strftime daría el mes en inglés)."""
+    t = pd.Timestamp(t)
+    return f"{t.day} {MESES[t.month - 1]} {t.year}, {t:%H:%M}"
+
+
 def collect(now=None, score_getter=None) -> dict:
     global P
     from . import resumen as _r
@@ -344,7 +353,7 @@ def collect(now=None, score_getter=None) -> dict:
 
 def render(data: dict) -> str:
     payload = json.dumps(data, ensure_ascii=False, allow_nan=False).replace("</", "<\\/")
-    return TEMPLATE.replace("__DATA__", payload).replace("__UPDATED__", html.escape(pd.Timestamp(data["updated"]).strftime("%d %b %Y %H:%M")))
+    return TEMPLATE.replace("__DATA__", payload).replace("__UPDATED__", html.escape(_fecha(data["updated"])))
 
 
 from .marca import apply as _marca  # noqa: E402
