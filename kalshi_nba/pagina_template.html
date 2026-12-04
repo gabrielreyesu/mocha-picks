@@ -602,6 +602,25 @@ function relato(g, P, s, name, us) {
     ${sec("Contexto", out.ctx)}${sec("Lo que dicen los números", out.num)}${sec("Jugadores clave", out.jug)}${sec("Pero cuidado", out.ojo, "warn2")}${sec("Nuestra estimación", out.est, "est")}
     <div class="lbl">Texto armado con los datos de esta previa (${pj.length ? `${Math.min(...pj)}–${Math.max(...pj)} partidos de ${esc(P.comp)} por equipo` : "pocos partidos"}); las probabilidades son las de la página.</div></div>`;
 }
+function tendCard(T, s, name, us) {
+  if (!T || (!T.h && !T.a)) return "";
+  const col = k => { const x = T[k]; if (!x) return `<div class="lbl">—</div>`;
+    let o = "";
+    if (!us && x.ppg != null) o += `<div class="big">${n1(x.ppg)}<small> pts/partido</small></div>
+      <div class="lbl">Últimos ${x.n}${x.ppg_sede != null ? ` · ${k === "h" ? "en casa" : "fuera"} ${n1(x.ppg_sede)}` : ""} · empates ${pc(x.empates)}</div>`;
+    o += (x.rachas || []).length ? x.rachas.map(([l, n]) => `<div class="lbl" style="color:var(--ink)"><b>${n}</b> ${esc(l)}</div>`).join("")
+      : `<div class="lbl">Sin rachas de ${us ? "3" : "3"} o más</div>`;
+    return o; };
+  let h = `<div class="card"><h4>Rachas y tendencias · todas las competiciones</h4><div class="two2"><div><b>${esc(name(s.lk))}</b>${col(s.lk)}</div><div><b>${esc(name(s.rk))}</b>${col(s.rk)}</div></div>`;
+  const ML = T[s.lk] && T[s.lk].mitades, MR = T[s.rk] && T[s.rk].mitades;
+  if (!us && (ML || MR)) {
+    const c = (m, k) => m ? pc(m[k]) : "—";
+    h += `<table style="margin-top:8px">${[["marca_1", "Marca en la 1.ª parte"], ["marca_2", "Marca en la 2.ª parte"], ["encaja_1", "Encaja en la 1.ª parte"], ["encaja_2", "Encaja en la 2.ª parte"]]
+      .map(([k, l]) => `<tr><td class="n">${c(ML, k)}</td><td class="l">${l}</td><td class="n" style="text-align:left">${c(MR, k)}</td></tr>`).join("")}</table>
+      <div class="lbl" style="margin-top:4px">% de sus últimos partidos (hasta 10) con goles registrados minuto a minuto.</div>`;
+  }
+  return h + `</div>`;
+}
 function previaTab(g) {
   const P = (g.st || {}).prev, s = sides(g), us = isUS(g);
   if (!P) return `<div class="empty">Todavía no hay previa para este partido.</div>`;
@@ -629,6 +648,7 @@ function previaTab(g) {
       ${!us && x.ga_rk <= 3 ? `<div class="lbl" style="color:var(--good)">${x.ga_rk}.º menos goleado</div>` : ""}` : `<div class="lbl">—</div>`; };
     h += `<div class="card"><h4>Clasificación · ${esc(P.comp)}</h4><div class="two2"><div><b>${esc(name(s.lk))}</b>${tb(s.lk)}</div><div><b>${esc(name(s.rk))}</b>${tb(s.rk)}</div></div></div>`;
   }
+  h += tendCard(P.tend, s, name, us);
   if (L.u5 || R.u5) {
     const f5 = x => x && x.u5 ? `<div class="big">${x.u5_pts}<small> /${us ? x.u5.length + " victorias" : 3 * x.u5.length + " puntos"}</small></div>
       <div class="form" style="justify-content:flex-start">${x.u5.map(m => `<i class="f${m.r}" title="${esc(m.s + " vs " + m.o)}">${m.r}</i>`).join("")}</div>` : "";

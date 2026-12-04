@@ -361,6 +361,14 @@ def build(games: list, events: dict) -> dict:
             p["prev"] = previa(rows[pool], events[pool], hid, aid, g["t"], pc, NAMES.get(pc, g.get("comp") or ""), soccer)
         except Exception as ex:  # noqa: BLE001
             print("AVISO previa:", g.get("id"), type(ex).__name__, ex)
+        try:                                              # rachas y tendencias (descriptivo)
+            from .tendencias import tendencias
+            td = tendencias(rows[pool], events[pool], hid, aid, g["t"], soccer)
+            if td:
+                p["prev"] = p.get("prev") or {}
+                p["prev"]["tend"] = td
+        except Exception as ex:  # noqa: BLE001
+            print("AVISO tendencias:", g.get("id"), type(ex).__name__, ex)
         try:                                              # jugadores clave (descriptivo), solo partidos próximos
             kick = pd.Timestamp(g["t"])
             if pool in ("soccer", "nba") and now - pd.Timedelta(hours=12) <= kick <= now + pd.Timedelta(days=3):
