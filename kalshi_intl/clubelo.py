@@ -74,10 +74,16 @@ def snapshot(day: str, cache: Path = CACHE) -> pd.DataFrame:
     return pd.read_csv(p)[["Club", "Country", "Elo"]]
 
 
+def _log(msg: str):
+    print(time.strftime("%H:%M:%S"), msg, flush=True)
+
+
 def matches() -> tuple[pd.DataFrame, pd.DataFrame]:
     from .data import load_group
+    _log("cargando partidos de ESPN (grupo clubes)…")
     g = load_group("clubes", verbose=False)
     t = g[g["target"] & (g["date"] >= FIRST)].copy()
+    _log(f"{len(g)} partidos, {len(t)} de copas europeas desde {FIRST}")
     return g, t
 
 
@@ -88,8 +94,14 @@ def days(t: pd.DataFrame) -> list[str]:
 def fetch():
     _, t = matches()
     ds = days(t)
-    ok = sum(len(snapshot(d)) > 0 for d in ds)
-    print(f"ClubElo: {ok}/{len(ds)} fotos")
+    _log(f"ClubElo: {len(ds)} fotos ({sum((CACHE / f'{d}.csv').exists() for d in ds)} ya en caché)")
+    ok = 0
+    with ThreadPoolExecutor(4) as ex:
+        for i, n in enumerate(ex.map(lambda d: len(snapshot(d)), ds), 1):
+            ok += n > 0
+            if i % 25 == 0:
+                _log(f"  {i}/{len(ds)}")
+    _log(f"ClubElo: {ok}/{len(ds)} fotos")
 
 
 # ── nombres ────────────────────────────────────────────────────────────────────────────────────────────────────────

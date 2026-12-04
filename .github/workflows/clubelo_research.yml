@@ -21,7 +21,7 @@ concurrency:
 jobs:
   prueba:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 150
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -29,23 +29,32 @@ jobs:
           python-version: "3.11"
           cache: pip
       - run: pip install -r requirements.txt
-      - uses: actions/cache/restore@v4
+      - uses: actions/cache/restore@v4        # caché propia (prefijo distinto: no se mezcla con la de producción)
         with:
           path: data/intl
-          key: intl-data-clubelo-${{ github.run_id }}
-          restore-keys: intl-data-
+          key: clubelo-intl-${{ github.run_id }}
+          restore-keys: |
+            clubelo-intl-
+            intl-data-
       - uses: actions/cache/restore@v4
         with:
           path: data/clubelo
-          key: clubelo-${{ github.run_id }}
-          restore-keys: clubelo-
+          key: clubelo-fotos-${{ github.run_id }}
+          restore-keys: clubelo-fotos-
       - name: Descargar fotos de ClubElo (día anterior a cada partido)
         run: python -m kalshi_intl.clubelo fetch
       - name: Guardar las fotos aunque falle un paso posterior
+        if: always()
         uses: actions/cache/save@v4
         with:
           path: data/clubelo
-          key: clubelo-${{ github.run_id }}
+          key: clubelo-fotos-${{ github.run_id }}
+      - name: Guardar los partidos de ESPN descargados
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: data/intl
+          key: clubelo-intl-${{ github.run_id }}
       - name: Emparejar nombres (protocolo — sin 90 % de cobertura no se sigue)
         run: python -m kalshi_intl.clubelo nombres
       - name: Prueba pre-registrada
