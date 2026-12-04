@@ -3332,3 +3332,4 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-03,nba,401910087,Hándicap,Cleveland Cavaliers gana por más de 4.5,0.5,casas,1
 2026-12-03,nba,401910087,Total de puntos,Más de 236.5,0.5,casas,0
 2026-12-03,nba,401910087,Puntos (línea segura),Más de 222.5,0.7829,casas,0
+2026-12-03,nfl,401873096,Ganador,Los Angeles Rams,0.5455,modelo,0
