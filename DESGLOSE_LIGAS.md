@@ -38,3 +38,18 @@ original, solo agrupadas por competición). Mejora de log loss frente a las casa
   justo el patrón que la regla descarta como posible azar (8 competiciones × 2 mercados = 16 intentos).
 - En conjunto, el IC95 % superior es +0,0005 (goles) y +0,0004 (local), muy por debajo de +0,002.
 - **Veredicto: ❌ firme.** Se anota LaLiga-goles en `IDEAS.md` solo como curiosidad para revisar con 2026/27 completa.
+
+### 2. Suspensiones (04/12/2026) — ❌ **firme**
+`python -m kalshi_lineup.suspensiones --por-liga` (5 grandes; 5.568 partidos evaluados frente a las casas recalibradas;
+el diseño original calienta con el 40 % inicial, así que el «desarrollo» aquí va de sept. 2023 a junio 2024).
+
+| Liga | Desarrollo | Confirmación 2024/25+ (IC95 %) |
+|---|---|---|
+| Premier | −0,0004 (326) | −0,0002 [−0,0008; +0,0005] (878) |
+| LaLiga | −0,0002 (323) | −0,0004 [−0,0011; +0,0004] (892) |
+| Ligue 1 | −0,0002 (256) | +0,0003 [−0,0005; +0,0010] (717) |
+| Bundesliga | +0,0005 (262) | +0,0001 [−0,0007; +0,0008] (700) |
+| Serie A | +0,0003 (333) | 0,0000 [−0,0007; +0,0007] (881) |
+| **Todas** | | −0,0000 [−0,0003; +0,0002] (5.568) |
+
+Ninguna liga cumple la regla y el conjunto queda muy por debajo de +0,002. El mercado ya descuenta las sanciones.
