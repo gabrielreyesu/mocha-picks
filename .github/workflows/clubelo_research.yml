@@ -1,0 +1,47 @@
+name: ClubElo research
+
+# Solo investigación (CLUBELO_RESEARCH.md): ClubElo solo sirve HTTP y las sesiones de Claude no llegan, así que la
+# prueba corre aquí y el resultado queda en el registro. No escribe en predictions/ ni toca producción; los datos de
+# ClubElo se quedan en la caché del flujo (no se publican en el repositorio).
+on:
+  workflow_dispatch:
+  push:
+    branches: ['research/clubelo']
+    paths:
+      - 'kalshi_intl/clubelo.py'
+      - '.github/workflows/clubelo_research.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: clubelo-research
+  cancel-in-progress: true
+
+jobs:
+  prueba:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - uses: actions/cache/restore@v4
+        with:
+          path: data/intl
+          key: intl-data-clubelo-${{ github.run_id }}
+          restore-keys: intl-data-
+      - uses: actions/cache@v4
+        with:
+          path: data/clubelo
+          key: clubelo-${{ github.run_id }}
+          restore-keys: clubelo-
+      - name: Descargar fotos de ClubElo (día anterior a cada partido)
+        run: python -m kalshi_intl.clubelo fetch
+      - name: Emparejar nombres (protocolo — sin 90 % de cobertura no se sigue)
+        run: python -m kalshi_intl.clubelo nombres
+      - name: Prueba pre-registrada
+        run: python -m kalshi_intl.clubelo prueba
