@@ -41,3 +41,23 @@ cercana al inicio es la más precisa.
 - No se ponderan casas, tal como dice la regla.
 - La mejora real está en tomar los precios lo más cerca posible del inicio, que es lo que hace el nuevo flujo
   **prepartido**: refresca los precios en las 2,5 h previas a cada partido.
+
+## Muchas casas, una por una (pre-registrado el 04/12/2026, antes de tener datos)
+**Contexto.** El dueño pidió contrastar muchas casas (bet365, DraftKings, FanDuel, BetMGM, Betway, Stake, Novig,
+Fliff, PrizePicks, Underdog…), no solo el consenso de ESPN. Desde este PR, `kalshi_external/casas_libro.py` guarda cada
+día la cuota de **cada casa** que da The Odds API (vía oficial) en `predictions/casas_por_casa.csv`.
+- Cubre NBA, NFL, las 5 grandes ligas y las copas europeas.
+- Las casas dependen de las regiones configuradas: `us` por defecto; ampliable con `us2`, `uk`, `eu` y `us_ex`.
+- La página muestra el contraste en Análisis.
+
+**Prueba (cuando haya ≥ 300 partidos con resultado y ≥ 3 casas, por deporte).** Se usa la última cuota de cada
+casa anterior al inicio y se mide:
+1. cada casa con ≥ 150 partidos frente a la mediana de todas, en log loss con IC95% por fecha;
+2. la mediana de muchas casas frente al consenso de ESPN que hoy usa el pick, en los mismos partidos;
+3. el combinador (`final_pick.py`) con la mediana de muchas casas en lugar de la de ESPN.
+
+Regla:
+- Se adopta (primero en sombra) solo si 2 o 3 mejoran con IC95% > 0.
+- Si el extremo superior del IC queda por debajo de +0,002, es ❌.
+- Si no queda por debajo, es ⚪ y se espera a tener más datos.
+- Ponderar casas individuales solo se prueba si alguna casa gana con IC95% > 0 en el paso 1.
