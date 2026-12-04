@@ -39,6 +39,24 @@ class _BookPricer:
     p_total_over = NBAModels.p_total_over
 
 
+def sync_kickoff(path: Path, current: dict) -> int:
+    """Corrige la hora de inicio de partidos ya registrados cuando ESPN la cambia (hora «por confirmar» que luego se fija,
+    partidos movidos de día). El registro guarda la hora del momento en que se apuntó el partido; sin esto la página lo
+    mostraba en otro día y la foto de precios previa al inicio se pedía a destiempo. Solo cambia `kickoff_utc`: las
+    probabilidades registradas no se tocan. Devuelve cuántas filas cambiaron."""
+    if not path.exists() or not current:
+        return 0
+    r = pd.read_csv(path, dtype=str, keep_default_na=False)
+    new = r["event_id"].map({str(k): str(v) for k, v in current.items()})
+    old_t = pd.to_datetime(r["kickoff_utc"], utc=True, errors="coerce", format="ISO8601")
+    new_t = pd.to_datetime(new, utc=True, errors="coerce", format="ISO8601")
+    ch = new_t.notna() & (old_t.isna() | (new_t != old_t))
+    if ch.any():
+        r.loc[ch, "kickoff_utc"] = new[ch]
+        r.to_csv(path, index=False)
+    return int(ch.sum())
+
+
 def _append(df: pd.DataFrame, path: Path):
     """Agrega filas; si llegan columnas nuevas, reescribe el archivo conservando todas las filas anteriores."""
     path.parent.mkdir(parents=True, exist_ok=True)
@@ -90,7 +108,8 @@ def cmd_predict(a):
     new = preds[~preds["event_id"].isin(seen)]
     if len(new):
         _append(new, REG)
-    print(f"Partidos próximos: {len(preds)} | nuevos en el registro: {len(new)}")
+    moved = sync_kickoff(REG, dict(zip(f["event_id"].astype(str), f["kickoff_utc"])))   # también partidos ya jugados
+    print(f"Partidos próximos: {len(preds)} | nuevos en el registro: {len(new)} | con hora corregida: {moved}")
     try:
         mk = pd.concat([parse_markets(k, fetch_open(k, lg)) for k in LEAGUE_SERIES[lg]], ignore_index=True)
         mk = model_probability(attach_games(mk, up, lg), preds, models)
