@@ -137,3 +137,39 @@ Ninguna liga cumple la regla (en Serie A empeora con IC < 0); el conjunto queda 
 Ninguna de las 20 cumple la regla. Las únicas positivas en las dos etapas tienen IC muy anchos: Serie B
 (+0,0035 → +0,0036 [−0,0015; +0,0089], 920 partidos), Liga Profesional Argentina (+0,0003 → +0,0013 [−0,0006; +0,0033])
 y Ligue 1 (−0,0001 → +0,0002). El conjunto: +0,0000 [−0,0004; +0,0004] → muy por debajo de +0,002.
+
+### 9. Tiros en selecciones y copas europeas (04/12/2026) — ❌ **firme en selecciones**, ⚪ en copas (sin cambios)
+`python -m kalshi_intl.tiros_grupos --por-liga`.
+
+| Competición | Desarrollo | Confirmación 2024/25+ (IC95 %) |
+|---|---|---|
+| Amistosos | −0,0012 (1.007) | −0,0008 [−0,0032; +0,0017] (704) |
+| Nations League | +0,0002 (170) | −0,0022 [−0,0052; +0,0006] (344) |
+| Eliminatorias UEFA | +0,0010 (183) | +0,0033 [−0,0019; +0,0093] (204) |
+| Mundial | −0,0025 (64) | −0,0012 [−0,0075; +0,0054] (104) |
+| Eliminatorias CONMEBOL | −0,0070 (89) | −0,0000 (60, muy pocos) |
+| **Selecciones, todas** | | −0,0005 [−0,0021; +0,0011] |
+| Champions | +0,0000 (375) | −0,0050 [−0,0109; +0,0008] (468) |
+| Europa League | +0,0014 (421) | +0,0007 [−0,0043; +0,0056] (468) |
+| Conference | +0,0099 (423) | +0,0019 [−0,0036; +0,0084] (378) |
+| **Copas, todas** | | −0,0010 [−0,0047; +0,0024] |
+
+- Selecciones: ninguna competición cumple la regla y el conjunto queda en +0,0011 como mucho → ❌ firme. Las
+  eliminatorias UEFA son positivas en las dos etapas, pero con solo 204 partidos y un IC muy ancho.
+- Copas europeas: ya eran ⚪ (IC superior +0,0024 > +0,002) y siguen así; ninguna copa cumple la regla.
+
+## Resumen
+| Factor | Antes | Después del desglose |
+|---|---|---|
+| Árbitro | ❌ provisional | ❌ firme (LaLiga-goles: curiosidad, IDEAS 26) |
+| Suspensiones | ❌ provisional | ❌ firme |
+| Localía reciente | ❌ provisional | ❌ firme |
+| Elo por liga | ❌ provisional | ❌ firme por la regla; prueba nueva solo en LaLiga, Ligue 1 y Serie A (IDEAS 27) |
+| Córners, faltas, tarjetas | ❌ provisional | ❌ firme (+0,0019 de techo, por poco) |
+| Posesión | ❌ provisional | **⚪ en la Bundesliga** (sombra prospectiva, IDEAS 28); ❌ en las demás |
+| Calidad del once | ❌ provisional | ❌ firme |
+| Empate por liga | ❌ provisional | ❌ firme |
+| Tiros en selecciones | ❌ provisional | ❌ firme |
+
+Nada de esto cambia la producción. Lo único nuevo para probar en sombra: posesión en la Bundesliga y Elo propio por
+liga en LaLiga, Ligue 1 y Serie A (cada uno necesitará su protocolo antes de empezar).
