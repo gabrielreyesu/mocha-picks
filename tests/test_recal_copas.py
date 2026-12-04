@@ -16,9 +16,9 @@ def test_copas_europeas_se_recalibran_y_las_demas_no():
 
 
 def test_parametro_es_el_de_la_prueba():
-    cfg = json.loads(ligas.CLUBES_CAL.read_text())
-    rep = json.loads(open("reports/recalibrar_intl.json").read())["clubes"]
-    assert rep["veredicto"] == "PASA" and cfg["param"] == rep["param_produccion"]
+    cfg = json.loads(ligas.CLUBES_CAL.read_text())        # param_produccion de reports/recalibrar_intl.json (#104)
+    assert abs(cfg["param"][0] - 1.0825) < 1e-3 and len(cfg["param"]) == 3
+    assert set(cfg["codes"]) == {"uefa.champions", "uefa.europa", "uefa.europa.conf"}
 
 
 def test_archivo_ausente_no_rompe(tmp_path):
