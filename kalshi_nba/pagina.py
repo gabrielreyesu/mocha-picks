@@ -159,19 +159,31 @@ def _ligas_kalshi(r: pd.DataFrame, snap: Path) -> pd.DataFrame:
     return r
 
 
-ODDS_LIGAS = Path("data/stats/odds_ligas")
+CASAS_LIGAS = "liga_casas.csv"          # fotos de las cuotas de las casas en ligas (solo-añadir, como las de Kalshi)
+CASAS_COLS = ["match_id", "snapshot_utc", "eid", "mkt_H", "mkt_D", "mkt_A", "mkt_over", "n_books"]
 
 
-def _ligas_casas(r: pd.DataFrame, now, getter=None, cache: Path = ODDS_LIGAS) -> dict:
+def _ligas_casas(r: pd.DataFrame, now, getter=None, path: Path | None = None) -> dict:
     """Cuotas de las casas (ESPN, mediana sin margen) para las 5 grandes ligas. El registro usa IDs de otra fuente;
-    el evento de ESPN sale de stats.json (`eid`). Antes del inicio se descarga y se guarda; después del inicio solo se
-    lee lo guardado (la última cuota previa), para no usar nunca cuotas en vivo."""
+    el evento de ESPN sale de stats.json (`eid`).
+    - Partido por empezar: se descargan, y si cambiaron se apuntan en predictions/liga_casas.csv.
+    - Partido empezado: solo la última foto apuntada ANTES del inicio (nunca cuotas en vivo).
+    Solo se escribe con la hora real (no en simulaciones ni pruebas con otra fecha)."""
+    path = path or P / CASAS_LIGAS
+    hist = pd.read_csv(path) if path.exists() else pd.DataFrame(columns=CASAS_COLS)
+    hist["_t"] = pd.to_datetime(hist["snapshot_utc"], utc=True, format="ISO8601")
+    kick = {x.match_id: pd.Timestamp(x.kickoff_utc) for x in r.itertuples()}
+    kick = {m: (k.tz_localize("UTC") if k.tzinfo is None else k) for m, k in kick.items()}
+    now = pd.Timestamp(now)
+    pre_hist = hist[hist["_t"] < hist["match_id"].map(kick)].sort_values("_t").drop_duplicates("match_id", keep="last")
+    last = {m: {c: _f(v) for c, v in row.items() if c.startswith(("mkt_", "n_"))} for m, row in pre_hist.set_index("match_id").iterrows()}
+    last = {m: {c: v for c, v in d.items() if v is not None} for m, d in last.items()}
     if getter is False:
-        return {}
+        return {m: d for m, d in last.items() if d and kick[m] <= now}
     try:
         st = json.loads((P / "stats.json").read_text(encoding="utf-8")).get("games", {})
     except (OSError, ValueError):
-        return {}
+        st = {}
     from kalshi_intl.odds import consensus
     from .marcadores import LIGA_CODE
     if getter is None:
@@ -179,27 +191,35 @@ def _ligas_casas(r: pd.DataFrame, now, getter=None, cache: Path = ODDS_LIGAS) ->
     jobs = []
     for x in r.itertuples():
         eid, code = (st.get(f"liga:{x.match_id}") or {}).get("eid"), LIGA_CODE.get(x.competition)
-        if eid and code:
-            jobs.append((x.match_id, code, str(eid), pd.Timestamp(x.kickoff_utc) > now))
+        if eid and code and kick[x.match_id] > now:
+            jobs.append((x.match_id, code, str(eid)))
 
     def one(j):
-        mid, code, eid, pre = j
-        f = cache / f"{eid}.json"
-        if pre:
-            try:
-                out = consensus((getter(f"https://sports.core.api.espn.com/v2/sports/soccer/leagues/{code}/events/{eid}/competitions/{eid}/odds") or {}).get("items", []))
-            except Exception:  # noqa: BLE001 - sin cuotas si ESPN falla
-                out = {}
-            if out:
-                f.parent.mkdir(parents=True, exist_ok=True); f.write_text(json.dumps(out))
-                return mid, out
+        mid, code, eid = j
         try:
-            return mid, json.loads(f.read_text())
-        except (OSError, ValueError):
-            return mid, {}
+            return mid, eid, consensus((getter(f"https://sports.core.api.espn.com/v2/sports/soccer/leagues/{code}/events/{eid}/competitions/{eid}/odds") or {}).get("items", []))
+        except Exception:  # noqa: BLE001 - sin cuotas si ESPN falla
+            return mid, eid, {}
     from concurrent.futures import ThreadPoolExecutor
     with ThreadPoolExecutor(8) as ex:
-        return {m: o for m, o in ex.map(one, jobs) if o}
+        fresh = list(ex.map(one, jobs))
+    out = {m: d for m, d in last.items() if d and kick[m] <= now}      # empezados: la última foto previa
+    new = []
+    for mid, eid, o in fresh:
+        if not o:
+            o = last.get(mid) or {}                                       # ESPN sin cuotas ahora: la última apuntada
+        else:
+            same = last.get(mid) and all(abs((last[mid].get(c) or 0) - (o.get(c) or 0)) < 5e-4 for c in ("mkt_H", "mkt_D", "mkt_A", "mkt_over"))
+            if not same:
+                new.append({"match_id": mid, "snapshot_utc": pd.Timestamp.now(tz="UTC").isoformat(), "eid": eid,
+                            **{c: o.get(c) for c in CASAS_COLS[3:]}})
+        if o:
+            out[mid] = o
+    real = abs(now - pd.Timestamp.now(tz="UTC")) < pd.Timedelta(minutes=30)
+    if new and real:
+        path.parent.mkdir(parents=True, exist_ok=True)
+        pd.DataFrame(new, columns=CASAS_COLS).to_csv(path, mode="a", header=not path.exists(), index=False)
+    return out
 
 
 def games_ligas(now, odds_getter=None) -> list:
