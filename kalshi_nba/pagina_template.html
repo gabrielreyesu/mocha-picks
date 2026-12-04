@@ -140,7 +140,8 @@ dl{display:grid;grid-template-columns:auto 1fr;gap:4px 10px;font-size:13px;margi
 .pv .kp .cs{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:5px}.pv .kp .cs>div{background:var(--panel2);border-radius:8px;padding:5px 7px;font-size:12px;line-height:1.35}
 .pv .kp .cs b{display:block;font-size:11px;color:var(--muted);font-weight:700;text-transform:uppercase;letter-spacing:.04em}
 .pv .st{font-size:10px;font-weight:800;border-radius:999px;padding:1px 7px;border:1px solid currentColor}.pv .st.ok{color:var(--good)}.pv .st.ko{color:var(--bad)}.pv .st.dd{color:var(--mid)}
-.pv .up{color:var(--good)}.pv .dn{color:var(--bad)}
+.pv .hab small{font-size:10px;color:var(--muted);font-weight:600}.pv .hab .hi{color:var(--accent);font-family:var(--disp);font-style:italic;font-size:17px}.pv .hab td.n{width:24%}
+.pv .wn{color:var(--mid)}.pv .up{color:var(--good)}.pv .dn{color:var(--bad)}
 /* ---- ventana del partido ---- */
 #detail{display:none}
 #detail.on{display:block;position:fixed;inset:0;z-index:20;background:var(--bg);overflow-y:auto;-webkit-overflow-scrolling:touch;padding-bottom:calc(24px + env(safe-area-inset-bottom))}
@@ -519,8 +520,18 @@ function previaTab(g) {
   // contexto: descanso y partido anterior
   const rest = k => { const x = D[k]; if (!x) return `<div class="lbl">Sin partido anterior</div>`;
     return `<div class="big ${x.dias <= (us ? 1 : 3) ? "warn" : ""}">${x.dias}<small> ${x.dias === 1 ? "día" : "días"} de descanso</small></div>
-      <div class="lbl">Último: ${esc(x.s)} vs ${esc(x.rival)} · ${esc(CN(x.c))}</div>`; };
-  h += `<div class="card"><h4>Contexto</h4><div class="two2"><div><b>${esc(name(s.lk))}</b>${rest(s.lk)}</div><div><b>${esc(name(s.rk))}</b>${rest(s.rk)}</div></div>
+      <div class="lbl">Último: ${esc(x.s)} vs ${esc(x.rival)} · ${esc(CN(x.c))}</div>${cal(k)}`; };
+  const cal = k => { const nx = (P.siguiente || {})[k], c7 = (P.carga7 || {})[k], R7 = (P.rot || {})[k]; let o = "";
+    if (nx) { const eu = !us && String(nx.c || "").startsWith("uefa."), hot = nx.dias <= (us ? 1 : 3) || eu;
+      o += `<div class="lbl ${hot ? "wn" : ""}">Siguiente: ${nx.dias === 0 ? "hoy" : nx.dias === 1 ? "mañana" : `en ${nx.dias} días`} vs ${esc(nx.rival)} · ${esc(CN(nx.c))}${nx.ha === "L" ? " (en casa)" : ""}</div>`; }
+    if (c7 != null) o += `<div class="lbl ${c7 >= (us ? 4 : 2) ? "wn" : ""}">Partidos en los últimos 7 días: ${c7}</div>`;
+    if (R7 && R7.media) { const part = (x, t) => x ? ` · ${t}: <b>${n1(x[0])}</b> (${x[1]})` : "";
+      o += `<div class="lbl" style="margin-top:4px">Cambios en el once: <b>${n1(R7.media[0])}</b> de media${part(R7.corto, "con ≤3 días de descanso")}${part(R7.euro, "antes de Europa")} · último partido: <b>${R7.ultimo}</b></div>`;
+      const nx2 = (P.siguiente || {})[k];
+      if (nx2 && String(nx2.c || "").startsWith("uefa.") && nx2.dias <= 4 && R7.euro && R7.euro[1] >= 2 && R7.euro[0] >= R7.media[0] + 1)
+        o += `<div class="lbl wn">Suele rotar antes de Europa y juega en ${CN(nx2.c)} en ${nx2.dias} días.</div>`; }
+    return o; };
+  h += `<div class="card"><h4>Contexto y calendario</h4><div class="two2"><div><b>${esc(name(s.lk))}</b>${rest(s.lk)}</div><div><b>${esc(name(s.rk))}</b>${rest(s.rk)}</div></div>
     <div class="lbl" style="margin-top:6px">${us ? "1 día = partidos en días seguidos (back-to-back)." : "3 días o menos: partido entre semana (copa o Europa) antes de este."}</div></div>`;
   if (T && (T.h || T.a)) {
     const tb = k => { const x = T[k]; return x ? `<div class="big">${x.pos}.º<small> de ${T.n}</small></div><div class="lbl">${us ? `${x.pts} victorias en ${x.pj}` : `${x.pts} pts en ${x.pj} · DG ${x.dg > 0 ? "+" : ""}${x.dg}`}</div>
@@ -532,7 +543,14 @@ function previaTab(g) {
       <div class="form" style="justify-content:flex-start">${x.u5.map(m => `<i class="f${m.r}" title="${esc(m.s + " vs " + m.o)}">${m.r}</i>`).join("")}</div>` : "";
     h += `<div class="card"><h4>Últimos 5 en ${esc(P.comp)}</h4><div class="two2"><div><b>${esc(name(s.lk))}</b>${f5(L)}</div><div><b>${esc(name(s.rk))}</b>${f5(R)}</div></div></div>`;
   }
-  if ((P.datos || []).length) h += `<div class="card"><h4>El dato</h4><ul>${P.datos.map(x => `<li>${esc(x)}</li>`).join("")}</ul></div>`;
+  const DT = (P.datos_hab || []).concat(P.datos || []);
+  if (DT.length) h += `<div class="card"><h4>El dato</h4><ul>${DT.map(x => `<li>${esc(x)}</li>`).join("")}</ul></div>`;
+  if (P.habitos && P.habitos.items.length) {
+    const cell = (r, k) => { if (!r) return "—"; const [x, n, xs, ns] = r, f = n ? x / n : 0, cls = n >= 6 && (f >= .8 || f <= .2) ? "hi" : "";
+      return `<span class="${cls}">${x}/${n}</span><br><small>${k === "h" ? "casa" : "fuera"} ${xs}/${ns}</small>`; };
+    h += `<div class="card"><h4>Hábitos · ${esc(P.comp)}</h4><div class="lbl" style="margin-bottom:6px">Cuántas veces pasó esta temporada (todas / ${esc(name(s.lk))} ${s.lk === "h" ? "en casa" : "fuera"} y ${esc(name(s.rk))} ${s.rk === "h" ? "en casa" : "fuera"}). En azul, lo que pasa casi siempre o casi nunca (≥80% o ≤20%, con 6+ partidos).</div>
+      <table class="hab">${P.habitos.items.map(it => `<tr><td class="n">${cell(it[s.lk], s.lk)}</td><td class="l">${esc(it.lab)}</td><td class="n" style="text-align:left">${cell(it[s.rk], s.rk)}</td></tr>`).join("")}</table></div>`;
+  }
   const lab = us ? PV_LAB_US : PV_LAB, ks = Object.keys(lab).filter(k => (L.sede || {})[k] != null || (R.sede || {})[k] != null);
   if (ks.length) {
     const role = k => k === "h" ? "en casa" : "fuera";

@@ -217,3 +217,41 @@ def clave(events: list, hid: str, aid: str, kick, code: str | None, pool: str, g
         return None
     out["ambito"] = scope
     return out
+
+
+def rotacion(events: list, team: str, kick, getter=None, cache: Path = BOX) -> dict | None:
+    """Cambios en el once titular respecto al partido anterior (todas las competiciones de clubes esta temporada, solo
+    partidos terminados antes del inicio): en general, con 3 días o menos de descanso y antes de un partido europeo."""
+    kick = pd.Timestamp(kick)
+    kick = kick if kick.tzinfo else kick.tz_localize("UTC")
+    start = season_start(kick, "x")
+    mine = [e for e in events if team in (e["h"]["id"], e["a"]["id"]) and e.get("status") not in
+            {"STATUS_CANCELED", "STATUS_POSTPONED", "STATUS_ABANDONED"}]
+    past = [e for e in mine if e.get("status") in FINAL and start <= pd.Timestamp(e["t"]) < kick]
+    if len(past) < 4:
+        return None
+    by_code = defaultdict(list)
+    for e in past:
+        by_code[e["code"]].append(str(e["id"]))
+    boxes = {}
+    for c, ids in by_code.items():
+        boxes.update(_boxes(ids, c, True, getter, cache))
+    times = sorted(pd.Timestamp(e["t"]) for e in mine)
+    seq = []
+    for e in sorted(past, key=lambda e: e["t"]):
+        b = boxes.get(str(e["id"]))
+        xi = {p["pid"] for p in (b or {}).get("players", []) if p["team_id"] == team and p["starter"]}
+        if len(xi) == 11:
+            t = pd.Timestamp(e["t"])
+            nxt = next((x for x in sorted(mine, key=lambda x: x["t"]) if pd.Timestamp(x["t"]) > t + pd.Timedelta(hours=1)), None)
+            euro = bool(nxt) and str(nxt.get("code", "")).startswith("uefa.") and (pd.Timestamp(nxt["t"]) - t).days <= 4 \
+                and not str(e.get("code", "")).startswith("uefa.")
+            prev_t = max((x for x in times if x < t - pd.Timedelta(hours=1)), default=None)
+            seq.append({"t": t, "xi": xi, "rest": (t - prev_t).days if prev_t is not None else None, "euro": euro})
+    ch = [{"c": 11 - len(b["xi"] & a["xi"]), "rest": b["rest"], "euro": b["euro"]} for a, b in zip(seq, seq[1:])]
+    if len(ch) < 3:
+        return None
+    m = lambda xs: [round(float(np.mean(xs)), 1), len(xs)] if xs else None
+    return {"media": m([c["c"] for c in ch]), "corto": m([c["c"] for c in ch if c["rest"] is not None and c["rest"] <= 3]),
+            "largo": m([c["c"] for c in ch if c["rest"] is not None and c["rest"] >= 4]),
+            "euro": m([c["c"] for c in ch if c["euro"]]), "ultimo": ch[-1]["c"]}

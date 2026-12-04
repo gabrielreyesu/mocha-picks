@@ -359,6 +359,12 @@ def build(games: list, events: dict) -> dict:
                 if c:
                     p["prev"] = p.get("prev") or {}
                     p["prev"]["clave"] = c
+                if pool == "soccer":
+                    from .clave import rotacion
+                    rot = {k: rotacion(events[pool], t, kick) for k, t in (("h", hid), ("a", aid))}
+                    if rot["h"] or rot["a"]:
+                        p["prev"] = p.get("prev") or {}
+                        p["prev"]["rot"] = rot
         except Exception as ex:  # noqa: BLE001
             print("AVISO clave:", g.get("id"), type(ex).__name__, ex)
         out[f"{g['sport']}:{g['id']}"] = p
