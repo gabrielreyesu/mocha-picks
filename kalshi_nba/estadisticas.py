@@ -329,6 +329,7 @@ def build(games: list, events: dict) -> dict:
     rows = {k: team_rows(v) for k, v in events.items()}
     clubs, nat = soccer_codes()
     out = {}
+    now = pd.Timestamp.now(tz="UTC")
     for g in games:
         pool = POOL.get(g["sport"])
         if not pool or not events.get(pool):
@@ -350,6 +351,16 @@ def build(games: list, events: dict) -> dict:
             p["prev"] = previa(rows[pool], events[pool], hid, aid, g["t"], pc, NAMES.get(pc, g.get("comp") or ""), soccer)
         except Exception as ex:  # noqa: BLE001
             print("AVISO previa:", g.get("id"), type(ex).__name__, ex)
+        try:                                              # jugadores clave (descriptivo), solo partidos próximos
+            kick = pd.Timestamp(g["t"])
+            if pool in ("soccer", "nba") and now - pd.Timedelta(hours=12) <= kick <= now + pd.Timedelta(days=3):
+                from .clave import clave
+                c = clave(events[pool], hid, aid, kick, code if pool == "soccer" else "nba", pool)
+                if c:
+                    p["prev"] = p.get("prev") or {}
+                    p["prev"]["clave"] = c
+        except Exception as ex:  # noqa: BLE001
+            print("AVISO clave:", g.get("id"), type(ex).__name__, ex)
         out[f"{g['sport']}:{g['id']}"] = p
     return out
 
