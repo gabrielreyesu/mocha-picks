@@ -45,3 +45,18 @@ junto a la probabilidad actual, sin cambiar el pick.
 modelo actual con IC 95% > 0, y autorización del dueño.
 
 **Siguiente:** probar lo mismo en el modelo de las 5 grandes ligas (`kalshi_soccer`) y en copas europeas y selecciones.
+
+## Evaluación prospectiva de la sombra (issue #135)
+
+### Cómo se mide (escrito y subido ANTES de calcular, 04/12/2026; hay 414 partidos jugados con sombra)
+- **Datos:** `predictions/intl_kalshi_snapshots.csv`, grupo `ligas`. Por partido, la **última foto anterior al inicio**
+  que tenga sombra (`s_H/s_D/s_A`) y modelo (`p_H/p_D/p_A`) en la misma fila.
+- **Resultado:** a 90 minutos; prórroga y penaltis = empate (`kalshi_external.outcomes`). Partidos sin resultado
+  final, fuera.
+- **Regla (la pre-registrada arriba):** n ≥ 300 y mejora de log loss de la sombra frente al modelo con IC95% > 0
+  (bootstrap pareado por fecha), y autorización del dueño.
+- **Se informa también:**
+  - ECE de los dos;
+  - la brecha frente a las casas en los partidos con cuotas;
+  - el resultado sin Libertadores y Sudamericana. En producción el modelo de esas dos copas lleva una recalibración
+    que la sombra no tiene, así que la comparación ahí no es igual.
