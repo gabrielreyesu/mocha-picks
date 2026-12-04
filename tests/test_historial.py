@@ -30,3 +30,11 @@ def test_analisis_usa_el_historial():
     g = {"sport": "liga", "home": "Equipo A", "away": "Equipo B", "three": True, "pick": None, "rows": [], "st": st}
     sec = [x for x in analyze(g, {}, {"ger.1": "Bundesliga"}).get("secciones", []) if x["t"] == "Historial"]
     assert sec and "Desde 2020 se enfrentaron 4 veces" in sec[0]["x"] and "empataron 2" in sec[0]["x"]
+
+
+def test_el_balance_como_local_cuenta_la_prorroga_como_empate():
+    history = _d()
+    history.loc[history["event_id"] == "1", "status"] = "STATUS_FINAL_AET"
+    h = historial(history, "A", "B", "2026-12-05T15:00Z")
+    assert (h["w"], h["d"], h["l"]) == (0, 3, 1)
+    assert h["casa"] == {"n": 2, "w": 0, "l": 1}
