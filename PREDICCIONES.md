@@ -1,4 +1,4 @@
-# Mocha Picks — predicciones actualizadas 4 dic 2026 12:55 (hora Chicago)
+# Mocha Picks — predicciones actualizadas 4 dic 2026 12:57 (hora Chicago)
 
 📱 **Versión para el teléfono:** https://gabrielreyesu.github.io/mocha-picks/ (tarjetas, filtros por deporte y día, buscador).
 
@@ -632,7 +632,7 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | sáb 5 dic 11:15 | FA Cup | Dover Athletic vs Leicester City | Goles | Más de 2.5 | 80% | Alta | modelo | — |
 | sáb 5 dic 11:15 | FA Cup | Dover Athletic vs Leicester City | Goles (línea segura) | Más de 1.5 | 91% | Alta | modelo | — |
 | sáb 5 dic 11:15 | FA Cup | Dover Athletic vs Leicester City | Ambos anotan | Sí | 54% | Baja | modelo | — |
-| sáb 5 dic 11:30 | La Liga | Villarreal vs Sociedad | Ganador | Villarreal | 52% | Baja | Kalshi + casas + modelo | 50¢ |
+| sáb 5 dic 11:30 | La Liga | Villarreal vs Sociedad | Ganador | Villarreal | 53% | Baja | Kalshi + casas + modelo | 50¢ |
 | sáb 5 dic 11:30 | La Liga | Villarreal vs Sociedad | Doble oportunidad | Villarreal o Sociedad (no empate) | 78% | Alta | Kalshi + casas + modelo | — |
 | sáb 5 dic 11:30 | La Liga | Villarreal vs Sociedad | Goles | Más de 2.5 | 60% | Media | modelo | — |
 | sáb 5 dic 11:30 | La Liga | Villarreal vs Sociedad | Goles (línea segura) | Más de 1.5 | 81% | Alta | modelo | — |
