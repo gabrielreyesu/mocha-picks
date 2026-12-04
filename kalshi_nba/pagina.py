@@ -53,6 +53,10 @@ def _final_picks() -> dict:
     return {(r.sport, r.event_id): r for r in d.itertuples()}
 
 
+ESTADO = {"out": "baja", "doubtful": "dudoso", "injured reserve": "lista de lesionados", "suspension": "sancionado",
+          "out for season": "baja toda la temporada"}
+
+
 def _injured(lg: str) -> dict:
     """{team_id: [nombres fuera/dudosos]} de la foto más reciente."""
     path = P / f"{lg}_injuries.csv"
@@ -60,7 +64,8 @@ def _injured(lg: str) -> dict:
         return {}
     d = pd.read_csv(path, dtype={"team_id": str})
     d = d[(d["day"] == d["day"].max()) & d["status"].str.lower().isin(OUT)]
-    return {t: [f"{r.player} ({str(r.status).lower()})" for r in g.itertuples()] for t, g in d.groupby("team_id")}
+    es = lambda x: ESTADO.get(str(x).lower(), str(x).lower())
+    return {t: [f"{r.player} ({es(r.status)})" for r in g.itertuples()] for t, g in d.groupby("team_id")}
 
 
 def _pick(names, probs):
@@ -274,6 +279,15 @@ def catalog(logos) -> list:
     return out
 
 
+MESES = ("ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic")
+
+
+def _fecha(t) -> str:
+    """«4 dic 2026, 00:19» (en español; strftime daría el mes en inglés)."""
+    t = pd.Timestamp(t)
+    return f"{t.day} {MESES[t.month - 1]} {t.year}, {t:%H:%M}"
+
+
 def collect(now=None, score_getter=None) -> dict:
     global P
     from . import resumen as _r
@@ -344,7 +358,7 @@ def collect(now=None, score_getter=None) -> dict:
 
 def render(data: dict) -> str:
     payload = json.dumps(data, ensure_ascii=False, allow_nan=False).replace("</", "<\\/")
-    return TEMPLATE.replace("__DATA__", payload).replace("__UPDATED__", html.escape(pd.Timestamp(data["updated"]).strftime("%d %b %Y %H:%M")))
+    return TEMPLATE.replace("__DATA__", payload).replace("__UPDATED__", html.escape(_fecha(data["updated"])))
 
 
 from .marca import apply as _marca  # noqa: E402

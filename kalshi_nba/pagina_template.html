@@ -492,7 +492,7 @@ function rkBadge(x, n, goodHigh) {
 const NORM = x => String(x || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z ]/g, "").trim();
 function hoyEstado(g, k, n) {           // baja (NBA, parte de lesiones) o dentro / fuera del once oficial
   const inj = ((g.inj || {})[k === "h" ? "home" : "away"] || []).find(x => NORM(x.split(" (")[0]) === NORM(n));
-  if (inj) { const st = (inj.match(/\(([^)]*)\)/) || [])[1] || "baja"; const out = /^out$/i.test(st.trim()); return `<span class="st ${out ? "ko" : "dd"}">${esc(out ? "Baja hoy" : "Duda: " + st)}</span>`; }
+  if (inj) { const st = (inj.match(/\(([^)]*)\)/) || [])[1] || "baja"; const out = /^(out|baja)$/i.test(st.trim()); return `<span class="st ${out ? "ko" : "dd"}">${esc(out ? "Baja hoy" : "Duda: " + st)}</span>`; }
   const x = (g.xi || {})[k];
   if (x && x.tipo === "oficial" && (x.xi || []).length) return (x.xi.some(p => NORM(p.n) === NORM(n))) ? `<span class="st ok">Titular hoy</span>` : `<span class="st ko">No es titular hoy</span>`;
   return "";
@@ -846,7 +846,7 @@ function ticketHTML(t, n) {
   return `<div class="tk${t.sueno ? " dream" : ""}"><div class="th"><div><div class="tn">${n != null ? `#${n} · ` : ""}${esc(t.n)}</div><div class="ts">${esc(t.d)}</div>${one}</div>${res ? `<span class="res ${res.startsWith("✅") ? "ok" : "ko"}">${res}</span>` : ""}</div>
     ${t.legs.map(l => `<button class="lg2" ${l.i >= 0 ? `data-open="${l.i}"` : ""}><span><span class="m">${ICON[l.g.sport] || ""} ${esc(l.g.comp)} · ${hhmm(l.g.t)} · ${esc(isUS(l.g) ? l.g.away + " en " + l.g.home : l.g.home + " vs " + l.g.away)}</span><br>
       <span class="m">${esc(l.p.mercado)}</span> <b>${esc(l.p.pick)}</b>${mark(l.p.hit)}</span>
-      <span class="r"><b>${pc(l.prob)}</b><br><span class="m">cuota ${l.odds.toFixed(2)}${l.real ? " K" : ""}</span></span></button>`).join("")}
+      <span class="r"><b>${pc(l.prob)}</b><br><span class="m">cuota ${l.odds.toFixed(2)}${l.real ? " · Kalshi" : ""}</span></span></button>`).join("")}
     <div class="sum"><div><small>Prob. de acertar todas</small><b>${t.P < 0.01 ? (Math.round(t.P * 1000) / 10).toLocaleString("es") + "%" : pc(t.P)}</b></div><div><small>Cuota total${real ? "" : " (aprox.)"}</small><b>${t.O.toFixed(2)}</b></div>
       <div><small>Valor (prob × cuota)</small><b class="${ev > 1.02 ? "v-good" : "v-mid"}">${(Math.round(ev * 100) / 100).toFixed(2)}</b></div></div></div>`;
 }
@@ -891,7 +891,7 @@ function playersView() {
   h += `<div class="sec">Mejores picks de jugadores</div><div class="games">${top.map(playerRow).join("")}</div>`;
   const cs = playerCombis(ps.filter(p => new Date(p.t) > new Date()));
   if (cs.length) h += `<div class="sec">Combinadas de jugadores</div>` + cs.map((t, i) => `<div class="tk"><div class="th"><div><div class="tn">#${i + 1} · ${esc(t.n)}</div><div class="ts">Jugadores de partidos distintos</div></div></div>
-    ${t.legs.map(p => `<div class="lg2"><span><span class="m">${esc(p.partido)}</span><br><b>${esc(p.player)}</b> · ${esc(propTxt(p))}</span><span class="r"><b>${pc(p.p)}</b><br><span class="m">cuota ${(1 / p.p).toFixed(2)} K</span></span></div>`).join("")}
+    ${t.legs.map(p => `<div class="lg2"><span><span class="m">${esc(p.partido)}</span><br><b>${esc(p.player)}</b> · ${esc(propTxt(p))}</span><span class="r"><b>${pc(p.p)}</b><br><span class="m">cuota ${(1 / p.p).toFixed(2)} · Kalshi</span></span></div>`).join("")}
     <div class="sum"><div><small>Prob. de acertar todas</small><b>${pc(t.P)}</b></div><div><small>Cuota total</small><b>${t.O.toFixed(2)}</b></div><div><small>Jugadas</small><b>${t.legs.length}</b></div></div></div>`).join("");
   const teams = {};
   for (const p of ps) { const k = p.team_name || p.partido; (teams[k] = teams[k] || {logo: p.logo, sport: p.sport, list: []}).list.push(p); }
@@ -915,7 +915,7 @@ function suenosView() {
   if (!ts.length) return h + emptyMsg("Todavía no hay soñadoras para este día (hacen falta líneas de las casas o de Kalshi).");
   h += ts.map(t => ticketHTML(t, null)).join("");
   return h + `<div class="src"><b>Cómo leerlas.</b> «1 de cada N» = cuántas veces habría que jugarla para acertar una, según nuestras probabilidades
-    (producto de las de cada jugada; partidos distintos). Cuota: precio de Kalshi cuando es fiable («K»); si no, estimada con el margen típico de las casas (0,95/prob.),
+    (producto de las de cada jugada; partidos distintos). Cuota: precio de Kalshi cuando es fiable (marcado «Kalshi»); si no, estimada con el margen típico de las casas (0,95/prob.),
     así que el pago real puede variar algo. Con cuotas de casa, el valor (prob. × cuota) baja con cada jugada: a más pago, peor relación riesgo/premio.
     En las pruebas con los 20 días registrados, las jugadas sueltas acertaron un poco menos de lo previsto (71,8% frente a 74%), así que la probabilidad real
     de las soñadoras largas puede ser algo menor. Es para tenerlas de referencia: no es una recomendación de apuesta.</div>`;
@@ -928,7 +928,7 @@ function combisView(gs) {
   if (!ts.length) return h + emptyMsg("No hay suficientes jugadas próximas de alta probabilidad este día.");
   h += ts.map((t, k) => ticketHTML(t, k + 1)).join("");
   return h + `<div class="src"><b>Cómo leerlas.</b> La probabilidad de acertar todas es el producto de cada jugada (por ejemplo, 4 jugadas de 80% → 41%).
-    Cuota: precio de Kalshi cuando existe (marcado «K», sin comisiones); si no, cuota justa sin margen (1/probabilidad): las casas reales pagan algo menos.
+    Cuota: precio de Kalshi cuando existe (marcado «Kalshi», sin comisiones); si no, cuota justa sin margen (1/probabilidad): las casas reales pagan algo menos.
     Valor = probabilidad × cuota: por encima de 1 nuestra estimación es mejor que el precio; con cuotas justas es 1 por definición.
     Más jugadas = más pago pero mucho menos probabilidad. No es una recomendación de apuesta.</div>`;
 }

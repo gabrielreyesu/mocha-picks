@@ -166,6 +166,8 @@ h1{font-size:20px;margin:0}h2{font:700 18px var(--disp);text-transform:uppercase
 .badge{font-size:11px;font-weight:700;border:1px solid currentColor;border-radius:999px;padding:2px 8px;white-space:nowrap}
 .good{color:var(--good)}.bad{color:var(--bad)}.mid{color:var(--mid)}.muted{color:var(--muted)}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;margin-top:10px;font-size:13px}.grid b{font-variant-numeric:tabular-nums}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch}
+@media (max-width:420px){table{font-size:12px}td,th{padding:7px 3px}}
 table{width:100%;border-collapse:collapse;font-size:13px}td,th{padding:8px 4px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
 th{color:var(--muted);font-weight:600;font-size:12px}td.n{font-variant-numeric:tabular-nums;white-space:nowrap}
 .bt{padding:9px 0;border-bottom:1px solid var(--line)}.bt:last-child{border-bottom:0}
@@ -254,9 +256,9 @@ document.getElementById("picks").innerHTML = pk.length
   : `<p class="small">Aún no hay partidos resueltos.</p>`;
 const BR = D.picks.filter(x => x.brecha_n >= 5);
 document.getElementById("brecha").innerHTML = BR.length
-  ? `<table><tr><th>Deporte</th><th>Partidos</th><th>Modelo solo</th><th>Mercado</th><th>Brecha</th></tr>${BR.map(x => `<tr><td>${esc(x.deporte)}</td><td class="n">${x.brecha_n}</td>
+  ? `<div class="tw"><table><tr><th>Deporte</th><th>Partidos</th><th>Modelo solo</th><th>Mercado</th><th>Brecha</th></tr>${BR.map(x => `<tr><td>${esc(x.deporte)}</td><td class="n">${x.brecha_n}</td>
      <td class="n">${f4(x.ll_modelo)}<br><span class="small">${pc(x.acierto_modelo)}</span></td><td class="n">${f4(x.ll_mercado)}<br><span class="small">${pc(x.acierto_mercado)}</span></td>
-     <td class="n ${x.b_sup != null && x.b_sup < 0 ? "good" : x.b_inf != null && x.b_inf > 0 ? "bad" : "mid"}">${x.brecha > 0 ? "+" : ""}${f4(x.brecha)}<br><span class="small">[${f4(x.b_inf)}; ${f4(x.b_sup)}]</span></td></tr>`).join("")}</table>
+     <td class="n ${x.b_sup != null && x.b_sup < 0 ? "good" : x.b_inf != null && x.b_inf > 0 ? "bad" : "mid"}">${x.brecha > 0 ? "+" : ""}${f4(x.brecha)}<br><span class="small">[${f4(x.b_inf)}; ${f4(x.b_sup)}]</span></td></tr>`).join("")}</table></div>
      <p class="small">Log loss (menos es mejor) y acierto del modelo propio SIN mercado frente a las casas, en los mismos partidos. Brecha positiva = el modelo aún es peor que el mercado.
      La meta es llevarla a 0 o por debajo, con un intervalo que lo confirme y cientos de partidos. Solo entonces el modelo sería fiable por sí solo.</p>`
   : `<p class="small">Aún sin partidos suficientes con mercado.</p>`;
