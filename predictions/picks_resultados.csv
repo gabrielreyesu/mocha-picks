@@ -3343,3 +3343,8 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-03,liga,401931999,Goles,Menos de 2.5,0.5571,casas + modelo,1
 2026-12-03,liga,401931999,Goles (línea segura),Más de 1.5,0.7495,modelo,0
 2026-12-03,liga,401931999,Ambos anotan,Sí,0.5463,modelo,0
+2026-12-04,liga,401900863,Ganador,Neom SC,0.5806,casas + modelo,0
+2026-12-04,liga,401900863,Doble oportunidad,Neom SC o empate,0.8081,casas + modelo,0
+2026-12-04,liga,401900863,Goles,Más de 2.5,0.5622,casas + modelo,1
+2026-12-04,liga,401900863,Goles (línea segura),Más de 1.5,0.7876,modelo,1
+2026-12-04,liga,401900863,Ambos anotan,Sí,0.5365,modelo,1

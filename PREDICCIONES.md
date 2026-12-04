@@ -1,4 +1,4 @@
-# Mocha Picks — predicciones actualizadas 04 Dec 2026 07:26 (hora Chicago)
+# Mocha Picks — predicciones actualizadas 04 Dec 2026 08:49 (hora Chicago)
 
 📱 **Versión para el teléfono:** https://gabrielreyesu.github.io/mocha-picks/ (tarjetas, filtros por deporte y día, buscador).
 
@@ -258,8 +258,8 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 
 | Hora (Chicago) | Competición | Partido | Mercado | Pick | Probabilidad | Confianza | Fuente | Kalshi |
 |---|---|---|---|---|---|---|---|---|
-| Fri 04 Dec 09:15 | Liga Saudí | Al Ahli vs Al Faisaly | Ganador | Al Ahli | 83% | Alta | casas + modelo | — |
-| Fri 04 Dec 09:15 | Liga Saudí | Al Ahli vs Al Faisaly | Doble oportunidad | Al Ahli o empate | 93% | Alta | casas + modelo | — |
+| Fri 04 Dec 09:15 | Liga Saudí | Al Ahli vs Al Faisaly | Ganador | Al Ahli | 81% | Alta | casas + modelo | — |
+| Fri 04 Dec 09:15 | Liga Saudí | Al Ahli vs Al Faisaly | Doble oportunidad | Al Ahli o empate | 92% | Alta | casas + modelo | — |
 | Fri 04 Dec 09:15 | Liga Saudí | Al Ahli vs Al Faisaly | Goles | Más de 2.5 | 70% | Alta | modelo | — |
 | Fri 04 Dec 09:15 | Liga Saudí | Al Ahli vs Al Faisaly | Goles (línea segura) | Más de 1.5 | 89% | Alta | modelo | — |
 | Fri 04 Dec 09:15 | Liga Saudí | Al Ahli vs Al Faisaly | Ambos anotan | Sí | 56% | Media | modelo | — |
@@ -268,14 +268,14 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Fri 04 Dec 11:00 | Superliga de Turquía | Galatasaray vs Caykur Rizespor | Goles | Más de 2.5 | 66% | Media | modelo | — |
 | Fri 04 Dec 11:00 | Superliga de Turquía | Galatasaray vs Caykur Rizespor | Goles (línea segura) | Más de 1.5 | 85% | Alta | modelo | — |
 | Fri 04 Dec 11:00 | Superliga de Turquía | Galatasaray vs Caykur Rizespor | Ambos anotan | Sí | 53% | Baja | modelo | — |
-| Fri 04 Dec 11:30 | 2. Bundesliga | Energie Cottbus vs VfL Osnabruck | Ganador | Energie Cottbus | 39% | Baja | casas + modelo | — |
+| Fri 04 Dec 11:30 | 2. Bundesliga | Energie Cottbus vs VfL Osnabruck | Ganador | Energie Cottbus | 40% | Baja | casas + modelo | — |
 | Fri 04 Dec 11:30 | 2. Bundesliga | Energie Cottbus vs VfL Osnabruck | Doble oportunidad | Energie Cottbus o VfL Osnabruck (no empate) | 74% | Alta | casas + modelo | — |
 | Fri 04 Dec 11:30 | 2. Bundesliga | Energie Cottbus vs VfL Osnabruck | Goles | Más de 2.5 | 60% | Media | casas + modelo | — |
 | Fri 04 Dec 11:30 | 2. Bundesliga | Energie Cottbus vs VfL Osnabruck | Goles (línea segura) | Más de 1.5 | 76% | Alta | modelo | — |
 | Fri 04 Dec 11:30 | 2. Bundesliga | Energie Cottbus vs VfL Osnabruck | Ambos anotan | Sí | 57% | Media | modelo | — |
 | Fri 04 Dec 11:30 | 2. Bundesliga | Arminia Bielefeld vs Dynamo Dresden | Ganador | Arminia Bielefeld | 52% | Baja | casas + modelo | — |
 | Fri 04 Dec 11:30 | 2. Bundesliga | Arminia Bielefeld vs Dynamo Dresden | Doble oportunidad | Arminia Bielefeld o empate | 76% | Alta | casas + modelo | — |
-| Fri 04 Dec 11:30 | 2. Bundesliga | Arminia Bielefeld vs Dynamo Dresden | Goles | Más de 2.5 | 55% | Baja | casas + modelo | — |
+| Fri 04 Dec 11:30 | 2. Bundesliga | Arminia Bielefeld vs Dynamo Dresden | Goles | Más de 2.5 | 56% | Media | casas + modelo | — |
 | Fri 04 Dec 11:30 | 2. Bundesliga | Arminia Bielefeld vs Dynamo Dresden | Goles (línea segura) | Más de 1.5 | 76% | Alta | modelo | — |
 | Fri 04 Dec 11:30 | 2. Bundesliga | Arminia Bielefeld vs Dynamo Dresden | Ambos anotan | Sí | 59% | Media | modelo | — |
 | Fri 04 Dec 11:30 | Liga Saudí | Al Nassr vs Al Qadsiah | Ganador | Al Nassr | 43% | Baja | casas + modelo | — |
@@ -293,8 +293,8 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Fri 04 Dec 13:00 | Ligue 2 | Annecy vs Stade Laval | Goles | Más de 2.5 | 52% | Baja | casas + modelo | — |
 | Fri 04 Dec 13:00 | Ligue 2 | Annecy vs Stade Laval | Goles (línea segura) | Más de 1.5 | 78% | Alta | modelo | — |
 | Fri 04 Dec 13:00 | Ligue 2 | Annecy vs Stade Laval | Ambos anotan | Sí | 55% | Media | modelo | — |
-| Fri 04 Dec 13:00 | Ligue 2 | Grenoble vs Guingamp | Ganador | Guingamp | 46% | Baja | casas + modelo | — |
-| Fri 04 Dec 13:00 | Ligue 2 | Grenoble vs Guingamp | Doble oportunidad | Guingamp o empate | 74% | Alta | casas + modelo | — |
+| Fri 04 Dec 13:00 | Ligue 2 | Grenoble vs Guingamp | Ganador | Guingamp | 47% | Baja | casas + modelo | — |
+| Fri 04 Dec 13:00 | Ligue 2 | Grenoble vs Guingamp | Doble oportunidad | Guingamp o empate | 75% | Alta | casas + modelo | — |
 | Fri 04 Dec 13:00 | Ligue 2 | Grenoble vs Guingamp | Goles | Menos de 2.5 | 53% | Baja | casas + modelo | — |
 | Fri 04 Dec 13:00 | Ligue 2 | Grenoble vs Guingamp | Goles (línea segura) | Más de 1.5 | 73% | Alta | modelo | — |
 | Fri 04 Dec 13:00 | Ligue 2 | Grenoble vs Guingamp | Ambos anotan | Sí | 53% | Baja | modelo | — |
@@ -338,9 +338,9 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Fri 04 Dec 13:45 | Serie A | Bologna vs Roma | Goles | Más de 2.5 | 51% | Baja | modelo | — |
 | Fri 04 Dec 13:45 | Serie A | Bologna vs Roma | Goles (línea segura) | Más de 1.5 | 75% | Alta | modelo | — |
 | Fri 04 Dec 13:45 | Serie A | Bologna vs Roma | Ambos anotan | Sí | 53% | Baja | modelo | — |
-| Fri 04 Dec 13:45 | FA Cup | Wycombe Wanderers vs Milton Keynes Dons | Ganador | Wycombe Wanderers | 39% | Baja | casas + modelo | — |
-| Fri 04 Dec 13:45 | FA Cup | Wycombe Wanderers vs Milton Keynes Dons | Doble oportunidad | Wycombe Wanderers o Milton Keynes Dons (no empate) | 75% | Alta | casas + modelo | — |
-| Fri 04 Dec 13:45 | FA Cup | Wycombe Wanderers vs Milton Keynes Dons | Goles | Más de 2.5 | 58% | Media | casas + modelo | — |
+| Fri 04 Dec 13:45 | FA Cup | Wycombe Wanderers vs Milton Keynes Dons | Ganador | Wycombe Wanderers | 40% | Baja | casas + modelo | — |
+| Fri 04 Dec 13:45 | FA Cup | Wycombe Wanderers vs Milton Keynes Dons | Doble oportunidad | Wycombe Wanderers o Milton Keynes Dons (no empate) | 76% | Alta | casas + modelo | — |
+| Fri 04 Dec 13:45 | FA Cup | Wycombe Wanderers vs Milton Keynes Dons | Goles | Más de 2.5 | 59% | Media | casas + modelo | — |
 | Fri 04 Dec 13:45 | FA Cup | Wycombe Wanderers vs Milton Keynes Dons | Goles (línea segura) | Más de 1.5 | 85% | Alta | modelo | — |
 | Fri 04 Dec 13:45 | FA Cup | Wycombe Wanderers vs Milton Keynes Dons | Ambos anotan | Sí | 69% | Media | modelo | — |
 | Fri 04 Dec 14:00 | La Liga | Alaves vs Espanol | Ganador | Alaves | 48% | Baja | modelo | 48¢ |
@@ -442,19 +442,19 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Sat 05 Dec 08:00 | Serie A | Monza vs Como | Goles | Más de 2.5 | 52% | Baja | modelo | — |
 | Sat 05 Dec 08:00 | Serie A | Monza vs Como | Goles (línea segura) | Más de 1.5 | 75% | Alta | modelo | — |
 | Sat 05 Dec 08:00 | Serie A | Monza vs Como | Ambos anotan | Sí | 51% | Baja | modelo | — |
-| Sat 05 Dec 08:00 | Serie B | Cesena vs Carrarese | Ganador | Cesena | 38% | Baja | casas + modelo | — |
-| Sat 05 Dec 08:00 | Serie B | Cesena vs Carrarese | Doble oportunidad | Cesena o Carrarese (no empate) | 69% | Media | casas + modelo | — |
+| Sat 05 Dec 08:00 | Serie B | Cesena vs Carrarese | Ganador | Cesena | 40% | Baja | casas + modelo | — |
+| Sat 05 Dec 08:00 | Serie B | Cesena vs Carrarese | Doble oportunidad | Cesena o empate | 71% | Alta | casas + modelo | — |
 | Sat 05 Dec 08:00 | Serie B | Cesena vs Carrarese | Goles | Menos de 2.5 | 52% | Baja | casas + modelo | — |
 | Sat 05 Dec 08:00 | Serie B | Cesena vs Carrarese | Goles (línea segura) | Más de 1.5 | 71% | Alta | modelo | — |
 | Sat 05 Dec 08:00 | Serie B | Cesena vs Carrarese | Ambos anotan | No | 52% | Baja | modelo | — |
-| Sat 05 Dec 08:00 | Serie B | Modena vs Arezzo | Ganador | Modena | 70% | Alta | casas + modelo | — |
+| Sat 05 Dec 08:00 | Serie B | Modena vs Arezzo | Ganador | Modena | 71% | Alta | casas + modelo | — |
 | Sat 05 Dec 08:00 | Serie B | Modena vs Arezzo | Doble oportunidad | Modena o empate | 89% | Alta | casas + modelo | — |
-| Sat 05 Dec 08:00 | Serie B | Modena vs Arezzo | Goles | Más de 2.5 | 55% | Media | casas + modelo | — |
+| Sat 05 Dec 08:00 | Serie B | Modena vs Arezzo | Goles | Más de 2.5 | 55% | Baja | casas + modelo | — |
 | Sat 05 Dec 08:00 | Serie B | Modena vs Arezzo | Goles (línea segura) | Más de 1.5 | 75% | Alta | modelo | — |
 | Sat 05 Dec 08:00 | Serie B | Modena vs Arezzo | Ambos anotan | Sí | 51% | Baja | modelo | — |
-| Sat 05 Dec 08:00 | Serie B | Mantova vs Ascoli | Ganador | Mantova | 46% | Baja | casas + modelo | — |
+| Sat 05 Dec 08:00 | Serie B | Mantova vs Ascoli | Ganador | Mantova | 47% | Baja | casas + modelo | — |
 | Sat 05 Dec 08:00 | Serie B | Mantova vs Ascoli | Doble oportunidad | Mantova o Ascoli (no empate) | 75% | Alta | casas + modelo | — |
-| Sat 05 Dec 08:00 | Serie B | Mantova vs Ascoli | Goles | Más de 2.5 | 60% | Media | casas + modelo | — |
+| Sat 05 Dec 08:00 | Serie B | Mantova vs Ascoli | Goles | Más de 2.5 | 59% | Media | casas + modelo | — |
 | Sat 05 Dec 08:00 | Serie B | Mantova vs Ascoli | Goles (línea segura) | Más de 1.5 | 73% | Alta | modelo | — |
 | Sat 05 Dec 08:00 | Serie B | Mantova vs Ascoli | Ambos anotan | Sí | 53% | Baja | modelo | — |
 | Sat 05 Dec 08:30 | Bundesliga | Augsburg vs FC Koln | Ganador | Augsburg | 52% | Baja | modelo | 47¢ |
