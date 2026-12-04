@@ -85,3 +85,55 @@ Ninguna liga cumple la regla (en LaLiga incluso empeora con IC < 0) y el conjunt
 - Aviso honesto: en LaLiga, Ligue 1 y Serie A el signo es positivo en las dos etapas, y Serie A se queda a −0,0001
   del IC > 0. Las ligas que empeoran (Premier, Bundesliga) tapan a las que mejoran. Se anota en `IDEAS.md` una prueba
   nueva y pre-registrada: Elo propio **solo** en LaLiga, Ligue 1 y Serie A, en sombra durante 2026/27.
+
+### 5. Córners, faltas, tarjetas y goles al descanso (04/12/2026) — ❌ **firme, por poco**
+`python -m kalshi_soccer.estadisticas --por-liga` (encima de los tiros, modelo de las 5 grandes).
+
+| Liga | Desarrollo | Confirmación 2024/25+ (IC95 %) |
+|---|---|---|
+| Premier | −0,0022 | −0,0016 [−0,0047; +0,0014] (890) |
+| LaLiga | +0,0003 | +0,0004 [−0,0025; +0,0032] (901) |
+| Ligue 1 | +0,0023 | +0,0020 [−0,0009; +0,0050] (720) |
+| Bundesliga | −0,0004 | +0,0021 [−0,0012; +0,0055] (711) |
+| Serie A | −0,0003 | +0,0007 [−0,0019; +0,0033] (890) |
+| **Todas** | | +0,0006 [−0,0007; +0,0019] (4.112) |
+
+Ninguna liga cumple la regla y el conjunto queda en +0,0019, justo por debajo de +0,002. Ligue 1 es positiva en las dos
+etapas, pero con un IC muy ancho. Solas (sin tiros) sí aportan, +0,0047 [+0,0018; +0,0077]: repiten lo que dicen los tiros.
+
+### 6. Posesión y pases que acaban en tiro (04/12/2026) — ⚪ **en la Bundesliga**, ❌ en las demás
+`python -m kalshi_soccer.posesion --por-liga` (encima de los tiros).
+
+| Liga | Desarrollo | Confirmación 2024/25+ (IC95 %) |
+|---|---|---|
+| Premier | −0,0006 | −0,0007 [−0,0023; +0,0007] (890) |
+| LaLiga | −0,0000 | −0,0012 [−0,0028; +0,0004] (901) |
+| Ligue 1 | +0,0006 | +0,0012 [−0,0002; +0,0027] (720) |
+| **Bundesliga** | **+0,0002** | **+0,0015 [+0,0002; +0,0026]** (711) |
+| Serie A | +0,0008 | −0,0002 [−0,0013; +0,0008] (890) |
+| **Todas** | | −0,0000 [−0,0007; +0,0007] (4.112) |
+
+- **La Bundesliga cumple la regla**: es la única de las 5 grandes en la que la posesión añade algo encima de los tiros.
+- Cautela: la mejora en desarrollo es muy pequeña (+0,0002) y se han mirado 5 ligas, así que puede ser azar. Por eso
+  no cambia nada en producción: pasa a ⚪ solo en la Bundesliga y se propone una **sombra prospectiva solo en la
+  Bundesliga** (posesión encima de los tiros) durante 2026/27, con su propio protocolo. En las otras 4 ligas, ❌ firme.
+
+### 7. Calidad del once (04/12/2026) — ❌ **firme**
+`python -m kalshi_lineup.calidad_once --por-liga` (residuo del Elo de cada titular, encima de los tiros).
+
+| Liga | Desarrollo | Confirmación 2024/25+ (IC95 %) |
+|---|---|---|
+| Premier | +0,0002 | +0,0001 [−0,0010; +0,0011] (890) |
+| LaLiga | +0,0004 | +0,0002 [−0,0009; +0,0011] (901) |
+| Ligue 1 | +0,0007 | −0,0002 [−0,0017; +0,0011] (719) |
+| Bundesliga | +0,0001 | +0,0006 [−0,0006; +0,0019] (711) |
+| Serie A | −0,0008 | −0,0013 [−0,0024; −0,0003] (890) |
+| **Todas** | | −0,0002 [−0,0007; +0,0004] (4.111) |
+
+Ninguna liga cumple la regla (en Serie A empeora con IC < 0); el conjunto queda en +0,0004 como mucho.
+
+### 8. Empate por liga (04/12/2026) — ❌ **firme**
+`python -m kalshi_intl.empates --por-liga` (ajuste del empate por liga, 20 ligas del grupo `ligas`).
+Ninguna de las 20 cumple la regla. Las únicas positivas en las dos etapas tienen IC muy anchos: Serie B
+(+0,0035 → +0,0036 [−0,0015; +0,0089], 920 partidos), Liga Profesional Argentina (+0,0003 → +0,0013 [−0,0006; +0,0033])
+y Ligue 1 (−0,0001 → +0,0002). El conjunto: +0,0000 [−0,0004; +0,0004] → muy por debajo de +0,002.
