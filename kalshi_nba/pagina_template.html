@@ -193,7 +193,7 @@ dl{display:grid;grid-template-columns:auto 1fr;gap:4px 10px;font-size:13px;margi
 .an{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:12px 14px;margin-top:10px}
 .an h3{margin:0 0 4px;font-size:15px;display:flex;align-items:center;gap:6px}.an .tl{font-weight:700;margin-bottom:6px}
 .an ul{margin:4px 0 8px;padding-left:18px}.an li{margin:4px 0;font-size:14px;line-height:1.4}.an .k{font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.05em;margin-top:8px}
-.an .k.g{color:var(--good)}.an .k.w{color:var(--mid)}.an .k.m{color:var(--muted)}
+.tw{overflow-x:auto}.an .k.g{color:var(--good)}.an .k.w{color:var(--mid)}.an .k.m{color:var(--muted)}
 .an .ap{margin:4px 0 0;font-size:14px;line-height:1.5;color:var(--ink)}
 .an details summary{cursor:pointer;color:var(--away);font-weight:700;font-size:13px;margin-top:6px}
 .pitch{position:relative;background:repeating-linear-gradient(180deg,#0b2a19 0 34px,#0d311d 34px 68px);border:1px solid var(--line);border-radius:16px;padding:10px 4px;margin-top:10px;overflow:hidden}
@@ -355,6 +355,17 @@ function scorers(g) {
   const col = k => ev.filter(e => e.t === k).map(e => e.k === "g" ? `⚽ ${esc(e.p)} ${esc(e.m)}${e.pen ? " (p)" : ""}${e.og ? " (pp)" : ""}` : `<span class="rc">▮ ${esc(e.p)} ${esc(e.m)}</span>`).join("<br>");
   return `<div class="scorers"><div>${col(s.lk)}</div><div>${col(s.rk)}</div></div>`;
 }
+function librosHTML(g) {
+  const L = g.libros || []; if (L.length < 2) return "";
+  const three = L[0][1].length === 3, hd = three ? [g.home, "Empate", g.away] : [g.home, g.away];
+  const pct = v => v == null ? "—" : `${Math.round(100 * v)}%`;
+  const mx = hd.map((_, i) => Math.max(...L.map(x => x[1][i]))), mn = hd.map((_, i) => Math.min(...L.map(x => x[1][i])));
+  const row = x => `<tr><td>${esc(x[0])}</td>${x[1].map((v, i) => `<td style="text-align:right${v === mx[i] && mx[i] !== mn[i] ? ";color:var(--good);font-weight:700" : ""}">${pct(v)}</td>`).join("")}</tr>`;
+  return `<div class="k m" style="margin-top:12px">Contraste de casas (${L.length}, sin margen)</div>
+    <div class="tw"><table style="width:100%;font-size:13px;border-collapse:collapse"><tr><th style="text-align:left">Casa</th>${hd.map(h => `<th style="text-align:right">${esc(h)}</th>`).join("")}</tr>
+    ${L.map(row).join("")}</table></div>
+    <div class="src">En verde, la casa que más probabilidad da a cada resultado. Última cuota de cada casa antes del inicio (The Odds API).</div>`;
+}
 function analysis(g) {
   const a = g.an; if (!a) return "";
   const ul = l => `<ul>${l.map(x => `<li>${esc(x)}</li>`).join("")}</ul>`;
@@ -362,6 +373,7 @@ function analysis(g) {
     ${a.puntos.length ? `<div class="k g">Por qué</div>${ul(a.puntos)}` : ""}
     ${a.contra.length ? `<div class="k w">A tener en cuenta</div>${ul(a.contra)}` : ""}
     ${(a.secciones || []).map(x => `<div class="k m" style="margin-top:12px">${esc(x.t)}</div><p class="ap">${esc(x.x)}</p>`).join("")}
+    ${librosHTML(g)}
     <div class="src" style="margin-top:6px">Texto generado a partir de nuestros datos. No es una recomendación de apuesta.</div></section>`;
 }
 // ---- alineaciones ----
