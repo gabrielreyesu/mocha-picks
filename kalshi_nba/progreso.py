@@ -138,7 +138,8 @@ def render(data: dict, password: str | None = None) -> str:
     priv = {k: data[k] for k in PRIVATE if k in data}
     pub["lock"] = encrypt(priv, password) if password else None
     payload = json.dumps(pub, ensure_ascii=False, allow_nan=False).replace("</", "<\\/")
-    return TEMPLATE.replace("__DATA__", payload)
+    from .marca import apply
+    return apply(TEMPLATE).replace("__DATA__", payload)
 
 
 TEMPLATE = r"""<!doctype html>
@@ -147,15 +148,17 @@ TEMPLATE = r"""<!doctype html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#000000">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Ctext y=%22.9em%22 font-size=%2290%22%3E%E2%98%95%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#030407">
+<link rel="icon" href="__FAVICON__">
 <title>Mocha Picks · Progreso</title>
 <style>
-:root{--bg:#000;--card:#0b0f17;--ink:#eef3fb;--muted:#8796ad;--line:#1c2738;--accent:#2f7bff;--good:#36d07f;--bad:#ff5d6c;--mid:#f5b942;--chip:#172235;--bar:#2f7bff}
+__FONTS__
+.hb{display:flex;align-items:center;gap:9px}.hb .logo svg{display:block;width:30px;height:30px}.hb .wm{font:italic 800 22px/1 var(--disp);letter-spacing:.03em}.hb .wm b{color:var(--accent);margin-left:.18em}.hb .pg{font:700 16px var(--disp);text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-left:4px}
+:root{--bg:#030407;--card:#0a0d15;--ink:#eef2f9;--muted:#8a94a8;--line:#1c2434;--accent:#3a6df0;--disp:"Barlow Condensed","Arial Narrow",system-ui,sans-serif;--good:#36d07f;--bad:#ff5d6c;--mid:#f5b942;--chip:#161c2b;--bar:#3a6df0}
 *{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 header,main,footer{max-width:720px;margin:0 auto;padding:0 16px}header{padding-top:14px}
-h1{font-size:20px;margin:0}h2{font-size:15px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);margin:24px 2px 10px}
+h1{font-size:20px;margin:0}h2{font:700 18px var(--disp);text-transform:uppercase;letter-spacing:.05em;color:var(--ink);border-left:3px solid var(--accent);padding-left:8px;margin:24px 2px 10px}
 .sub{color:var(--muted);font-size:12px;margin-top:2px}a{color:var(--accent)}
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:13px 14px;margin-bottom:10px}
 .row{display:flex;justify-content:space-between;align-items:baseline;gap:8px}.t{font-weight:650}.small{font-size:12px;color:var(--muted)}
@@ -175,7 +178,7 @@ footer{color:var(--muted);font-size:12px;padding-bottom:30px}
 </head>
 <body>
 <header>
-  <h1>☕ Mocha Picks · Progreso</h1>
+  <h1 class="hb">__LOGO__<span class="pg">· Progreso</span></h1>
   <div class="sub" id="upd"></div>
   <div class="sub"><a href="./">← Volver a los picks</a></div>
 </header>
