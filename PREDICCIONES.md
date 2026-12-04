@@ -1,4 +1,4 @@
-# Mocha Picks — predicciones actualizadas 04 Dec 2026 02:36 (hora Chicago)
+# Mocha Picks — predicciones actualizadas 04 Dec 2026 04:36 (hora Chicago)
 
 📱 **Versión para el teléfono:** https://gabrielreyesu.github.io/mocha-picks/ (tarjetas, filtros por deporte y día, buscador).
 
@@ -258,17 +258,17 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 
 | Hora (Chicago) | Competición | Partido | Mercado | Pick | Probabilidad | Confianza | Fuente | Kalshi |
 |---|---|---|---|---|---|---|---|---|
-| Fri 04 Dec 06:40 | Liga Saudí | Neom SC vs Al Kholood | Ganador | Neom SC | 62% | Media | casas + modelo | — |
-| Fri 04 Dec 06:40 | Liga Saudí | Neom SC vs Al Kholood | Doble oportunidad | Neom SC o empate | 83% | Alta | casas + modelo | — |
+| Fri 04 Dec 06:40 | Liga Saudí | Neom SC vs Al Kholood | Ganador | Neom SC | 59% | Media | casas + modelo | — |
+| Fri 04 Dec 06:40 | Liga Saudí | Neom SC vs Al Kholood | Doble oportunidad | Neom SC o empate | 81% | Alta | casas + modelo | — |
 | Fri 04 Dec 06:40 | Liga Saudí | Neom SC vs Al Kholood | Goles | Más de 2.5 | 56% | Media | casas + modelo | — |
 | Fri 04 Dec 06:40 | Liga Saudí | Neom SC vs Al Kholood | Goles (línea segura) | Más de 1.5 | 79% | Alta | modelo | — |
 | Fri 04 Dec 06:40 | Liga Saudí | Neom SC vs Al Kholood | Ambos anotan | Sí | 54% | Baja | modelo | — |
-| Fri 04 Dec 06:55 | Liga Saudí | Al Khaleej vs Al Ittihad | Ganador | Al Ittihad | 62% | Media | casas + modelo | — |
-| Fri 04 Dec 06:55 | Liga Saudí | Al Khaleej vs Al Ittihad | Doble oportunidad | Al Ittihad o empate | 83% | Alta | casas + modelo | — |
+| Fri 04 Dec 06:55 | Liga Saudí | Al Khaleej vs Al Ittihad | Ganador | Al Ittihad | 59% | Media | casas + modelo | — |
+| Fri 04 Dec 06:55 | Liga Saudí | Al Khaleej vs Al Ittihad | Doble oportunidad | Al Ittihad o empate | 80% | Alta | casas + modelo | — |
 | Fri 04 Dec 06:55 | Liga Saudí | Al Khaleej vs Al Ittihad | Goles | Más de 2.5 | 53% | Baja | modelo | — |
 | Fri 04 Dec 06:55 | Liga Saudí | Al Khaleej vs Al Ittihad | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
 | Fri 04 Dec 06:55 | Liga Saudí | Al Khaleej vs Al Ittihad | Ambos anotan | Sí | 55% | Media | modelo | — |
-| Fri 04 Dec 09:15 | Liga Saudí | Al Ahli vs Al Faisaly | Ganador | Al Ahli | 82% | Alta | casas + modelo | — |
+| Fri 04 Dec 09:15 | Liga Saudí | Al Ahli vs Al Faisaly | Ganador | Al Ahli | 83% | Alta | casas + modelo | — |
 | Fri 04 Dec 09:15 | Liga Saudí | Al Ahli vs Al Faisaly | Doble oportunidad | Al Ahli o empate | 93% | Alta | casas + modelo | — |
 | Fri 04 Dec 09:15 | Liga Saudí | Al Ahli vs Al Faisaly | Goles | Más de 2.5 | 70% | Alta | modelo | — |
 | Fri 04 Dec 09:15 | Liga Saudí | Al Ahli vs Al Faisaly | Goles (línea segura) | Más de 1.5 | 89% | Alta | modelo | — |
@@ -298,9 +298,9 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Fri 04 Dec 13:00 | Ligue 2 | Dijon FCO vs Sochaux | Goles | Más de 2.5 | 55% | Media | casas + modelo | — |
 | Fri 04 Dec 13:00 | Ligue 2 | Dijon FCO vs Sochaux | Goles (línea segura) | Más de 1.5 | 76% | Alta | modelo | — |
 | Fri 04 Dec 13:00 | Ligue 2 | Dijon FCO vs Sochaux | Ambos anotan | Sí | 54% | Baja | modelo | — |
-| Fri 04 Dec 13:00 | Ligue 2 | Annecy vs Stade Laval | Ganador | Annecy | 46% | Baja | casas + modelo | — |
-| Fri 04 Dec 13:00 | Ligue 2 | Annecy vs Stade Laval | Doble oportunidad | Annecy o Stade Laval (no empate) | 74% | Alta | casas + modelo | — |
-| Fri 04 Dec 13:00 | Ligue 2 | Annecy vs Stade Laval | Goles | Más de 2.5 | 53% | Baja | casas + modelo | — |
+| Fri 04 Dec 13:00 | Ligue 2 | Annecy vs Stade Laval | Ganador | Annecy | 43% | Baja | casas + modelo | — |
+| Fri 04 Dec 13:00 | Ligue 2 | Annecy vs Stade Laval | Doble oportunidad | Annecy o Stade Laval (no empate) | 73% | Alta | casas + modelo | — |
+| Fri 04 Dec 13:00 | Ligue 2 | Annecy vs Stade Laval | Goles | Más de 2.5 | 52% | Baja | casas + modelo | — |
 | Fri 04 Dec 13:00 | Ligue 2 | Annecy vs Stade Laval | Goles (línea segura) | Más de 1.5 | 78% | Alta | modelo | — |
 | Fri 04 Dec 13:00 | Ligue 2 | Annecy vs Stade Laval | Ambos anotan | Sí | 55% | Media | modelo | — |
 | Fri 04 Dec 13:00 | Ligue 2 | Grenoble vs Guingamp | Ganador | Guingamp | 45% | Baja | casas + modelo | — |
@@ -363,8 +363,8 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Fri 04 Dec 14:00 | Championship | Sheffield United vs West Ham United | Goles | Menos de 2.5 | 51% | Baja | casas + modelo | — |
 | Fri 04 Dec 14:00 | Championship | Sheffield United vs West Ham United | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
 | Fri 04 Dec 14:00 | Championship | Sheffield United vs West Ham United | Ambos anotan | Sí | 61% | Media | modelo | — |
-| Fri 04 Dec 14:15 | Liga Portugal | Sporting CP vs Maritimo | Ganador | Sporting CP | 89% | Alta | casas + modelo | — |
-| Fri 04 Dec 14:15 | Liga Portugal | Sporting CP vs Maritimo | Doble oportunidad | Sporting CP o empate | 97% | Alta | casas + modelo | — |
+| Fri 04 Dec 14:15 | Liga Portugal | Sporting CP vs Maritimo | Ganador | Sporting CP | 88% | Alta | casas + modelo | — |
+| Fri 04 Dec 14:15 | Liga Portugal | Sporting CP vs Maritimo | Doble oportunidad | Sporting CP o empate | 96% | Alta | casas + modelo | — |
 | Fri 04 Dec 14:15 | Liga Portugal | Sporting CP vs Maritimo | Goles | Más de 2.5 | 71% | Alta | modelo | — |
 | Fri 04 Dec 14:15 | Liga Portugal | Sporting CP vs Maritimo | Goles (línea segura) | Más de 1.5 | 88% | Alta | modelo | — |
 | Fri 04 Dec 14:15 | Liga Portugal | Sporting CP vs Maritimo | Ambos anotan | No | 57% | Media | modelo | — |
@@ -372,8 +372,8 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Fri 04 Dec 20:30 | NBA | San Antonio Spurs en Dallas Mavericks | Hándicap | San Antonio Spurs gana por más de 8.5 | 50% | Baja | casas | 50¢ |
 | Fri 04 Dec 20:30 | NBA | San Antonio Spurs en Dallas Mavericks | Total de puntos | Más de 222.5 | 50% | Baja | casas | 52¢ |
 | Fri 04 Dec 20:30 | NBA | San Antonio Spurs en Dallas Mavericks | Puntos (línea segura) | Más de 208.5 | 78% | Alta | casas | 80¢ |
-| Sat 05 Dec 04:30 | Superliga de Turquía | Konyaspor vs Gaziantep FK | Ganador | Konyaspor | 52% | Baja | casas + modelo | — |
-| Sat 05 Dec 04:30 | Superliga de Turquía | Konyaspor vs Gaziantep FK | Doble oportunidad | Konyaspor o empate | 78% | Alta | casas + modelo | — |
+| Sat 05 Dec 04:30 | Superliga de Turquía | Konyaspor vs Gaziantep FK | Ganador | Konyaspor | 51% | Baja | casas + modelo | — |
+| Sat 05 Dec 04:30 | Superliga de Turquía | Konyaspor vs Gaziantep FK | Doble oportunidad | Konyaspor o empate | 77% | Alta | casas + modelo | — |
 | Sat 05 Dec 04:30 | Superliga de Turquía | Konyaspor vs Gaziantep FK | Goles | Más de 2.5 | 54% | Baja | casas + modelo | — |
 | Sat 05 Dec 04:30 | Superliga de Turquía | Konyaspor vs Gaziantep FK | Goles (línea segura) | Más de 1.5 | 72% | Alta | modelo | — |
 | Sat 05 Dec 04:30 | Superliga de Turquía | Konyaspor vs Gaziantep FK | Ambos anotan | No | 53% | Baja | modelo | — |
