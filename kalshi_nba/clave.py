@@ -127,6 +127,8 @@ def _soccer_team(team: str, games: list, boxes: dict) -> dict | None:
         return None
     t = pd.DataFrame(rows)
     tot_sh, tot_g = float(t["sh"].sum()), float(sum(p["g"] for p in per.values()))
+    if not tot_sh and tot_g < 0.6 * float(t["gf"].sum()):
+        return None        # ligas donde ESPN no publica remates y le faltan goleadores: los porcentajes engañarían
     cand = [(pid, x) for pid, x in per.items() if x["pj"] >= 3]
     score = lambda x: (x["sh"] / tot_sh if tot_sh else 0) + ((x["g"] + x["a"]) / tot_g if tot_g else 0)
     cand.sort(key=lambda kv: score(kv[1]), reverse=True)

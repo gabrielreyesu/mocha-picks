@@ -562,7 +562,8 @@ function relato(g, P, s, name, us) {
     const j = ((C[k] || {}).jug || [])[0]; if (!j) continue;
     const st = estadoHoy(g, k, j.n);
     let x = us ? `<b>${esc(j.n)}</b> anota ${nf(j.pts)} puntos por partido (${j.pts_pct}% de ${esc(name(k))})` :
-                 `<b>${esc(j.n)}</b> hace el ${j.sh_pct}% de los remates de ${esc(name(k))} (${j.g} goles, ${j.a} asistencias)`;
+                 j.sh_pct != null ? `<b>${esc(j.n)}</b> hace el ${j.sh_pct}% de los remates de ${esc(name(k))} (${j.g} goles, ${j.a} asistencias)` :
+                 `<b>${esc(j.n)}</b> lleva ${j.g} goles y ${j.a} asistencias con ${esc(name(k))}` + (j.g_pct != null ? ` (${j.g_pct}% de los goles del equipo)` : "");
     if (st === "baja" || st === "suplente") {
       x += `, y <b>hoy ${st === "baja" ? "está de baja" : "no es titular"}</b>.`;
       const sn = j.sin;
