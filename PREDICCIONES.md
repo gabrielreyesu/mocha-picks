@@ -1,4 +1,4 @@
-# Mocha Picks — predicciones actualizadas 04 Dec 2026 05:40 (hora Chicago)
+# Mocha Picks — predicciones actualizadas 04 Dec 2026 07:26 (hora Chicago)
 
 📱 **Versión para el teléfono:** https://gabrielreyesu.github.io/mocha-picks/ (tarjetas, filtros por deporte y día, buscador).
 
@@ -258,16 +258,6 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 
 | Hora (Chicago) | Competición | Partido | Mercado | Pick | Probabilidad | Confianza | Fuente | Kalshi |
 |---|---|---|---|---|---|---|---|---|
-| Fri 04 Dec 06:40 | Liga Saudí | Neom SC vs Al Kholood | Ganador | Neom SC | 58% | Media | casas + modelo | — |
-| Fri 04 Dec 06:40 | Liga Saudí | Neom SC vs Al Kholood | Doble oportunidad | Neom SC o empate | 81% | Alta | casas + modelo | — |
-| Fri 04 Dec 06:40 | Liga Saudí | Neom SC vs Al Kholood | Goles | Más de 2.5 | 56% | Media | casas + modelo | — |
-| Fri 04 Dec 06:40 | Liga Saudí | Neom SC vs Al Kholood | Goles (línea segura) | Más de 1.5 | 79% | Alta | modelo | — |
-| Fri 04 Dec 06:40 | Liga Saudí | Neom SC vs Al Kholood | Ambos anotan | Sí | 54% | Baja | modelo | — |
-| Fri 04 Dec 06:55 | Liga Saudí | Al Khaleej vs Al Ittihad | Ganador | Al Ittihad | 57% | Media | casas + modelo | — |
-| Fri 04 Dec 06:55 | Liga Saudí | Al Khaleej vs Al Ittihad | Doble oportunidad | Al Ittihad o empate | 79% | Alta | casas + modelo | — |
-| Fri 04 Dec 06:55 | Liga Saudí | Al Khaleej vs Al Ittihad | Goles | Más de 2.5 | 53% | Baja | modelo | — |
-| Fri 04 Dec 06:55 | Liga Saudí | Al Khaleej vs Al Ittihad | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
-| Fri 04 Dec 06:55 | Liga Saudí | Al Khaleej vs Al Ittihad | Ambos anotan | Sí | 55% | Media | modelo | — |
 | Fri 04 Dec 09:15 | Liga Saudí | Al Ahli vs Al Faisaly | Ganador | Al Ahli | 83% | Alta | casas + modelo | — |
 | Fri 04 Dec 09:15 | Liga Saudí | Al Ahli vs Al Faisaly | Doble oportunidad | Al Ahli o empate | 93% | Alta | casas + modelo | — |
 | Fri 04 Dec 09:15 | Liga Saudí | Al Ahli vs Al Faisaly | Goles | Más de 2.5 | 70% | Alta | modelo | — |
@@ -278,7 +268,7 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Fri 04 Dec 11:00 | Superliga de Turquía | Galatasaray vs Caykur Rizespor | Goles | Más de 2.5 | 66% | Media | modelo | — |
 | Fri 04 Dec 11:00 | Superliga de Turquía | Galatasaray vs Caykur Rizespor | Goles (línea segura) | Más de 1.5 | 85% | Alta | modelo | — |
 | Fri 04 Dec 11:00 | Superliga de Turquía | Galatasaray vs Caykur Rizespor | Ambos anotan | Sí | 53% | Baja | modelo | — |
-| Fri 04 Dec 11:30 | 2. Bundesliga | Energie Cottbus vs VfL Osnabruck | Ganador | Energie Cottbus | 38% | Baja | casas + modelo | — |
+| Fri 04 Dec 11:30 | 2. Bundesliga | Energie Cottbus vs VfL Osnabruck | Ganador | Energie Cottbus | 39% | Baja | casas + modelo | — |
 | Fri 04 Dec 11:30 | 2. Bundesliga | Energie Cottbus vs VfL Osnabruck | Doble oportunidad | Energie Cottbus o VfL Osnabruck (no empate) | 74% | Alta | casas + modelo | — |
 | Fri 04 Dec 11:30 | 2. Bundesliga | Energie Cottbus vs VfL Osnabruck | Goles | Más de 2.5 | 60% | Media | casas + modelo | — |
 | Fri 04 Dec 11:30 | 2. Bundesliga | Energie Cottbus vs VfL Osnabruck | Goles (línea segura) | Más de 1.5 | 76% | Alta | modelo | — |
@@ -303,9 +293,9 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Fri 04 Dec 13:00 | Ligue 2 | Annecy vs Stade Laval | Goles | Más de 2.5 | 52% | Baja | casas + modelo | — |
 | Fri 04 Dec 13:00 | Ligue 2 | Annecy vs Stade Laval | Goles (línea segura) | Más de 1.5 | 78% | Alta | modelo | — |
 | Fri 04 Dec 13:00 | Ligue 2 | Annecy vs Stade Laval | Ambos anotan | Sí | 55% | Media | modelo | — |
-| Fri 04 Dec 13:00 | Ligue 2 | Grenoble vs Guingamp | Ganador | Guingamp | 45% | Baja | casas + modelo | — |
-| Fri 04 Dec 13:00 | Ligue 2 | Grenoble vs Guingamp | Doble oportunidad | Guingamp o empate | 73% | Alta | casas + modelo | — |
-| Fri 04 Dec 13:00 | Ligue 2 | Grenoble vs Guingamp | Goles | Menos de 2.5 | 52% | Baja | casas + modelo | — |
+| Fri 04 Dec 13:00 | Ligue 2 | Grenoble vs Guingamp | Ganador | Guingamp | 46% | Baja | casas + modelo | — |
+| Fri 04 Dec 13:00 | Ligue 2 | Grenoble vs Guingamp | Doble oportunidad | Guingamp o empate | 74% | Alta | casas + modelo | — |
+| Fri 04 Dec 13:00 | Ligue 2 | Grenoble vs Guingamp | Goles | Menos de 2.5 | 53% | Baja | casas + modelo | — |
 | Fri 04 Dec 13:00 | Ligue 2 | Grenoble vs Guingamp | Goles (línea segura) | Más de 1.5 | 73% | Alta | modelo | — |
 | Fri 04 Dec 13:00 | Ligue 2 | Grenoble vs Guingamp | Ambos anotan | Sí | 53% | Baja | modelo | — |
 | Fri 04 Dec 13:00 | Eredivisie | Telstar vs FC Groningen | Ganador | FC Groningen | 47% | Baja | casas + modelo | — |
@@ -328,14 +318,14 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Fri 04 Dec 13:30 | Bundesliga | Bayern Munich vs Paderborn | Goles | Más de 2.5 | 70% | Media | modelo | — |
 | Fri 04 Dec 13:30 | Bundesliga | Bayern Munich vs Paderborn | Goles (línea segura) | Más de 1.5 | 88% | Alta | modelo | — |
 | Fri 04 Dec 13:30 | Bundesliga | Bayern Munich vs Paderborn | Ambos anotan | Sí | 54% | Baja | modelo | — |
-| Fri 04 Dec 13:30 | Serie B | Pisa vs Sampdoria | Ganador | Pisa | 50% | Baja | casas + modelo | — |
-| Fri 04 Dec 13:30 | Serie B | Pisa vs Sampdoria | Doble oportunidad | Pisa o empate | 77% | Alta | casas + modelo | — |
+| Fri 04 Dec 13:30 | Serie B | Pisa vs Sampdoria | Ganador | Pisa | 49% | Baja | casas + modelo | — |
+| Fri 04 Dec 13:30 | Serie B | Pisa vs Sampdoria | Doble oportunidad | Pisa o empate | 76% | Alta | casas + modelo | — |
 | Fri 04 Dec 13:30 | Serie B | Pisa vs Sampdoria | Goles | Menos de 2.5 | 52% | Baja | casas + modelo | — |
 | Fri 04 Dec 13:30 | Serie B | Pisa vs Sampdoria | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
 | Fri 04 Dec 13:30 | Serie B | Pisa vs Sampdoria | Ambos anotan | Sí | 55% | Media | modelo | — |
 | Fri 04 Dec 13:30 | FA Cup | Wimborne Town vs Bradford City | Ganador | Bradford City | 78% | Alta | casas + modelo | — |
 | Fri 04 Dec 13:30 | FA Cup | Wimborne Town vs Bradford City | Doble oportunidad | Bradford City o empate | 92% | Alta | casas + modelo | — |
-| Fri 04 Dec 13:30 | FA Cup | Wimborne Town vs Bradford City | Goles | Más de 2.5 | 57% | Media | casas + modelo | — |
+| Fri 04 Dec 13:30 | FA Cup | Wimborne Town vs Bradford City | Goles | Más de 2.5 | 58% | Media | casas + modelo | — |
 | Fri 04 Dec 13:30 | FA Cup | Wimborne Town vs Bradford City | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |
 | Fri 04 Dec 13:30 | FA Cup | Wimborne Town vs Bradford City | Ambos anotan | Sí | 56% | Media | modelo | — |
 | Fri 04 Dec 13:45 | Ligue 1 | Toulouse vs Paris SG | Ganador | Paris SG | 58% | Media | modelo | 48¢ |
@@ -382,7 +372,7 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Sat 05 Dec 06:00 | 2. Bundesliga | Karlsruher SC vs Holstein Kiel | Goles | Más de 2.5 | 61% | Media | casas + modelo | — |
 | Sat 05 Dec 06:00 | 2. Bundesliga | Karlsruher SC vs Holstein Kiel | Goles (línea segura) | Más de 1.5 | 76% | Alta | modelo | — |
 | Sat 05 Dec 06:00 | 2. Bundesliga | Karlsruher SC vs Holstein Kiel | Ambos anotan | Sí | 53% | Baja | modelo | — |
-| Sat 05 Dec 06:00 | 2. Bundesliga | 1. FC Nürnberg vs VfL Bochum | Ganador | 1. FC Nürnberg | 46% | Baja | casas + modelo | — |
+| Sat 05 Dec 06:00 | 2. Bundesliga | 1. FC Nürnberg vs VfL Bochum | Ganador | 1. FC Nürnberg | 47% | Baja | casas + modelo | — |
 | Sat 05 Dec 06:00 | 2. Bundesliga | 1. FC Nürnberg vs VfL Bochum | Doble oportunidad | 1. FC Nürnberg o VfL Bochum (no empate) | 75% | Alta | casas + modelo | — |
 | Sat 05 Dec 06:00 | 2. Bundesliga | 1. FC Nürnberg vs VfL Bochum | Goles | Más de 2.5 | 59% | Media | casas + modelo | — |
 | Sat 05 Dec 06:00 | 2. Bundesliga | 1. FC Nürnberg vs VfL Bochum | Goles (línea segura) | Más de 1.5 | 79% | Alta | modelo | — |
@@ -393,7 +383,7 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Sat 05 Dec 06:00 | 2. Bundesliga | Kaiserslautern vs SpVgg Greuther Fürth | Goles (línea segura) | Más de 1.5 | 73% | Alta | modelo | — |
 | Sat 05 Dec 06:00 | 2. Bundesliga | Kaiserslautern vs SpVgg Greuther Fürth | Ambos anotan | No | 53% | Baja | modelo | — |
 | Sat 05 Dec 06:15 | Liga Saudí | Al Fayha vs Al Fateh | Ganador | Al Fayha | 41% | Baja | casas + modelo | — |
-| Sat 05 Dec 06:15 | Liga Saudí | Al Fayha vs Al Fateh | Doble oportunidad | Al Fayha o Al Fateh (no empate) | 74% | Alta | casas + modelo | — |
+| Sat 05 Dec 06:15 | Liga Saudí | Al Fayha vs Al Fateh | Doble oportunidad | Al Fayha o Al Fateh (no empate) | 75% | Alta | casas + modelo | — |
 | Sat 05 Dec 06:15 | Liga Saudí | Al Fayha vs Al Fateh | Goles | Más de 2.5 | 58% | Media | casas + modelo | — |
 | Sat 05 Dec 06:15 | Liga Saudí | Al Fayha vs Al Fateh | Goles (línea segura) | Más de 1.5 | 75% | Alta | modelo | — |
 | Sat 05 Dec 06:15 | Liga Saudí | Al Fayha vs Al Fateh | Ambos anotan | Sí | 55% | Baja | modelo | — |
@@ -442,7 +432,7 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Sat 05 Dec 07:00 | LaLiga 2 | Real Sociedad II vs Leganés | Goles | Más de 2.5 | 55% | Baja | casas + modelo | — |
 | Sat 05 Dec 07:00 | LaLiga 2 | Real Sociedad II vs Leganés | Goles (línea segura) | Más de 1.5 | 78% | Alta | modelo | — |
 | Sat 05 Dec 07:00 | LaLiga 2 | Real Sociedad II vs Leganés | Ambos anotan | Sí | 57% | Media | modelo | — |
-| Sat 05 Dec 07:00 | Superliga de Turquía | Amed SFK vs Alanyaspor | Ganador | Amed SFK | 65% | Media | casas + modelo | — |
+| Sat 05 Dec 07:00 | Superliga de Turquía | Amed SFK vs Alanyaspor | Ganador | Amed SFK | 66% | Media | casas + modelo | — |
 | Sat 05 Dec 07:00 | Superliga de Turquía | Amed SFK vs Alanyaspor | Doble oportunidad | Amed SFK o empate | 86% | Alta | casas + modelo | — |
 | Sat 05 Dec 07:00 | Superliga de Turquía | Amed SFK vs Alanyaspor | Goles | Más de 2.5 | 53% | Baja | casas + modelo | — |
 | Sat 05 Dec 07:00 | Superliga de Turquía | Amed SFK vs Alanyaspor | Goles (línea segura) | Más de 1.5 | 81% | Alta | modelo | — |
@@ -779,4 +769,13 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Sat 05 Dec 14:30 | Liga Portugal | Braga vs Arouca | Goles | Más de 2.5 | 52% | Baja | casas + modelo | — |
 | Sat 05 Dec 14:30 | Liga Portugal | Braga vs Arouca | Goles (línea segura) | Más de 1.5 | 69% | Media | modelo | — |
 | Sat 05 Dec 14:30 | Liga Portugal | Braga vs Arouca | Ambos anotan | No | 53% | Baja | modelo | — |
+| Sat 05 Dec 18:30 | NBA | Boston Celtics en Detroit Pistons | Ganador | Boston Celtics | 58% | Media | Kalshi + casas + modelo | 56¢ |
+| Sat 05 Dec 18:30 | NBA | Boston Celtics en Detroit Pistons | Hándicap | Boston Celtics gana por más de 2.5 | 50% | Baja | casas | 50¢ |
+| Sat 05 Dec 18:30 | NBA | Boston Celtics en Detroit Pistons | Total de puntos | Menos de 208.5 | 52% | Baja | casas | 55¢ |
+| Sat 05 Dec 18:30 | NBA | Boston Celtics en Detroit Pistons | Puntos (línea segura) | Más de 194.5 | 77% | Alta | casas | 78¢ |
+| Sat 05 Dec 18:30 | MLS | TBD Home vs Columbus Crew | Ganador | TBD Home | 37% | Baja | casas + modelo | — |
+| Sat 05 Dec 18:30 | MLS | TBD Home vs Columbus Crew | Doble oportunidad | TBD Home o Columbus Crew (no empate) | 73% | Alta | casas + modelo | — |
+| Sat 05 Dec 18:30 | MLS | TBD Home vs Columbus Crew | Goles | Más de 2.5 | 58% | Media | casas + modelo | — |
+| Sat 05 Dec 18:30 | MLS | TBD Home vs Columbus Crew | Goles (línea segura) | Más de 1.5 | 79% | Alta | modelo | — |
+| Sat 05 Dec 18:30 | MLS | TBD Home vs Columbus Crew | Ambos anotan | Sí | 56% | Media | modelo | — |
 
