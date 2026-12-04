@@ -141,7 +141,10 @@ dl{display:grid;grid-template-columns:auto 1fr;gap:4px 10px;font-size:13px;margi
 .pv .kp .cs b{display:block;font-size:11px;color:var(--muted);font-weight:700;text-transform:uppercase;letter-spacing:.04em}
 .pv .st{font-size:10px;font-weight:800;border-radius:999px;padding:1px 7px;border:1px solid currentColor}.pv .st.ok{color:var(--good)}.pv .st.ko{color:var(--bad)}.pv .st.dd{color:var(--mid)}
 .pv .hab small{font-size:10px;color:var(--muted);font-weight:600}.pv .hab .hi{color:var(--accent);font-family:var(--disp);font-style:italic;font-size:17px}.pv .hab td.n{width:24%}
-.pv .wn{color:var(--mid)}.pv .up{color:var(--good)}.pv .dn{color:var(--bad)}
+.pv .wn{color:var(--mid)}
+.pv .rel .rt{font:italic 800 26px/1.1 var(--disp);text-transform:uppercase;color:var(--ink);margin:2px 0 8px}
+.pv .rel .rs{margin:8px 0}.pv .rel .rs>b{display:block;font:700 13px var(--disp);letter-spacing:.07em;text-transform:uppercase;color:var(--accent)}
+.pv .rel .rs p{margin:3px 0;font-size:14px;line-height:1.45}.pv .rel .warn2>b{color:var(--mid)}.pv .rel .est p{font-size:14.5px}.pv .up{color:var(--good)}.pv .dn{color:var(--bad)}
 /* ---- ventana del partido ---- */
 #detail{display:none}
 #detail.on{display:block;position:fixed;inset:0;z-index:20;background:var(--bg);overflow-y:auto;-webkit-overflow-scrolling:touch;padding-bottom:calc(24px + env(safe-area-inset-bottom))}
@@ -511,12 +514,97 @@ function claveCard(g, C, s, name, us) {
   return `<div class="card"><h4>Jugadores clave</h4><div class="lbl" style="margin-bottom:8px">Peso de cada jugador en su equipo ${amb} y cómo le fue al equipo sin él.
     Con pocos partidos «sin él», el dato es orientativo. ${us ? "" : "Remates = tiros totales."}</div>${team(s.lk)}${team(s.rk)}</div>`;
 }
+/* ------------------------------------------------------------------ relato: une todo lo de la previa en un texto */
+const ORD = n => `${n}.º`, pct = v => Math.round(100 * v) + "%", nf = v => n1(v);
+function estadoHoy(g, k, n) {           // texto del estado de hoy de un jugador (parte de lesiones / once oficial)
+  const inj = ((g.inj || {})[k === "h" ? "home" : "away"] || []).find(x => NORM(x.split(" (")[0]) === NORM(n));
+  if (inj) return /\(out\)/i.test(inj) ? "baja" : "duda";
+  const x = (g.xi || {})[k];
+  if (x && x.tipo === "oficial" && (x.xi || []).length) return x.xi.some(p => NORM(p.n) === NORM(n)) ? "titular" : "suplente";
+  return null;
+}
+function relato(g, P, s, name, us) {
+  if (!P) return "";
+  const fp = g.fp || [], L = s.lk, R = s.rk, idx = k => us ? (k === "h" ? 0 : 1) : (k === "h" ? 0 : 2);
+  const pH = fp[idx("h")], pA = fp[idx("a")], fav = pH >= pA ? "h" : "a", dog = fav === "h" ? "a" : "h", pf = Math.max(pH || 0, pA || 0);
+  const T = P.tabla || {}, D = P.descanso || {}, NX = P.siguiente || {}, RT = P.rot || {}, RK = P.rangos || {}, nT = P.n_equipos, C = P.clave || {};
+  const sede = k => k === "h" ? "en casa" : "fuera";
+  const out = {tit: "", ctx: [], num: [], jug: [], ojo: [], est: []};
+  // titular
+  out.tit = pf >= 0.7 ? `${name(fav)}, favorito claro` : pf >= 0.55 ? `${name(fav)}, favorito` : (!us && fp[1] >= 0.28 ? "Partido igualado, con el empate muy vivo" : "Partido igualado");
+  // contexto: clasificación, forma, descanso, calendario, rotaciones
+  for (const k of [L, R]) {
+    const t = T[k], f = P[k] || {}, d = D[k], nx = NX[k], r = RT[k];
+    let x = `<b>${esc(name(k))}</b>`;
+    if (t) x += ` es ${ORD(t.pos)} de ${T.n}${us ? ` (${t.pts}-${t.pj - t.pts})` : ` con ${t.pts} puntos`}`;
+    if (f.u5) x += `${t ? " y" : ""} ${us ? `ganó ${f.u5_pts} de sus últimos ${f.u5.length}` : `sumó ${f.u5_pts} de ${3 * f.u5.length} puntos en sus últimos ${f.u5.length}`}`;
+    x += ".";
+    if (d) x += us ? (d.dias <= 1 ? " Juega en días seguidos (jugó ayer)" : ` Llega con ${d.dias} días de descanso`)
+                   : ` Llega con ${d.dias} ${d.dias === 1 ? "día" : "días"} de descanso${d.dias <= 3 ? " (partido entre semana antes)" : ""}`;
+    if (nx) x += us ? `${d ? " y" : ""} vuelve a jugar ${nx.dias <= 1 ? "mañana" : `en ${nx.dias} días`} (contra ${esc(nx.rival)})`
+                    : `${d ? " y" : ""} ${nx.dias <= 4 ? "tiene" : "su siguiente partido es"} ${esc(CN(nx.c))} ${nx.dias === 1 ? "mañana" : `en ${nx.dias} días`} contra ${esc(nx.rival)}`;
+    if (d || nx) x += ".";
+    if (r && r.media) x += ` Cambia ${nf(r.media[0])} jugadores del once de media${r.euro ? ` (${nf(r.euro[0])} antes de Europa)` : ""}.`;
+    out.ctx.push(x);
+  }
+  // lo que dicen los números: cruce ataque de uno / defensa del otro, como local y como visitante
+  const sd = (k, m) => ((P[k] || {}).sede || {})[m], rk = (m, k) => ((RK[m] || {})[k] || [])[1];
+  const cruce = (m1, m2, what) => { const a = sd(L, m1), b = sd(R, m2), c = sd(R, m1), d2 = sd(L, m2);
+    if (a == null || b == null) return;
+    out.num.push(`${esc(name(L))} ${sede(L)} ${what[0]} ${nf(a)} por partido${rk(m1, L) ? ` (${ORD(rk(m1, L))} de la liga)` : ""} y ${esc(name(R))} ${sede(R)} ${what[1]} ${nf(b)}.` +
+      (c != null && d2 != null ? ` Al revés: ${esc(name(R))} ${what[0]} ${nf(c)} y ${esc(name(L))} ${what[1]} ${nf(d2)}.` : "")); };
+  if (us) cruce("gf", "ga", ["anota", "recibe"]);
+  else { cruce("sh_f", "sh_a", ["remata", "concede"]); cruce("gf", "ga", ["marca", "encaja"]); }
+  const hab = (P.datos_hab || []).slice(0, 2);
+  for (const x of hab) out.num.push(esc(x));
+  // jugadores clave
+  for (const k of [L, R]) {
+    const j = ((C[k] || {}).jug || [])[0]; if (!j) continue;
+    const st = estadoHoy(g, k, j.n);
+    let x = us ? `<b>${esc(j.n)}</b> anota ${nf(j.pts)} puntos por partido (${j.pts_pct}% de ${esc(name(k))})` :
+                 `<b>${esc(j.n)}</b> hace el ${j.sh_pct}% de los remates de ${esc(name(k))} (${j.g} goles, ${j.a} asistencias)`;
+    if (st === "baja" || st === "suplente") {
+      x += `, y <b>hoy ${st === "baja" ? "está de baja" : "no es titular"}</b>.`;
+      const sn = j.sin;
+      if (sn && sn.n) x += us ? ` Sin él, su equipo va ${sn.w}-${sn.l} (${sn.n} partidos).` : ` Sin él de titular: ${sn.g}G ${sn.e}E ${sn.p}P y ${nf(sn.gf)} goles por partido (${sn.n} partidos; con él, ${nf(j.con.gf)}).`;
+      out.ojo.push(`${esc(name(k))} pierde a ${esc(j.n)}, su jugador con más peso.`);
+    } else x += st === "duda" ? ", y hoy es duda." : st === "titular" ? ", y hoy es titular." : ".";
+    out.jug.push(x);
+  }
+  // pero cuidado
+  if (g.src === "modelo") out.ojo.push("Todavía no hay cuotas de las casas: la estimación es solo de nuestro modelo, que de momento es menos fiable que el mercado.");
+  const nf2 = NX[fav], rf = RT[fav];
+  if (us && nf2 && nf2.dias <= 1) out.ojo.push(`${esc(name(fav))} vuelve a jugar mañana: puede dosificar minutos de sus titulares.`);
+  else if (!us && nf2 && nf2.dias <= 4) out.ojo.push(`${esc(name(fav))} juega ${esc(CN(nf2.c))} en ${nf2.dias} ${nf2.dias === 1 ? "día" : "días"}${rf && rf.euro && rf.media && rf.euro[0] >= rf.media[0] + 1 ? " y suele rotar antes de Europa" : ": puede guardar a alguno"}.`);
+  const lab = us ? PV_LAB_US : PV_LAB;
+  for (const [m, [lb, good]] of Object.entries(lab).filter(([m]) => ["gf", "ga", "sh_f", "sot_f", "sh_a"].includes(m))) {   // lo mejor del que no es favorito
+    const r = rk(m, dog); if (!r || !nT) continue;
+    const top = good ? r : nT - r + 1;
+    if (top <= 3) { out.ojo.push(`${esc(name(dog))} es ${top === 1 ? "el mejor" : `el ${ORD(top)} mejor`} de la liga en ${lb.toLowerCase()} (${nf(((RK[m] || {})[dog] || [])[0])} por partido).`); break; }
+  }
+  for (const k of [L, R]) { const n = (P[k] || {}).pj_sede; if (n != null && n < 5) out.ojo.push(`Muestra corta: ${esc(name(k))} solo jugó ${n} partidos ${sede(k)} esta temporada.`); }
+  const D7 = D[fav]; if (D7 && D7.dias <= (us ? 1 : 3) && !(D[dog] && D[dog].dias <= (us ? 1 : 3))) out.ojo.push(us ? `${esc(name(fav))} jugó ayer y su rival no.` : `${esc(name(fav))} descansó menos que su rival.`);
+  // nuestra estimación
+  if (fp.length) out.est.push(us ? `Victoria de ${esc(name(L))} ${pct(fp[idx(L)])} · ${esc(name(R))} ${pct(fp[idx(R)])}.` :
+    `${esc(g.home)} ${pct(fp[0])} · empate ${pct(fp[1])} · ${esc(g.away)} ${pct(fp[2])}.`);
+  const kp = g.kp || {};
+  if (us && kp.total) out.est.push(`Total esperado: ${Math.round(kp.total)} puntos; diferencia: ${esc(kp.margin >= 0 ? g.home : g.away)} por ${nf(Math.abs(kp.margin))}.`);
+  if (!us && kp.o25 != null) out.est.push(`Goles esperados ${nf(kp.xg)} (${esc(g.home)} ${nf(kp.xgh)}, ${esc(g.away)} ${nf(kp.xga)}): más de 2,5 goles ${pct(kp.o25)}, marcan los dos ${pct(kp.btts)}.`);
+  const LN = (g.st || {}).lineas || {};
+  if (LN.shots) { const l = LN.shots.find(x => x[0] === 24.5) || LN.shots[1]; out.est.push(`Remates: esperamos ${nf(((g.st || {}).exp || {}).shots)}; más de ${String(l[0]).replace(".", ",")}: ${pct(l[1])}.`); }
+  if (g.pick) out.est.push(`<b>Pick: ${esc(g.pick)} (${pct(g.prob)})</b>.`);
+  const pj = [L, R].map(k => (P[k] || {}).pj).filter(x => x != null);
+  const sec = (t, xs, cls = "") => xs.length ? `<div class="rs ${cls}"><b>${t}</b>${xs.map(x => `<p>${x}</p>`).join("")}</div>` : "";
+  return `<div class="card rel"><h4>El relato</h4><div class="rt">${out.tit}</div>
+    ${sec("Contexto", out.ctx)}${sec("Lo que dicen los números", out.num)}${sec("Jugadores clave", out.jug)}${sec("Pero cuidado", out.ojo, "warn2")}${sec("Nuestra estimación", out.est, "est")}
+    <div class="lbl">Texto armado con los datos de esta previa (${pj.length ? `${Math.min(...pj)}–${Math.max(...pj)} partidos de ${esc(P.comp)} por equipo` : "pocos partidos"}); las probabilidades son las de la página.</div></div>`;
+}
 function previaTab(g) {
   const P = (g.st || {}).prev, s = sides(g), us = isUS(g);
   if (!P) return `<div class="empty">Todavía no hay previa para este partido.</div>`;
   const L = P[s.lk] || {}, R = P[s.rk] || {}, D = P.descanso || {}, T = P.tabla, RK = P.rangos || {}, n = P.n_equipos;
   const name = k => k === "h" ? g.home : g.away;
-  let h = `<div class="pv">`;
+  let h = `<div class="pv">` + relato(g, P, s, name, us);
   // contexto: descanso y partido anterior
   const rest = k => { const x = D[k]; if (!x) return `<div class="lbl">Sin partido anterior</div>`;
     return `<div class="big ${x.dias <= (us ? 1 : 3) ? "warn" : ""}">${x.dias}<small> ${x.dias === 1 ? "día" : "días"} de descanso</small></div>

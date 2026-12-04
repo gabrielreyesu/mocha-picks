@@ -52,3 +52,9 @@ def test_rotacion(tmp_path):
     ev.append(_ev(9, "2026-12-30T18:00Z", "A", "B"))                    # futuro: no cuenta
     r = rotacion(ev, "A", pd.Timestamp("2026-12-01T18:00Z"), getter=lambda *a: None, cache=tmp_path)
     assert r["media"] == [2.0, 4] and r["corto"] == [2.0, 2] and r["ultimo"] == 1
+
+
+def test_siguiente_skips_same_match_with_wrong_time():
+    k = pd.Timestamp("2026-12-04T05:00Z")                      # hora vieja en la página; ESPN lo movió a las 00:00 del 5
+    ev = [_ev(1, "2026-12-05T00:00Z", "A", "B", status="STATUS_SCHEDULED"), _ev(2, "2026-12-07T00:00Z", "A", "C", status="STATUS_SCHEDULED")]
+    assert siguiente(ev, "A", k, "B")["rival"] == "C"
