@@ -65,8 +65,9 @@ def snapshot(day: str, cache: Path = CACHE) -> pd.DataFrame:
                 if r.ok and r.text.startswith("Rank"):
                     p.parent.mkdir(parents=True, exist_ok=True); p.write_text(r.text, encoding="utf-8")
                     break
-            except requests.RequestException:
-                pass
+                _log(f"ClubElo {day}: HTTP {r.status_code} {r.text[:80]!r}")
+            except requests.RequestException as e:
+                _log(f"ClubElo {day}: {type(e).__name__} {str(e)[:120]}")
             time.sleep(2 * (i + 1))
         else:
             return pd.DataFrame(columns=["Club", "Country", "Elo"])

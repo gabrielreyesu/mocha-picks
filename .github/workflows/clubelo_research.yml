@@ -41,6 +41,12 @@ jobs:
           path: data/clubelo
           key: clubelo-fotos-${{ github.run_id }}
           restore-keys: clubelo-fotos-
+      - name: Diagnóstico de conexión con ClubElo
+        run: |
+          for u in http://api.clubelo.com/2024-01-01 https://api.clubelo.com/2024-01-01 http://clubelo.com/API; do
+            echo "== $u"; curl -sS -m 60 -o /tmp/ce.txt -w "HTTP %{http_code} en %{time_total}s, %{size_download} bytes\n" "$u" || true
+            head -c 200 /tmp/ce.txt 2>/dev/null; echo
+          done
       - name: Descargar fotos de ClubElo (día anterior a cada partido)
         run: python -m kalshi_intl.clubelo fetch
       - name: Guardar las fotos aunque falle un paso posterior
