@@ -34,13 +34,18 @@ jobs:
           path: data/intl
           key: intl-data-clubelo-${{ github.run_id }}
           restore-keys: intl-data-
-      - uses: actions/cache@v4
+      - uses: actions/cache/restore@v4
         with:
           path: data/clubelo
           key: clubelo-${{ github.run_id }}
           restore-keys: clubelo-
       - name: Descargar fotos de ClubElo (día anterior a cada partido)
         run: python -m kalshi_intl.clubelo fetch
+      - name: Guardar las fotos aunque falle un paso posterior
+        uses: actions/cache/save@v4
+        with:
+          path: data/clubelo
+          key: clubelo-${{ github.run_id }}
       - name: Emparejar nombres (protocolo — sin 90 % de cobertura no se sigue)
         run: python -m kalshi_intl.clubelo nombres
       - name: Prueba pre-registrada
