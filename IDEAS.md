@@ -26,6 +26,7 @@ Estados: ⬜ pendiente · 🔄 en curso · ✅ hecho (aporta) · ❌ hecho (no a
 | 11 | Árbitros (totales) y clima (totales NFL) con más temporadas | NBA/NFL | Hubo señales sin confirmar | ⏳ nuevas temporadas |
 | 12 | Motivación de final de temporada (nada en juego / descenso / clasificación) | fútbol | Se descartó en ligas a mitad de temporada; revisar en mayo | ⏳ final de temporada |
 | 13 | Viaje y husos horarios en copas europeas y selecciones | fútbol | Probado en NBA/NFL, no en fútbol internacional | ⬜ |
+| 25 | Sede real en fútbol internacional (ESPN no marca el campo neutral) | fútbol | El modelo daba ventaja de local en sedes neutrales | 🟡 selecciones pasa (+0,0050, brecha −7,5%), pendiente de autorización; copas europeas ⚪ (SEDE_RESEARCH.md) |
 | 14 | Mercado de córners y tarjetas con modelo propio frente a las casas (si hay cuotas) | fútbol | Mercados menos eficientes que el 1X2 | ⬜ |
 | 15 | Proyección propia de jugadores (NBA) frente a Kalshi en los picks de jugadores | NBA | Medir si nuestro modelo de jugador iguala al mercado (JUGADORES_RESEARCH.md) | ❌ muy por detrás de Kalshi; no aporta |
 | 16 | Tiros en el modelo de las 5 grandes ligas (`kalshi_soccer`) y en copas europeas / selecciones | fútbol | Lo mismo que funcionó en el grupo `ligas` | 🟡 5 grandes: pasa (+0,0067, brecha −30%), en sombra (TIROS5_RESEARCH.md); ❌ copas europeas y selecciones sin efecto (TIROS_COPAS_RESEARCH.md) |

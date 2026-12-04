@@ -54,4 +54,42 @@ Si no pasa, se documenta como resultado negativo en `FACTORES.md` y producción 
 
 ## Resultados
 
-_(pendiente: se rellenan después de una sola ejecución)_
+Una sola ejecución (04/12/2026), `python -m kalshi_intl.sede`.
+
+**Cuántos partidos cambian (confirmación).**
+- Selecciones: 343 de 1.441 (24%) quedan en sede neutral y 8 con el visitante en casa. Son sobre todo amistosos en
+  terceros países, el Mundial 2026, la Eurocopa 2024 y la Copa América 2024.
+- Copas europeas: 50 de 1.314 (4%) quedan en sede neutral y 3 con el visitante en casa. Son las finales y los clubes que
+  juegan como locales fuera de su país (Ucrania, Israel…).
+
+| Grupo | Ventana | n | Mejora log loss | IC95% | ECE base → sede | Acierto base → sede |
+|---|---|---|---|---|---|---|
+| Selecciones | Desarrollo | 1.825 | +0,0032 | [−0,0009; +0,0074] | 0,041 → 0,033 | 57,0% → 57,5% |
+| **Selecciones** | **Confirmación** | 1.441 | **+0,0050** | **[+0,0001; +0,0097]** | 0,020 → 0,022 | 57,6% → 57,7% |
+| Selecciones, solo partidos que cambian | Confirmación | 351 | +0,0143 | [−0,0029; +0,0328] | 0,089 → 0,049 | 50,7% → 52,1% |
+| Copas europeas | Desarrollo | 1.219 | −0,0003 | [−0,0037; +0,0028] | 0,027 → 0,026 | 52,7% → 52,8% |
+| **Copas europeas** | **Confirmación** | 1.314 | **+0,0017** | [−0,0020; +0,0052] | 0,039 → 0,037 | 55,6% → 55,6% |
+| Copas europeas, solo partidos que cambian | Confirmación | 53 | +0,0431 | [−0,0428; +0,1257] | 0,138 → 0,116 | 62,3% → 60,4% |
+
+Por competición (selecciones, confirmación):
+- amistosos +0,0087 [+0,0008; +0,0168];
+- Nations League −0,0040 [−0,0118; +0,0036];
+- Mundial 2026 −0,0006 [−0,0264; +0,0260];
+- Eliminatorias UEFA +0,0023 [−0,0061; +0,0102].
+
+**Brecha con las casas (confirmación, log loss del modelo menos el de las casas):**
+- Selecciones (n = 1.157): de 0,0550 a **0,0509 (−7,5%)**.
+- Copas europeas (n = 1.305): de 0,0294 a 0,0280 (−4,7%).
+
+**Veredicto.**
+- **Selecciones: ✅ pasa.** El IC95% es > 0 y el ECE sube 0,002, dentro del margen de 0,005. Corrige un dato
+  erróneo y es la corrección que más ha reducido la brecha de selecciones hasta ahora. Se pide autorización al dueño
+  para llevarlo a producción.
+- **Copas europeas: ⚪ no concluyente.** La mejora es positiva pero el IC95% incluye el 0, porque solo cambia el 4% de
+  los partidos. Producción no cambia, como dice el protocolo. Se repetirá cuando haya más finales y partidos en sede
+  neutral.
+
+**Para producción (si el dueño lo autoriza).**
+1. `kalshi_intl/data.py::_parse` debe guardar el país de la sede.
+2. El motor debe usar la sede (+1/0/−1) en vez de `neutral`.
+3. Hay que regenerar la caché de selecciones una vez, porque los meses cerrados no se vuelven a descargar.
