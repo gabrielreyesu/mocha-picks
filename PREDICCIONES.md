@@ -1,4 +1,4 @@
-# Mocha Picks — predicciones actualizadas 04 Dec 2026 08:49 (hora Chicago)
+# Mocha Picks — predicciones actualizadas 04 Dec 2026 09:55 (hora Chicago)
 
 📱 **Versión para el teléfono:** https://gabrielreyesu.github.io/mocha-picks/ (tarjetas, filtros por deporte y día, buscador).
 
@@ -18,48 +18,48 @@
 | Fecha (hora Chicago) | Partido | Favorito del modelo | Modelo | Kalshi | Polymarket | Casas | Diferencia esperada | Total esperado | Bajas: local / visita |
 |---|---|---|---|---|---|---|---|---|---|
 | Fri 04 Dec 20:30 | San Antonio Spurs en Dallas Mavericks | San Antonio Spurs | 71% | 75% | 76% | 74% | 6.6 pts | 224 pts | 4 / 2 |
-| Sat 05 Dec 18:30 | Boston Celtics en Detroit Pistons | Detroit Pistons | 56% | 44% | 43% | 43% | 1.6 pts | 215 pts | 4 / 0 |
+| Sat 05 Dec 18:30 | Boston Celtics en Detroit Pistons | Detroit Pistons | 56% | 42% | 43% | 43% | 1.6 pts | 215 pts | 4 / 0 |
 | Sat 05 Dec 21:00 | Memphis Grizzlies en Portland Trail Blazers | Portland Trail Blazers | 66% | 64% | 64% | 65% | 4.5 pts | 231 pts | 5 / 5 |
-| Sun 06 Dec 14:30 | Phoenix Suns en Houston Rockets | Houston Rockets | 71% | 77% | 78% | — | 6.7 pts | 230 pts | 0 / 2 |
-| Sun 06 Dec 16:00 | Milwaukee Bucks en Utah Jazz | Utah Jazz | 58% | 56% | 57% | — | 2.5 pts | 224 pts | 4 / 2 |
-| Sun 06 Dec 17:00 | Orlando Magic en Cleveland Cavaliers | Cleveland Cavaliers | 58% | 52% | 51% | — | 2.2 pts | 229 pts | 3 / 4 |
-| Sun 06 Dec 17:00 | Washington Wizards en New York Knicks | New York Knicks | 90% | 78% | 78% | — | 16.0 pts | 220 pts | 1 / 4 |
+| Sun 06 Dec 14:30 | Phoenix Suns en Houston Rockets | Houston Rockets | 71% | 80% | 79% | — | 6.7 pts | 230 pts | 0 / 2 |
+| Sun 06 Dec 16:00 | Milwaukee Bucks en Utah Jazz | Utah Jazz | 58% | 53% | 54% | — | 2.5 pts | 224 pts | 4 / 2 |
+| Sun 06 Dec 17:00 | Orlando Magic en Cleveland Cavaliers | Cleveland Cavaliers | 58% | 52% | 52% | — | 2.2 pts | 229 pts | 3 / 4 |
+| Sun 06 Dec 17:00 | Washington Wizards en New York Knicks | New York Knicks | 90% | 76% | 76% | — | 16.0 pts | 220 pts | 1 / 4 |
 | Sun 06 Dec 18:00 | LA Clippers en Minnesota Timberwolves | Minnesota Timberwolves | 81% | 72% | 72% | — | 10.8 pts | 225 pts | 4 / 3 |
 | Sun 06 Dec 18:00 | Los Angeles Lakers en Oklahoma City Thunder | Oklahoma City Thunder | 53% | 40% | 42% | — | 0.9 pts | 229 pts | 5 / 0 |
 | Sun 06 Dec 20:00 | Sacramento Kings en Denver Nuggets | Denver Nuggets | 82% | 82% | 82% | — | 11.1 pts | 230 pts | 1 / 2 |
-| Mon 07 Dec 18:00 | Miami Heat en Indiana Pacers | Miami Heat | 71% | 53% | 52% | — | 6.7 pts | 236 pts | 3 / 0 |
-| Mon 07 Dec 18:30 | Charlotte Hornets en Toronto Raptors | Toronto Raptors | 66% | 70% | 70% | — | 5.1 pts | 219 pts | 2 / 2 |
-| Mon 07 Dec 19:00 | Golden State Warriors en New Orleans Pelicans | Golden State Warriors | 60% | 70% | 66% | — | 3.0 pts | 229 pts | 0 / 4 |
-| Mon 07 Dec 19:00 | Brooklyn Nets en Chicago Bulls | Chicago Bulls | 72% | 60% | 62% | — | 7.0 pts | 235 pts | 2 / 2 |
-| Thu 10 Dec 18:00 | New York Knicks en Charlotte Hornets | New York Knicks | 66% | — | 65% | — | 5.0 pts | 217 pts | 2 / 1 |
-| Thu 10 Dec 18:00 | Chicago Bulls en Orlando Magic | Orlando Magic | 66% | — | 76% | — | 4.9 pts | 227 pts | 4 / 2 |
-| Thu 10 Dec 18:00 | Indiana Pacers en Washington Wizards | Indiana Pacers | 56% | — | 48% | — | 1.9 pts | 229 pts | 4 / 3 |
+| Mon 07 Dec 18:00 | Miami Heat en Indiana Pacers | Miami Heat | 71% | 52% | 52% | — | 6.7 pts | 236 pts | 3 / 0 |
+| Mon 07 Dec 18:30 | Charlotte Hornets en Toronto Raptors | Toronto Raptors | 66% | 67% | 65% | — | 5.1 pts | 219 pts | 2 / 2 |
+| Mon 07 Dec 19:00 | Golden State Warriors en New Orleans Pelicans | Golden State Warriors | 60% | 68% | 66% | — | 3.0 pts | 229 pts | 0 / 4 |
+| Mon 07 Dec 19:00 | Brooklyn Nets en Chicago Bulls | Chicago Bulls | 72% | 60% | 60% | — | 7.0 pts | 235 pts | 2 / 2 |
+| Thu 10 Dec 18:00 | New York Knicks en Charlotte Hornets | New York Knicks | 66% | — | 63% | — | 5.0 pts | 217 pts | 2 / 1 |
+| Thu 10 Dec 18:00 | Chicago Bulls en Orlando Magic | Orlando Magic | 66% | — | 74% | — | 4.9 pts | 227 pts | 4 / 2 |
+| Thu 10 Dec 18:00 | Indiana Pacers en Washington Wizards | Indiana Pacers | 56% | — | 54% | — | 1.9 pts | 229 pts | 4 / 3 |
 | Thu 10 Dec 18:30 | New Orleans Pelicans en Brooklyn Nets | Brooklyn Nets | 52% | — | 52% | — | 0.8 pts | 234 pts | 2 / 0 |
 | Thu 10 Dec 18:30 | Cleveland Cavaliers en Miami Heat | Miami Heat | 68% | — | 62% | — | 5.6 pts | 239 pts | 0 / 3 |
 | Thu 10 Dec 19:00 | Toronto Raptors en Milwaukee Bucks | Toronto Raptors | 59% | — | 68% | — | 2.7 pts | 227 pts | 2 / 2 |
-| Thu 10 Dec 20:00 | Oklahoma City Thunder en Phoenix Suns | Oklahoma City Thunder | 52% | — | 49% | — | 0.4 pts | 226 pts | 2 / 5 |
+| Thu 10 Dec 20:00 | Oklahoma City Thunder en Phoenix Suns | Oklahoma City Thunder | 52% | — | 50% | — | 0.4 pts | 226 pts | 2 / 5 |
 | Thu 10 Dec 21:00 | Denver Nuggets en Golden State Warriors | Denver Nuggets | 55% | — | 60% | — | 1.3 pts | 226 pts | 4 / 1 |
 | Thu 10 Dec 21:00 | Utah Jazz en Los Angeles Lakers | Los Angeles Lakers | 82% | — | 76% | — | 11.1 pts | 226 pts | 0 / 4 |
-| Thu 10 Dec 21:00 | Minnesota Timberwolves en Sacramento Kings | Minnesota Timberwolves | 84% | — | 76% | — | 12.2 pts | 223 pts | 2 / 4 |
-| Thu 10 Dec 21:30 | Houston Rockets en LA Clippers | Houston Rockets | 73% | — | 72% | — | 7.3 pts | 230 pts | 3 / 0 |
+| Thu 10 Dec 21:00 | Minnesota Timberwolves en Sacramento Kings | Minnesota Timberwolves | 84% | — | 78% | — | 12.2 pts | 223 pts | 2 / 4 |
+| Thu 10 Dec 21:30 | Houston Rockets en LA Clippers | Houston Rockets | 73% | — | 69% | — | 7.3 pts | 230 pts | 3 / 0 |
 
 ## NFL
 | Fecha (hora Chicago) | Partido | Favorito del modelo | Modelo | Kalshi | Polymarket | Casas | Diferencia esperada | Total esperado | Bajas: local / visita |
 |---|---|---|---|---|---|---|---|---|---|
-| Sun 06 Dec 12:00 | Detroit Lions en Atlanta Falcons | Detroit Lions | 68% | 70% | 68% | 69% | 5.8 pts | 48 pts | 1 / 3 |
+| Sun 06 Dec 12:00 | Detroit Lions en Atlanta Falcons | Detroit Lions | 68% | 70% | 70% | 68% | 5.8 pts | 48 pts | 1 / 3 |
 | Sun 06 Dec 12:00 | Jacksonville Jaguars en Chicago Bears | Jacksonville Jaguars | 51% | 40% | 40% | 41% | 0.3 pts | 48 pts | 3 / 4 |
 | Sun 06 Dec 12:00 | Cincinnati Bengals en Cleveland Browns | Cincinnati Bengals | 65% | 76% | 76% | 75% | 4.6 pts | 46 pts | 1 / 1 |
 | Sun 06 Dec 12:00 | Green Bay Packers en New Orleans Saints | Green Bay Packers | 56% | 72% | 72% | 70% | 1.9 pts | 44 pts | 1 / 1 |
 | Sun 06 Dec 12:00 | San Francisco 49ers en New York Giants | San Francisco 49ers | 68% | 72% | 72% | 73% | 4.9 pts | 48 pts | 2 / 2 |
 | Sun 06 Dec 12:00 | Los Angeles Chargers en Tampa Bay Buccaneers | Tampa Bay Buccaneers | 72% | 72% | 72% | 72% | 7.6 pts | 44 pts | 4 / 4 |
-| Sun 06 Dec 12:00 | Washington Commanders en Tennessee Titans | Washington Commanders | 68% | 66% | 66% | 64% | 5.2 pts | 45 pts | 2 / 2 |
+| Sun 06 Dec 12:00 | Washington Commanders en Tennessee Titans | Washington Commanders | 68% | 66% | 66% | 65% | 5.2 pts | 45 pts | 2 / 2 |
 | Sun 06 Dec 15:05 | Philadelphia Eagles en Arizona Cardinals | Arizona Cardinals | 53% | 34% | 34% | 35% | 0.2 pts | 43 pts | 4 / 2 |
-| Sun 06 Dec 15:05 | Miami Dolphins en Denver Broncos | Denver Broncos | 83% | 92% | 92% | 89% | 12.0 pts | 44 pts | 3 / 3 |
+| Sun 06 Dec 15:05 | Miami Dolphins en Denver Broncos | Denver Broncos | 83% | 92% | 92% | 90% | 12.0 pts | 44 pts | 3 / 3 |
 | Sun 06 Dec 15:25 | Carolina Panthers en Minnesota Vikings | Minnesota Vikings | 65% | 74% | 74% | 73% | 5.2 pts | 42 pts | 0 / 2 |
-| Sun 06 Dec 15:25 | Buffalo Bills en New England Patriots | Buffalo Bills | 65% | 80% | 80% | 80% | 5.1 pts | 48 pts | 4 / 1 |
+| Sun 06 Dec 15:25 | Buffalo Bills en New England Patriots | Buffalo Bills | 65% | 80% | 80% | 81% | 5.1 pts | 48 pts | 4 / 1 |
 | Sun 06 Dec 19:20 | Houston Texans en Pittsburgh Steelers | Pittsburgh Steelers | 55% | 46% | 45% | 45% | 2.1 pts | 47 pts | 2 / 2 |
 | Mon 07 Dec 19:15 | Dallas Cowboys en Seattle Seahawks | Seattle Seahawks | 67% | 72% | 72% | 71% | 5.5 pts | 47 pts | 2 / 2 |
-| Thu 10 Dec 19:15 | Minnesota Vikings en New England Patriots | Minnesota Vikings | 51% | 71% | 72% | 71% | 0.2 pts | 45 pts | 4 / 0 |
+| Thu 10 Dec 19:15 | Minnesota Vikings en New England Patriots | Minnesota Vikings | 51% | 72% | 72% | 71% | 0.2 pts | 45 pts | 4 / 0 |
 
 ## Fútbol: ligas (Premier, La Liga, Serie A, Bundesliga, Ligue 1)
 | Fecha (hora Chicago) | Liga | Partido | Modelo: local / empate / visita | Kalshi: local / empate / visita | Goles: +1.5 / +2.5 / +3.5 | Ambos anotan | Gana por 2+: local / visita | Bajas: local / visita |
@@ -258,11 +258,6 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 
 | Hora (Chicago) | Competición | Partido | Mercado | Pick | Probabilidad | Confianza | Fuente | Kalshi |
 |---|---|---|---|---|---|---|---|---|
-| Fri 04 Dec 09:15 | Liga Saudí | Al Ahli vs Al Faisaly | Ganador | Al Ahli | 81% | Alta | casas + modelo | — |
-| Fri 04 Dec 09:15 | Liga Saudí | Al Ahli vs Al Faisaly | Doble oportunidad | Al Ahli o empate | 92% | Alta | casas + modelo | — |
-| Fri 04 Dec 09:15 | Liga Saudí | Al Ahli vs Al Faisaly | Goles | Más de 2.5 | 70% | Alta | modelo | — |
-| Fri 04 Dec 09:15 | Liga Saudí | Al Ahli vs Al Faisaly | Goles (línea segura) | Más de 1.5 | 89% | Alta | modelo | — |
-| Fri 04 Dec 09:15 | Liga Saudí | Al Ahli vs Al Faisaly | Ambos anotan | Sí | 56% | Media | modelo | — |
 | Fri 04 Dec 11:00 | Superliga de Turquía | Galatasaray vs Caykur Rizespor | Ganador | Galatasaray | 73% | Alta | casas + modelo | — |
 | Fri 04 Dec 11:00 | Superliga de Turquía | Galatasaray vs Caykur Rizespor | Doble oportunidad | Galatasaray o empate | 88% | Alta | casas + modelo | — |
 | Fri 04 Dec 11:00 | Superliga de Turquía | Galatasaray vs Caykur Rizespor | Goles | Más de 2.5 | 66% | Media | modelo | — |
@@ -358,10 +353,10 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Fri 04 Dec 14:15 | Liga Portugal | Sporting CP vs Maritimo | Goles | Más de 2.5 | 71% | Alta | modelo | — |
 | Fri 04 Dec 14:15 | Liga Portugal | Sporting CP vs Maritimo | Goles (línea segura) | Más de 1.5 | 88% | Alta | modelo | — |
 | Fri 04 Dec 14:15 | Liga Portugal | Sporting CP vs Maritimo | Ambos anotan | No | 57% | Media | modelo | — |
-| Fri 04 Dec 20:30 | NBA | San Antonio Spurs en Dallas Mavericks | Ganador | San Antonio Spurs | 77% | Alta | Kalshi + casas + modelo | 76¢ |
+| Fri 04 Dec 20:30 | NBA | San Antonio Spurs en Dallas Mavericks | Ganador | San Antonio Spurs | 76% | Alta | Kalshi + casas + modelo | 76¢ |
 | Fri 04 Dec 20:30 | NBA | San Antonio Spurs en Dallas Mavericks | Hándicap | San Antonio Spurs gana por más de 8.5 | 50% | Baja | casas | 50¢ |
-| Fri 04 Dec 20:30 | NBA | San Antonio Spurs en Dallas Mavericks | Total de puntos | Más de 222.5 | 50% | Baja | casas | 52¢ |
-| Fri 04 Dec 20:30 | NBA | San Antonio Spurs en Dallas Mavericks | Puntos (línea segura) | Más de 208.5 | 78% | Alta | casas | 80¢ |
+| Fri 04 Dec 20:30 | NBA | San Antonio Spurs en Dallas Mavericks | Total de puntos | Más de 224.5 | 50% | Baja | casas | 48¢ |
+| Fri 04 Dec 20:30 | NBA | San Antonio Spurs en Dallas Mavericks | Puntos (línea segura) | Más de 210.5 | 78% | Alta | casas | 80¢ |
 | Sat 05 Dec 04:30 | Superliga de Turquía | Konyaspor vs Gaziantep FK | Ganador | Konyaspor | 51% | Baja | casas + modelo | — |
 | Sat 05 Dec 04:30 | Superliga de Turquía | Konyaspor vs Gaziantep FK | Doble oportunidad | Konyaspor o empate | 77% | Alta | casas + modelo | — |
 | Sat 05 Dec 04:30 | Superliga de Turquía | Konyaspor vs Gaziantep FK | Goles | Más de 2.5 | 54% | Baja | casas + modelo | — |
@@ -769,13 +764,22 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Sat 05 Dec 14:30 | Liga Portugal | Braga vs Arouca | Goles | Más de 2.5 | 52% | Baja | casas + modelo | — |
 | Sat 05 Dec 14:30 | Liga Portugal | Braga vs Arouca | Goles (línea segura) | Más de 1.5 | 69% | Media | modelo | — |
 | Sat 05 Dec 14:30 | Liga Portugal | Braga vs Arouca | Ambos anotan | No | 53% | Baja | modelo | — |
-| Sat 05 Dec 18:30 | NBA | Boston Celtics en Detroit Pistons | Ganador | Boston Celtics | 58% | Media | Kalshi + casas + modelo | 56¢ |
-| Sat 05 Dec 18:30 | NBA | Boston Celtics en Detroit Pistons | Hándicap | Boston Celtics gana por más de 2.5 | 50% | Baja | casas | 50¢ |
-| Sat 05 Dec 18:30 | NBA | Boston Celtics en Detroit Pistons | Total de puntos | Menos de 208.5 | 52% | Baja | casas | 55¢ |
+| Sat 05 Dec 18:30 | NBA | Boston Celtics en Detroit Pistons | Ganador | Boston Celtics | 59% | Media | Kalshi + casas + modelo | 58¢ |
+| Sat 05 Dec 18:30 | NBA | Boston Celtics en Detroit Pistons | Hándicap | Boston Celtics gana por más de 2.5 | 50% | Baja | casas | 51¢ |
+| Sat 05 Dec 18:30 | NBA | Boston Celtics en Detroit Pistons | Total de puntos | Menos de 208.5 | 52% | Baja | casas | 54¢ |
 | Sat 05 Dec 18:30 | NBA | Boston Celtics en Detroit Pistons | Puntos (línea segura) | Más de 194.5 | 77% | Alta | casas | 78¢ |
 | Sat 05 Dec 18:30 | MLS | TBD Home vs Columbus Crew | Ganador | TBD Home | 37% | Baja | casas + modelo | — |
 | Sat 05 Dec 18:30 | MLS | TBD Home vs Columbus Crew | Doble oportunidad | TBD Home o Columbus Crew (no empate) | 73% | Alta | casas + modelo | — |
 | Sat 05 Dec 18:30 | MLS | TBD Home vs Columbus Crew | Goles | Más de 2.5 | 58% | Media | casas + modelo | — |
 | Sat 05 Dec 18:30 | MLS | TBD Home vs Columbus Crew | Goles (línea segura) | Más de 1.5 | 79% | Alta | modelo | — |
 | Sat 05 Dec 18:30 | MLS | TBD Home vs Columbus Crew | Ambos anotan | Sí | 56% | Media | modelo | — |
+| Sat 05 Dec 21:00 | NBA | Memphis Grizzlies en Portland Trail Blazers | Ganador | Portland Trail Blazers | 64% | Media | Kalshi + casas + modelo | 64¢ |
+| Sat 05 Dec 21:00 | NBA | Memphis Grizzlies en Portland Trail Blazers | Hándicap | Portland Trail Blazers gana por más de 4.5 | 50% | Baja | casas | 52¢ |
+| Sat 05 Dec 21:00 | NBA | Memphis Grizzlies en Portland Trail Blazers | Total de puntos | Más de 224.5 | 50% | Baja | casas | 51¢ |
+| Sat 05 Dec 21:00 | NBA | Memphis Grizzlies en Portland Trail Blazers | Puntos (línea segura) | Más de 210.5 | 78% | Alta | casas | 80¢ |
+| Sat 05 Dec 21:00 | Liga MX | Cruz Azul vs Toluca | Ganador | Cruz Azul | 68% | Media | casas + modelo | — |
+| Sat 05 Dec 21:00 | Liga MX | Cruz Azul vs Toluca | Doble oportunidad | Cruz Azul o empate | 86% | Alta | casas + modelo | — |
+| Sat 05 Dec 21:00 | Liga MX | Cruz Azul vs Toluca | Goles | Más de 2.5 | 64% | Media | modelo | — |
+| Sat 05 Dec 21:00 | Liga MX | Cruz Azul vs Toluca | Goles (línea segura) | Más de 1.5 | 84% | Alta | modelo | — |
+| Sat 05 Dec 21:00 | Liga MX | Cruz Azul vs Toluca | Ambos anotan | Sí | 64% | Media | modelo | — |
 
