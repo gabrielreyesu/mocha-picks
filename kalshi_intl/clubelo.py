@@ -96,6 +96,8 @@ def fetch():
     _, t = matches()
     ds = days(t)
     _log(f"ClubElo: {len(ds)} fotos ({sum((CACHE / f'{d}.csv').exists() for d in ds)} ya en caché)")
+    if not len(snapshot(ds[0])) and not len(snapshot(ds[len(ds) // 2])):
+        _log("ClubElo no responde: se detiene sin seguir intentando"); sys.exit(1)
     ok = 0
     with ThreadPoolExecutor(4) as ex:
         for i, n in enumerate(ex.map(lambda d: len(snapshot(d)), ds), 1):
