@@ -23,6 +23,24 @@ El pick final debe salir de combinar todas las fuentes disponibles, no de una so
 - **Contexto de competición**: clasificación, qué se juega cada equipo, sede, calendario.
 - Cualquier fuente nueva se **prueba** y, si aporta, se suma al combinador (`kalshi_nba/final_pick.py`).
 
+## Hacia dónde quiere ir el dueño (mensaje del 04/12/2026; usarlo como referencia en cada decisión)
+1. **Más información de cada liga y cada copa.** Hay mucha información pública e histórica que aún no usamos.
+   Hay que buscarla y aprovecharla. Lo que sea útil para entender un partido se muestra en **Análisis** o
+   **Previa**, donde quede mejor, **aunque no entre en el modelo**.
+2. **Estar muy seguro antes de decir «no aporta».** En el fútbol influyen muchísimas variables. Un factor solo se
+   marca ❌ si la prueba tenía potencia para verlo:
+   - suficientes partidos;
+   - un IC95% estrecho alrededor de 0;
+   - revisado también por liga o competición, no solo en conjunto.
+
+   Si no, el resultado es **«no concluyente»**: se dice así y se vuelve a probar con más datos o de otra forma.
+3. **Contrastar muchas casas**, no solo el consenso de ESPN: bet365, DraftKings, FanDuel, BetMGM, Betway, Stake,
+   Novig, Fliff, PrizePicks, Underdog, etc. Siempre por vías legítimas (APIs oficiales como The Odds API, nunca
+   endpoints internos de las casas). El objetivo es:
+   - ver dónde coinciden y dónde no;
+   - mostrar ese contraste en la página;
+   - medir si alguna casa o la combinación mejora el pick.
+
 ## Equipo
 Este repositorio lo trabajan Claude y ChatGPT (Codex) en equipo; la coordinación (issues, etiquetas, revisión cruzada) está en `AGENTS.md`.
 
