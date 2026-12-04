@@ -62,4 +62,26 @@ que se hizo con los remates.
 
 ## Resultados
 
-_(pendiente: una sola ejecución)_
+Una sola ejecución (04/12/2026), `python -m kalshi_lineup.nfl_epa`. Cobertura: 3.195 de 3.195 partidos terminados.
+
+| Ventana | Variante | n | Mejora log loss | IC95% | ECE base → variante |
+|---|---|---|---|---|---|
+| Desarrollo 2019–2023 | A (EPA) | 1.390 | −0,0004 | [−0,0016; +0,0008] | — |
+| Desarrollo 2019–2023 | **B (EPA + éxito)**, elegida | 1.390 | +0,0006 | [−0,0023; +0,0033] | — |
+| Desarrollo 2019–2023 | C (todo) | 1.390 | +0,0006 | [−0,0035; +0,0045] | — |
+| **Confirmación 2024+** | **B** | 737 | **+0,0011** | **[−0,0026; +0,0052]** | 0,045 → 0,041 |
+
+- Brier: +0,0004 [−0,0013; +0,0023]. Acierto: 65,8% → 65,0%.
+- **Frente al mercado** (cierre recalibrado + B, n = 452): −0,0010 [−0,0026; +0,0005]. No añade nada.
+- **Brecha con el mercado** (2.126 partidos con cuota de cierre): modelo 0,6348, con EPA 0,6341, mercado 0,6090.
+  Baja muy poco (de 0,0259 a 0,0251).
+
+**Veredicto: ⚪ no concluyente.**
+- La mejora es positiva, pero el IC95% incluye el 0.
+- Con la regla del dueño no puede marcarse ❌, porque el extremo superior (+0,0052) es mayor que +0,002.
+
+La NFL tiene pocos partidos por temporada. Se repetirá, sin cambiar nada, al terminar la temporada 2026 (unos
+1.000 partidos de confirmación). Producción no cambia.
+
+**Para la página.** Como dice el protocolo, el EPA por jugada y la tasa de éxito de cada equipo se mostrarán en la
+Previa de NFL como información. Para eso, un bot debe descargar nflverse cada semana (paso siguiente).
