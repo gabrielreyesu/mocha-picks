@@ -79,3 +79,78 @@ Por línea, en confirmación (probabilidad media prevista frente a frecuencia re
 - Las probabilidades salen algo bajas en todas las líneas (1–3 puntos). Dentro del ECE pedido, pero conviene
   recalibrar el nivel en una revisión futura.
 - No hay comparación con las casas: no tenemos cuotas históricas de remates.
+
+## Segunda prueba: recalibrar el nivel de las líneas de remates (issue #131)
+
+### Protocolo pre-registrado (escrito y subido ANTES de ver resultados, 04/12/2026)
+
+**Motivo.** En la confirmación de la primera prueba, las probabilidades de remates y remates a puerta salieron 1–3
+puntos bajas en todas las líneas. La hipótesis: el calibrador (a, b, r) se ajusta con **todas** las temporadas
+anteriores, y las de 2018–2023 tienen poca cobertura de estadísticas y menos remates por partido.
+
+**Mercados.** Solo los que pasaron: remates (22,5 / 24,5 / 26,5) y remates a puerta (7,5 / 8,5 / 9,5). Los córners no
+se vuelven a probar.
+
+**Variantes (fijadas).** Mismo «esperado» μ y la misma binomial negativa; solo cambia con qué datos se ajusta el calibrador.
+- **A (actual):** a, b, r con todas las temporadas anteriores a la evaluada.
+- **B (reciente):** a, b, r solo con la temporada anterior a la evaluada.
+- **C (reciente + nivel de la liga):** B, más un desplazamiento por competición. δ = media de (real − μ'B) en los
+  partidos de esa competición de los 365 días previos al partido (al menos 50); si no hay 50, δ = 0. Media final
+  μ'B + δ.
+
+**Ventanas.**
+- **Desarrollo:** temporada 2024/25. Solo sirve para elegir entre B y C: gana la de menor log loss medio (las tres
+  líneas y los dos mercados juntos).
+- **Confirmación (una sola vez):** 2025/26 y 2026/27 hasta hoy. La variante elegida se compara con A.
+- **Aviso honesto:** la confirmación se solapa con la de la primera prueba, donde ya se vio que A queda baja en
+  conjunto. Lo que no se ha visto es cómo rinden B y C.
+
+**Criterio, por mercado.** La variante elegida sustituye a A si, en confirmación:
+1. la mejora de log loss frente a A tiene IC95% > 0 (bootstrap pareado por fecha);
+2. su ECE (10 tramos, las tres líneas juntas) no es mayor que el de A;
+3. sigue mejor que la climatología (IC95% > 0).
+
+**Si pasa.**
+- **B:** los parámetros de producción se ajustan con la última temporada completa (2025/26) y se reajustan cada verano.
+- **C:** además, la página calcula δ de cada competición con los partidos de ESPN que ya descarga.
+
+**Si no pasa,** sigue A y se documenta el resultado negativo aquí y en `FACTORES.md`.
+
+### Resultados (una sola ejecución, 04/12/2026, `python -m kalshi_nba.lineas_nivel`)
+
+**Elección en desarrollo (2024/25).** Log loss medio de los dos mercados: B 0,63182, **C 0,63101**. Se elige **C**.
+
+**Confirmación (2025/26 y 2026/27 hasta hoy, 16.732 partidos).** Log loss (menos es mejor) y ECE:
+
+| Mercado | A (actual) | C (reciente + liga) | Climatología | Mejora de C frente a A | Resultado |
+|---|---|---|---|---|---|
+| **Remates** | 0,62986 · ECE 0,041 | **0,62841 · ECE 0,026** | 0,63988 | **+0,0015 [+0,0001; +0,0028]** | ✅ pasa |
+| Remates a puerta | 0,65798 · ECE 0,027 | 0,65688 · ECE 0,025 | 0,65813 | +0,0011 [−0,0003; +0,0027] | ❌ no pasa |
+
+Remates, además, sigue claramente mejor que la climatología: +0,0115 [+0,0083; +0,0146].
+
+Probabilidad media prevista frente a frecuencia real (confirmación):
+- **Remates:**
+  - 22,5 → A 65,3%, C 67,3%, real 70,2%;
+  - 24,5 → A 53,5%, C 55,1%, real 57,7%;
+  - 26,5 → A 41,9%, C 42,8%, real 44,9%.
+- **A puerta:**
+  - 7,5 → A 60,9%, C 61,7%, real 63,9%;
+  - 8,5 → A 48,7%, C 49,5%, real 51,5%;
+  - 9,5 → A 37,2%, C 38,0%, real 39,3%.
+
+**Conclusión.**
+- **Remates: se activa C.**
+  - El calibrador se ajusta con la última temporada completa (2025/26: a 1,466, b 0,952, r 69,1;
+    `python -m kalshi_nba.lineas_nivel params 2025`, reajustar cada verano).
+  - La página suma a cada partido el δ de su competición. `lineas.deltas_actuales`: últimos 365 días, al menos 50
+    partidos; por ejemplo, Premier League +0,3 remates.
+  - Reduce el sesgo a la mitad, pero sigue algo bajo (1–3 puntos): en 2025/26 se remata más que nunca, y los
+    365 días previos van por detrás de esa tendencia.
+- **Remates a puerta: sigue A** (resultado negativo de la segunda prueba).
+  - **Aviso importante:** en 2025/26 y 2026/27, A ya **no supera a la climatología** (0,65798 frente a 0,65813; en la
+    primera prueba, con 2023/24 incluido, sí la superaba).
+  - Se sigue mostrando porque pasó su prueba pre-registrada, pero queda marcada para revisar. Si en la próxima
+    revisión sigue sin batir a la media de la liga, se retira de la página.
+- **Selecciones:** las líneas solo se validaron con clubes. Desde ahora la página no las muestra en partidos de
+  selecciones (antes sí, por error).

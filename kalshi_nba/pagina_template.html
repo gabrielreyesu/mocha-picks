@@ -658,7 +658,7 @@ function previaTab(g) {
     h += `<div class="card"><h4>Líneas · remates</h4><table>${Object.keys(LNL).filter(k => LN[k]).map(k =>
       `<tr><td class="l" style="text-align:left;color:var(--ink)">${LNL[k]}<br><small style="color:var(--muted)">esperado ${n1(ex[k])}</small></td>` +
       LN[k].map(([L, p]) => `<td class="n" style="width:auto;text-align:center"><small style="color:var(--muted);font-weight:600">más de ${String(L).replace(".", ",")}</small><br>${pc(p)}</td>`).join("") + "</tr>").join("")}</table>
-      <div class="lbl" style="margin-top:6px">Probabilidades comprobadas con 37.000 partidos (2023–2026): aciertan mejor que la media de la liga y están bien calibradas.
+      <div class="lbl" style="margin-top:6px">Probabilidades comprobadas con 37.000 partidos (2023–2026): aciertan mejor que la media de la liga y están bien calibradas. Los remates se ajustan además al nivel del último año de cada liga.
       No hay cuotas históricas de remates para compararlas con las casas. Los córners no pasaron la prueba (no mejoran la media de la liga), así que no se dan.</div></div>`;
   }
   h += claveCard(g, P.clave, s, name, us);
