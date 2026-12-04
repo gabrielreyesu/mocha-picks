@@ -1,4 +1,4 @@
-# Mocha Picks — predicciones actualizadas 03 Dec 2026 22:08 (hora Chicago)
+# Mocha Picks — predicciones actualizadas 03 Dec 2026 23:36 (hora Chicago)
 
 📱 **Versión para el teléfono:** https://gabrielreyesu.github.io/mocha-picks/ (tarjetas, filtros por deporte y día, buscador).
 
@@ -17,7 +17,6 @@
 ## NBA
 | Fecha (hora Chicago) | Partido | Favorito del modelo | Modelo | Kalshi | Polymarket | Casas | Diferencia esperada | Total esperado | Bajas: local / visita |
 |---|---|---|---|---|---|---|---|---|---|
-| Thu 03 Dec 23:00 | Philadelphia 76ers en Atlanta Hawks | Atlanta Hawks | 55% | 50% | 50% | 48% | 1.5 pts | 230 pts | 4 / 3 |
 | Fri 04 Dec 20:30 | San Antonio Spurs en Dallas Mavericks | San Antonio Spurs | 71% | 75% | 76% | 74% | 6.6 pts | 224 pts | 4 / 2 |
 | Sat 05 Dec 18:30 | Boston Celtics en Detroit Pistons | Detroit Pistons | 56% | 44% | 43% | 43% | 1.6 pts | 215 pts | 4 / 0 |
 | Sat 05 Dec 21:00 | Memphis Grizzlies en Portland Trail Blazers | Portland Trail Blazers | 66% | 64% | 64% | 65% | 4.5 pts | 231 pts | 5 / 5 |
@@ -30,8 +29,8 @@
 | Sun 06 Dec 20:00 | Sacramento Kings en Denver Nuggets | Denver Nuggets | 82% | 82% | 82% | — | 11.1 pts | 230 pts | 1 / 2 |
 | Mon 07 Dec 18:00 | Miami Heat en Indiana Pacers | Miami Heat | 71% | 53% | 52% | — | 6.7 pts | 236 pts | 3 / 0 |
 | Mon 07 Dec 18:30 | Charlotte Hornets en Toronto Raptors | Toronto Raptors | 66% | 70% | 70% | — | 5.1 pts | 219 pts | 2 / 2 |
-| Mon 07 Dec 19:00 | Brooklyn Nets en Chicago Bulls | Chicago Bulls | 72% | 60% | 62% | — | 7.0 pts | 235 pts | 2 / 2 |
 | Mon 07 Dec 19:00 | Golden State Warriors en New Orleans Pelicans | Golden State Warriors | 60% | 70% | 66% | — | 3.0 pts | 229 pts | 0 / 4 |
+| Mon 07 Dec 19:00 | Brooklyn Nets en Chicago Bulls | Chicago Bulls | 72% | 60% | 62% | — | 7.0 pts | 235 pts | 2 / 2 |
 | Thu 10 Dec 18:00 | New York Knicks en Charlotte Hornets | New York Knicks | 66% | — | 65% | — | 5.0 pts | 217 pts | 2 / 1 |
 | Thu 10 Dec 18:00 | Chicago Bulls en Orlando Magic | Orlando Magic | 66% | — | 76% | — | 4.9 pts | 227 pts | 4 / 2 |
 | Thu 10 Dec 18:00 | Indiana Pacers en Washington Wizards | Indiana Pacers | 56% | — | 48% | — | 1.9 pts | 229 pts | 4 / 3 |
@@ -238,10 +237,6 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 
 | Hora (Chicago) | Competición | Partido | Mercado | Pick | Probabilidad | Confianza | Fuente | Kalshi |
 |---|---|---|---|---|---|---|---|---|
-| Thu 03 Dec 23:00 | NBA | Philadelphia 76ers en Atlanta Hawks | Ganador | Philadelphia 76ers | 52% | Baja | Kalshi + casas + modelo | 50¢ |
-| Thu 03 Dec 23:00 | NBA | Philadelphia 76ers en Atlanta Hawks | Hándicap | Philadelphia 76ers gana por más de 1.5 | 50% | Baja | casas | 49¢ |
-| Thu 03 Dec 23:00 | NBA | Philadelphia 76ers en Atlanta Hawks | Total de puntos | Menos de 228.5 | 52% | Baja | casas | 54¢ |
-| Thu 03 Dec 23:00 | NBA | Philadelphia 76ers en Atlanta Hawks | Puntos (línea segura) | Más de 214.5 | 77% | Alta | casas | 76¢ |
 | Fri 04 Dec 06:40 | Liga Saudí | Neom SC vs Al Kholood | Ganador | Neom SC | 62% | Media | casas + modelo | — |
 | Fri 04 Dec 06:40 | Liga Saudí | Neom SC vs Al Kholood | Doble oportunidad | Neom SC o empate | 83% | Alta | casas + modelo | — |
 | Fri 04 Dec 06:40 | Liga Saudí | Neom SC vs Al Kholood | Goles | Más de 2.5 | 56% | Media | casas + modelo | — |
@@ -631,4 +626,51 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Sat 05 Dec 10:00 | Superliga de Turquía | Istanbul Basaksehir vs Fenerbahce | Goles | Más de 2.5 | 60% | Media | modelo | — |
 | Sat 05 Dec 10:00 | Superliga de Turquía | Istanbul Basaksehir vs Fenerbahce | Goles (línea segura) | Más de 1.5 | 86% | Alta | modelo | — |
 | Sat 05 Dec 10:00 | Superliga de Turquía | Istanbul Basaksehir vs Fenerbahce | Ambos anotan | Sí | 63% | Media | modelo | — |
+| Sat 05 Dec 10:15 | Ligue 1 | Lille vs Auxerre | Ganador | Lille | 66% | Media | modelo | 48¢ |
+| Sat 05 Dec 10:15 | Ligue 1 | Lille vs Auxerre | Doble oportunidad | Lille o empate | 88% | Alta | modelo | — |
+| Sat 05 Dec 10:15 | Ligue 1 | Lille vs Auxerre | Goles | Más de 2.5 | 52% | Baja | modelo | — |
+| Sat 05 Dec 10:15 | Ligue 1 | Lille vs Auxerre | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
+| Sat 05 Dec 10:15 | Ligue 1 | Lille vs Auxerre | Ambos anotan | Sí | 53% | Baja | modelo | — |
+| Sat 05 Dec 10:15 | Serie B | Padova vs Vicenza | Ganador | Padova | 40% | Baja | casas + modelo | — |
+| Sat 05 Dec 10:15 | Serie B | Padova vs Vicenza | Doble oportunidad | Padova o Vicenza (no empate) | 71% | Alta | casas + modelo | — |
+| Sat 05 Dec 10:15 | Serie B | Padova vs Vicenza | Goles | Menos de 2.5 | 52% | Baja | casas + modelo | — |
+| Sat 05 Dec 10:15 | Serie B | Padova vs Vicenza | Goles (línea segura) | Más de 1.5 | 75% | Alta | modelo | — |
+| Sat 05 Dec 10:15 | Serie B | Padova vs Vicenza | Ambos anotan | Sí | 54% | Baja | modelo | — |
+| Sat 05 Dec 11:00 | Serie A | Frosinone vs Inter | Ganador | Inter | 65% | Media | modelo | 50¢ |
+| Sat 05 Dec 11:00 | Serie A | Frosinone vs Inter | Doble oportunidad | Inter o empate | 85% | Alta | modelo | — |
+| Sat 05 Dec 11:00 | Serie A | Frosinone vs Inter | Goles | Más de 2.5 | 57% | Media | modelo | — |
+| Sat 05 Dec 11:00 | Serie A | Frosinone vs Inter | Goles (línea segura) | Más de 1.5 | 79% | Alta | modelo | — |
+| Sat 05 Dec 11:00 | Serie A | Frosinone vs Inter | Ambos anotan | Sí | 56% | Media | modelo | — |
+| Sat 05 Dec 11:15 | FA Cup | Dover Athletic vs Leicester City | Ganador | Leicester City | 88% | Alta | casas + modelo | — |
+| Sat 05 Dec 11:15 | FA Cup | Dover Athletic vs Leicester City | Doble oportunidad | Leicester City o empate | 96% | Alta | casas + modelo | — |
+| Sat 05 Dec 11:15 | FA Cup | Dover Athletic vs Leicester City | Goles | Más de 2.5 | 80% | Alta | modelo | — |
+| Sat 05 Dec 11:15 | FA Cup | Dover Athletic vs Leicester City | Goles (línea segura) | Más de 1.5 | 91% | Alta | modelo | — |
+| Sat 05 Dec 11:15 | FA Cup | Dover Athletic vs Leicester City | Ambos anotan | Sí | 54% | Baja | modelo | — |
+| Sat 05 Dec 11:30 | Bundesliga | Ein Frankfurt vs Werder Bremen | Ganador | Ein Frankfurt | 46% | Baja | modelo | 48¢ |
+| Sat 05 Dec 11:30 | Bundesliga | Ein Frankfurt vs Werder Bremen | Doble oportunidad | Ein Frankfurt o Werder Bremen (no empate) | 73% | Alta | modelo | — |
+| Sat 05 Dec 11:30 | Bundesliga | Ein Frankfurt vs Werder Bremen | Goles | Más de 2.5 | 57% | Media | modelo | — |
+| Sat 05 Dec 11:30 | Bundesliga | Ein Frankfurt vs Werder Bremen | Goles (línea segura) | Más de 1.5 | 81% | Alta | modelo | — |
+| Sat 05 Dec 11:30 | Bundesliga | Ein Frankfurt vs Werder Bremen | Ambos anotan | Sí | 59% | Media | modelo | — |
+| Sat 05 Dec 11:30 | Premier League | Nott'm Forest vs Brighton | Ganador | Brighton | 46% | Baja | modelo | 50¢ |
+| Sat 05 Dec 11:30 | Premier League | Nott'm Forest vs Brighton | Doble oportunidad | Nott'm Forest o Brighton (no empate) | 74% | Alta | modelo | — |
+| Sat 05 Dec 11:30 | Premier League | Nott'm Forest vs Brighton | Goles | Menos de 2.5 | 53% | Baja | modelo | — |
+| Sat 05 Dec 11:30 | Premier League | Nott'm Forest vs Brighton | Goles (línea segura) | Más de 1.5 | 72% | Alta | modelo | — |
+| Sat 05 Dec 11:30 | Premier League | Nott'm Forest vs Brighton | Ambos anotan | Sí | 50% | Baja | modelo | — |
+| Sat 05 Dec 11:30 | La Liga | Villarreal vs Sociedad | Ganador | Villarreal | 53% | Baja | modelo | 50¢ |
+| Sat 05 Dec 11:30 | La Liga | Villarreal vs Sociedad | Doble oportunidad | Villarreal o empate | 78% | Alta | modelo | — |
+| Sat 05 Dec 11:30 | La Liga | Villarreal vs Sociedad | Goles | Más de 2.5 | 60% | Media | modelo | — |
+| Sat 05 Dec 11:30 | La Liga | Villarreal vs Sociedad | Goles (línea segura) | Más de 1.5 | 81% | Alta | modelo | — |
+| Sat 05 Dec 11:30 | La Liga | Villarreal vs Sociedad | Ambos anotan | Sí | 58% | Media | modelo | — |
+| Sat 05 Dec 11:30 | Amistoso | England vs Ukraine | Ganador | England | 91% | Alta | modelo | — |
+| Sat 05 Dec 11:30 | Amistoso | England vs Ukraine | Doble oportunidad | England o empate | 98% | Alta | modelo | — |
+| Sat 05 Dec 11:30 | Premiership de Escocia | St Mirren vs Heart of Midlothian | Ganador | Heart of Midlothian | 64% | Media | casas + modelo | — |
+| Sat 05 Dec 11:30 | Premiership de Escocia | St Mirren vs Heart of Midlothian | Doble oportunidad | Heart of Midlothian o empate | 83% | Alta | casas + modelo | — |
+| Sat 05 Dec 11:30 | Premiership de Escocia | St Mirren vs Heart of Midlothian | Goles | Más de 2.5 | 60% | Media | modelo | — |
+| Sat 05 Dec 11:30 | Premiership de Escocia | St Mirren vs Heart of Midlothian | Goles (línea segura) | Más de 1.5 | 86% | Alta | modelo | — |
+| Sat 05 Dec 11:30 | Premiership de Escocia | St Mirren vs Heart of Midlothian | Ambos anotan | Sí | 59% | Media | modelo | — |
+| Sat 05 Dec 11:30 | LaLiga 2 | FC Andorra vs Real Oviedo | Ganador | FC Andorra | 42% | Baja | casas + modelo | — |
+| Sat 05 Dec 11:30 | LaLiga 2 | FC Andorra vs Real Oviedo | Doble oportunidad | FC Andorra o Real Oviedo (no empate) | 73% | Alta | casas + modelo | — |
+| Sat 05 Dec 11:30 | LaLiga 2 | FC Andorra vs Real Oviedo | Goles | Menos de 2.5 | 52% | Baja | casas + modelo | — |
+| Sat 05 Dec 11:30 | LaLiga 2 | FC Andorra vs Real Oviedo | Goles (línea segura) | Más de 1.5 | 81% | Alta | modelo | — |
+| Sat 05 Dec 11:30 | LaLiga 2 | FC Andorra vs Real Oviedo | Ambos anotan | Sí | 59% | Media | modelo | — |
 

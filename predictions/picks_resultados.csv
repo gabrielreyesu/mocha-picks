@@ -3333,3 +3333,13 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-03,nba,401910087,Total de puntos,Más de 236.5,0.5,casas,0
 2026-12-03,nba,401910087,Puntos (línea segura),Más de 222.5,0.7829,casas,0
 2026-12-03,nfl,401873096,Ganador,Los Angeles Rams,0.5455,modelo,0
+2026-12-03,nba,401910089,Ganador,Portland Trail Blazers,0.7872,Kalshi + casas + modelo,1
+2026-12-03,nba,401910089,Hándicap,Portland Trail Blazers gana por más de 10.5,0.5,casas,0
+2026-12-03,nba,401910089,Hándicap seguro,Portland Trail Blazers gana por más de 1.5,0.7491,casas,1
+2026-12-03,nba,401910089,Total de puntos,Más de 226.5,0.5,casas,1
+2026-12-03,nba,401910089,Puntos (línea segura),Más de 212.5,0.7829,casas,1
+2026-12-03,liga,401931999,Ganador,Guadalajara,0.4059,casas + modelo,0
+2026-12-03,liga,401931999,Doble oportunidad,Monterrey o Guadalajara (no empate),0.7187,casas + modelo,0
+2026-12-03,liga,401931999,Goles,Menos de 2.5,0.5571,casas + modelo,1
+2026-12-03,liga,401931999,Goles (línea segura),Más de 1.5,0.7495,modelo,0
+2026-12-03,liga,401931999,Ambos anotan,Sí,0.5463,modelo,0
