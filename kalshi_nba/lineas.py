@@ -21,8 +21,8 @@ PARAMS = Path(__file__).with_name("lineas_params.json")
 
 
 # ------------------------------------------------------------------ modelo
-def prob_over(mu: float, line: float, a: float, b: float, r: float) -> float:
-    m = max(a + b * mu, 0.5)
+def prob_over(mu: float, line: float, a: float, b: float, r: float, delta: float = 0.0) -> float:
+    m = max(a + b * mu + delta, 0.5)
     return float(1 - stats.nbinom.cdf(np.floor(line), r, r / (r + m)))
 
 
@@ -41,8 +41,9 @@ def fit(mu: np.ndarray, y: np.ndarray) -> tuple[float, float, float]:
     return float(a), float(b), float(np.exp(lr))
 
 
-def lineas_partido(exp: dict, params_path: Path = PARAMS) -> dict | None:
-    """{mercado: [[línea, prob. de más]]} solo para los mercados que pasaron la validación pre-registrada."""
+def lineas_partido(exp: dict, params_path: Path = PARAMS, code: str | None = None, deltas: dict | None = None) -> dict | None:
+    """{mercado: [[línea, prob. de más]]} solo para los mercados que pasaron la validación pre-registrada.
+    Si el mercado lleva «nivel_liga» (segunda prueba, issue #131), se suma el desplazamiento δ de la competición."""
     try:
         P = json.loads(params_path.read_text(encoding="utf-8"))
     except (OSError, ValueError):
@@ -51,8 +52,36 @@ def lineas_partido(exp: dict, params_path: Path = PARAMS) -> dict | None:
     for k, q in P.items():
         mu = exp.get(k)
         if q.get("pasa") and mu is not None:
-            out[k] = [[L, round(prob_over(mu, L, q["a"], q["b"], q["r"]), 3)] for L in q["lineas"]]
+            d = ((deltas or {}).get(k) or {}).get(code, 0.0) if q.get("nivel_liga") else 0.0
+            out[k] = [[L, round(prob_over(mu, L, q["a"], q["b"], q["r"], d), 3)] for L in q["lineas"]]
     return out or None
+
+
+DELTA_DAYS, DELTA_MIN, DELTA_HIST = 365, 50, 730
+
+
+def deltas_actuales(rows: pd.DataFrame, now, params_path: Path = PARAMS) -> dict:
+    """{mercado: {competición: δ}} para los mercados con «nivel_liga»: media de (real − (a + b·μ)) en los partidos de
+    esa competición de los últimos 365 días (al menos 50; si no, no hay δ). Solo partidos ya terminados."""
+    try:
+        P = json.loads(params_path.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+    ks = [k for k, q in P.items() if q.get("pasa") and q.get("nivel_liga")]
+    if not ks or rows is None or rows.empty:
+        return {}
+    now = pd.Timestamp(now)
+    now = now.tz_localize("UTC") if now.tzinfo is None else now
+    t = pd.to_datetime(rows["t"], utc=True)
+    m = expected(rows[(t >= now - pd.Timedelta(days=DELTA_HIST)) & (t < now)].assign(t=t))
+    m = m[m["t"] >= now - pd.Timedelta(days=DELTA_DAYS)]
+    out = {}
+    for k in ks:
+        x = m[m[f"mu_{k}"].notna() & m[f"y_{k}"].notna()]
+        res = x[f"y_{k}"] - (P[k]["a"] + P[k]["b"] * x[f"mu_{k}"])
+        g = res.groupby(x["code"]).agg(["mean", "size"])
+        out[k] = {c: round(float(v), 3) for c, v in g.loc[g["size"] >= DELTA_MIN, "mean"].items()}
+    return out
 
 
 # ------------------------------------------------------------------ datos

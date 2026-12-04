@@ -111,5 +111,25 @@ def main():
     print(json.dumps(res, ensure_ascii=False, indent=1, default=str))
 
 
+def produccion(season: int, markets=("shots",)):
+    """Parámetros de producción de la variante C (aprobada solo para remates): a, b, r ajustados con la última
+    temporada completa; δ de cada competición lo calcula la página (`lineas.deltas_actuales`). Reajustar cada verano."""
+    from .estadisticas import team_rows
+    from .lineas import PARAMS
+    m = expected(team_rows(_events()))
+    P = json.loads(PARAMS.read_text(encoding="utf-8"))
+    for k in markets:
+        x = m[(m["season"] == season) & m[f"mu_{k}"].notna() & m[f"y_{k}"].notna()]
+        a, b, r = fit(x[f"mu_{k}"], x[f"y_{k}"])
+        P[k].update({"a": round(a, 4), "b": round(b, 4), "r": round(r, 3), "nivel_liga": True, "temporada_ajuste": f"{season}/{(season + 1) % 100:02d}",
+                     "n_ajuste": int(len(x))})
+    PARAMS.write_text(json.dumps(P, indent=1) + "\n", encoding="utf-8")
+    print(json.dumps(P, indent=1))
+
+
 if __name__ == "__main__":
-    main()
+    import sys
+    if len(sys.argv) > 2 and sys.argv[1] == "params":
+        produccion(int(sys.argv[2]))
+    else:
+        main()
