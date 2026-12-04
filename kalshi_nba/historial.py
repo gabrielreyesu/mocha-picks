@@ -78,13 +78,14 @@ def historial(d: pd.DataFrame | None, hid: str, aid: str, kick, soccer: bool = T
     gf = x["hs"].where(home_side, x["as_"]).astype(float)
     ga = x["as_"].where(home_side, x["hs"]).astype(float)
     # partidos con prórroga o penales: a los 90' fue empate (el marcador de ESPN incluye la prórroga)
-    et = x["status"].isin({"STATUS_FINAL_AET", "STATUS_FINAL_PEN"}).to_numpy() if soccer else False
-    w = int(((gf > ga) & ~et).sum()); l = int(((gf < ga) & ~et).sum()); dr = int(len(x) - w - l)
-    at_home = x[home_side]
-    gh, ga_h = at_home["hs"].astype(float), at_home["as_"].astype(float)
+    regulation_decided = ~x["status"].isin({"STATUS_FINAL_AET", "STATUS_FINAL_PEN"}) if soccer else True
+    wins = (gf > ga) & regulation_decided
+    losses = (gf < ga) & regulation_decided
+    w, l = int(wins.sum()), int(losses.sum())
+    dr = len(x) - w - l
     out = {"n": int(len(x)), "desde": int(x["t"].iloc[0].year), "w": w, "d": dr, "l": l,
            "gf": round(float(gf.mean()), 2), "ga": round(float(ga.mean()), 2),
-           "casa": {"n": int(len(at_home)), "w": int((gh > ga_h).sum()), "l": int((gh < ga_h).sum())},
+           "casa": {"n": int(home_side.sum()), "w": int((home_side & wins).sum()), "l": int((home_side & losses).sum())},
            "ult": [{"d": r.t.strftime("%Y-%m-%d"), "s": f"{int(a)}-{int(b)}", "c": r.code, "loc": bool(h)}
                    for r, a, b, h in zip(x.itertuples(), gf, ga, home_side)][-last:][::-1]}
     big = (gf - ga).abs().idxmax()
