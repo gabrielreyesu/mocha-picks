@@ -3348,3 +3348,8 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-04,liga,401900863,Goles,Más de 2.5,0.5622,casas + modelo,1
 2026-12-04,liga,401900863,Goles (línea segura),Más de 1.5,0.7876,modelo,1
 2026-12-04,liga,401900863,Ambos anotan,Sí,0.5365,modelo,1
+2026-12-04,liga,401900866,Ganador,Al Ittihad,0.5688,casas + modelo,0
+2026-12-04,liga,401900866,Doble oportunidad,Al Ittihad o empate,0.7907,casas + modelo,1
+2026-12-04,liga,401900866,Goles,Más de 2.5,0.5261,modelo,1
+2026-12-04,liga,401900866,Goles (línea segura),Más de 1.5,0.7749,modelo,1
+2026-12-04,liga,401900866,Ambos anotan,Sí,0.5511,modelo,1
