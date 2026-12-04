@@ -1918,3 +1918,7 @@ snapshot_utc,event_id,kickoff_utc,home,away,p_base,p_lineup,lineup_gs,abs_gs,out
 2026-12-04T22:39:51.621554+00:00,401909451,2026-12-05T02:30Z,Dallas Mavericks,San Antonio Spurs,0.2744,0.26525,-2.317,-7.323,Tobi Lawal,,5,230.0
 2026-12-04T22:39:51.621554+00:00,401909452,2026-12-06T00:30Z,Detroit Pistons,Boston Celtics,0.55369,0.53002,-1.93,-1.852,Taurean Prince; Cade Cunningham,,2,1550.0
 2026-12-04T22:39:51.621554+00:00,401909453,2026-12-06T03:00Z,Portland Trail Blazers,Memphis Grizzlies,0.67258,0.64371,-2.056,-0.009,Damian Lillard; Robert Williams III; Yang Hansen,Jerami Grant; Cameron Boozer,5,1700.0
+2026-12-04T23:40:30.239250+00:00,401909450,2026-12-05T00:00Z,Atlanta Hawks,Philadelphia 76ers,0.56845,0.53908,-1.849,-2.13,CJ McCollum,Jaylen Brown; Dean Wade,4,19.0
+2026-12-04T23:40:30.239250+00:00,401909451,2026-12-05T02:30Z,Dallas Mavericks,San Antonio Spurs,0.2744,0.26525,-2.317,-7.323,Tobi Lawal,,5,169.0
+2026-12-04T23:40:30.239250+00:00,401909452,2026-12-06T00:30Z,Detroit Pistons,Boston Celtics,0.55369,0.53002,-1.93,-1.852,Cade Cunningham; Taurean Prince,,2,1489.0
+2026-12-04T23:40:30.239250+00:00,401909453,2026-12-06T03:00Z,Portland Trail Blazers,Memphis Grizzlies,0.67258,0.64371,-2.056,-0.009,Damian Lillard; Yang Hansen; Robert Williams III,Cameron Boozer; Jerami Grant,5,1639.0
