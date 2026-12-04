@@ -489,7 +489,7 @@ function rkBadge(x, n, goodHigh) {
 const NORM = x => String(x || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z ]/g, "").trim();
 function hoyEstado(g, k, n) {           // baja (NBA, parte de lesiones) o dentro / fuera del once oficial
   const inj = ((g.inj || {})[k === "h" ? "home" : "away"] || []).find(x => NORM(x.split(" (")[0]) === NORM(n));
-  if (inj) { const st = (inj.match(/\(([^)]*)\)/) || [])[1] || "baja"; const out = /^out$/i.test(st.trim()); return `<span class="st ${out ? "ko" : "dd"}">${esc(out ? "Baja hoy" : "Duda: " + st)}</span>`; }
+  if (inj) { const st = (inj.match(/\(([^)]*)\)/) || [])[1] || "baja"; const out = /^(out|baja)$/i.test(st.trim()); return `<span class="st ${out ? "ko" : "dd"}">${esc(out ? "Baja hoy" : "Duda: " + st)}</span>`; }
   const x = (g.xi || {})[k];
   if (x && x.tipo === "oficial" && (x.xi || []).length) return (x.xi.some(p => NORM(p.n) === NORM(n))) ? `<span class="st ok">Titular hoy</span>` : `<span class="st ko">No es titular hoy</span>`;
   return "";
