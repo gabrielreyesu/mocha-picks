@@ -10,20 +10,20 @@ import base64
 from pathlib import Path
 from urllib.parse import quote
 
-ACCENT = "#2ee67f"
+ACCENT = "#3a6df0"
 FONTS = Path(__file__).with_name("fonts")
 
 
 def mark_svg(size: int = 34, bg: bool = False) -> str:
     """Símbolo en SVG (64×64). Con bg=True lleva fondo oscuro redondeado (icono de la pestaña / pantalla de inicio)."""
-    back = '<rect width="64" height="64" rx="14" fill="#06100b"/>' if bg else ""
+    back = '<rect width="64" height="64" rx="14" fill="#05070d"/>' if bg else ""
     return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="{size}" height="{size}" role="img" aria-label="Mocha Picks">'
-            f'{back}<circle cx="32" cy="32" r="25" fill="none" stroke="#1f3a2b" stroke-width="6" stroke-linecap="round" '
+            f'{back}<circle cx="32" cy="32" r="25" fill="none" stroke="#1b2742" stroke-width="6" stroke-linecap="round" '
             'stroke-dasharray="117.8 157.1" transform="rotate(135 32 32)"/>'
             f'<circle cx="32" cy="32" r="25" fill="none" stroke="{ACCENT}" stroke-width="6" stroke-linecap="round" '
             'stroke-dasharray="86 157.1" transform="rotate(135 32 32)"/>'
             '<ellipse cx="32" cy="32" rx="10.5" ry="14.5" transform="rotate(35 32 32)" fill="#c8925f"/>'
-            f'<path d="M24.5 38.5 29.5 33.5 33 36 39.5 26" fill="none" stroke="#06100b" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>'
+            f'<path d="M24.5 38.5 29.5 33.5 33 36 39.5 26" fill="none" stroke="#05070d" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>'
             '</svg>')
 
 

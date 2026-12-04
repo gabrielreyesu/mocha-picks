@@ -148,13 +148,13 @@ TEMPLATE = r"""<!doctype html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#030605">
+<meta name="theme-color" content="#030407">
 <link rel="icon" href="__FAVICON__">
 <title>Mocha Picks · Progreso</title>
 <style>
 __FONTS__
 .hb{display:flex;align-items:center;gap:9px}.hb .logo svg{display:block;width:30px;height:30px}.hb .wm{font:italic 800 22px/1 var(--disp);letter-spacing:.03em}.hb .wm b{color:var(--accent);margin-left:.18em}.hb .pg{font:700 16px var(--disp);text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-left:4px}
-:root{--bg:#030605;--card:#0a110d;--ink:#eef4f0;--muted:#8a9a91;--line:#1b2a22;--accent:#2ee67f;--disp:"Barlow Condensed","Arial Narrow",system-ui,sans-serif;--good:#2ee67f;--bad:#ff5d6c;--mid:#f5b942;--chip:#15231c;--bar:#2ee67f}
+:root{--bg:#030407;--card:#0a0d15;--ink:#eef2f9;--muted:#8a94a8;--line:#1c2434;--accent:#3a6df0;--disp:"Barlow Condensed","Arial Narrow",system-ui,sans-serif;--good:#36d07f;--bad:#ff5d6c;--mid:#f5b942;--chip:#161c2b;--bar:#3a6df0}
 *{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 header,main,footer{max-width:720px;margin:0 auto;padding:0 16px}header{padding-top:14px}
@@ -172,7 +172,7 @@ th{color:var(--muted);font-weight:600;font-size:12px}td.n{font-variant-numeric:t
 .list{padding-left:18px;margin:0}.list li{margin:6px 0}.tag{font-size:11px;font-weight:700;color:var(--muted);text-transform:uppercase;margin-right:6px}
 footer{color:var(--muted);font-size:12px;padding-bottom:30px}
 .lockf{display:flex;gap:8px;margin-top:10px}.lockf input{flex:1;min-width:0;padding:11px 12px;border-radius:10px;border:1px solid var(--line);background:#000;color:var(--ink);font:inherit}
-.btn{padding:10px 14px;border-radius:10px;border:0;background:var(--accent);color:#03150a;font:inherit;font-weight:700;cursor:pointer}
+.btn{padding:10px 14px;border-radius:10px;border:0;background:var(--accent);color:#fff;font:inherit;font-weight:700;cursor:pointer}
 .btn.ghost{background:transparent;border:1px solid var(--line);color:var(--muted)}#priv{display:none}
 </style>
 </head>
