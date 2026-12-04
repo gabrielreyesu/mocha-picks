@@ -134,6 +134,13 @@ dl{display:grid;grid-template-columns:auto 1fr;gap:4px 10px;font-size:13px;margi
 .pv ul{margin:0;padding-left:18px}.pv li{margin:4px 0;font-size:13px}
 .pv table{width:100%;border-collapse:collapse;font-size:13px}.pv td{padding:5px 2px;border-top:1px solid var(--line)}.pv td.n{text-align:right;font-variant-numeric:tabular-nums;font-weight:700;width:32%;white-space:nowrap}
 .pv td.l{text-align:center;color:var(--muted);font-size:12px}
+.pv .tm{font:700 15px var(--disp);text-transform:uppercase;letter-spacing:.05em;color:var(--muted);margin:10px 0 2px}.pv .tm:first-of-type{margin-top:0}
+.pv .kp{padding:8px 0;border-top:1px solid var(--line)}.pv .kp .nm{display:flex;align-items:center;gap:6px;flex-wrap:wrap;font-weight:700}
+.pv .kp .sh{font:italic 800 20px var(--disp);color:var(--accent);margin-left:auto}.pv .kp .sh small{font:600 11px system-ui,sans-serif;color:var(--muted);margin-left:3px}
+.pv .kp .cs{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:5px}.pv .kp .cs>div{background:var(--panel2);border-radius:8px;padding:5px 7px;font-size:12px;line-height:1.35}
+.pv .kp .cs b{display:block;font-size:11px;color:var(--muted);font-weight:700;text-transform:uppercase;letter-spacing:.04em}
+.pv .st{font-size:10px;font-weight:800;border-radius:999px;padding:1px 7px;border:1px solid currentColor}.pv .st.ok{color:var(--good)}.pv .st.ko{color:var(--bad)}.pv .st.dd{color:var(--mid)}
+.pv .up{color:var(--good)}.pv .dn{color:var(--bad)}
 /* ---- ventana del partido ---- */
 #detail{display:none}
 #detail.on{display:block;position:fixed;inset:0;z-index:20;background:var(--bg);overflow-y:auto;-webkit-overflow-scrolling:touch;padding-bottom:calc(24px + env(safe-area-inset-bottom))}
@@ -476,6 +483,33 @@ function rkBadge(x, n, goodHigh) {
   const r = x[1], good = goodHigh ? r <= 3 : r >= n - 2, bad = goodHigh ? r >= n - 2 : r <= 3;
   return `<span class="rk${bad ? " lo" : good ? "" : " nu"}" title="Puesto en la competición (1.º = el que más)">${r}.º</span>`;
 }
+const NORM = x => String(x || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z ]/g, "").trim();
+function hoyEstado(g, k, n) {           // baja (NBA, parte de lesiones) o dentro / fuera del once oficial
+  const inj = ((g.inj || {})[k === "h" ? "home" : "away"] || []).find(x => NORM(x.split(" (")[0]) === NORM(n));
+  if (inj) { const st = (inj.match(/\(([^)]*)\)/) || [])[1] || "baja"; const out = /^out$/i.test(st.trim()); return `<span class="st ${out ? "ko" : "dd"}">${esc(out ? "Baja hoy" : "Duda: " + st)}</span>`; }
+  const x = (g.xi || {})[k];
+  if (x && x.tipo === "oficial" && (x.xi || []).length) return (x.xi.some(p => NORM(p.n) === NORM(n))) ? `<span class="st ok">Titular hoy</span>` : `<span class="st ko">No es titular hoy</span>`;
+  return "";
+}
+function claveCard(g, C, s, name, us) {
+  if (!C || !(C.h || C.a)) return "";
+  const cmp = (a, b, hi) => a == null || b == null || Math.abs(a - b) < 1e-9 ? "" : ((a > b) === hi ? "up" : "dn");
+  const team = k => { const T = C[k]; if (!T) return "";
+    return `<div class="tm">${esc(name(k))} <span class="lbl">· ${T.n} partidos</span></div>` + T.jug.map(j => {
+      const c = j.con, x = j.sin;
+      if (us) return `<div class="kp"><div class="nm">${esc(j.n)} ${hoyEstado(g, k, j.n)}<span class="sh">${n1(j.pts)}<small>pts${j.pts_pct != null ? ` · ${j.pts_pct}% del equipo` : ""}</small></span></div>
+        <div class="lbl">${j.pj} partidos · ${n1(j.min)} min · ${n1(j.reb)} reb · ${n1(j.ast)} ast</div>
+        <div class="cs"><div><b>Con él (${c ? c.n : 0})</b>${c ? `${c.w}-${c.l} · ${n1(c.pf)} a ${n1(c.pa)} pts de media` : "—"}</div>
+        <div><b>Sin él (${x ? x.n : 0})</b>${x ? `<span class="${cmp(x.w / x.n, c ? c.w / c.n : null, true)}">${x.w}-${x.l}</span> · <span class="${cmp(x.pf - x.pa, c ? c.pf - c.pa : null, true)}">${n1(x.pf)} a ${n1(x.pa)} pts de media</span>` : "Siempre jugó"}</div></div></div>`;
+      return `<div class="kp"><div class="nm">${esc(j.n)} ${hoyEstado(g, k, j.n)}<span class="sh">${j.sh_pct != null ? j.sh_pct + "%" : "—"}<small>de los remates</small></span></div>
+        <div class="lbl">${j.tit} de titular en ${j.pj} partidos · ${j.g} goles · ${j.a} asist. · ${n1(j.sh_pp)} remates por partido${j.g_pct ? ` · ${j.g_pct}% de los goles` : ""}</div>
+        <div class="cs"><div><b>Con él de titular (${c ? c.n : 0})</b>${c ? `${c.g}G ${c.e}E ${c.p}P · ${n1(c.gf)} goles · ${n1(c.sh)} remates` : "—"}</div>
+        <div><b>Sin él de titular (${x ? x.n : 0})</b>${x ? `<span class="${cmp(x.ppp, c ? c.ppp : null, true)}">${x.g}G ${x.e}E ${x.p}P</span> · <span class="${cmp(x.gf, c ? c.gf : null, true)}">${n1(x.gf)} goles</span> · <span class="${cmp(x.sh, c ? c.sh : null, true)}">${n1(x.sh)} remates</span>` : "Fue titular siempre"}</div></div></div>`;
+    }).join(""); };
+  const amb = C.ambito === "liga" ? (us ? "esta temporada" : "en la liga esta temporada") : "en todas las competiciones esta temporada";
+  return `<div class="card"><h4>Jugadores clave</h4><div class="lbl" style="margin-bottom:8px">Peso de cada jugador en su equipo ${amb} y cómo le fue al equipo sin él.
+    Con pocos partidos «sin él», el dato es orientativo. ${us ? "" : "Remates = tiros totales."}</div>${team(s.lk)}${team(s.rk)}</div>`;
+}
 function previaTab(g) {
   const P = (g.st || {}).prev, s = sides(g), us = isUS(g);
   if (!P) return `<div class="empty">Todavía no hay previa para este partido.</div>`;
@@ -509,6 +543,7 @@ function previaTab(g) {
     const gl = x => (x.goleadores || []).length ? x.goleadores.map(([p, k]) => `<div class="lbl" style="color:var(--ink)">${esc(p)} <b>${k}</b></div>`).join("") : `<div class="lbl">—</div>`;
     h += `<div class="card"><h4>Goleadores · ${esc(P.comp)}</h4><div class="two2"><div><b>${esc(name(s.lk))}</b>${gl(L)}</div><div><b>${esc(name(s.rk))}</b>${gl(R)}</div></div></div>`;
   }
+  h += claveCard(g, P.clave, s, name, us);
   h += `<div class="card"><h4>Lo que dice el modelo</h4>${general(g)}</div>`;
   h += `<div class="src">Previa con datos de ESPN: solo partidos terminados antes de este encuentro. Es informativa: el pick no cambia por ella.</div></div>`;
   return h;
