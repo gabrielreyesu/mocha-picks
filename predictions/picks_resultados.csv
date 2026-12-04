@@ -3363,3 +3363,67 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-04,liga,401888231,Goles,Más de 2.5,0.6616,modelo,1
 2026-12-04,liga,401888231,Goles (línea segura),Más de 1.5,0.8498,modelo,1
 2026-12-04,liga,401888231,Ambos anotan,Sí,0.5337,modelo,1
+2026-12-01,club,401936406,Ganador,Real Betis,0.8418,casas + modelo,1
+2026-12-01,club,401936406,Doble oportunidad,Real Betis o empate,0.9464,casas + modelo,1
+2026-12-01,club,401936406,Goles,Más de 2.5,0.7903,modelo,1
+2026-12-01,club,401936406,Goles (línea segura),Más de 1.5,0.926,modelo,1
+2026-12-01,club,401936406,Ambos anotan,Sí,0.549,modelo,1
+2026-12-01,club,401936408,Ganador,Elche,0.5482,casas + modelo,0
+2026-12-01,club,401936408,Doble oportunidad,Elche o empate,0.7767,casas + modelo,1
+2026-12-01,club,401936399,Ganador,Athletic Club,0.7944,casas + modelo,1
+2026-12-01,club,401936399,Doble oportunidad,Athletic Club o empate,0.9331,casas + modelo,1
+2026-12-01,club,401936399,Goles,Más de 2.5,0.5239,casas + modelo,0
+2026-12-01,club,401936399,Goles (línea segura),Más de 1.5,0.8778,modelo,1
+2026-12-01,club,401936399,Ambos anotan,Sí,0.5747,modelo,0
+2026-12-01,club,401936400,Ganador,Rayo Vallecano,0.6976,casas + modelo,0
+2026-12-01,club,401936400,Doble oportunidad,Rayo Vallecano o empate,0.8763,casas + modelo,1
+2026-12-01,club,401936397,Ganador,Alavés,0.8307,casas + modelo,1
+2026-12-01,club,401936397,Doble oportunidad,Alavés o empate,0.9453,casas + modelo,1
+2026-12-01,club,401936397,Goles,Más de 2.5,0.7003,modelo,0
+2026-12-01,club,401936397,Goles (línea segura),Más de 1.5,0.8936,modelo,1
+2026-12-01,club,401936397,Ambos anotan,Sí,0.5658,modelo,0
+2026-12-03,club,401936409,Ganador,Sevilla,0.8093,casas + modelo,1
+2026-12-03,club,401936409,Doble oportunidad,Sevilla o empate,0.9318,casas + modelo,1
+2026-12-03,club,401936409,Goles,Más de 2.5,0.6129,modelo,1
+2026-12-03,club,401936409,Goles (línea segura),Más de 1.5,0.8486,modelo,1
+2026-12-03,club,401936409,Ambos anotan,Sí,0.5308,modelo,1
+2026-12-03,club,401936420,Ganador,Getafe,0.6653,casas + modelo,0
+2026-12-03,club,401936420,Doble oportunidad,Getafe o empate,0.8723,casas + modelo,0
+2026-12-03,club,401936420,Goles,Más de 2.5,0.5095,casas + modelo,0
+2026-12-03,club,401936420,Goles (línea segura),Más de 1.5,0.8096,modelo,0
+2026-12-03,club,401936420,Ambos anotan,Sí,0.5508,modelo,0
+2026-12-03,club,401936407,Ganador,Málaga,0.5724,casas + modelo,1
+2026-12-03,club,401936407,Doble oportunidad,Málaga o empate,0.7948,casas + modelo,1
+2026-12-03,club,401936407,Goles,Más de 2.5,0.5255,casas + modelo,0
+2026-12-03,club,401936407,Goles (línea segura),Más de 1.5,0.8628,modelo,1
+2026-12-03,club,401936407,Ambos anotan,Sí,0.5673,modelo,0
+2026-12-03,club,401936418,Ganador,Osasuna,0.708,casas + modelo,1
+2026-12-03,club,401936418,Doble oportunidad,Osasuna o empate,0.8865,casas + modelo,1
+2026-12-03,club,401936418,Goles,Más de 2.5,0.5557,casas + modelo,1
+2026-12-03,club,401936418,Goles (línea segura),Más de 1.5,0.8367,modelo,1
+2026-12-03,club,401936418,Ambos anotan,Sí,0.5683,modelo,0
+2026-12-03,club,401936410,Ganador,Valencia,0.6528,casas + modelo,1
+2026-12-03,club,401936410,Doble oportunidad,Valencia o empate,0.8479,casas + modelo,1
+2026-12-03,club,401936410,Goles,Más de 2.5,0.5614,casas + modelo,0
+2026-12-03,club,401936410,Goles (línea segura),Más de 1.5,0.8763,modelo,1
+2026-12-03,club,401936410,Ambos anotan,Sí,0.5542,modelo,0
+2026-12-03,club,401936419,Ganador,Real Zaragoza,0.3737,casas + modelo,1
+2026-12-03,club,401936419,Doble oportunidad,Real Zaragoza o Burgos (no empate),0.7194,casas + modelo,1
+2026-12-03,club,401936419,Goles,Menos de 2.5,0.5746,casas + modelo,0
+2026-12-03,club,401936419,Goles (línea segura),Más de 1.5,0.7913,modelo,1
+2026-12-03,club,401936419,Ambos anotan,Sí,0.5656,modelo,0
+2026-12-04,liga,401885030,Ganador,Energie Cottbus,0.3736,casas + modelo,1
+2026-12-04,liga,401885030,Doble oportunidad,Energie Cottbus o VfL Osnabruck (no empate),0.7436,casas + modelo,1
+2026-12-04,liga,401885030,Goles,Más de 2.5,0.6084,casas + modelo,1
+2026-12-04,liga,401885030,Goles (línea segura),Más de 1.5,0.7567,modelo,1
+2026-12-04,liga,401885030,Ambos anotan,Sí,0.5733,modelo,1
+2026-12-04,liga,401885031,Ganador,Arminia Bielefeld,0.573,casas + modelo,0
+2026-12-04,liga,401885031,Doble oportunidad,Arminia Bielefeld o empate,0.8049,casas + modelo,1
+2026-12-04,liga,401885031,Goles,Más de 2.5,0.5369,casas + modelo,0
+2026-12-04,liga,401885031,Goles (línea segura),Más de 1.5,0.765,modelo,0
+2026-12-04,liga,401885031,Ambos anotan,Sí,0.594,modelo,0
+2026-12-04,liga,401900441,Ganador,Al Nassr,0.4509,casas + modelo,1
+2026-12-04,liga,401900441,Doble oportunidad,Al Nassr o Al Qadsiah (no empate),0.7753,casas + modelo,1
+2026-12-04,liga,401900441,Goles,Más de 2.5,0.6328,modelo,0
+2026-12-04,liga,401900441,Goles (línea segura),Más de 1.5,0.8306,modelo,0
+2026-12-04,liga,401900441,Ambos anotan,Sí,0.645,modelo,0

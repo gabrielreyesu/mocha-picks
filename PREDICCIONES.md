@@ -1,4 +1,4 @@
-# Mocha Picks — predicciones actualizadas 4 dic 2026 12:57 (hora Chicago)
+# Mocha Picks — predicciones actualizadas 4 dic 2026 13:47 (hora Chicago)
 
 📱 **Versión para el teléfono:** https://gabrielreyesu.github.io/mocha-picks/ (tarjetas, filtros por deporte y día, buscador).
 
@@ -64,9 +64,6 @@
 ## Fútbol: ligas (Premier, La Liga, Serie A, Bundesliga, Ligue 1)
 | Fecha (hora Chicago) | Liga | Partido | Modelo: local / empate / visita | Kalshi: local / empate / visita | Goles: +1.5 / +2.5 / +3.5 | Ambos anotan | Gana por 2+: local / visita | Bajas: local / visita |
 |---|---|---|---|---|---|---|---|---|
-| vie 4 dic 13:30 | Bundesliga | Bayern Munich vs Paderborn | 86% / 10% / 4% | 49% / 50% / 49% | 88% / 70% / 50% | 54% | 63% / 2% | Sin datos de bajas |
-| vie 4 dic 13:45 | Serie A | Bologna vs Roma | 24% / 24% / 52% | 48% / 48% / 47% | 75% / 51% / 28% | 53% | 6% / 31% | Sin datos de bajas |
-| vie 4 dic 13:45 | Ligue 1 | Toulouse vs Paris SG | 19% / 23% / 58% | 49% / 50% / 48% | 75% / 51% / 29% | 53% | 8% / 30% | Sin datos de bajas |
 | vie 4 dic 14:00 | La Liga | Alaves vs Espanol | 47% / 28% / 25% | 48% / 48% / 46% | 75% / 50% / 27% | 55% | 18% / 13% | Sin datos de bajas |
 | sáb 5 dic 06:30 | Premier League | Chelsea vs Liverpool | 35% / 26% / 39% | 50% / 50% / 50% | 82% / 61% / 38% | 58% | 19% / 19% | Sin datos de bajas |
 | sáb 5 dic 07:00 | La Liga | Santander vs La Coruna | 56% / 25% / 19% | 50% / 50% / 49% | 79% / 56% / 33% | 55% | 33% / 6% | Sin datos de bajas |
@@ -83,31 +80,31 @@
 | sáb 5 dic 09:15 | La Liga | Vallecano vs Levante | 54% / 27% / 19% | 50% / 50% / 50% | 73% / 46% / 25% | 49% | 31% / 5% | Sin datos de bajas |
 | sáb 5 dic 10:15 | Ligue 1 | Lille vs Auxerre | 66% / 22% / 12% | 48% / 48% / 47% | 77% / 52% / 30% | 53% | 32% / 7% | Sin datos de bajas |
 | sáb 5 dic 11:00 | Serie A | Frosinone vs Inter | 14% / 21% / 65% | 50% / 50% / 50% | 79% / 57% / 33% | 56% | 7% / 31% | Sin datos de bajas |
-| sáb 5 dic 11:30 | La Liga | Villarreal vs Sociedad | 52% / 26% / 22% | 50% / 50% / 50% | 81% / 60% / 36% | 58% | 29% / 8% | Sin datos de bajas |
 | sáb 5 dic 11:30 | Bundesliga | Ein Frankfurt vs Werder Bremen | 45% / 28% / 27% | 48% / 48% / 48% | 81% / 57% / 35% | 59% | 24% / 14% | Sin datos de bajas |
 | sáb 5 dic 11:30 | Premier League | Nott'm Forest vs Brighton | 28% / 27% / 46% | 50% / 50% / 50% | 72% / 47% / 25% | 50% | 14% / 18% | Sin datos de bajas |
-| sáb 5 dic 13:45 | Ligue 1 | Lens vs Le Havre | 70% / 20% / 10% | 48% / 48% / 48% | 78% / 53% / 31% | 50% | 41% / 4% | Sin datos de bajas |
+| sáb 5 dic 11:30 | La Liga | Villarreal vs Sociedad | 52% / 26% / 22% | 50% / 50% / 50% | 81% / 60% / 36% | 58% | 29% / 8% | Sin datos de bajas |
 | sáb 5 dic 13:45 | Ligue 1 | Strasbourg vs Lorient | 44% / 28% / 28% | 48% / 48% / 48% | 75% / 50% / 28% | 53% | 22% / 11% | Sin datos de bajas |
 | sáb 5 dic 13:45 | Ligue 1 | Paris FC vs Le Mans | 57% / 25% / 18% | 47% / 48% / 48% | 79% / 56% / 34% | 56% | 29% / 9% | Sin datos de bajas |
+| sáb 5 dic 13:45 | Ligue 1 | Lens vs Le Havre | 70% / 20% / 10% | 48% / 48% / 48% | 78% / 53% / 31% | 50% | 41% / 4% | Sin datos de bajas |
 | sáb 5 dic 13:45 | Ligue 1 | Monaco vs Angers | 67% / 21% / 12% | 48% / 48% / 48% | 78% / 54% / 31% | 52% | 36% / 6% | Sin datos de bajas |
 | sáb 5 dic 13:45 | Serie A | Napoli vs Lecce | 63% / 24% / 13% | 50% / 50% / 50% | 75% / 49% / 26% | 51% | 29% / 6% | Sin datos de bajas |
 | sáb 5 dic 14:00 | La Liga | Barcelona vs Celta | 76% / 18% / 6% | 54% / 50% / 50% | 75% / 49% / 27% | 49% | 37% / 4% | Sin datos de bajas |
 | sáb 5 dic 14:00 | Premier League | Brentford vs Man City | 30% / 26% / 44% | 50% / 50% / 50% | 79% / 55% / 32% | 55% | 20% / 16% | Sin datos de bajas |
 | dom 6 dic 05:30 | Serie A | Genoa vs Torino | 41% / 29% / 30% | 50% / 50% / 50% | 75% / 50% / 27% | 54% | 21% / 11% | Sin datos de bajas |
 | dom 6 dic 07:00 | La Liga | Osasuna vs Elche | 46% / 28% / 25% | 50% / 50% / 49% | 75% / 50% / 27% | 54% | 22% / 10% | Sin datos de bajas |
-| dom 6 dic 08:00 | Premier League | Newcastle vs Sunderland | 51% / 25% / 25% | 50% / 50% / 50% | 82% / 61% / 39% | 57% | 30% / 10% | Sin datos de bajas |
-| dom 6 dic 08:00 | Premier League | Everton vs Fulham | 46% / 27% / 26% | 50% / 50% / 50% | 75% / 50% / 28% | 52% | 21% / 14% | Sin datos de bajas |
 | dom 6 dic 08:00 | Ligue 1 | Troyes vs Lyon | 19% / 23% / 58% | 50% / 50% / 50% | 72% / 48% / 26% | 51% | 8% / 27% | Sin datos de bajas |
 | dom 6 dic 08:00 | Serie A | Lazio vs Atalanta | 51% / 27% / 21% | 82% / 50% / 50% | 76% / 52% / 28% | 56% | 17% / 15% | Sin datos de bajas |
+| dom 6 dic 08:00 | Premier League | Everton vs Fulham | 46% / 27% / 26% | 50% / 50% / 50% | 75% / 50% / 28% | 52% | 21% / 14% | Sin datos de bajas |
+| dom 6 dic 08:00 | Premier League | Newcastle vs Sunderland | 51% / 25% / 25% | 50% / 50% / 50% | 82% / 61% / 39% | 57% | 30% / 10% | Sin datos de bajas |
 | dom 6 dic 08:30 | Bundesliga | Schalke 04 vs Dortmund | 13% / 19% / 68% | 49% / 50% / 49% | 79% / 55% / 33% | 54% | 5% / 42% | Sin datos de bajas |
 | dom 6 dic 09:15 | La Liga | Ath Bilbao vs Real Madrid | 20% / 25% / 56% | 50% / 49% / 86% | 71% / 45% / 23% | 51% | 9% / 22% | Sin datos de bajas |
 | dom 6 dic 10:15 | Ligue 1 | Rennes vs Brest | 54% / 25% / 21% | 50% / 50% / 50% | 79% / 56% / 33% | 54% | 34% / 7% | Sin datos de bajas |
-| dom 6 dic 10:30 | Premier League | Tottenham vs Arsenal | 14% / 19% / 68% | 50% / 50% / 50% | 76% / 52% / 29% | 51% | 6% / 36% | Sin datos de bajas |
 | dom 6 dic 10:30 | Bundesliga | Elversberg vs Stuttgart | 36% / 27% / 37% | 49% / 50% / 49% | 90% / 77% / 58% | 67% | 19% / 20% | Sin datos de bajas |
+| dom 6 dic 10:30 | Premier League | Tottenham vs Arsenal | 14% / 19% / 68% | 50% / 50% / 50% | 76% / 52% / 29% | 51% | 6% / 36% | Sin datos de bajas |
 | dom 6 dic 11:00 | Serie A | Juventus vs Udinese | 65% / 23% / 12% | 50% / 50% / 50% | 79% / 55% / 31% | 55% | 30% / 7% | Sin datos de bajas |
 | dom 6 dic 11:30 | La Liga | Getafe vs Valencia | 42% / 31% / 26% | 48% / 50% / 50% | 66% / 41% / 20% | 48% | 15% / 11% | Sin datos de bajas |
-| dom 6 dic 13:45 | Ligue 1 | Marseille vs Nice | 57% / 23% / 19% | 50% / 50% / 50% | 81% / 59% / 36% | 55% | 37% / 6% | Sin datos de bajas |
 | dom 6 dic 13:45 | Serie A | Milan vs Parma | 63% / 25% / 12% | 50% / 50% / 50% | 74% / 49% / 26% | 52% | 23% / 9% | Sin datos de bajas |
+| dom 6 dic 13:45 | Ligue 1 | Marseille vs Nice | 57% / 23% / 19% | 50% / 50% / 50% | 81% / 59% / 36% | 55% | 37% / 6% | Sin datos de bajas |
 | dom 6 dic 14:00 | La Liga | Ath Madrid vs Betis | 51% / 27% / 22% | 48% / 50% / 50% | 75% / 49% / 27% | 53% | 28% / 7% | Sin datos de bajas |
 | lun 7 dic 11:30 | Serie A | Venezia vs Sassuolo | 32% / 29% / 39% | 42% / 26% / 30% | 72% / 46% / 24% | 52% | 13% / 16% | Sin datos de bajas |
 | lun 7 dic 13:45 | Serie A | Fiorentina vs Cagliari | 40% / 29% / 30% | 58% / 22% / 18% | 74% / 49% / 26% | 53% | 21% / 11% | Sin datos de bajas |
@@ -120,30 +117,30 @@
 | sáb 12 dic 07:00 | La Liga | Levante vs Alaves | 47% / 27% / 26% | 37% / 60% / 37% | 78% / 54% / 31% | 55% | 27% / 8% | Sin datos de bajas |
 | sáb 12 dic 08:00 | Serie A | Cagliari vs Venezia | 56% / 27% / 17% | 50% / 50% / 50% | 73% / 47% / 25% | 51% | 25% / 7% | Sin datos de bajas |
 | sáb 12 dic 08:30 | Bundesliga | Stuttgart vs Union Berlin | 63% / 22% / 15% | 50% / 50% / 48% | 82% / 59% / 37% | 56% | 41% / 6% | Sin datos de bajas |
-| sáb 12 dic 08:30 | Bundesliga | FC Koln vs RB Leipzig | 22% / 24% / 54% | 50% / 50% / 50% | 84% / 63% / 41% | 62% | 15% / 24% | Sin datos de bajas |
-| sáb 12 dic 08:30 | Bundesliga | Dortmund vs Augsburg | 72% / 18% / 10% | 50% / 50% / 50% | 86% / 66% / 46% | 58% | 47% / 5% | Sin datos de bajas |
 | sáb 12 dic 08:30 | Bundesliga | Paderborn vs Elversberg | 30% / 27% / 43% | 50% / 50% / 50% | 83% / 61% / 39% | 61% | 15% / 25% | Sin datos de bajas |
-| sáb 12 dic 09:00 | Premier League | Ipswich vs Newcastle | 27% / 24% / 49% | 50% / 50% / 50% | 78% / 54% / 32% | 53% | 9% / 32% | Sin datos de bajas |
+| sáb 12 dic 08:30 | Bundesliga | Dortmund vs Augsburg | 72% / 18% / 10% | 50% / 50% / 50% | 86% / 66% / 46% | 58% | 47% / 5% | Sin datos de bajas |
+| sáb 12 dic 08:30 | Bundesliga | FC Koln vs RB Leipzig | 22% / 24% / 54% | 50% / 50% / 50% | 84% / 63% / 41% | 62% | 15% / 24% | Sin datos de bajas |
 | sáb 12 dic 09:00 | Premier League | Fulham vs Brentford | 39% / 27% / 34% | 50% / 50% / 50% | 78% / 54% / 31% | 54% | 25% / 12% | Sin datos de bajas |
 | sáb 12 dic 09:00 | Premier League | Liverpool vs Leeds | 52% / 26% / 21% | 50% / 49% / 50% | 77% / 52% / 30% | 53% | 25% / 11% | Sin datos de bajas |
+| sáb 12 dic 09:00 | Premier League | Ipswich vs Newcastle | 27% / 24% / 49% | 50% / 50% / 50% | 78% / 54% / 32% | 53% | 9% / 32% | Sin datos de bajas |
 | sáb 12 dic 09:15 | La Liga | Villarreal vs Vallecano | 61% / 22% / 17% | 61% / 42% / 43% | 79% / 55% / 32% | 52% | 40% / 4% | Sin datos de bajas |
 | sáb 12 dic 10:15 | Ligue 1 | Paris SG vs Paris FC | 62% / 24% / 14% | — / — / — | 75% / 50% / 28% | 50% | 32% / 6% | Sin datos de bajas |
 | sáb 12 dic 11:00 | Serie A | Lecce vs Sassuolo | 37% / 29% / 34% | 43% / 48% / 50% | 72% / 47% / 24% | 52% | 12% / 19% | Sin datos de bajas |
+| sáb 12 dic 11:30 | La Liga | Malaga vs Barcelona | 6% / 13% / 81% | 43% / 35% / 54% | 76% / 54% / 30% | 49% | 2% / 47% | Sin datos de bajas |
 | sáb 12 dic 11:30 | Bundesliga | M'gladbach vs Ein Frankfurt | 30% / 26% / 43% | 50% / 51% / 51% | 86% / 67% / 46% | 64% | 22% / 18% | Sin datos de bajas |
 | sáb 12 dic 11:30 | Premier League | Man City vs Chelsea | 63% / 22% / 15% | 50% / 49% / 46% | 81% / 57% / 35% | 54% | 36% / 7% | Sin datos de bajas |
-| sáb 12 dic 11:30 | La Liga | Malaga vs Barcelona | 6% / 13% / 81% | 43% / 35% / 54% | 76% / 54% / 30% | 49% | 2% / 47% | Sin datos de bajas |
-| sáb 12 dic 13:45 | Serie A | Como vs Bologna | 52% / 28% / 20% | 48% / 49% / 46% | 75% / 50% / 27% | 54% | 21% / 11% | Sin datos de bajas |
 | sáb 12 dic 13:45 | Ligue 1 | Le Havre vs Le Mans | 28% / 27% / 45% | 51% / 48% / 50% | 74% / 49% / 27% | 53% | 14% / 19% | Sin datos de bajas |
-| sáb 12 dic 13:45 | Ligue 1 | Nice vs Lens | 32% / 26% / 42% | 50% / 50% / 50% | 79% / 57% / 34% | 56% | 9% / 29% | Sin datos de bajas |
-| sáb 12 dic 13:45 | Ligue 1 | Angers vs Strasbourg | 30% / 27% / 43% | 48% / 50% / 48% | 77% / 54% / 31% | 56% | 15% / 19% | Sin datos de bajas |
 | sáb 12 dic 13:45 | Ligue 1 | Brest vs Troyes | 66% / 20% / 14% | 50% / 50% / 50% | 82% / 60% / 37% | 54% | 41% / 5% | Sin datos de bajas |
+| sáb 12 dic 13:45 | Ligue 1 | Angers vs Strasbourg | 30% / 27% / 43% | 48% / 50% / 48% | 77% / 54% / 31% | 56% | 15% / 19% | Sin datos de bajas |
+| sáb 12 dic 13:45 | Serie A | Como vs Bologna | 52% / 28% / 20% | 48% / 49% / 46% | 75% / 50% / 27% | 54% | 21% / 11% | Sin datos de bajas |
+| sáb 12 dic 13:45 | Ligue 1 | Nice vs Lens | 32% / 26% / 42% | 50% / 50% / 50% | 79% / 57% / 34% | 56% | 9% / 29% | Sin datos de bajas |
 | sáb 12 dic 14:00 | La Liga | Betis vs Santander | 69% / 18% / 12% | 55% / 43% / 50% | 83% / 62% / 39% | 54% | 46% / 3% | Sin datos de bajas |
 | dom 13 dic 05:30 | Serie A | Lazio vs Roma | 33% / 27% / 39% | 59% / 50% / 50% | 79% / 56% / 32% | 57% | 11% / 24% | Sin datos de bajas |
 | dom 13 dic 07:00 | La Liga | Ath Madrid vs Valencia | 65% / 23% / 11% | 45% / 48% / 47% | 74% / 48% / 26% | 51% | 28% / 7% | Sin datos de bajas |
 | dom 13 dic 08:00 | Ligue 1 | Lorient vs Lille | 29% / 28% / 43% | 50% / 50% / 50% | 72% / 47% / 25% | 52% | 14% / 18% | Sin datos de bajas |
 | dom 13 dic 08:00 | Serie A | Inter vs Torino | 78% / 15% / 7% | 49% / 48% / 50% | 82% / 60% / 37% | 52% | 48% / 3% | Sin datos de bajas |
-| dom 13 dic 08:00 | Premier League | Arsenal vs Bournemouth | 66% / 20% / 14% | 75% / 48% / 50% | 80% / 57% / 34% | 52% | 42% / 5% | Sin datos de bajas |
 | dom 13 dic 08:00 | Premier League | Sunderland vs Nott'm Forest | 39% / 27% / 34% | 50% / 50% / 50% | 75% / 50% / 28% | 52% | 13% / 22% | Sin datos de bajas |
+| dom 13 dic 08:00 | Premier League | Arsenal vs Bournemouth | 66% / 20% / 14% | 75% / 48% / 50% | 80% / 57% / 34% | 52% | 42% / 5% | Sin datos de bajas |
 | dom 13 dic 08:00 | Premier League | Brighton vs Everton | 53% / 26% / 21% | 50% / 57% / 50% | 75% / 49% / 27% | 49% | 31% / 7% | Sin datos de bajas |
 | dom 13 dic 08:30 | Bundesliga | Mainz vs Freiburg | 30% / 27% / 42% | 48% / 41% / 47% | 81% / 57% / 35% | 59% | 20% / 17% | Sin datos de bajas |
 | dom 13 dic 09:15 | La Liga | La Coruna vs Ath Bilbao | 38% / 29% / 33% | 49% / 59% / 49% | 75% / 51% / 28% | 55% | 18% / 13% | Sin datos de bajas |
@@ -258,78 +255,18 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 
 | Hora (Chicago) | Competición | Partido | Mercado | Pick | Probabilidad | Confianza | Fuente | Kalshi |
 |---|---|---|---|---|---|---|---|---|
-| vie 4 dic 13:00 | Ligue 2 | Clermont Foot vs Metz | Ganador | Metz | 43% | Baja | casas + modelo | — |
-| vie 4 dic 13:00 | Ligue 2 | Clermont Foot vs Metz | Doble oportunidad | Clermont Foot o Metz (no empate) | 73% | Alta | casas + modelo | — |
-| vie 4 dic 13:00 | Ligue 2 | Clermont Foot vs Metz | Goles | Menos de 2.5 | 52% | Baja | casas + modelo | — |
-| vie 4 dic 13:00 | Ligue 2 | Clermont Foot vs Metz | Goles (línea segura) | Más de 1.5 | 78% | Alta | modelo | — |
-| vie 4 dic 13:00 | Ligue 2 | Clermont Foot vs Metz | Ambos anotan | Sí | 57% | Media | modelo | — |
-| vie 4 dic 13:00 | Eredivisie | Telstar vs FC Groningen | Ganador | FC Groningen | 48% | Baja | casas + modelo | — |
-| vie 4 dic 13:00 | Eredivisie | Telstar vs FC Groningen | Doble oportunidad | Telstar o FC Groningen (no empate) | 77% | Alta | casas + modelo | — |
-| vie 4 dic 13:00 | Eredivisie | Telstar vs FC Groningen | Goles | Más de 2.5 | 66% | Media | modelo | — |
-| vie 4 dic 13:00 | Eredivisie | Telstar vs FC Groningen | Goles (línea segura) | Más de 1.5 | 84% | Alta | modelo | — |
-| vie 4 dic 13:00 | Eredivisie | Telstar vs FC Groningen | Ambos anotan | Sí | 67% | Media | modelo | — |
-| vie 4 dic 13:00 | Ligue 2 | Dijon FCO vs Sochaux | Ganador | Dijon FCO | 53% | Baja | casas + modelo | — |
-| vie 4 dic 13:00 | Ligue 2 | Dijon FCO vs Sochaux | Doble oportunidad | Dijon FCO o empate | 77% | Alta | casas + modelo | — |
-| vie 4 dic 13:00 | Ligue 2 | Dijon FCO vs Sochaux | Goles | Más de 2.5 | 55% | Media | casas + modelo | — |
-| vie 4 dic 13:00 | Ligue 2 | Dijon FCO vs Sochaux | Goles (línea segura) | Más de 1.5 | 76% | Alta | modelo | — |
-| vie 4 dic 13:00 | Ligue 2 | Dijon FCO vs Sochaux | Ambos anotan | Sí | 54% | Baja | modelo | — |
-| vie 4 dic 13:00 | Ligue 2 | Boulogne vs Pau | Ganador | Boulogne | 41% | Baja | casas + modelo | — |
-| vie 4 dic 13:00 | Ligue 2 | Boulogne vs Pau | Doble oportunidad | Boulogne o empate | 72% | Alta | casas + modelo | — |
-| vie 4 dic 13:00 | Ligue 2 | Boulogne vs Pau | Goles | Menos de 2.5 | 59% | Media | casas + modelo | — |
-| vie 4 dic 13:00 | Ligue 2 | Boulogne vs Pau | Goles (línea segura) | Más de 1.5 | 70% | Alta | modelo | — |
-| vie 4 dic 13:00 | Ligue 2 | Boulogne vs Pau | Ambos anotan | Sí | 50% | Baja | modelo | — |
-| vie 4 dic 13:00 | Ligue 2 | Annecy vs Stade Laval | Ganador | Annecy | 41% | Baja | casas + modelo | — |
-| vie 4 dic 13:00 | Ligue 2 | Annecy vs Stade Laval | Doble oportunidad | Annecy o Stade Laval (no empate) | 73% | Alta | casas + modelo | — |
-| vie 4 dic 13:00 | Ligue 2 | Annecy vs Stade Laval | Goles | Más de 2.5 | 52% | Baja | casas + modelo | — |
-| vie 4 dic 13:00 | Ligue 2 | Annecy vs Stade Laval | Goles (línea segura) | Más de 1.5 | 78% | Alta | modelo | — |
-| vie 4 dic 13:00 | Ligue 2 | Annecy vs Stade Laval | Ambos anotan | Sí | 55% | Media | modelo | — |
-| vie 4 dic 13:00 | Ligue 2 | Grenoble vs Guingamp | Ganador | Guingamp | 47% | Baja | casas + modelo | — |
-| vie 4 dic 13:00 | Ligue 2 | Grenoble vs Guingamp | Doble oportunidad | Guingamp o empate | 75% | Alta | casas + modelo | — |
-| vie 4 dic 13:00 | Ligue 2 | Grenoble vs Guingamp | Goles | Menos de 2.5 | 52% | Baja | casas + modelo | — |
-| vie 4 dic 13:00 | Ligue 2 | Grenoble vs Guingamp | Goles (línea segura) | Más de 1.5 | 73% | Alta | modelo | — |
-| vie 4 dic 13:00 | Ligue 2 | Grenoble vs Guingamp | Ambos anotan | Sí | 53% | Baja | modelo | — |
-| vie 4 dic 13:30 | Bundesliga | Bayern Munich vs Paderborn | Ganador | Bayern Munich | 87% | Alta | Kalshi + casas + modelo | 84¢ |
-| vie 4 dic 13:30 | Bundesliga | Bayern Munich vs Paderborn | Doble oportunidad | Bayern Munich o empate | 96% | Alta | Kalshi + casas + modelo | — |
-| vie 4 dic 13:30 | Bundesliga | Bayern Munich vs Paderborn | Goles | Más de 2.5 | 70% | Media | modelo | — |
-| vie 4 dic 13:30 | Bundesliga | Bayern Munich vs Paderborn | Goles (línea segura) | Más de 1.5 | 88% | Alta | modelo | — |
-| vie 4 dic 13:30 | Bundesliga | Bayern Munich vs Paderborn | Ambos anotan | Sí | 54% | Baja | modelo | — |
-| vie 4 dic 13:30 | Serie B | Pisa vs Sampdoria | Ganador | Pisa | 49% | Baja | casas + modelo | — |
-| vie 4 dic 13:30 | Serie B | Pisa vs Sampdoria | Doble oportunidad | Pisa o empate | 76% | Alta | casas + modelo | — |
-| vie 4 dic 13:30 | Serie B | Pisa vs Sampdoria | Goles | Menos de 2.5 | 52% | Baja | casas + modelo | — |
-| vie 4 dic 13:30 | Serie B | Pisa vs Sampdoria | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
-| vie 4 dic 13:30 | Serie B | Pisa vs Sampdoria | Ambos anotan | Sí | 55% | Media | modelo | — |
-| vie 4 dic 13:30 | FA Cup | Wimborne Town vs Bradford City | Ganador | Bradford City | 79% | Alta | casas + modelo | — |
-| vie 4 dic 13:30 | FA Cup | Wimborne Town vs Bradford City | Doble oportunidad | Bradford City o empate | 93% | Alta | casas + modelo | — |
-| vie 4 dic 13:30 | FA Cup | Wimborne Town vs Bradford City | Goles | Más de 2.5 | 58% | Media | casas + modelo | — |
-| vie 4 dic 13:30 | FA Cup | Wimborne Town vs Bradford City | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |
-| vie 4 dic 13:30 | FA Cup | Wimborne Town vs Bradford City | Ambos anotan | Sí | 56% | Media | modelo | — |
-| vie 4 dic 13:45 | Ligue 1 | Toulouse vs Paris SG | Ganador | Paris SG | 73% | Alta | Kalshi + casas + modelo | 68¢ |
-| vie 4 dic 13:45 | Ligue 1 | Toulouse vs Paris SG | Doble oportunidad | Paris SG o empate | 89% | Alta | Kalshi + casas + modelo | — |
-| vie 4 dic 13:45 | Ligue 1 | Toulouse vs Paris SG | Goles | Más de 2.5 | 51% | Baja | modelo | — |
-| vie 4 dic 13:45 | Ligue 1 | Toulouse vs Paris SG | Goles (línea segura) | Más de 1.5 | 75% | Alta | modelo | — |
-| vie 4 dic 13:45 | Ligue 1 | Toulouse vs Paris SG | Ambos anotan | Sí | 53% | Baja | modelo | — |
-| vie 4 dic 13:45 | Serie A | Bologna vs Roma | Ganador | Roma | 58% | Media | Kalshi + casas + modelo | 56¢ |
-| vie 4 dic 13:45 | Serie A | Bologna vs Roma | Doble oportunidad | Roma o empate | 82% | Alta | Kalshi + casas + modelo | — |
-| vie 4 dic 13:45 | Serie A | Bologna vs Roma | Goles | Más de 2.5 | 52% | Baja | casas + modelo | — |
-| vie 4 dic 13:45 | Serie A | Bologna vs Roma | Goles (línea segura) | Más de 1.5 | 75% | Alta | modelo | — |
-| vie 4 dic 13:45 | Serie A | Bologna vs Roma | Ambos anotan | Sí | 53% | Baja | modelo | — |
-| vie 4 dic 13:45 | FA Cup | Wycombe Wanderers vs Milton Keynes Dons | Ganador | Wycombe Wanderers | 40% | Baja | casas + modelo | — |
-| vie 4 dic 13:45 | FA Cup | Wycombe Wanderers vs Milton Keynes Dons | Doble oportunidad | Wycombe Wanderers o Milton Keynes Dons (no empate) | 76% | Alta | casas + modelo | — |
-| vie 4 dic 13:45 | FA Cup | Wycombe Wanderers vs Milton Keynes Dons | Goles | Más de 2.5 | 59% | Media | casas + modelo | — |
-| vie 4 dic 13:45 | FA Cup | Wycombe Wanderers vs Milton Keynes Dons | Goles (línea segura) | Más de 1.5 | 85% | Alta | modelo | — |
-| vie 4 dic 13:45 | FA Cup | Wycombe Wanderers vs Milton Keynes Dons | Ambos anotan | Sí | 69% | Media | modelo | — |
-| vie 4 dic 14:00 | La Liga | Alaves vs Espanol | Ganador | Alaves | 50% | Baja | Kalshi + casas + modelo | 50¢ |
-| vie 4 dic 14:00 | La Liga | Alaves vs Espanol | Doble oportunidad | Alaves o empate | 77% | Alta | Kalshi + casas + modelo | — |
-| vie 4 dic 14:00 | La Liga | Alaves vs Espanol | Goles | Menos de 2.5 | 55% | Baja | casas + modelo | — |
+| vie 4 dic 14:00 | La Liga | Alaves vs Espanol | Ganador | Alaves | 54% | Baja | Kalshi + casas + modelo | 54¢ |
+| vie 4 dic 14:00 | La Liga | Alaves vs Espanol | Doble oportunidad | Alaves o empate | 81% | Alta | Kalshi + casas + modelo | — |
+| vie 4 dic 14:00 | La Liga | Alaves vs Espanol | Goles | Menos de 2.5 | 53% | Baja | casas + modelo | — |
 | vie 4 dic 14:00 | La Liga | Alaves vs Espanol | Goles (línea segura) | Más de 1.5 | 75% | Alta | modelo | — |
 | vie 4 dic 14:00 | La Liga | Alaves vs Espanol | Ambos anotan | Sí | 55% | Baja | modelo | — |
-| vie 4 dic 14:00 | Championship | Sheffield United vs West Ham United | Ganador | West Ham United | 40% | Baja | casas + modelo | — |
-| vie 4 dic 14:00 | Championship | Sheffield United vs West Ham United | Doble oportunidad | Sheffield United o West Ham United (no empate) | 72% | Alta | casas + modelo | — |
-| vie 4 dic 14:00 | Championship | Sheffield United vs West Ham United | Goles | Menos de 2.5 | 50% | Baja | casas + modelo | — |
+| vie 4 dic 14:00 | Championship | Sheffield United vs West Ham United | Ganador | West Ham United | 39% | Baja | casas + modelo | — |
+| vie 4 dic 14:00 | Championship | Sheffield United vs West Ham United | Doble oportunidad | Sheffield United o West Ham United (no empate) | 73% | Alta | casas + modelo | — |
+| vie 4 dic 14:00 | Championship | Sheffield United vs West Ham United | Goles | Menos de 2.5 | 51% | Baja | casas + modelo | — |
 | vie 4 dic 14:00 | Championship | Sheffield United vs West Ham United | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
 | vie 4 dic 14:00 | Championship | Sheffield United vs West Ham United | Ambos anotan | Sí | 61% | Media | modelo | — |
-| vie 4 dic 14:15 | Liga Portugal | Sporting CP vs Maritimo | Ganador | Sporting CP | 89% | Alta | casas + modelo | — |
-| vie 4 dic 14:15 | Liga Portugal | Sporting CP vs Maritimo | Doble oportunidad | Sporting CP o empate | 97% | Alta | casas + modelo | — |
+| vie 4 dic 14:15 | Liga Portugal | Sporting CP vs Maritimo | Ganador | Sporting CP | 88% | Alta | casas + modelo | — |
+| vie 4 dic 14:15 | Liga Portugal | Sporting CP vs Maritimo | Doble oportunidad | Sporting CP o empate | 96% | Alta | casas + modelo | — |
 | vie 4 dic 14:15 | Liga Portugal | Sporting CP vs Maritimo | Goles | Más de 2.5 | 71% | Alta | modelo | — |
 | vie 4 dic 14:15 | Liga Portugal | Sporting CP vs Maritimo | Goles (línea segura) | Más de 1.5 | 88% | Alta | modelo | — |
 | vie 4 dic 14:15 | Liga Portugal | Sporting CP vs Maritimo | Ambos anotan | No | 57% | Media | modelo | — |
@@ -342,21 +279,21 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | sáb 5 dic 04:30 | Superliga de Turquía | Konyaspor vs Gaziantep FK | Goles | Más de 2.5 | 54% | Baja | casas + modelo | — |
 | sáb 5 dic 04:30 | Superliga de Turquía | Konyaspor vs Gaziantep FK | Goles (línea segura) | Más de 1.5 | 72% | Alta | modelo | — |
 | sáb 5 dic 04:30 | Superliga de Turquía | Konyaspor vs Gaziantep FK | Ambos anotan | No | 53% | Baja | modelo | — |
-| sáb 5 dic 06:00 | 2. Bundesliga | Karlsruher SC vs Holstein Kiel | Ganador | Holstein Kiel | 41% | Baja | casas + modelo | — |
-| sáb 5 dic 06:00 | 2. Bundesliga | Karlsruher SC vs Holstein Kiel | Doble oportunidad | Karlsruher SC o Holstein Kiel (no empate) | 74% | Alta | casas + modelo | — |
-| sáb 5 dic 06:00 | 2. Bundesliga | Karlsruher SC vs Holstein Kiel | Goles | Más de 2.5 | 61% | Media | casas + modelo | — |
-| sáb 5 dic 06:00 | 2. Bundesliga | Karlsruher SC vs Holstein Kiel | Goles (línea segura) | Más de 1.5 | 76% | Alta | modelo | — |
-| sáb 5 dic 06:00 | 2. Bundesliga | Karlsruher SC vs Holstein Kiel | Ambos anotan | Sí | 53% | Baja | modelo | — |
-| sáb 5 dic 06:00 | 2. Bundesliga | 1. FC Nürnberg vs VfL Bochum | Ganador | 1. FC Nürnberg | 47% | Baja | casas + modelo | — |
-| sáb 5 dic 06:00 | 2. Bundesliga | 1. FC Nürnberg vs VfL Bochum | Doble oportunidad | 1. FC Nürnberg o VfL Bochum (no empate) | 75% | Alta | casas + modelo | — |
-| sáb 5 dic 06:00 | 2. Bundesliga | 1. FC Nürnberg vs VfL Bochum | Goles | Más de 2.5 | 59% | Media | casas + modelo | — |
-| sáb 5 dic 06:00 | 2. Bundesliga | 1. FC Nürnberg vs VfL Bochum | Goles (línea segura) | Más de 1.5 | 79% | Alta | modelo | — |
-| sáb 5 dic 06:00 | 2. Bundesliga | 1. FC Nürnberg vs VfL Bochum | Ambos anotan | Sí | 56% | Media | modelo | — |
 | sáb 5 dic 06:00 | 2. Bundesliga | Kaiserslautern vs SpVgg Greuther Fürth | Ganador | Kaiserslautern | 53% | Baja | casas + modelo | — |
 | sáb 5 dic 06:00 | 2. Bundesliga | Kaiserslautern vs SpVgg Greuther Fürth | Doble oportunidad | Kaiserslautern o empate | 77% | Alta | casas + modelo | — |
 | sáb 5 dic 06:00 | 2. Bundesliga | Kaiserslautern vs SpVgg Greuther Fürth | Goles | Más de 2.5 | 58% | Media | casas + modelo | — |
 | sáb 5 dic 06:00 | 2. Bundesliga | Kaiserslautern vs SpVgg Greuther Fürth | Goles (línea segura) | Más de 1.5 | 73% | Alta | modelo | — |
 | sáb 5 dic 06:00 | 2. Bundesliga | Kaiserslautern vs SpVgg Greuther Fürth | Ambos anotan | No | 53% | Baja | modelo | — |
+| sáb 5 dic 06:00 | 2. Bundesliga | 1. FC Nürnberg vs VfL Bochum | Ganador | 1. FC Nürnberg | 47% | Baja | casas + modelo | — |
+| sáb 5 dic 06:00 | 2. Bundesliga | 1. FC Nürnberg vs VfL Bochum | Doble oportunidad | 1. FC Nürnberg o VfL Bochum (no empate) | 75% | Alta | casas + modelo | — |
+| sáb 5 dic 06:00 | 2. Bundesliga | 1. FC Nürnberg vs VfL Bochum | Goles | Más de 2.5 | 59% | Media | casas + modelo | — |
+| sáb 5 dic 06:00 | 2. Bundesliga | 1. FC Nürnberg vs VfL Bochum | Goles (línea segura) | Más de 1.5 | 79% | Alta | modelo | — |
+| sáb 5 dic 06:00 | 2. Bundesliga | 1. FC Nürnberg vs VfL Bochum | Ambos anotan | Sí | 56% | Media | modelo | — |
+| sáb 5 dic 06:00 | 2. Bundesliga | Karlsruher SC vs Holstein Kiel | Ganador | Holstein Kiel | 41% | Baja | casas + modelo | — |
+| sáb 5 dic 06:00 | 2. Bundesliga | Karlsruher SC vs Holstein Kiel | Doble oportunidad | Karlsruher SC o Holstein Kiel (no empate) | 74% | Alta | casas + modelo | — |
+| sáb 5 dic 06:00 | 2. Bundesliga | Karlsruher SC vs Holstein Kiel | Goles | Más de 2.5 | 61% | Media | casas + modelo | — |
+| sáb 5 dic 06:00 | 2. Bundesliga | Karlsruher SC vs Holstein Kiel | Goles (línea segura) | Más de 1.5 | 76% | Alta | modelo | — |
+| sáb 5 dic 06:00 | 2. Bundesliga | Karlsruher SC vs Holstein Kiel | Ambos anotan | Sí | 53% | Baja | modelo | — |
 | sáb 5 dic 06:15 | Liga Saudí | Al Fayha vs Al Fateh | Ganador | Al Fayha | 41% | Baja | casas + modelo | — |
 | sáb 5 dic 06:15 | Liga Saudí | Al Fayha vs Al Fateh | Doble oportunidad | Al Fayha o Al Fateh (no empate) | 75% | Alta | casas + modelo | — |
 | sáb 5 dic 06:15 | Liga Saudí | Al Fayha vs Al Fateh | Goles | Más de 2.5 | 58% | Media | casas + modelo | — |
@@ -370,13 +307,8 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | sáb 5 dic 06:30 | Championship | Watford vs Millwall | Ganador | Millwall | 44% | Baja | casas + modelo | — |
 | sáb 5 dic 06:30 | Championship | Watford vs Millwall | Doble oportunidad | Watford o Millwall (no empate) | 73% | Alta | casas + modelo | — |
 | sáb 5 dic 06:30 | Championship | Watford vs Millwall | Goles | Más de 2.5 | 54% | Baja | casas + modelo | — |
-| sáb 5 dic 06:30 | Championship | Watford vs Millwall | Goles (línea segura) | Más de 1.5 | 71% | Alta | modelo | — |
+| sáb 5 dic 06:30 | Championship | Watford vs Millwall | Goles (línea segura) | Más de 1.5 | 72% | Alta | modelo | — |
 | sáb 5 dic 06:30 | Championship | Watford vs Millwall | Ambos anotan | Sí | 52% | Baja | modelo | — |
-| sáb 5 dic 06:30 | Championship | Middlesbrough vs Derby County | Ganador | Middlesbrough | 81% | Alta | casas + modelo | — |
-| sáb 5 dic 06:30 | Championship | Middlesbrough vs Derby County | Doble oportunidad | Middlesbrough o empate | 93% | Alta | casas + modelo | — |
-| sáb 5 dic 06:30 | Championship | Middlesbrough vs Derby County | Goles | Más de 2.5 | 59% | Media | modelo | — |
-| sáb 5 dic 06:30 | Championship | Middlesbrough vs Derby County | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |
-| sáb 5 dic 06:30 | Championship | Middlesbrough vs Derby County | Ambos anotan | Sí | 53% | Baja | modelo | — |
 | sáb 5 dic 06:30 | Championship | Bristol City vs Swansea City | Ganador | Swansea City | 40% | Baja | casas + modelo | — |
 | sáb 5 dic 06:30 | Championship | Bristol City vs Swansea City | Doble oportunidad | Bristol City o Swansea City (no empate) | 73% | Alta | casas + modelo | — |
 | sáb 5 dic 06:30 | Championship | Bristol City vs Swansea City | Goles | Más de 2.5 | 53% | Baja | casas + modelo | — |
@@ -387,16 +319,21 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | sáb 5 dic 06:30 | Championship | Bolton Wanderers vs Blackburn Rovers | Goles | Más de 2.5 | 56% | Media | casas + modelo | — |
 | sáb 5 dic 06:30 | Championship | Bolton Wanderers vs Blackburn Rovers | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |
 | sáb 5 dic 06:30 | Championship | Bolton Wanderers vs Blackburn Rovers | Ambos anotan | Sí | 58% | Media | modelo | — |
+| sáb 5 dic 06:30 | Championship | Middlesbrough vs Derby County | Ganador | Middlesbrough | 81% | Alta | casas + modelo | — |
+| sáb 5 dic 06:30 | Championship | Middlesbrough vs Derby County | Doble oportunidad | Middlesbrough o empate | 93% | Alta | casas + modelo | — |
+| sáb 5 dic 06:30 | Championship | Middlesbrough vs Derby County | Goles | Más de 2.5 | 59% | Media | modelo | — |
+| sáb 5 dic 06:30 | Championship | Middlesbrough vs Derby County | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |
+| sáb 5 dic 06:30 | Championship | Middlesbrough vs Derby County | Ambos anotan | Sí | 53% | Baja | modelo | — |
 | sáb 5 dic 07:00 | La Liga | Santander vs La Coruna | Ganador | Santander | 43% | Baja | Kalshi + casas + modelo | 40¢ |
-| sáb 5 dic 07:00 | La Liga | Santander vs La Coruna | Doble oportunidad | Santander o La Coruna (no empate) | 76% | Alta | Kalshi + casas + modelo | — |
+| sáb 5 dic 07:00 | La Liga | Santander vs La Coruna | Doble oportunidad | Santander o La Coruna (no empate) | 75% | Alta | Kalshi + casas + modelo | — |
 | sáb 5 dic 07:00 | La Liga | Santander vs La Coruna | Goles | Más de 2.5 | 56% | Media | modelo | — |
 | sáb 5 dic 07:00 | La Liga | Santander vs La Coruna | Goles (línea segura) | Más de 1.5 | 79% | Alta | modelo | — |
 | sáb 5 dic 07:00 | La Liga | Santander vs La Coruna | Ambos anotan | Sí | 55% | Baja | modelo | — |
-| sáb 5 dic 07:00 | Ligue 2 | Montpellier vs Nantes | Ganador | Montpellier | 40% | Baja | casas + modelo | — |
-| sáb 5 dic 07:00 | Ligue 2 | Montpellier vs Nantes | Doble oportunidad | Montpellier o Nantes (no empate) | 71% | Alta | casas + modelo | — |
-| sáb 5 dic 07:00 | Ligue 2 | Montpellier vs Nantes | Goles | Menos de 2.5 | 56% | Media | casas + modelo | — |
-| sáb 5 dic 07:00 | Ligue 2 | Montpellier vs Nantes | Goles (línea segura) | Más de 1.5 | 78% | Alta | modelo | — |
-| sáb 5 dic 07:00 | Ligue 2 | Montpellier vs Nantes | Ambos anotan | Sí | 56% | Media | modelo | — |
+| sáb 5 dic 07:00 | Superliga de Turquía | Amed SFK vs Alanyaspor | Ganador | Amed SFK | 66% | Media | casas + modelo | — |
+| sáb 5 dic 07:00 | Superliga de Turquía | Amed SFK vs Alanyaspor | Doble oportunidad | Amed SFK o empate | 86% | Alta | casas + modelo | — |
+| sáb 5 dic 07:00 | Superliga de Turquía | Amed SFK vs Alanyaspor | Goles | Más de 2.5 | 53% | Baja | casas + modelo | — |
+| sáb 5 dic 07:00 | Superliga de Turquía | Amed SFK vs Alanyaspor | Goles (línea segura) | Más de 1.5 | 81% | Alta | modelo | — |
+| sáb 5 dic 07:00 | Superliga de Turquía | Amed SFK vs Alanyaspor | Ambos anotan | Sí | 57% | Media | modelo | — |
 | sáb 5 dic 07:00 | Ligue 2 | Dunkerque vs Red Star FC 93 | Ganador | Red Star FC 93 | 41% | Baja | casas + modelo | — |
 | sáb 5 dic 07:00 | Ligue 2 | Dunkerque vs Red Star FC 93 | Doble oportunidad | Dunkerque o Red Star FC 93 (no empate) | 73% | Alta | casas + modelo | — |
 | sáb 5 dic 07:00 | Ligue 2 | Dunkerque vs Red Star FC 93 | Goles | Más de 2.5 | 58% | Media | casas + modelo | — |
@@ -407,26 +344,21 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | sáb 5 dic 07:00 | LaLiga 2 | Real Sociedad II vs Leganés | Goles | Más de 2.5 | 55% | Media | casas + modelo | — |
 | sáb 5 dic 07:00 | LaLiga 2 | Real Sociedad II vs Leganés | Goles (línea segura) | Más de 1.5 | 78% | Alta | modelo | — |
 | sáb 5 dic 07:00 | LaLiga 2 | Real Sociedad II vs Leganés | Ambos anotan | Sí | 57% | Media | modelo | — |
-| sáb 5 dic 07:00 | Superliga de Turquía | Amed SFK vs Alanyaspor | Ganador | Amed SFK | 66% | Media | casas + modelo | — |
-| sáb 5 dic 07:00 | Superliga de Turquía | Amed SFK vs Alanyaspor | Doble oportunidad | Amed SFK o empate | 86% | Alta | casas + modelo | — |
-| sáb 5 dic 07:00 | Superliga de Turquía | Amed SFK vs Alanyaspor | Goles | Más de 2.5 | 53% | Baja | casas + modelo | — |
-| sáb 5 dic 07:00 | Superliga de Turquía | Amed SFK vs Alanyaspor | Goles (línea segura) | Más de 1.5 | 81% | Alta | modelo | — |
-| sáb 5 dic 07:00 | Superliga de Turquía | Amed SFK vs Alanyaspor | Ambos anotan | Sí | 57% | Media | modelo | — |
 | sáb 5 dic 08:00 | Serie A | Monza vs Como | Ganador | Como | 75% | Alta | Kalshi + casas + modelo | 68¢ |
 | sáb 5 dic 08:00 | Serie A | Monza vs Como | Doble oportunidad | Como o empate | 91% | Alta | Kalshi + casas + modelo | — |
 | sáb 5 dic 08:00 | Serie A | Monza vs Como | Goles | Más de 2.5 | 52% | Baja | modelo | — |
 | sáb 5 dic 08:00 | Serie A | Monza vs Como | Goles (línea segura) | Más de 1.5 | 75% | Alta | modelo | — |
 | sáb 5 dic 08:00 | Serie A | Monza vs Como | Ambos anotan | Sí | 51% | Baja | modelo | — |
-| sáb 5 dic 08:00 | Serie B | Cesena vs Carrarese | Ganador | Cesena | 40% | Baja | casas + modelo | — |
-| sáb 5 dic 08:00 | Serie B | Cesena vs Carrarese | Doble oportunidad | Cesena o empate | 71% | Alta | casas + modelo | — |
-| sáb 5 dic 08:00 | Serie B | Cesena vs Carrarese | Goles | Menos de 2.5 | 52% | Baja | casas + modelo | — |
-| sáb 5 dic 08:00 | Serie B | Cesena vs Carrarese | Goles (línea segura) | Más de 1.5 | 71% | Alta | modelo | — |
-| sáb 5 dic 08:00 | Serie B | Cesena vs Carrarese | Ambos anotan | No | 52% | Baja | modelo | — |
 | sáb 5 dic 08:00 | Serie B | Modena vs Arezzo | Ganador | Modena | 71% | Alta | casas + modelo | — |
 | sáb 5 dic 08:00 | Serie B | Modena vs Arezzo | Doble oportunidad | Modena o empate | 89% | Alta | casas + modelo | — |
 | sáb 5 dic 08:00 | Serie B | Modena vs Arezzo | Goles | Más de 2.5 | 55% | Baja | casas + modelo | — |
 | sáb 5 dic 08:00 | Serie B | Modena vs Arezzo | Goles (línea segura) | Más de 1.5 | 75% | Alta | modelo | — |
 | sáb 5 dic 08:00 | Serie B | Modena vs Arezzo | Ambos anotan | Sí | 51% | Baja | modelo | — |
+| sáb 5 dic 08:00 | Serie B | Cesena vs Carrarese | Ganador | Cesena | 40% | Baja | casas + modelo | — |
+| sáb 5 dic 08:00 | Serie B | Cesena vs Carrarese | Doble oportunidad | Cesena o empate | 71% | Alta | casas + modelo | — |
+| sáb 5 dic 08:00 | Serie B | Cesena vs Carrarese | Goles | Menos de 2.5 | 52% | Baja | casas + modelo | — |
+| sáb 5 dic 08:00 | Serie B | Cesena vs Carrarese | Goles (línea segura) | Más de 1.5 | 71% | Alta | modelo | — |
+| sáb 5 dic 08:00 | Serie B | Cesena vs Carrarese | Ambos anotan | No | 52% | Baja | modelo | — |
 | sáb 5 dic 08:00 | Serie B | Mantova vs Ascoli | Ganador | Mantova | 50% | Baja | casas + modelo | — |
 | sáb 5 dic 08:00 | Serie B | Mantova vs Ascoli | Doble oportunidad | Mantova o Ascoli (no empate) | 76% | Alta | casas + modelo | — |
 | sáb 5 dic 08:00 | Serie B | Mantova vs Ascoli | Goles | Más de 2.5 | 59% | Media | casas + modelo | — |
@@ -452,7 +384,7 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | sáb 5 dic 08:30 | Bundesliga | Leverkusen vs M'gladbach | Goles | Más de 2.5 | 65% | Media | modelo | — |
 | sáb 5 dic 08:30 | Bundesliga | Leverkusen vs M'gladbach | Goles (línea segura) | Más de 1.5 | 86% | Alta | modelo | — |
 | sáb 5 dic 08:30 | Bundesliga | Leverkusen vs M'gladbach | Ambos anotan | Sí | 57% | Media | modelo | — |
-| sáb 5 dic 08:30 | Bundesliga | Union Berlin vs Hamburg | Ganador | Union Berlin | 39% | Baja | Kalshi + modelo | 38¢ |
+| sáb 5 dic 08:30 | Bundesliga | Union Berlin vs Hamburg | Ganador | Union Berlin | 40% | Baja | Kalshi + modelo | 40¢ |
 | sáb 5 dic 08:30 | Bundesliga | Union Berlin vs Hamburg | Doble oportunidad | Union Berlin o Hamburg (no empate) | 72% | Alta | Kalshi + modelo | — |
 | sáb 5 dic 08:30 | Bundesliga | Union Berlin vs Hamburg | Goles | Más de 2.5 | 56% | Media | modelo | — |
 | sáb 5 dic 08:30 | Bundesliga | Union Berlin vs Hamburg | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |
@@ -472,16 +404,26 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | sáb 5 dic 09:00 | Premier League | Leeds vs Ipswich | Goles | Más de 2.5 | 57% | Media | casas + modelo | — |
 | sáb 5 dic 09:00 | Premier League | Leeds vs Ipswich | Goles (línea segura) | Más de 1.5 | 82% | Alta | modelo | — |
 | sáb 5 dic 09:00 | Premier League | Leeds vs Ipswich | Ambos anotan | Sí | 55% | Media | modelo | — |
-| sáb 5 dic 09:00 | Premier League | Bournemouth vs Hull | Ganador | Bournemouth | 72% | Alta | Kalshi + modelo | 70¢ |
+| sáb 5 dic 09:00 | Premier League | Bournemouth vs Hull | Ganador | Bournemouth | 73% | Alta | Kalshi + modelo | 70¢ |
 | sáb 5 dic 09:00 | Premier League | Bournemouth vs Hull | Doble oportunidad | Bournemouth o empate | 90% | Alta | Kalshi + modelo | — |
 | sáb 5 dic 09:00 | Premier League | Bournemouth vs Hull | Goles | Más de 2.5 | 51% | Baja | modelo | — |
 | sáb 5 dic 09:00 | Premier League | Bournemouth vs Hull | Goles (línea segura) | Más de 1.5 | 76% | Alta | modelo | — |
 | sáb 5 dic 09:00 | Premier League | Bournemouth vs Hull | Ambos anotan | No | 54% | Baja | modelo | — |
 | sáb 5 dic 09:00 | Premier League | Aston Villa vs Crystal Palace | Ganador | Aston Villa | 62% | Media | Kalshi + casas + modelo | 58¢ |
 | sáb 5 dic 09:00 | Premier League | Aston Villa vs Crystal Palace | Doble oportunidad | Aston Villa o empate | 83% | Alta | Kalshi + casas + modelo | — |
-| sáb 5 dic 09:00 | Premier League | Aston Villa vs Crystal Palace | Goles | Más de 2.5 | 62% | Media | casas + modelo | — |
+| sáb 5 dic 09:00 | Premier League | Aston Villa vs Crystal Palace | Goles | Más de 2.5 | 61% | Media | casas + modelo | — |
 | sáb 5 dic 09:00 | Premier League | Aston Villa vs Crystal Palace | Goles (línea segura) | Más de 1.5 | 79% | Alta | modelo | — |
 | sáb 5 dic 09:00 | Premier League | Aston Villa vs Crystal Palace | Ambos anotan | Sí | 53% | Baja | modelo | — |
+| sáb 5 dic 09:00 | Championship | Wolverhampton Wanderers vs Southampton | Ganador | Wolverhampton Wanderers | 52% | Baja | casas + modelo | — |
+| sáb 5 dic 09:00 | Championship | Wolverhampton Wanderers vs Southampton | Doble oportunidad | Wolverhampton Wanderers o Southampton (no empate) | 76% | Alta | casas + modelo | — |
+| sáb 5 dic 09:00 | Championship | Wolverhampton Wanderers vs Southampton | Goles | Más de 2.5 | 59% | Media | casas + modelo | — |
+| sáb 5 dic 09:00 | Championship | Wolverhampton Wanderers vs Southampton | Goles (línea segura) | Más de 1.5 | 71% | Alta | modelo | — |
+| sáb 5 dic 09:00 | Championship | Wolverhampton Wanderers vs Southampton | Ambos anotan | Sí | 51% | Baja | modelo | — |
+| sáb 5 dic 09:00 | Premiership de Escocia | Dundee vs Falkirk | Ganador | Falkirk | 44% | Baja | casas + modelo | — |
+| sáb 5 dic 09:00 | Premiership de Escocia | Dundee vs Falkirk | Doble oportunidad | Dundee o Falkirk (no empate) | 74% | Alta | casas + modelo | — |
+| sáb 5 dic 09:00 | Premiership de Escocia | Dundee vs Falkirk | Goles | Más de 2.5 | 55% | Baja | casas + modelo | — |
+| sáb 5 dic 09:00 | Premiership de Escocia | Dundee vs Falkirk | Goles (línea segura) | Más de 1.5 | 79% | Alta | modelo | — |
+| sáb 5 dic 09:00 | Premiership de Escocia | Dundee vs Falkirk | Ambos anotan | Sí | 58% | Media | modelo | — |
 | sáb 5 dic 09:00 | Premiership de Escocia | Motherwell vs Kilmarnock | Ganador | Motherwell | 55% | Baja | casas + modelo | — |
 | sáb 5 dic 09:00 | Premiership de Escocia | Motherwell vs Kilmarnock | Doble oportunidad | Motherwell o Kilmarnock (no empate) | 77% | Alta | casas + modelo | — |
 | sáb 5 dic 09:00 | Premiership de Escocia | Motherwell vs Kilmarnock | Goles | Más de 2.5 | 52% | Baja | modelo | — |
@@ -492,41 +434,36 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | sáb 5 dic 09:00 | Premiership de Escocia | Aberdeen vs Dundee United | Goles | Más de 2.5 | 50% | Baja | modelo | — |
 | sáb 5 dic 09:00 | Premiership de Escocia | Aberdeen vs Dundee United | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |
 | sáb 5 dic 09:00 | Premiership de Escocia | Aberdeen vs Dundee United | Ambos anotan | Sí | 55% | Media | modelo | — |
-| sáb 5 dic 09:00 | Premiership de Escocia | Dundee vs Falkirk | Ganador | Falkirk | 44% | Baja | casas + modelo | — |
-| sáb 5 dic 09:00 | Premiership de Escocia | Dundee vs Falkirk | Doble oportunidad | Dundee o Falkirk (no empate) | 74% | Alta | casas + modelo | — |
-| sáb 5 dic 09:00 | Premiership de Escocia | Dundee vs Falkirk | Goles | Más de 2.5 | 55% | Baja | casas + modelo | — |
-| sáb 5 dic 09:00 | Premiership de Escocia | Dundee vs Falkirk | Goles (línea segura) | Más de 1.5 | 79% | Alta | modelo | — |
-| sáb 5 dic 09:00 | Premiership de Escocia | Dundee vs Falkirk | Ambos anotan | Sí | 58% | Media | modelo | — |
-| sáb 5 dic 09:00 | Premiership de Escocia | Celtic vs St Johnstone | Ganador | Celtic | 83% | Alta | casas + modelo | — |
-| sáb 5 dic 09:00 | Premiership de Escocia | Celtic vs St Johnstone | Doble oportunidad | Celtic o empate | 93% | Alta | casas + modelo | — |
-| sáb 5 dic 09:00 | Premiership de Escocia | Celtic vs St Johnstone | Goles | Más de 2.5 | 59% | Media | modelo | — |
-| sáb 5 dic 09:00 | Premiership de Escocia | Celtic vs St Johnstone | Goles (línea segura) | Más de 1.5 | 86% | Alta | modelo | — |
-| sáb 5 dic 09:00 | Premiership de Escocia | Celtic vs St Johnstone | Ambos anotan | Sí | 55% | Media | modelo | — |
-| sáb 5 dic 09:00 | FA Cup | Grimsby Town vs Oldham Athletic | Ganador | Grimsby Town | 55% | Media | casas + modelo | — |
-| sáb 5 dic 09:00 | FA Cup | Grimsby Town vs Oldham Athletic | Doble oportunidad | Grimsby Town o Oldham Athletic (no empate) | 78% | Alta | casas + modelo | — |
-| sáb 5 dic 09:00 | FA Cup | Grimsby Town vs Oldham Athletic | Goles | Más de 2.5 | 58% | Media | casas + modelo | — |
-| sáb 5 dic 09:00 | FA Cup | Grimsby Town vs Oldham Athletic | Goles (línea segura) | Más de 1.5 | 84% | Alta | modelo | — |
-| sáb 5 dic 09:00 | FA Cup | Grimsby Town vs Oldham Athletic | Ambos anotan | Sí | 61% | Media | modelo | — |
-| sáb 5 dic 09:00 | FA Cup | Shrewsbury Town vs Burton Albion | Ganador | Burton Albion | 37% | Baja | casas + modelo | — |
-| sáb 5 dic 09:00 | FA Cup | Shrewsbury Town vs Burton Albion | Doble oportunidad | Shrewsbury Town o Burton Albion (no empate) | 72% | Alta | casas + modelo | — |
-| sáb 5 dic 09:00 | FA Cup | Shrewsbury Town vs Burton Albion | Goles | Menos de 2.5 | 56% | Media | casas + modelo | — |
-| sáb 5 dic 09:00 | FA Cup | Shrewsbury Town vs Burton Albion | Goles (línea segura) | Más de 1.5 | 85% | Alta | modelo | — |
-| sáb 5 dic 09:00 | FA Cup | Shrewsbury Town vs Burton Albion | Ambos anotan | Sí | 63% | Media | modelo | — |
 | sáb 5 dic 09:00 | Championship | Portsmouth vs West Bromwich Albion | Ganador | West Bromwich Albion | 44% | Baja | casas + modelo | — |
 | sáb 5 dic 09:00 | Championship | Portsmouth vs West Bromwich Albion | Doble oportunidad | West Bromwich Albion o empate | 72% | Alta | casas + modelo | — |
 | sáb 5 dic 09:00 | Championship | Portsmouth vs West Bromwich Albion | Goles | Menos de 2.5 | 54% | Baja | casas + modelo | — |
 | sáb 5 dic 09:00 | Championship | Portsmouth vs West Bromwich Albion | Goles (línea segura) | Más de 1.5 | 73% | Alta | modelo | — |
 | sáb 5 dic 09:00 | Championship | Portsmouth vs West Bromwich Albion | Ambos anotan | Sí | 51% | Baja | modelo | — |
+| sáb 5 dic 09:00 | Championship | Stoke City vs Queens Park Rangers | Ganador | Stoke City | 37% | Baja | casas + modelo | — |
+| sáb 5 dic 09:00 | Championship | Stoke City vs Queens Park Rangers | Doble oportunidad | Stoke City o empate | 69% | Media | casas + modelo | — |
+| sáb 5 dic 09:00 | Championship | Stoke City vs Queens Park Rangers | Goles | Menos de 2.5 | 56% | Media | casas + modelo | — |
+| sáb 5 dic 09:00 | Championship | Stoke City vs Queens Park Rangers | Goles (línea segura) | Más de 1.5 | 75% | Alta | modelo | — |
+| sáb 5 dic 09:00 | Championship | Stoke City vs Queens Park Rangers | Ambos anotan | Sí | 54% | Baja | modelo | — |
+| sáb 5 dic 09:00 | Premiership de Escocia | Celtic vs St Johnstone | Ganador | Celtic | 83% | Alta | casas + modelo | — |
+| sáb 5 dic 09:00 | Premiership de Escocia | Celtic vs St Johnstone | Doble oportunidad | Celtic o empate | 93% | Alta | casas + modelo | — |
+| sáb 5 dic 09:00 | Premiership de Escocia | Celtic vs St Johnstone | Goles | Más de 2.5 | 59% | Media | modelo | — |
+| sáb 5 dic 09:00 | Premiership de Escocia | Celtic vs St Johnstone | Goles (línea segura) | Más de 1.5 | 86% | Alta | modelo | — |
+| sáb 5 dic 09:00 | Premiership de Escocia | Celtic vs St Johnstone | Ambos anotan | Sí | 55% | Media | modelo | — |
+| sáb 5 dic 09:00 | Championship | Charlton Athletic vs Birmingham City | Ganador | Birmingham City | 55% | Baja | casas + modelo | — |
+| sáb 5 dic 09:00 | Championship | Charlton Athletic vs Birmingham City | Doble oportunidad | Birmingham City o empate | 80% | Alta | casas + modelo | — |
+| sáb 5 dic 09:00 | Championship | Charlton Athletic vs Birmingham City | Goles | Más de 2.5 | 50% | Baja | casas + modelo | — |
+| sáb 5 dic 09:00 | Championship | Charlton Athletic vs Birmingham City | Goles (línea segura) | Más de 1.5 | 76% | Alta | modelo | — |
+| sáb 5 dic 09:00 | Championship | Charlton Athletic vs Birmingham City | Ambos anotan | Sí | 52% | Baja | modelo | — |
+| sáb 5 dic 09:00 | Championship | Norwich City vs Wrexham | Ganador | Norwich City | 55% | Media | casas + modelo | — |
+| sáb 5 dic 09:00 | Championship | Norwich City vs Wrexham | Doble oportunidad | Norwich City o empate | 79% | Alta | casas + modelo | — |
+| sáb 5 dic 09:00 | Championship | Norwich City vs Wrexham | Goles | Más de 2.5 | 53% | Baja | casas + modelo | — |
+| sáb 5 dic 09:00 | Championship | Norwich City vs Wrexham | Goles (línea segura) | Más de 1.5 | 78% | Alta | modelo | — |
+| sáb 5 dic 09:00 | Championship | Norwich City vs Wrexham | Ambos anotan | Sí | 58% | Media | modelo | — |
 | sáb 5 dic 09:00 | FA Cup | Exeter City vs Stevenage | Ganador | Stevenage | 46% | Baja | casas + modelo | — |
 | sáb 5 dic 09:00 | FA Cup | Exeter City vs Stevenage | Doble oportunidad | Stevenage o empate | 74% | Alta | casas + modelo | — |
 | sáb 5 dic 09:00 | FA Cup | Exeter City vs Stevenage | Goles | Menos de 2.5 | 54% | Baja | casas + modelo | — |
 | sáb 5 dic 09:00 | FA Cup | Exeter City vs Stevenage | Goles (línea segura) | Más de 1.5 | 69% | Media | modelo | — |
 | sáb 5 dic 09:00 | FA Cup | Exeter City vs Stevenage | Ambos anotan | Sí | 52% | Baja | modelo | — |
-| sáb 5 dic 09:00 | FA Cup | Colchester United vs Mansfield Town | Ganador | Mansfield Town | 52% | Baja | casas + modelo | — |
-| sáb 5 dic 09:00 | FA Cup | Colchester United vs Mansfield Town | Doble oportunidad | Mansfield Town o empate | 77% | Alta | casas + modelo | — |
-| sáb 5 dic 09:00 | FA Cup | Colchester United vs Mansfield Town | Goles | Más de 2.5 | 58% | Media | casas + modelo | — |
-| sáb 5 dic 09:00 | FA Cup | Colchester United vs Mansfield Town | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
-| sáb 5 dic 09:00 | FA Cup | Colchester United vs Mansfield Town | Ambos anotan | Sí | 54% | Baja | modelo | — |
 | sáb 5 dic 09:00 | FA Cup | Rochdale vs Newport County | Ganador | Rochdale | 39% | Baja | casas + modelo | — |
 | sáb 5 dic 09:00 | FA Cup | Rochdale vs Newport County | Doble oportunidad | Rochdale o Newport County (no empate) | 74% | Alta | casas + modelo | — |
 | sáb 5 dic 09:00 | FA Cup | Rochdale vs Newport County | Goles | Más de 2.5 | 55% | Media | casas + modelo | — |
@@ -542,51 +479,46 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | sáb 5 dic 09:00 | FA Cup | Rotherham United vs Bristol Rovers | Goles | Más de 2.5 | 52% | Baja | casas + modelo | — |
 | sáb 5 dic 09:00 | FA Cup | Rotherham United vs Bristol Rovers | Goles (línea segura) | Más de 1.5 | 78% | Alta | modelo | — |
 | sáb 5 dic 09:00 | FA Cup | Rotherham United vs Bristol Rovers | Ambos anotan | Sí | 57% | Media | modelo | — |
-| sáb 5 dic 09:00 | Championship | Cardiff City vs Lincoln City | Ganador | Cardiff City | 55% | Baja | casas + modelo | — |
-| sáb 5 dic 09:00 | Championship | Cardiff City vs Lincoln City | Doble oportunidad | Cardiff City o Lincoln City (no empate) | 79% | Alta | casas + modelo | — |
-| sáb 5 dic 09:00 | Championship | Cardiff City vs Lincoln City | Goles | Más de 2.5 | 55% | Media | modelo | — |
-| sáb 5 dic 09:00 | Championship | Cardiff City vs Lincoln City | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |
-| sáb 5 dic 09:00 | Championship | Cardiff City vs Lincoln City | Ambos anotan | Sí | 59% | Media | modelo | — |
-| sáb 5 dic 09:00 | FA Cup | Chesterfield vs Cheltenham Town | Ganador | Chesterfield | 68% | Media | casas + modelo | — |
-| sáb 5 dic 09:00 | FA Cup | Chesterfield vs Cheltenham Town | Doble oportunidad | Chesterfield o empate | 87% | Alta | casas + modelo | — |
-| sáb 5 dic 09:00 | FA Cup | Chesterfield vs Cheltenham Town | Goles | Más de 2.5 | 59% | Media | casas + modelo | — |
-| sáb 5 dic 09:00 | FA Cup | Chesterfield vs Cheltenham Town | Goles (línea segura) | Más de 1.5 | 86% | Alta | modelo | — |
-| sáb 5 dic 09:00 | FA Cup | Chesterfield vs Cheltenham Town | Ambos anotan | Sí | 65% | Media | modelo | — |
-| sáb 5 dic 09:00 | FA Cup | Reading vs Stockport County | Ganador | Stockport County | 44% | Baja | casas + modelo | — |
-| sáb 5 dic 09:00 | FA Cup | Reading vs Stockport County | Doble oportunidad | Reading o Stockport County (no empate) | 75% | Alta | casas + modelo | — |
-| sáb 5 dic 09:00 | FA Cup | Reading vs Stockport County | Goles | Más de 2.5 | 57% | Media | modelo | — |
-| sáb 5 dic 09:00 | FA Cup | Reading vs Stockport County | Goles (línea segura) | Más de 1.5 | 81% | Alta | modelo | — |
-| sáb 5 dic 09:00 | FA Cup | Reading vs Stockport County | Ambos anotan | Sí | 60% | Media | modelo | — |
-| sáb 5 dic 09:00 | FA Cup | Port Vale vs Leyton Orient | Ganador | Leyton Orient | 39% | Baja | casas + modelo | — |
-| sáb 5 dic 09:00 | FA Cup | Port Vale vs Leyton Orient | Doble oportunidad | Port Vale o Leyton Orient (no empate) | 75% | Alta | casas + modelo | — |
-| sáb 5 dic 09:00 | FA Cup | Port Vale vs Leyton Orient | Goles | Más de 2.5 | 59% | Media | casas + modelo | — |
-| sáb 5 dic 09:00 | FA Cup | Port Vale vs Leyton Orient | Goles (línea segura) | Más de 1.5 | 84% | Alta | modelo | — |
-| sáb 5 dic 09:00 | FA Cup | Port Vale vs Leyton Orient | Ambos anotan | Sí | 61% | Media | modelo | — |
-| sáb 5 dic 09:00 | Championship | Charlton Athletic vs Birmingham City | Ganador | Birmingham City | 55% | Baja | casas + modelo | — |
-| sáb 5 dic 09:00 | Championship | Charlton Athletic vs Birmingham City | Doble oportunidad | Birmingham City o empate | 80% | Alta | casas + modelo | — |
-| sáb 5 dic 09:00 | Championship | Charlton Athletic vs Birmingham City | Goles | Más de 2.5 | 50% | Baja | casas + modelo | — |
-| sáb 5 dic 09:00 | Championship | Charlton Athletic vs Birmingham City | Goles (línea segura) | Más de 1.5 | 76% | Alta | modelo | — |
-| sáb 5 dic 09:00 | Championship | Charlton Athletic vs Birmingham City | Ambos anotan | Sí | 52% | Baja | modelo | — |
-| sáb 5 dic 09:00 | Championship | Norwich City vs Wrexham | Ganador | Norwich City | 55% | Media | casas + modelo | — |
-| sáb 5 dic 09:00 | Championship | Norwich City vs Wrexham | Doble oportunidad | Norwich City o empate | 79% | Alta | casas + modelo | — |
-| sáb 5 dic 09:00 | Championship | Norwich City vs Wrexham | Goles | Más de 2.5 | 53% | Baja | casas + modelo | — |
-| sáb 5 dic 09:00 | Championship | Norwich City vs Wrexham | Goles (línea segura) | Más de 1.5 | 78% | Alta | modelo | — |
-| sáb 5 dic 09:00 | Championship | Norwich City vs Wrexham | Ambos anotan | Sí | 58% | Media | modelo | — |
 | sáb 5 dic 09:00 | FA Cup | York City vs Carlisle United | Ganador | York City | 54% | Baja | casas + modelo | — |
 | sáb 5 dic 09:00 | FA Cup | York City vs Carlisle United | Doble oportunidad | York City o Carlisle United (no empate) | 79% | Alta | casas + modelo | — |
 | sáb 5 dic 09:00 | FA Cup | York City vs Carlisle United | Goles | Más de 2.5 | 59% | Media | modelo | — |
 | sáb 5 dic 09:00 | FA Cup | York City vs Carlisle United | Goles (línea segura) | Más de 1.5 | 84% | Alta | modelo | — |
 | sáb 5 dic 09:00 | FA Cup | York City vs Carlisle United | Ambos anotan | Sí | 60% | Media | modelo | — |
-| sáb 5 dic 09:00 | Championship | Wolverhampton Wanderers vs Southampton | Ganador | Wolverhampton Wanderers | 52% | Baja | casas + modelo | — |
-| sáb 5 dic 09:00 | Championship | Wolverhampton Wanderers vs Southampton | Doble oportunidad | Wolverhampton Wanderers o Southampton (no empate) | 76% | Alta | casas + modelo | — |
-| sáb 5 dic 09:00 | Championship | Wolverhampton Wanderers vs Southampton | Goles | Más de 2.5 | 59% | Media | casas + modelo | — |
-| sáb 5 dic 09:00 | Championship | Wolverhampton Wanderers vs Southampton | Goles (línea segura) | Más de 1.5 | 71% | Alta | modelo | — |
-| sáb 5 dic 09:00 | Championship | Wolverhampton Wanderers vs Southampton | Ambos anotan | Sí | 51% | Baja | modelo | — |
-| sáb 5 dic 09:00 | Championship | Stoke City vs Queens Park Rangers | Ganador | Stoke City | 37% | Baja | casas + modelo | — |
-| sáb 5 dic 09:00 | Championship | Stoke City vs Queens Park Rangers | Doble oportunidad | Stoke City o empate | 69% | Media | casas + modelo | — |
-| sáb 5 dic 09:00 | Championship | Stoke City vs Queens Park Rangers | Goles | Menos de 2.5 | 56% | Media | casas + modelo | — |
-| sáb 5 dic 09:00 | Championship | Stoke City vs Queens Park Rangers | Goles (línea segura) | Más de 1.5 | 75% | Alta | modelo | — |
-| sáb 5 dic 09:00 | Championship | Stoke City vs Queens Park Rangers | Ambos anotan | Sí | 54% | Baja | modelo | — |
+| sáb 5 dic 09:00 | FA Cup | Chesterfield vs Cheltenham Town | Ganador | Chesterfield | 68% | Media | casas + modelo | — |
+| sáb 5 dic 09:00 | FA Cup | Chesterfield vs Cheltenham Town | Doble oportunidad | Chesterfield o empate | 87% | Alta | casas + modelo | — |
+| sáb 5 dic 09:00 | FA Cup | Chesterfield vs Cheltenham Town | Goles | Más de 2.5 | 59% | Media | casas + modelo | — |
+| sáb 5 dic 09:00 | FA Cup | Chesterfield vs Cheltenham Town | Goles (línea segura) | Más de 1.5 | 86% | Alta | modelo | — |
+| sáb 5 dic 09:00 | FA Cup | Chesterfield vs Cheltenham Town | Ambos anotan | Sí | 65% | Media | modelo | — |
+| sáb 5 dic 09:00 | FA Cup | Grimsby Town vs Oldham Athletic | Ganador | Grimsby Town | 55% | Media | casas + modelo | — |
+| sáb 5 dic 09:00 | FA Cup | Grimsby Town vs Oldham Athletic | Doble oportunidad | Grimsby Town o Oldham Athletic (no empate) | 78% | Alta | casas + modelo | — |
+| sáb 5 dic 09:00 | FA Cup | Grimsby Town vs Oldham Athletic | Goles | Más de 2.5 | 58% | Media | casas + modelo | — |
+| sáb 5 dic 09:00 | FA Cup | Grimsby Town vs Oldham Athletic | Goles (línea segura) | Más de 1.5 | 84% | Alta | modelo | — |
+| sáb 5 dic 09:00 | FA Cup | Grimsby Town vs Oldham Athletic | Ambos anotan | Sí | 61% | Media | modelo | — |
+| sáb 5 dic 09:00 | FA Cup | Shrewsbury Town vs Burton Albion | Ganador | Burton Albion | 37% | Baja | casas + modelo | — |
+| sáb 5 dic 09:00 | FA Cup | Shrewsbury Town vs Burton Albion | Doble oportunidad | Shrewsbury Town o Burton Albion (no empate) | 72% | Alta | casas + modelo | — |
+| sáb 5 dic 09:00 | FA Cup | Shrewsbury Town vs Burton Albion | Goles | Menos de 2.5 | 56% | Media | casas + modelo | — |
+| sáb 5 dic 09:00 | FA Cup | Shrewsbury Town vs Burton Albion | Goles (línea segura) | Más de 1.5 | 85% | Alta | modelo | — |
+| sáb 5 dic 09:00 | FA Cup | Shrewsbury Town vs Burton Albion | Ambos anotan | Sí | 63% | Media | modelo | — |
+| sáb 5 dic 09:00 | FA Cup | Colchester United vs Mansfield Town | Ganador | Mansfield Town | 52% | Baja | casas + modelo | — |
+| sáb 5 dic 09:00 | FA Cup | Colchester United vs Mansfield Town | Doble oportunidad | Mansfield Town o empate | 77% | Alta | casas + modelo | — |
+| sáb 5 dic 09:00 | FA Cup | Colchester United vs Mansfield Town | Goles | Más de 2.5 | 58% | Media | casas + modelo | — |
+| sáb 5 dic 09:00 | FA Cup | Colchester United vs Mansfield Town | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
+| sáb 5 dic 09:00 | FA Cup | Colchester United vs Mansfield Town | Ambos anotan | Sí | 54% | Baja | modelo | — |
+| sáb 5 dic 09:00 | Championship | Cardiff City vs Lincoln City | Ganador | Cardiff City | 55% | Baja | casas + modelo | — |
+| sáb 5 dic 09:00 | Championship | Cardiff City vs Lincoln City | Doble oportunidad | Cardiff City o Lincoln City (no empate) | 79% | Alta | casas + modelo | — |
+| sáb 5 dic 09:00 | Championship | Cardiff City vs Lincoln City | Goles | Más de 2.5 | 55% | Media | modelo | — |
+| sáb 5 dic 09:00 | Championship | Cardiff City vs Lincoln City | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |
+| sáb 5 dic 09:00 | Championship | Cardiff City vs Lincoln City | Ambos anotan | Sí | 59% | Media | modelo | — |
+| sáb 5 dic 09:00 | FA Cup | Port Vale vs Leyton Orient | Ganador | Leyton Orient | 39% | Baja | casas + modelo | — |
+| sáb 5 dic 09:00 | FA Cup | Port Vale vs Leyton Orient | Doble oportunidad | Port Vale o Leyton Orient (no empate) | 75% | Alta | casas + modelo | — |
+| sáb 5 dic 09:00 | FA Cup | Port Vale vs Leyton Orient | Goles | Más de 2.5 | 59% | Media | casas + modelo | — |
+| sáb 5 dic 09:00 | FA Cup | Port Vale vs Leyton Orient | Goles (línea segura) | Más de 1.5 | 84% | Alta | modelo | — |
+| sáb 5 dic 09:00 | FA Cup | Port Vale vs Leyton Orient | Ambos anotan | Sí | 61% | Media | modelo | — |
+| sáb 5 dic 09:00 | FA Cup | Reading vs Stockport County | Ganador | Stockport County | 44% | Baja | casas + modelo | — |
+| sáb 5 dic 09:00 | FA Cup | Reading vs Stockport County | Doble oportunidad | Reading o Stockport County (no empate) | 75% | Alta | casas + modelo | — |
+| sáb 5 dic 09:00 | FA Cup | Reading vs Stockport County | Goles | Más de 2.5 | 57% | Media | modelo | — |
+| sáb 5 dic 09:00 | FA Cup | Reading vs Stockport County | Goles (línea segura) | Más de 1.5 | 81% | Alta | modelo | — |
+| sáb 5 dic 09:00 | FA Cup | Reading vs Stockport County | Ambos anotan | Sí | 60% | Media | modelo | — |
 | sáb 5 dic 09:15 | La Liga | Vallecano vs Levante | Ganador | Vallecano | 56% | Media | Kalshi + casas + modelo | 55¢ |
 | sáb 5 dic 09:15 | La Liga | Vallecano vs Levante | Doble oportunidad | Vallecano o empate | 80% | Alta | Kalshi + casas + modelo | — |
 | sáb 5 dic 09:15 | La Liga | Vallecano vs Levante | Goles | Más de 2.5 | 57% | Media | casas + modelo | — |
@@ -632,7 +564,7 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | sáb 5 dic 11:15 | FA Cup | Dover Athletic vs Leicester City | Goles | Más de 2.5 | 80% | Alta | modelo | — |
 | sáb 5 dic 11:15 | FA Cup | Dover Athletic vs Leicester City | Goles (línea segura) | Más de 1.5 | 91% | Alta | modelo | — |
 | sáb 5 dic 11:15 | FA Cup | Dover Athletic vs Leicester City | Ambos anotan | Sí | 54% | Baja | modelo | — |
-| sáb 5 dic 11:30 | La Liga | Villarreal vs Sociedad | Ganador | Villarreal | 53% | Baja | Kalshi + casas + modelo | 50¢ |
+| sáb 5 dic 11:30 | La Liga | Villarreal vs Sociedad | Ganador | Villarreal | 52% | Baja | Kalshi + casas + modelo | 50¢ |
 | sáb 5 dic 11:30 | La Liga | Villarreal vs Sociedad | Doble oportunidad | Villarreal o Sociedad (no empate) | 78% | Alta | Kalshi + casas + modelo | — |
 | sáb 5 dic 11:30 | La Liga | Villarreal vs Sociedad | Goles | Más de 2.5 | 60% | Media | modelo | — |
 | sáb 5 dic 11:30 | La Liga | Villarreal vs Sociedad | Goles (línea segura) | Más de 1.5 | 81% | Alta | modelo | — |
@@ -652,15 +584,15 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | sáb 5 dic 11:30 | Premiership de Escocia | St Mirren vs Heart of Midlothian | Goles | Más de 2.5 | 60% | Media | modelo | — |
 | sáb 5 dic 11:30 | Premiership de Escocia | St Mirren vs Heart of Midlothian | Goles (línea segura) | Más de 1.5 | 86% | Alta | modelo | — |
 | sáb 5 dic 11:30 | Premiership de Escocia | St Mirren vs Heart of Midlothian | Ambos anotan | Sí | 59% | Media | modelo | — |
-| sáb 5 dic 11:30 | LaLiga 2 | FC Andorra vs Real Oviedo | Ganador | FC Andorra | 44% | Baja | casas + modelo | — |
-| sáb 5 dic 11:30 | LaLiga 2 | FC Andorra vs Real Oviedo | Doble oportunidad | FC Andorra o Real Oviedo (no empate) | 74% | Alta | casas + modelo | — |
-| sáb 5 dic 11:30 | LaLiga 2 | FC Andorra vs Real Oviedo | Goles | Más de 2.5 | 52% | Baja | casas + modelo | — |
-| sáb 5 dic 11:30 | LaLiga 2 | FC Andorra vs Real Oviedo | Goles (línea segura) | Más de 1.5 | 81% | Alta | modelo | — |
-| sáb 5 dic 11:30 | LaLiga 2 | FC Andorra vs Real Oviedo | Ambos anotan | Sí | 59% | Media | modelo | — |
 | sáb 5 dic 11:30 | Amistoso | England vs Ukraine | Ganador | England | 91% | Alta | modelo | — |
 | sáb 5 dic 11:30 | Amistoso | England vs Ukraine | Doble oportunidad | England o empate | 98% | Alta | modelo | — |
-| sáb 5 dic 11:45 | Eredivisie | Sparta Rotterdam vs NEC Nijmegen | Ganador | NEC Nijmegen | 51% | Baja | casas + modelo | — |
-| sáb 5 dic 11:45 | Eredivisie | Sparta Rotterdam vs NEC Nijmegen | Doble oportunidad | Sparta Rotterdam o NEC Nijmegen (no empate) | 78% | Alta | casas + modelo | — |
+| sáb 5 dic 11:30 | LaLiga 2 | FC Andorra vs Real Oviedo | Ganador | FC Andorra | 44% | Baja | casas + modelo | — |
+| sáb 5 dic 11:30 | LaLiga 2 | FC Andorra vs Real Oviedo | Doble oportunidad | FC Andorra o Real Oviedo (no empate) | 74% | Alta | casas + modelo | — |
+| sáb 5 dic 11:30 | LaLiga 2 | FC Andorra vs Real Oviedo | Goles | Más de 2.5 | 53% | Baja | casas + modelo | — |
+| sáb 5 dic 11:30 | LaLiga 2 | FC Andorra vs Real Oviedo | Goles (línea segura) | Más de 1.5 | 81% | Alta | modelo | — |
+| sáb 5 dic 11:30 | LaLiga 2 | FC Andorra vs Real Oviedo | Ambos anotan | Sí | 59% | Media | modelo | — |
+| sáb 5 dic 11:45 | Eredivisie | Sparta Rotterdam vs NEC Nijmegen | Ganador | NEC Nijmegen | 53% | Baja | casas + modelo | — |
+| sáb 5 dic 11:45 | Eredivisie | Sparta Rotterdam vs NEC Nijmegen | Doble oportunidad | Sparta Rotterdam o NEC Nijmegen (no empate) | 79% | Alta | casas + modelo | — |
 | sáb 5 dic 11:45 | Eredivisie | Sparta Rotterdam vs NEC Nijmegen | Goles | Más de 2.5 | 62% | Media | modelo | — |
 | sáb 5 dic 11:45 | Eredivisie | Sparta Rotterdam vs NEC Nijmegen | Goles (línea segura) | Más de 1.5 | 85% | Alta | modelo | — |
 | sáb 5 dic 11:45 | Eredivisie | Sparta Rotterdam vs NEC Nijmegen | Ambos anotan | Sí | 64% | Media | modelo | — |
@@ -669,12 +601,12 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | sáb 5 dic 12:00 | Liga Portugal | Santa Clara vs FC Porto | Goles | Menos de 2.5 | 51% | Baja | casas + modelo | — |
 | sáb 5 dic 12:00 | Liga Portugal | Santa Clara vs FC Porto | Goles (línea segura) | Más de 1.5 | 76% | Alta | modelo | — |
 | sáb 5 dic 12:00 | Liga Portugal | Santa Clara vs FC Porto | Ambos anotan | Sí | 53% | Baja | modelo | — |
-| sáb 5 dic 12:30 | Serie B | Juve Stabia vs Benevento | Ganador | Benevento | 43% | Baja | casas + modelo | — |
+| sáb 5 dic 12:30 | Serie B | Juve Stabia vs Benevento | Ganador | Benevento | 44% | Baja | casas + modelo | — |
 | sáb 5 dic 12:30 | Serie B | Juve Stabia vs Benevento | Doble oportunidad | Benevento o empate | 72% | Alta | casas + modelo | — |
-| sáb 5 dic 12:30 | Serie B | Juve Stabia vs Benevento | Goles | Más de 2.5 | 50% | Baja | casas + modelo | — |
+| sáb 5 dic 12:30 | Serie B | Juve Stabia vs Benevento | Goles | Menos de 2.5 | 50% | Baja | casas + modelo | — |
 | sáb 5 dic 12:30 | Serie B | Juve Stabia vs Benevento | Goles (línea segura) | Más de 1.5 | 73% | Alta | modelo | — |
 | sáb 5 dic 12:30 | Serie B | Juve Stabia vs Benevento | Ambos anotan | No | 50% | Baja | modelo | — |
-| sáb 5 dic 13:00 | Eredivisie | AZ Alkmaar vs PSV Eindhoven | Ganador | PSV Eindhoven | 46% | Baja | casas + modelo | — |
+| sáb 5 dic 13:00 | Eredivisie | AZ Alkmaar vs PSV Eindhoven | Ganador | PSV Eindhoven | 45% | Baja | casas + modelo | — |
 | sáb 5 dic 13:00 | Eredivisie | AZ Alkmaar vs PSV Eindhoven | Doble oportunidad | AZ Alkmaar o PSV Eindhoven (no empate) | 77% | Alta | casas + modelo | — |
 | sáb 5 dic 13:00 | Eredivisie | AZ Alkmaar vs PSV Eindhoven | Goles | Más de 2.5 | 57% | Media | modelo | — |
 | sáb 5 dic 13:00 | Eredivisie | AZ Alkmaar vs PSV Eindhoven | Goles (línea segura) | Más de 1.5 | 83% | Alta | modelo | — |
@@ -689,7 +621,7 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | sáb 5 dic 13:45 | Serie A | Napoli vs Lecce | Goles | Menos de 2.5 | 51% | Baja | modelo | — |
 | sáb 5 dic 13:45 | Serie A | Napoli vs Lecce | Goles (línea segura) | Más de 1.5 | 75% | Alta | modelo | — |
 | sáb 5 dic 13:45 | Serie A | Napoli vs Lecce | Ambos anotan | Sí | 51% | Baja | modelo | — |
-| sáb 5 dic 13:45 | Ligue 1 | Paris FC vs Le Mans | Ganador | Paris FC | 69% | Media | Kalshi + casas + modelo | 67¢ |
+| sáb 5 dic 13:45 | Ligue 1 | Paris FC vs Le Mans | Ganador | Paris FC | 69% | Media | Kalshi + casas + modelo | 68¢ |
 | sáb 5 dic 13:45 | Ligue 1 | Paris FC vs Le Mans | Doble oportunidad | Paris FC o empate | 88% | Alta | Kalshi + casas + modelo | — |
 | sáb 5 dic 13:45 | Ligue 1 | Paris FC vs Le Mans | Goles | Más de 2.5 | 60% | Media | casas + modelo | — |
 | sáb 5 dic 13:45 | Ligue 1 | Paris FC vs Le Mans | Goles (línea segura) | Más de 1.5 | 79% | Alta | modelo | — |
@@ -709,12 +641,12 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | sáb 5 dic 13:45 | Ligue 1 | Monaco vs Angers | Goles | Más de 2.5 | 54% | Baja | modelo | — |
 | sáb 5 dic 13:45 | Ligue 1 | Monaco vs Angers | Goles (línea segura) | Más de 1.5 | 78% | Alta | modelo | — |
 | sáb 5 dic 13:45 | Ligue 1 | Monaco vs Angers | Ambos anotan | Sí | 52% | Baja | modelo | — |
-| sáb 5 dic 13:45 | Ligue 2 | Saint-Étienne vs AS Nancy Lorraine | Ganador | Saint-Étienne | 58% | Media | casas + modelo | — |
-| sáb 5 dic 13:45 | Ligue 2 | Saint-Étienne vs AS Nancy Lorraine | Doble oportunidad | Saint-Étienne o empate | 82% | Alta | casas + modelo | — |
+| sáb 5 dic 13:45 | Ligue 2 | Saint-Étienne vs AS Nancy Lorraine | Ganador | Saint-Étienne | 56% | Media | casas + modelo | — |
+| sáb 5 dic 13:45 | Ligue 2 | Saint-Étienne vs AS Nancy Lorraine | Doble oportunidad | Saint-Étienne o empate | 81% | Alta | casas + modelo | — |
 | sáb 5 dic 13:45 | Ligue 2 | Saint-Étienne vs AS Nancy Lorraine | Goles | Menos de 2.5 | 52% | Baja | casas + modelo | — |
 | sáb 5 dic 13:45 | Ligue 2 | Saint-Étienne vs AS Nancy Lorraine | Goles (línea segura) | Más de 1.5 | 79% | Alta | modelo | — |
 | sáb 5 dic 13:45 | Ligue 2 | Saint-Étienne vs AS Nancy Lorraine | Ambos anotan | Sí | 53% | Baja | modelo | — |
-| sáb 5 dic 14:00 | Premier League | Brentford vs Man City | Ganador | Man City | 51% | Baja | Kalshi + casas + modelo | 48¢ |
+| sáb 5 dic 14:00 | Premier League | Brentford vs Man City | Ganador | Man City | 50% | Baja | Kalshi + casas + modelo | 46¢ |
 | sáb 5 dic 14:00 | Premier League | Brentford vs Man City | Doble oportunidad | Brentford o Man City (no empate) | 77% | Alta | Kalshi + casas + modelo | — |
 | sáb 5 dic 14:00 | Premier League | Brentford vs Man City | Goles | Más de 2.5 | 55% | Baja | modelo | — |
 | sáb 5 dic 14:00 | Premier League | Brentford vs Man City | Goles (línea segura) | Más de 1.5 | 79% | Alta | modelo | — |
