@@ -159,7 +159,50 @@ def _ligas_kalshi(r: pd.DataFrame, snap: Path) -> pd.DataFrame:
     return r
 
 
-def games_ligas(now) -> list:
+ODDS_LIGAS = Path("data/stats/odds_ligas")
+
+
+def _ligas_casas(r: pd.DataFrame, now, getter=None, cache: Path = ODDS_LIGAS) -> dict:
+    """Cuotas de las casas (ESPN, mediana sin margen) para las 5 grandes ligas. El registro usa IDs de otra fuente;
+    el evento de ESPN sale de stats.json (`eid`). Antes del inicio se descarga y se guarda; después del inicio solo se
+    lee lo guardado (la última cuota previa), para no usar nunca cuotas en vivo."""
+    if getter is False:
+        return {}
+    try:
+        st = json.loads((P / "stats.json").read_text(encoding="utf-8")).get("games", {})
+    except (OSError, ValueError):
+        return {}
+    from kalshi_intl.odds import consensus
+    from .marcadores import LIGA_CODE
+    if getter is None:
+        from .data import _json as getter
+    jobs = []
+    for x in r.itertuples():
+        eid, code = (st.get(f"liga:{x.match_id}") or {}).get("eid"), LIGA_CODE.get(x.competition)
+        if eid and code:
+            jobs.append((x.match_id, code, str(eid), pd.Timestamp(x.kickoff_utc) > now))
+
+    def one(j):
+        mid, code, eid, pre = j
+        f = cache / f"{eid}.json"
+        if pre:
+            try:
+                out = consensus((getter(f"https://sports.core.api.espn.com/v2/sports/soccer/leagues/{code}/events/{eid}/competitions/{eid}/odds") or {}).get("items", []))
+            except Exception:  # noqa: BLE001 - sin cuotas si ESPN falla
+                out = {}
+            if out:
+                f.parent.mkdir(parents=True, exist_ok=True); f.write_text(json.dumps(out))
+                return mid, out
+        try:
+            return mid, json.loads(f.read_text())
+        except (OSError, ValueError):
+            return mid, {}
+    from concurrent.futures import ThreadPoolExecutor
+    with ThreadPoolExecutor(8) as ex:
+        return {m: o for m, o in ex.map(one, jobs) if o}
+
+
+def games_ligas(now, odds_getter=None) -> list:
     reg = P / "registry.csv"
     if not reg.exists():
         return []
@@ -169,23 +212,28 @@ def games_ligas(now) -> list:
     r["t"] = _when(r["kickoff_utc"])
     r = r[r["t"] > now - pd.Timedelta(days=WINDOW_DAYS)].sort_values("t")
     lat = _lat()
+    casas = _ligas_casas(r, now, odds_getter)
     out = []
     for x in r.itertuples():
         model = _tri(x, ["p_H", "p_D", "p_A"])
         kal = _ktri(x)
         k3 = kalshi3(x)
-        final, src = combine3(k3, None, model, load_weights("futbol")) if all(v is not None for v in model) else (model, "modelo")
+        cs = casas.get(x.match_id, {})
+        books = _norm([_f(cs.get(f"mkt_{c}")) for c in "HDA"])
+        c3 = books if all(v is not None for v in books) else None
+        final, src = combine3(k3, c3, model, load_weights("futbol")) if all(v is not None for v in model) else (model, "modelo")
         final = [round(v, 4) for v in final] if final else model
         pick, prob = _pick([x.home, "Empate", x.away], final)
         out.append({"sport": "liga", "id": str(getattr(x, "match_id", "")), "code": LIGA_CODE.get(x.competition), "comp": x.competition,
                     "t": x.t.isoformat(), "home": x.home, "away": x.away, "three": True,
                     "pick": pick, "prob": prob, "src": src, "fp": final,
-                    "rows": [["Modelo", model], ["Kalshi", kal]],
-                    "kp": _kp(x, "_cal"),
+                    "rows": [["Modelo", model], ["Casas", books], ["Kalshi", kal]],
+                    "kp": _kp(x, "_cal", book_over=_f(cs.get("mkt_over"))),
                     "extra": _soccer_extra(x, cal=True) + [["Bajas local / visita", _bajas_fut(x, lat)]], "inj": None,
                     "picks": soccer_picks(x.home, x.away, final, src,
                                           {1.5: _f(getattr(x, "p_over_1_5_cal", None)), 2.5: _f(getattr(x, "p_over_2_5_cal", None))},
-                                          _f(getattr(x, "p_btts_cal", None)), kalshi3=kal)})
+                                          _f(getattr(x, "p_btts_cal", None)), kalshi3=kal,
+                                          book_over=_f(cs.get("mkt_over")))})
     return out
 
 
@@ -316,7 +364,7 @@ def collect(now=None, score_getter=None) -> dict:
     P = _r.P                                   # misma carpeta que PREDICCIONES.md (las pruebas la cambian)
     now = now or pd.Timestamp.now(tz=TZ)
     finals = _final_picks()
-    games = games_us("nba", now, finals) + games_us("nfl", now, finals) + games_ligas(now) + games_intl(now, finals)
+    games = games_us("nba", now, finals) + games_us("nfl", now, finals) + games_ligas(now, odds_getter=score_getter) + games_intl(now, finals)
     games.sort(key=lambda g: g["t"])
     try:
         scores = fetch_scores(games, now, getter=score_getter) if score_getter is not False else {}
