@@ -3496,3 +3496,13 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-04,club,401933818,Goles,Más de 2.5,0.5887,casas + modelo,0
 2026-12-04,club,401933818,Goles (línea segura),Más de 1.5,0.8473,modelo,1
 2026-12-04,club,401933818,Ambos anotan,Sí,0.6937,modelo,0
+2026-12-04,liga,401880116,Ganador,West Ham United,0.3935,casas + modelo,0
+2026-12-04,liga,401880116,Doble oportunidad,Sheffield United o West Ham United (no empate),0.7256,casas + modelo,0
+2026-12-04,liga,401880116,Goles,Menos de 2.5,0.5132,casas + modelo,1
+2026-12-04,liga,401880116,Goles (línea segura),Más de 1.5,0.7741,modelo,1
+2026-12-04,liga,401880116,Ambos anotan,Sí,0.612,modelo,1
+2026-12-04,liga,401885376,Ganador,Sporting CP,0.8821,casas + modelo,1
+2026-12-04,liga,401885376,Doble oportunidad,Sporting CP o empate,0.9649,casas + modelo,1
+2026-12-04,liga,401885376,Goles,Más de 2.5,0.712,modelo,1
+2026-12-04,liga,401885376,Goles (línea segura),Más de 1.5,0.8798,modelo,1
+2026-12-04,liga,401885376,Ambos anotan,No,0.5683,modelo,0
