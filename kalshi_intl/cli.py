@@ -115,14 +115,16 @@ def _fit(grp):
 
 def cmd_predict(days=14):
     now = pd.Timestamp.now(tz="UTC")
-    rows = []
+    rows, kicks = [], {}
     for grp in GROUPS:
         f, model = _fit(grp)
+        tg = f[f["target"]]
+        kicks.update(zip(tg["event_id"].astype(str), (k.isoformat() for k in tg["kick"])))   # hora actual de ESPN
         up = f[f["target"] & ~f["final"] & (f["kick"] > now) & (f["kick"] <= now + pd.Timedelta(days=days))]
         if up.empty:
             continue
         pr = model.predict(up)
-        if grp == "ligas":                              # recalibración validada (NUEVAS_LIGAS.md, cuarta prueba)
+        if grp in ("ligas", "clubes"):                  # recalibración validada (NUEVAS_LIGAS.md cuarta prueba; #104)
             from .ligas import recalibrate
             for ix, code in zip(pr.index, up["code"]):
                 pr.loc[ix, ["p_H", "p_D", "p_A"]] = recalibrate(code, pr.loc[ix, ["p_H", "p_D", "p_A"]].tolist())
@@ -165,11 +167,12 @@ def cmd_predict(days=14):
     REG.parent.mkdir(parents=True, exist_ok=True)
     seen = set(pd.read_csv(REG, dtype={"event_id": str})["event_id"]) if REG.exists() else set()
     new = d[~d["event_id"].isin(seen)]
-    from kalshi_nba.cli import _append          # conserva filas anteriores aunque lleguen columnas nuevas
+    from kalshi_nba.cli import _append, sync_kickoff   # conserva filas anteriores aunque lleguen columnas nuevas
     if len(new):
         _append(new, REG)
+    moved = sync_kickoff(REG, kicks)        # horas que ESPN cambió desde el registro (también partidos ya jugados)
     _append(d.assign(snapshot_utc=now.isoformat()), SNAP)
-    print(f"Próximos: {len(d)} | nuevos en registro: {len(new)} | con precio Kalshi: {int(d.k_event.notna().sum())} | con cuotas de casas: {int(d.mkt_H.notna().sum())}")
+    print(f"Próximos: {len(d)} | nuevos en registro: {len(new)} | hora corregida: {moved} | con precio Kalshi: {int(d.k_event.notna().sum())} | con cuotas de casas: {int(d.mkt_H.notna().sum())}")
     print("   por competición:", d["competicion"].value_counts().to_dict())
 
 

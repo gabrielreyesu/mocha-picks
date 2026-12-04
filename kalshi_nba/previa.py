@@ -86,14 +86,15 @@ def rest(past: pd.DataFrame, kick: pd.Timestamp) -> dict | None:
 DEAD = {"STATUS_CANCELED", "STATUS_POSTPONED", "STATUS_ABANDONED", "STATUS_SUSPENDED", "STATUS_FORFEIT"}
 
 
-def siguiente(events: list, team: str, kick: pd.Timestamp) -> dict | None:
-    """Próximo partido del equipo DESPUÉS de este (el calendario se conoce antes del inicio: no es una fuga)."""
+def siguiente(events: list, team: str, kick: pd.Timestamp, rival: str | None = None) -> dict | None:
+    """Próximo partido del equipo DESPUÉS de este (el calendario se conoce antes del inicio: no es una fuga). Se salta
+    el propio partido aunque su hora en ESPN no coincida con la de la página (mismo rival a menos de 36 h)."""
     lim = kick + pd.Timedelta(hours=1)
     for e in events:                                               # events está ordenado por fecha
         if team not in (e["h"]["id"], e["a"]["id"]) or e.get("status") in DEAD:
             continue
         t = pd.Timestamp(e["t"])
-        if t <= lim:
+        if t <= lim or (rival and rival in (e["h"]["id"], e["a"]["id"]) and abs(t - kick) <= pd.Timedelta(hours=36)):
             continue
         me, op = ("h", "a") if e["h"]["id"] == team else ("a", "h")
         return {"dias": int((t - kick).total_seconds() // 86400), "rival": e[op].get("n", ""), "c": e.get("code"),
@@ -221,7 +222,7 @@ def previa(rows: pd.DataFrame, events: list, hid: str, aid: str, kick, code: str
     past = rows[rows["t"] < kick]
     th, ta = past[past["team"] == hid], past[past["team"] == aid]
     out = {"comp": comp_name, "descanso": {"h": rest(th, kick), "a": rest(ta, kick)},
-           "siguiente": {"h": siguiente(events, hid, kick), "a": siguiente(events, aid, kick)},
+           "siguiente": {"h": siguiente(events, hid, kick, aid), "a": siguiente(events, aid, kick, hid)},
            "carga7": {"h": carga(th, kick), "a": carga(ta, kick)}}
     if not code:
         return out

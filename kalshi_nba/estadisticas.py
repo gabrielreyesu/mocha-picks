@@ -320,12 +320,14 @@ def _resolve(events: list, g: dict, pool: str):
 
 
 NAMES: dict = {}
+DELTAS: dict = {}
 POOL = {"nba": "nba", "nfl": "nfl", "liga": "soccer", "club": "soccer", "intl": "national"}
 
 
 def build(games: list, events: dict) -> dict:
     global NAMES
     NAMES = comp_names()
+    DELTAS.clear()
     rows = {k: team_rows(v) for k, v in events.items()}
     clubs, nat = soccer_codes()
     out = {}
@@ -341,6 +343,14 @@ def build(games: list, events: dict) -> dict:
         code = (ev or {}).get("code") or g.get("code")
         codes = nat if pool == "national" else ([code] if code else clubs)
         p = panel(rows[pool], hid, aid, g["t"], codes, soccer)
+        if pool == "soccer":                              # líneas validadas solo con clubes (LINEAS_RESEARCH.md)
+            try:
+                from .lineas import deltas_actuales, lineas_partido
+                if "lineas" not in DELTAS:                # una vez por ejecución
+                    DELTAS["lineas"] = deltas_actuales(rows[pool], now)
+                p["lineas"] = lineas_partido(p.get("exp") or {}, code=code, deltas=DELTAS["lineas"])
+            except Exception as ex:  # noqa: BLE001
+                print("AVISO líneas:", g.get("id"), type(ex).__name__, ex)
         p["venue"] = (ev or {}).get("venue")
         p["eid"] = (ev or {}).get("id")
         if pool in US_PATH and ev:
