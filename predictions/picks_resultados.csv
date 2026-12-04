@@ -3323,3 +3323,12 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-03,club,401912261,Goles,Más de 2.5,0.6817,modelo,1
 2026-12-03,club,401912261,Goles (línea segura),Más de 1.5,0.8632,modelo,1
 2026-12-03,club,401912261,Ambos anotan,Sí,0.6428,modelo,1
+2026-12-03,nba,401910086,Ganador,Miami Heat,0.7961,Kalshi + casas + modelo,1
+2026-12-03,nba,401910086,Hándicap,Miami Heat gana por más de 10.5,0.5,casas,0
+2026-12-03,nba,401910086,Hándicap seguro,Miami Heat gana por más de 2.5,0.7248,casas,1
+2026-12-03,nba,401910086,Total de puntos,Menos de 233.5,0.5223,casas,0
+2026-12-03,nba,401910086,Puntos (línea segura),Más de 219.5,0.7662,casas,1
+2026-12-03,nba,401910087,Ganador,Cleveland Cavaliers,0.6342,Kalshi + casas + modelo,1
+2026-12-03,nba,401910087,Hándicap,Cleveland Cavaliers gana por más de 4.5,0.5,casas,1
+2026-12-03,nba,401910087,Total de puntos,Más de 236.5,0.5,casas,0
+2026-12-03,nba,401910087,Puntos (línea segura),Más de 222.5,0.7829,casas,0
