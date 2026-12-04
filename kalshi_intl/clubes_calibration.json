@@ -1,0 +1,13 @@
+{
+ "param": [
+  1.0825171877684716,
+  -0.06322324041634148,
+  -0.011579379785593603
+ ],
+ "codes": [
+  "uefa.champions",
+  "uefa.europa",
+  "uefa.europa.conf"
+ ],
+ "nota": "RECALIBRAR_INTL_RESEARCH.md (#104): confirmación +0,0025 [+0,0004; +0,0044], ECE 0,039 -> 0,026"
+}

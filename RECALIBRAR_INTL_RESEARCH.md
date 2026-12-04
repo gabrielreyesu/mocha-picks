@@ -85,3 +85,12 @@ Acierto: copas 55,6% → 55,8%; selecciones 57,6% en los dos.
 - **Selecciones: no pasa.** El exceso de seguridad que se veía en el diagnóstico era sobre todo de temporadas
   anteriores (2021/22–2023/24). En confirmación el modelo ya estaba bien calibrado (ECE 0,020), y recalibrar no ayuda.
   La brecha de selecciones (0,055) es otra vez información: amistosos con plantillas cambiadas y quién juega.
+
+## Activación (04/12/2026)
+El dueño dio autorización general («tienes autorización para todo»). Se activa en un PR aparte:
+- `kalshi_intl/clubes_calibration.json` guarda el calibrador final (`param_produccion` de `reports/recalibrar_intl.json`).
+- `kalshi_intl.ligas.recalibrate` aplica también ese archivo, y `kalshi_intl/cli.py` lo usa en el grupo `clubes`.
+- Solo cambia el 1X2 del modelo propio en Champions, Europa y Conference League; goles, casas y Kalshi no cambian.
+- Seguimiento: la brecha del deporte `club` en `predictions/final_shadow_scoreboard.json`. Si en 200 partidos nuevos no
+  mejora frente a la etapa anterior, se desactiva borrando el archivo del calibrador.
+
