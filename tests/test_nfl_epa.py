@@ -12,4 +12,4 @@ def test_sin_fugas_y_orden_local_visitante():
     f = EPARater().process(games, tg, emap).set_index("event_id")
     assert f.loc["1", "epa_diff"] == 0                     # primer partido: nadie tiene historial (no ve su propio resultado)
     assert f.loc["2", "epa_diff"] < 0                      # BAL (local) perdió el duelo de EPA en el partido 1
-    assert f.loc["2", "to_diff"] > 0                       # BAL forzó 2 pérdidas y cometió 1 (frente a KC)
+    assert f.loc["2", "to_diff"] < 0                       # BAL cometió 2 pérdidas y forzó 1 en el partido 1
