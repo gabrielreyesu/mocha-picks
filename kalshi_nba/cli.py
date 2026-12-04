@@ -108,7 +108,7 @@ def cmd_predict(a):
     new = preds[~preds["event_id"].isin(seen)]
     if len(new):
         _append(new, REG)
-    moved = sync_kickoff(REG, dict(zip(preds["event_id"], preds["kickoff_utc"])))
+    moved = sync_kickoff(REG, dict(zip(f["event_id"].astype(str), f["kickoff_utc"])))   # también partidos ya jugados
     print(f"Partidos próximos: {len(preds)} | nuevos en el registro: {len(new)} | con hora corregida: {moved}")
     try:
         mk = pd.concat([parse_markets(k, fetch_open(k, lg)) for k in LEAGUE_SERIES[lg]], ignore_index=True)
