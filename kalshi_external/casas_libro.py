@@ -44,13 +44,20 @@ def _devig(prices) -> list | None:
 def parse_books(ev: dict, sport: str, snap: str) -> list:
     """Un evento de la API -> una fila por casa con 1X2 (o local/visitante) sin margen."""
     home, away = ev.get("home_team"), ev.get("away_team")
-    if not home or not away:
+    start = pd.to_datetime(ev.get("commence_time"), utc=True, errors="coerce")
+    received = pd.to_datetime(snap, utc=True, errors="coerce")
+    if not home or not away or pd.isna(start) or pd.isna(received) or received >= start:
         return []
     rows = []
     for bk in ev.get("bookmakers", []):
         for m in bk.get("markets", []):
             if m.get("key") != "h2h":
                 continue
+            updated = m.get("last_update") or bk.get("last_update")
+            if updated:
+                updated = pd.to_datetime(updated, utc=True, errors="coerce")
+                if pd.isna(updated) or updated >= start:
+                    continue
             o = {x.get("name"): x.get("price") for x in m.get("outcomes", [])}
             three = "Draw" in o
             keys = [home, "Draw", away] if three else [home, away]
@@ -76,7 +83,7 @@ def plan(sports, budget: int, n_regions: int, day: int) -> list:
     return [sports[(start + i) % len(sports)] for i in range(k)]
 
 
-def record(key: str | None = None, regions: str | None = None, budget: int | None = None, session=None, now=None, out: Path = OUT) -> int:
+def record(key: str | None = None, regions: str | None = None, budget: int | None = None, session=None, now=None, out: Path = OUT, *, clock=None) -> int:
     key = key if key is not None else (os.environ.get("ODDS_API_KEY") or "").strip()
     regions = (regions or os.environ.get("ODDS_BOOKS_REGIONS") or "us").replace(" ", "")
     budget = int(budget if budget is not None else os.environ.get("ODDS_BOOKS_MAX_CREDITS") or 2)
@@ -84,20 +91,20 @@ def record(key: str | None = None, regions: str | None = None, budget: int | Non
         print("Casas por casa: sin clave o sin presupuesto; no se consulta nada.")
         return 0
     s = session or requests.Session()
-    now = pd.Timestamp(now or pd.Timestamp.now(tz="UTC"))
-    snap = now.strftime("%Y-%m-%dT%H:%M:%SZ")
+    clock = clock or (lambda: pd.Timestamp.now(tz="UTC"))
+    now = pd.Timestamp(now) if now is not None else clock()
     n_regions = len([r for r in regions.split(",") if r])
     rows, spent = [], 0
     for sport in plan(list(SPORTS), budget, n_regions, int(now.dayofyear)):
         r = s.get(f"{BASE}/sports/{SPORTS[sport]}/odds", params={"apiKey": key, "regions": regions, "markets": "h2h",
                                                                 "oddsFormat": "decimal"}, timeout=30)
+        received = clock().isoformat()
         spent += n_regions
         if r.status_code != 200:
             print(f"AVISO casas por casa {sport}: HTTP {r.status_code}")
             continue
         for ev in r.json():
-            if pd.Timestamp(ev.get("commence_time")) > now:              # solo antes del inicio
-                rows += parse_books(ev, sport, snap)
+            rows += parse_books(ev, sport, received)
         left = r.headers.get("x-requests-remaining")
         if left is not None and float(left) < RESERVE + n_regions:
             print(f"Casas por casa: quedan {left} créditos; se detiene para respetar la reserva.")
@@ -122,7 +129,7 @@ def latest(home: str, away: str, kick, sport_codes, path: Path = OUT, df: pd.Dat
     kick = kick.tz_localize("UTC") if kick.tzinfo is None else kick.tz_convert("UTC")
     d = d[d["sport"].isin(sport_codes)]
     c = pd.to_datetime(d["commence_utc"], utc=True)
-    d = d[(abs(c - kick) <= pd.Timedelta(hours=3)) & (pd.to_datetime(d["snapshot_utc"], utc=True) < kick)]
+    d = d[(abs(c - kick) <= pd.Timedelta(hours=3)) & (pd.to_datetime(d["snapshot_utc"], utc=True, format="ISO8601") < kick)]
     d = d[[_same(h, home) and _same(a, away) for h, a in zip(d["home"], d["away"])]]
     if d.empty:
         return []
