@@ -50,3 +50,12 @@ def test_nba_without_him_only_after_debut(tmp_path):
 
 def test_national_and_nfl_skip():
     assert clave([], "A", "B", pd.Timestamp("2026-12-05T00:00Z"), None, "national") is None
+
+
+def test_soccer_sin_remates_y_sin_goleadores_no_se_muestra(tmp_path):
+    ev = [_ev(i, f"09-{i:02d}", "A", "B", 3, 0) for i in range(1, 5)]       # 12 goles del equipo
+    for e in ev:
+        _box(tmp_path, "esp.1", e["id"], [_p("9", "A", True, 0, 1 if e["id"] == "1" else 0), _p("8", "A", True, 0),
+                                          _p("7", "B", True, 0)])
+    c = clave(ev, "A", "B", pd.Timestamp("2026-12-05T18:00Z"), "esp.1", "soccer", getter=lambda *a: None, cache=tmp_path)
+    assert not (c or {}).get("h")                       # 1 de 12 goles con autor: datos incompletos
