@@ -18,4 +18,23 @@ porque se evaluaron con todas las ligas juntas. Aquí se repite cada prueba **si
    tiros en selecciones (por competición).
 
 ## Resultados
-_(se rellenan tras cada ejecución)_
+### 1. Árbitro (04/12/2026) — ❌ **firme**
+`python -m kalshi_lineup.referees_soccer --por-liga` (7.957 partidos, 340 árbitros; mismas predicciones que la prueba
+original, solo agrupadas por competición). Mejora de log loss frente a las casas solas:
+
+| Competición | Goles +2,5: desarrollo | Goles +2,5: confirmación (IC95 %) | Gana local: confirmación (IC95 %) |
+|---|---|---|---|
+| Premier | −0,0001 | −0,0001 [−0,0007; +0,0005] (578) | −0,0006 [−0,0014; +0,0003] |
+| LaLiga | −0,0001 | **+0,0015 [+0,0006; +0,0024]** (556) | +0,0003 [−0,0006; +0,0012] |
+| Ligue 1 | −0,0004 | −0,0004 [−0,0010; +0,0002] (496) | +0,0006 [−0,0004; +0,0016] |
+| Bundesliga | −0,0002 | −0,0002 [−0,0009; +0,0005] (336) | +0,0001 [−0,0013; +0,0016] |
+| Serie A | −0,0001 | +0,0003 [−0,0004; +0,0010] (701) | +0,0003 [−0,0003; +0,0009] |
+| Champions | −0,0004 | −0,0003 [−0,0012; +0,0006] (196) | +0,0004 [−0,0009; +0,0016] |
+| Europa League | +0,0005 | +0,0002 [−0,0004; +0,0008] (303) | −0,0004 [−0,0019; +0,0009] |
+| Conference | −0,0006 | −0,0001 [−0,0007; +0,0004] (230) | −0,0003 [−0,0012; +0,0008] |
+| **Todas** | −0,0001 | +0,0002 [−0,0001; +0,0005] (3.396) | +0,0001 [−0,0003; +0,0004] |
+
+- Ninguna competición cumple la regla. LaLiga en goles sale positiva en confirmación, pero en desarrollo era negativa:
+  justo el patrón que la regla descarta como posible azar (8 competiciones × 2 mercados = 16 intentos).
+- En conjunto, el IC95 % superior es +0,0005 (goles) y +0,0004 (local), muy por debajo de +0,002.
+- **Veredicto: ❌ firme.** Se anota LaLiga-goles en `IDEAS.md` solo como curiosidad para revisar con 2026/27 completa.
