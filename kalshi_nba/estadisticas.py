@@ -341,6 +341,12 @@ def build(games: list, events: dict) -> dict:
         code = (ev or {}).get("code") or g.get("code")
         codes = nat if pool == "national" else ([code] if code else clubs)
         p = panel(rows[pool], hid, aid, g["t"], codes, soccer)
+        if soccer:                                        # probabilidades de líneas validadas (LINEAS_RESEARCH.md)
+            try:
+                from .lineas import lineas_partido
+                p["lineas"] = lineas_partido(p.get("exp") or {})
+            except Exception as ex:  # noqa: BLE001
+                print("AVISO líneas:", g.get("id"), type(ex).__name__, ex)
         p["venue"] = (ev or {}).get("venue")
         p["eid"] = (ev or {}).get("id")
         if pool in US_PATH and ev:

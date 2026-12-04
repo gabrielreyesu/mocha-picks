@@ -44,4 +44,38 @@ el mercado**: solo con la climatología. La página lo dirá.
 
 ## Resultados
 
-(pendiente; una sola ejecución con `python -m kalshi_nba.lineas`)
+Una sola ejecución de la evaluación (04/12/2026), `python -m kalshi_nba.lineas`. Un primer intento se detuvo con un
+error de formato de fechas antes de calcular ningún resultado.
+
+Comprobación previa (sin resultados): el «esperado» calculado aquí coincide con el de la página en 75 de 75 casos, con
+diferencias ≤ 0,05 por el redondeo de los promedios.
+
+| Mercado | Ventana | n | Mejora log loss frente a climatología | IC95% por fecha | ECE modelo / clima | Brier modelo / clima |
+|---|---|---|---|---|---|---|
+| Remates | Desarrollo | 32.161 | −0,0340 | [−0,0510; −0,0201] | 0,024 / 0,014 | 0,2241 / 0,2255 |
+| **Remates** | **Confirmación** | 37.063 | **+0,0110** | [+0,0091; +0,0131] ✅ | 0,022 / 0,018 | 0,2203 / 0,2259 |
+| A puerta | Desarrollo | 32.161 | −0,0048 | [−0,0084; −0,0016] | 0,023 / 0,011 | 0,2297 / 0,2292 |
+| **A puerta** | **Confirmación** | 37.063 | **+0,0034** | [+0,0018; +0,0052] ✅ | 0,017 / 0,012 | 0,2303 / 0,2320 |
+| Córners | Desarrollo | 32.161 | −0,0704 | [−0,0972; −0,0495] | 0,044 / 0,014 | 0,2448 / 0,2365 |
+| **Córners** | **Confirmación** | 37.063 | **−0,0040** | [−0,0057; −0,0023] ❌ | 0,023 / 0,009 | 0,2379 / 0,2363 |
+
+Por línea, en confirmación (probabilidad media prevista frente a frecuencia real):
+- Remates: 22,5 → 63,9% / 67,3%; 24,5 → 52,3% / 54,5%; 26,5 → 40,9% / 41,8%.
+- A puerta: 7,5 → 60,4% / 62,2%; 8,5 → 48,3% / 50,0%; 9,5 → 36,9% / 38,1%.
+- Córners: 8,5 → 59,4% / 62,1%; 9,5 → 49,1% / 50,7%; 10,5 → 39,2% / 39,5%.
+
+**Conclusión.**
+- **Remates y remates a puerta pasan.** Sus probabilidades se muestran en la Previa: tarjeta «Líneas · remates»,
+  descriptiva, no entra en ningún pick. Parámetros finales, ajustados con todos los datos, en
+  `kalshi_nba/lineas_params.json`.
+- **Córners no pasa** (resultado negativo). El esperado de córners de los dos equipos no predice mejor que la media de
+  la liga: los córners dependen poco de los equipos y mucho del partido. La página no da probabilidades de córners,
+  solo el valor esperado y los hábitos.
+
+**Notas.**
+- En desarrollo (2019–2023) los tres mercados son peores que la climatología. Esos años tienen muchos partidos sin
+  estadísticas (60–70% con dato), así que los promedios de cada equipo son menos fiables. Desde 2024 la cobertura es
+  del 81–92%.
+- Las probabilidades salen algo bajas en todas las líneas (1–3 puntos). Dentro del ECE pedido, pero conviene
+  recalibrar el nivel en una revisión futura.
+- No hay comparación con las casas: no tenemos cuotas históricas de remates.
