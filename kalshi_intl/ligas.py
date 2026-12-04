@@ -25,17 +25,21 @@ COPAS_OK = {"eng.fa", "eng.league_cup", "esp.copa_del_rey", "ita.coppa_italia", 
 CONMEBOL_OK = {"conmebol.libertadores", "conmebol.sudamericana"}
 PUBLICAR: set = LIGAS_OK | COPAS_OK | CONMEBOL_OK
 CONMEBOL_CAL = Path(__file__).with_name("conmebol_calibration.json")
+# Copas europeas (Champions, Europa y Conference): recalibración validada en RECALIBRAR_INTL_RESEARCH.md (#104)
+CLUBES_CAL = Path(__file__).with_name("clubes_calibration.json")
+CALIBRATIONS = (CONMEBOL_CAL, CLUBES_CAL)
 
 
-def recalibrate(code: str, probs):
+def recalibrate(code: str, probs, files=None):
     """Aplica la recalibración validada a una competición que la necesita; si no aplica, devuelve probs igual."""
-    try:
-        cfg = json.loads(CONMEBOL_CAL.read_text())
-    except (OSError, ValueError):
-        return probs
-    if code not in cfg.get("codes", []):
-        return probs
-    return [float(v) for v in apply_cal(np.array([probs], float), cfg["param"])[0]]
+    for f in (CALIBRATIONS if files is None else files):
+        try:
+            cfg = json.loads(Path(f).read_text())
+        except (OSError, ValueError):
+            continue
+        if code in cfg.get("codes", []):
+            return [float(v) for v in apply_cal(np.array([probs], float), cfg["param"])[0]]
+    return probs
 
 
 def is_cup(code: str) -> bool:
