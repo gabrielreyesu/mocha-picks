@@ -165,11 +165,12 @@ def cmd_predict(days=14):
     REG.parent.mkdir(parents=True, exist_ok=True)
     seen = set(pd.read_csv(REG, dtype={"event_id": str})["event_id"]) if REG.exists() else set()
     new = d[~d["event_id"].isin(seen)]
-    from kalshi_nba.cli import _append          # conserva filas anteriores aunque lleguen columnas nuevas
+    from kalshi_nba.cli import _append, sync_kickoff   # conserva filas anteriores aunque lleguen columnas nuevas
     if len(new):
         _append(new, REG)
+    moved = sync_kickoff(REG, dict(zip(d["event_id"], d["kickoff_utc"])))   # horas que ESPN cambió desde el registro
     _append(d.assign(snapshot_utc=now.isoformat()), SNAP)
-    print(f"Próximos: {len(d)} | nuevos en registro: {len(new)} | con precio Kalshi: {int(d.k_event.notna().sum())} | con cuotas de casas: {int(d.mkt_H.notna().sum())}")
+    print(f"Próximos: {len(d)} | nuevos en registro: {len(new)} | hora corregida: {moved} | con precio Kalshi: {int(d.k_event.notna().sum())} | con cuotas de casas: {int(d.mkt_H.notna().sum())}")
     print("   por competición:", d["competicion"].value_counts().to_dict())
 
 
