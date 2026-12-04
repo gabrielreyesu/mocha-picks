@@ -23,7 +23,10 @@ El pick final debe salir de combinar todas las fuentes disponibles, no de una so
 - **Contexto de competición**: clasificación, qué se juega cada equipo, sede, calendario.
 - Cualquier fuente nueva se **prueba** y, si aporta, se suma al combinador (`kalshi_nba/final_pick.py`).
 
-## Hacia dónde quiere ir el dueño (mensaje del 04/12/2026; usarlo como referencia en cada decisión)
+## Hacia dónde quiere ir el dueño (mensajes del 04/12/2026; usarlos como referencia en cada decisión)
+Vale para **todos los deportes, todas las ligas y todas las copas**: NBA, NFL, fútbol de clubes y selecciones, y
+cualquier deporte que se agregue en el futuro. Un deporte nuevo se construye desde el inicio con estos tres puntos.
+
 1. **Más información de cada liga y cada copa.** Hay mucha información pública e histórica que aún no usamos.
    Hay que buscarla y aprovecharla. Lo que sea útil para entender un partido se muestra en **Análisis** o
    **Previa**, donde quede mejor, **aunque no entre en el modelo**.
