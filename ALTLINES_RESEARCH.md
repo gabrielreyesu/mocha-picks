@@ -43,3 +43,27 @@ reajustada cada temporada. **Si no pasa:** sigue A y se documenta el resultado n
 
 **Limitación.** La línea histórica es el consenso de ESPN (cierre). En la página se usa la línea del momento, antes
 del partido.
+
+## Resultados (una sola ejecución, 04/12/2026, `python -m kalshi_nba.altlines`)
+
+Confirmación: temporadas 2022 en adelante (NBA 6.858 partidos; NFL 1.305). Log loss medio de las 7 líneas por partido.
+
+| Mercado | A (normal actual) | B (empírica) | Mejora de B | ECE A / B | Resultado |
+|---|---|---|---|---|---|
+| NBA hándicap | 0,66122 | 0,66127 | −0,0001 [−0,0006; +0,0005] | 0,010 / 0,009 | ❌ |
+| NBA total | 0,67660 | 0,67676 | −0,0002 [−0,0004; +0,0001] | 0,003 / 0,009 | ❌ |
+| NFL hándicap | 0,65177 | 0,65165 | +0,0001 [−0,0017; +0,0020] | 0,021 / 0,018 | ❌ |
+| NFL total | 0,66130 | 0,66205 | −0,0008 [−0,0027; +0,0010] | 0,005 / 0,017 | ❌ |
+
+En la línea central (la que usa el pick «Hándicap»), probabilidad prevista frente a frecuencia real:
+- **NBA:** hándicap 49,6% / 49,4%; total 49,8% / 49,9%.
+- **NFL:** hándicap 49,6% / 48,2%; total 49,7% / 49,6%.
+
+**Conclusión: resultado negativo, y la buena noticia es que la normal actual está bien calibrada.**
+- Ninguna variante mejora la actual.
+- En la NFL, los números clave (3 y 7) no la desajustan de forma medible con estas líneas.
+- La página sigue igual.
+- La diferencia de los primeros 20 días (hándicap: 54,9% dicho y 48,0% acertado, 227 jugadas) es compatible con el azar: el error típico con
+  227 jugadas es de unos 3,3 puntos. Se seguirá mirando en la tabla «Acierto por mercado» de Progreso.
+- Ninguna de estas líneas alternativas llega al 75%, así que la calibración de las líneas seguras no se pudo medir aquí.
+  Esas líneas se juzgarán con el registro de jugadas.

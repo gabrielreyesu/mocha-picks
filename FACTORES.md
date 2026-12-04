@@ -74,3 +74,4 @@ Estados: ✅ en producción · 🟡 aporta al modelo / en sombra · ⚪ no concl
 | Ventaja de local reciente por liga (post-COVID) | 5 grandes | ❌ | Confirmación −0,0005 [−0,0012; +0,0003]; el modelo ya la sigue con los goles medios de los últimos 300 partidos | `LOCALIA_RESEARCH.md` |
 | Elo con K y ventaja de local por liga | 5 grandes | ❌ | Confirmación +0,0001 [−0,0012; +0,0015]; la brecha no se mueve | `ELO_LIGA_RESEARCH.md` |
 | Aprender de las cuotas históricas (objetivo blando al entrenar) | 5 grandes | ❌ | Confirmación −0,0001 [−0,0013; +0,0011]: el límite es la información, no el objetivo | `APRENDER_MERCADO_RESEARCH.md` |
+| Hándicap y total NBA/NFL: distribución empírica del error en vez de la normal | NBA/NFL | ❌ | Confirmación (2022+): NBA −0,0001 / −0,0002, NFL +0,0001 / −0,0008, todos con IC95% que incluye 0; la normal actual está bien calibrada (ECE 0,003–0,021) | `ALTLINES_RESEARCH.md` |
