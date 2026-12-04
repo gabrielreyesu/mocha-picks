@@ -469,6 +469,18 @@ function formList(g, k) {
   return `<div class="games">${f.map(x => `<div class="gl"><i class="f${x.r}" style="font-style:normal;width:20px;height:20px;border-radius:5px;display:grid;place-items:center;font-size:10px;font-weight:800;color:#04110a">${x.r}</i>
     <div style="min-width:0"><div class="o">${x.ha === "L" ? "vs" : x.ha === "V" ? "en" : "vs"} ${esc(x.o)}</div><div class="m">${esc(x.d)} · ${esc(CN(x.c))}${x.ha === "N" ? " · neutral" : ""}</div></div><b>${esc(x.s)}</b></div>`).join("")}</div>`;
 }
+const EPA_LAB = [["o_epa", "EPA por jugada en ataque", 3], ["d_epa", "EPA por jugada concedido", 3], ["o_sr", "Jugadas con éxito (ataque)", "%"],
+  ["d_sr", "Jugadas con éxito concedidas", "%"], ["cpoe", "Precisión del QB sobre lo esperado (CPOE)", 1], ["press", "Presión al QB rival", "%"],
+  ["to_c", "Pérdidas por partido", 1], ["to_f", "Pérdidas forzadas por partido", 1]];
+function epaCard(g, s) {
+  const E = g.epa; if (!E || !E.h || !E.a) return "";
+  const sg = v => v > 0 ? "+" : "";
+  const fmt = (v, f) => f === "%" ? `${Math.round(100 * v)}%` : (f === 3 ? sg(v) + v.toFixed(3) : v.toFixed(1)).replace(".", ",");
+  const cell = (k, f, t) => `${fmt(E[t][k], f)}${rkBadge([null, E[t].rk[k]], E.n, true)}`;
+  return `<div class="card"><h4>Eficiencia por jugada · nflverse</h4><div class="lbl" style="margin-bottom:6px">Promedio de los últimos partidos (pesan más los recientes). El puesto es entre los ${E.n} equipos (1.º = mejor).</div>
+    <table>${EPA_LAB.map(([k, l, f]) => `<tr><td class="n">${cell(k, f, s.lk)}</td><td class="l">${l}</td><td class="n" style="text-align:left">${cell(k, f, s.rk)}</td></tr>`).join("")}</table>
+    <div class="lbl" style="margin-top:6px">EPA = puntos esperados que suma cada jugada. Probado en el modelo: aún no concluyente, así que no cambia el pick (NFL_EPA_RESEARCH.md).</div></div>`;
+}
 function formTab(g) {
   const s = sides(g), st = g.st || {}, h2h = st.h2h || [];
   let h = `<div class="two"><div><div class="sec"><span class="sm">${badge(s.L, s.Lg)}</span>${esc(s.L)}</div>${formList(g, s.lk)}</div>
@@ -661,6 +673,7 @@ function previaTab(g) {
       <div class="lbl" style="margin-top:6px">Probabilidades comprobadas con 37.000 partidos (2023–2026): aciertan mejor que la media de la liga y están bien calibradas. Los remates se ajustan además al nivel del último año de cada liga.
       No hay cuotas históricas de remates para compararlas con las casas. Los córners no pasaron la prueba (no mejoran la media de la liga), así que no se dan.</div></div>`;
   }
+  h += epaCard(g, s);
   h += claveCard(g, P.clave, s, name, us);
   h += `<div class="card"><h4>Lo que dice el modelo</h4>${general(g)}</div>`;
   h += `<div class="src">Previa con datos de ESPN: solo partidos terminados antes de este encuentro. Es informativa: el pick no cambia por ella.</div></div>`;

@@ -59,6 +59,9 @@ jobs:
       - name: Picks de jugadores (Kalshi + proyección; si falla no detiene el resto)
         continue-on-error: true
         run: python -m kalshi_nba.jugadores
+      - name: NFL eficiencia por jugada (nflverse; descriptiva; si falla no detiene el resto)
+        continue-on-error: true
+        run: python -m kalshi_lineup.nfl_epa pagina
       - name: Guardar registro
         run: |
           git config user.name  "sports-bot"
