@@ -1,4 +1,4 @@
-# Mocha Picks — predicciones actualizadas 03 Dec 2026 21:58 (hora Chicago)
+# Mocha Picks — predicciones actualizadas 03 Dec 2026 22:08 (hora Chicago)
 
 📱 **Versión para el teléfono:** https://gabrielreyesu.github.io/mocha-picks/ (tarjetas, filtros por deporte y día, buscador).
 
@@ -18,26 +18,31 @@
 | Fecha (hora Chicago) | Partido | Favorito del modelo | Modelo | Kalshi | Polymarket | Casas | Diferencia esperada | Total esperado | Bajas: local / visita |
 |---|---|---|---|---|---|---|---|---|---|
 | Thu 03 Dec 23:00 | Philadelphia 76ers en Atlanta Hawks | Atlanta Hawks | 55% | 50% | 50% | 48% | 1.5 pts | 230 pts | 4 / 3 |
-| Fri 04 Dec 20:30 | San Antonio Spurs en Dallas Mavericks | San Antonio Spurs | 71% | 74% | 76% | 74% | 6.6 pts | 224 pts | 4 / 2 |
+| Fri 04 Dec 20:30 | San Antonio Spurs en Dallas Mavericks | San Antonio Spurs | 71% | 75% | 76% | 74% | 6.6 pts | 224 pts | 4 / 2 |
 | Sat 05 Dec 18:30 | Boston Celtics en Detroit Pistons | Detroit Pistons | 56% | 44% | 43% | 43% | 1.6 pts | 215 pts | 4 / 0 |
 | Sat 05 Dec 21:00 | Memphis Grizzlies en Portland Trail Blazers | Portland Trail Blazers | 66% | 64% | 64% | 65% | 4.5 pts | 231 pts | 5 / 5 |
 | Sun 06 Dec 14:30 | Phoenix Suns en Houston Rockets | Houston Rockets | 71% | 77% | 78% | — | 6.7 pts | 230 pts | 0 / 2 |
-| Sun 06 Dec 16:00 | Milwaukee Bucks en Utah Jazz | Utah Jazz | 58% | 50% | 50% | — | 2.5 pts | 224 pts | 4 / 2 |
-| Sun 06 Dec 17:00 | Orlando Magic en Cleveland Cavaliers | Cleveland Cavaliers | 58% | 51% | 50% | — | 2.2 pts | 229 pts | 3 / 4 |
-| Sun 06 Dec 17:00 | Washington Wizards en New York Knicks | New York Knicks | 90% | 79% | 78% | — | 16.0 pts | 220 pts | 1 / 4 |
+| Sun 06 Dec 16:00 | Milwaukee Bucks en Utah Jazz | Utah Jazz | 58% | 56% | 57% | — | 2.5 pts | 224 pts | 4 / 2 |
+| Sun 06 Dec 17:00 | Orlando Magic en Cleveland Cavaliers | Cleveland Cavaliers | 58% | 52% | 51% | — | 2.2 pts | 229 pts | 3 / 4 |
+| Sun 06 Dec 17:00 | Washington Wizards en New York Knicks | New York Knicks | 90% | 78% | 78% | — | 16.0 pts | 220 pts | 1 / 4 |
 | Sun 06 Dec 18:00 | LA Clippers en Minnesota Timberwolves | Minnesota Timberwolves | 81% | 72% | 72% | — | 10.8 pts | 225 pts | 4 / 3 |
 | Sun 06 Dec 18:00 | Los Angeles Lakers en Oklahoma City Thunder | Oklahoma City Thunder | 53% | 40% | 42% | — | 0.9 pts | 229 pts | 5 / 0 |
 | Sun 06 Dec 20:00 | Sacramento Kings en Denver Nuggets | Denver Nuggets | 82% | 82% | 82% | — | 11.1 pts | 230 pts | 1 / 2 |
-| Mon 07 Dec 18:00 | Miami Heat en Indiana Pacers | Miami Heat | 71% | 53% | 53% | — | 6.7 pts | 236 pts | 3 / 0 |
-| Mon 07 Dec 18:30 | Charlotte Hornets en Toronto Raptors | Toronto Raptors | 66% | 68% | 69% | — | 5.1 pts | 219 pts | 2 / 2 |
-| Mon 07 Dec 19:00 | Brooklyn Nets en Chicago Bulls | Chicago Bulls | 72% | 60% | 61% | — | 7.0 pts | 235 pts | 2 / 2 |
+| Mon 07 Dec 18:00 | Miami Heat en Indiana Pacers | Miami Heat | 71% | 53% | 52% | — | 6.7 pts | 236 pts | 3 / 0 |
+| Mon 07 Dec 18:30 | Charlotte Hornets en Toronto Raptors | Toronto Raptors | 66% | 70% | 70% | — | 5.1 pts | 219 pts | 2 / 2 |
+| Mon 07 Dec 19:00 | Brooklyn Nets en Chicago Bulls | Chicago Bulls | 72% | 60% | 62% | — | 7.0 pts | 235 pts | 2 / 2 |
 | Mon 07 Dec 19:00 | Golden State Warriors en New Orleans Pelicans | Golden State Warriors | 60% | 70% | 66% | — | 3.0 pts | 229 pts | 0 / 4 |
 | Thu 10 Dec 18:00 | New York Knicks en Charlotte Hornets | New York Knicks | 66% | — | 65% | — | 5.0 pts | 217 pts | 2 / 1 |
-| Thu 10 Dec 18:00 | Chicago Bulls en Orlando Magic | Orlando Magic | 66% | — | 75% | — | 4.9 pts | 227 pts | 4 / 2 |
+| Thu 10 Dec 18:00 | Chicago Bulls en Orlando Magic | Orlando Magic | 66% | — | 76% | — | 4.9 pts | 227 pts | 4 / 2 |
 | Thu 10 Dec 18:00 | Indiana Pacers en Washington Wizards | Indiana Pacers | 56% | — | 48% | — | 1.9 pts | 229 pts | 4 / 3 |
 | Thu 10 Dec 18:30 | New Orleans Pelicans en Brooklyn Nets | Brooklyn Nets | 52% | — | 52% | — | 0.8 pts | 234 pts | 2 / 0 |
 | Thu 10 Dec 18:30 | Cleveland Cavaliers en Miami Heat | Miami Heat | 68% | — | 62% | — | 5.6 pts | 239 pts | 0 / 3 |
 | Thu 10 Dec 19:00 | Toronto Raptors en Milwaukee Bucks | Toronto Raptors | 59% | — | 68% | — | 2.7 pts | 227 pts | 2 / 2 |
+| Thu 10 Dec 20:00 | Oklahoma City Thunder en Phoenix Suns | Oklahoma City Thunder | 52% | — | 49% | — | 0.4 pts | 226 pts | 2 / 5 |
+| Thu 10 Dec 21:00 | Denver Nuggets en Golden State Warriors | Denver Nuggets | 55% | — | 60% | — | 1.3 pts | 226 pts | 4 / 1 |
+| Thu 10 Dec 21:00 | Utah Jazz en Los Angeles Lakers | Los Angeles Lakers | 82% | — | 76% | — | 11.1 pts | 226 pts | 0 / 4 |
+| Thu 10 Dec 21:00 | Minnesota Timberwolves en Sacramento Kings | Minnesota Timberwolves | 84% | — | 76% | — | 12.2 pts | 223 pts | 2 / 4 |
+| Thu 10 Dec 21:30 | Houston Rockets en LA Clippers | Houston Rockets | 73% | — | 72% | — | 7.3 pts | 230 pts | 3 / 0 |
 
 ## NFL
 | Fecha (hora Chicago) | Partido | Favorito del modelo | Modelo | Kalshi | Polymarket | Casas | Diferencia esperada | Total esperado | Bajas: local / visita |
@@ -234,7 +239,7 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Hora (Chicago) | Competición | Partido | Mercado | Pick | Probabilidad | Confianza | Fuente | Kalshi |
 |---|---|---|---|---|---|---|---|---|
 | Thu 03 Dec 23:00 | NBA | Philadelphia 76ers en Atlanta Hawks | Ganador | Philadelphia 76ers | 52% | Baja | Kalshi + casas + modelo | 50¢ |
-| Thu 03 Dec 23:00 | NBA | Philadelphia 76ers en Atlanta Hawks | Hándicap | Philadelphia 76ers gana por más de 1.5 | 50% | Baja | casas | 48¢ |
+| Thu 03 Dec 23:00 | NBA | Philadelphia 76ers en Atlanta Hawks | Hándicap | Philadelphia 76ers gana por más de 1.5 | 50% | Baja | casas | 49¢ |
 | Thu 03 Dec 23:00 | NBA | Philadelphia 76ers en Atlanta Hawks | Total de puntos | Menos de 228.5 | 52% | Baja | casas | 54¢ |
 | Thu 03 Dec 23:00 | NBA | Philadelphia 76ers en Atlanta Hawks | Puntos (línea segura) | Más de 214.5 | 77% | Alta | casas | 76¢ |
 | Fri 04 Dec 06:40 | Liga Saudí | Neom SC vs Al Kholood | Ganador | Neom SC | 62% | Media | casas + modelo | — |
@@ -347,7 +352,7 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Fri 04 Dec 14:15 | Liga Portugal | Sporting CP vs Maritimo | Goles | Más de 2.5 | 71% | Alta | modelo | — |
 | Fri 04 Dec 14:15 | Liga Portugal | Sporting CP vs Maritimo | Goles (línea segura) | Más de 1.5 | 88% | Alta | modelo | — |
 | Fri 04 Dec 14:15 | Liga Portugal | Sporting CP vs Maritimo | Ambos anotan | No | 57% | Media | modelo | — |
-| Fri 04 Dec 20:30 | NBA | San Antonio Spurs en Dallas Mavericks | Ganador | San Antonio Spurs | 76% | Alta | Kalshi + casas + modelo | 76¢ |
+| Fri 04 Dec 20:30 | NBA | San Antonio Spurs en Dallas Mavericks | Ganador | San Antonio Spurs | 77% | Alta | Kalshi + casas + modelo | 76¢ |
 | Fri 04 Dec 20:30 | NBA | San Antonio Spurs en Dallas Mavericks | Hándicap | San Antonio Spurs gana por más de 8.5 | 50% | Baja | casas | 50¢ |
 | Fri 04 Dec 20:30 | NBA | San Antonio Spurs en Dallas Mavericks | Total de puntos | Más de 222.5 | 50% | Baja | casas | 52¢ |
 | Fri 04 Dec 20:30 | NBA | San Antonio Spurs en Dallas Mavericks | Puntos (línea segura) | Más de 208.5 | 78% | Alta | casas | 80¢ |
@@ -621,4 +626,9 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Sat 05 Dec 09:30 | Eredivisie | Willem II vs Feyenoord Rotterdam | Goles | Más de 2.5 | 72% | Alta | modelo | — |
 | Sat 05 Dec 09:30 | Eredivisie | Willem II vs Feyenoord Rotterdam | Goles (línea segura) | Más de 1.5 | 84% | Alta | modelo | — |
 | Sat 05 Dec 09:30 | Eredivisie | Willem II vs Feyenoord Rotterdam | Ambos anotan | Sí | 63% | Media | modelo | — |
+| Sat 05 Dec 10:00 | Superliga de Turquía | Istanbul Basaksehir vs Fenerbahce | Ganador | Fenerbahce | 53% | Baja | casas + modelo | — |
+| Sat 05 Dec 10:00 | Superliga de Turquía | Istanbul Basaksehir vs Fenerbahce | Doble oportunidad | Istanbul Basaksehir o Fenerbahce (no empate) | 79% | Alta | casas + modelo | — |
+| Sat 05 Dec 10:00 | Superliga de Turquía | Istanbul Basaksehir vs Fenerbahce | Goles | Más de 2.5 | 60% | Media | modelo | — |
+| Sat 05 Dec 10:00 | Superliga de Turquía | Istanbul Basaksehir vs Fenerbahce | Goles (línea segura) | Más de 1.5 | 86% | Alta | modelo | — |
+| Sat 05 Dec 10:00 | Superliga de Turquía | Istanbul Basaksehir vs Fenerbahce | Ambos anotan | Sí | 63% | Media | modelo | — |
 
