@@ -563,6 +563,15 @@ function previaTab(g) {
     const gl = x => (x.goleadores || []).length ? x.goleadores.map(([p, k]) => `<div class="lbl" style="color:var(--ink)">${esc(p)} <b>${k}</b></div>`).join("") : `<div class="lbl">—</div>`;
     h += `<div class="card"><h4>Goleadores · ${esc(P.comp)}</h4><div class="two2"><div><b>${esc(name(s.lk))}</b>${gl(L)}</div><div><b>${esc(name(s.rk))}</b>${gl(R)}</div></div></div>`;
   }
+  const LN = (g.st || {}).lineas, LNL = {shots: "Remates del partido", sot: "Remates a puerta del partido"};
+  if (LN && !us) {
+    const ex = (g.st || {}).exp || {};
+    h += `<div class="card"><h4>Líneas · remates</h4><table>${Object.keys(LNL).filter(k => LN[k]).map(k =>
+      `<tr><td class="l" style="text-align:left;color:var(--ink)">${LNL[k]}<br><small style="color:var(--muted)">esperado ${n1(ex[k])}</small></td>` +
+      LN[k].map(([L, p]) => `<td class="n" style="width:auto;text-align:center"><small style="color:var(--muted);font-weight:600">más de ${String(L).replace(".", ",")}</small><br>${pc(p)}</td>`).join("") + "</tr>").join("")}</table>
+      <div class="lbl" style="margin-top:6px">Probabilidades comprobadas con 37.000 partidos (2023–2026): aciertan mejor que la media de la liga y están bien calibradas.
+      No hay cuotas históricas de remates para compararlas con las casas. Los córners no pasaron la prueba (no mejoran la media de la liga), así que no se dan.</div></div>`;
+  }
   h += claveCard(g, P.clave, s, name, us);
   h += `<div class="card"><h4>Lo que dice el modelo</h4>${general(g)}</div>`;
   h += `<div class="src">Previa con datos de ESPN: solo partidos terminados antes de este encuentro. Es informativa: el pick no cambia por ella.</div></div>`;

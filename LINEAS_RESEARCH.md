@@ -1,0 +1,81 @@
+# Probabilidades de líneas de remates y córners (Previa, fase 2; issue #118, parte de #107)
+
+## Protocolo pre-registrado (escrito y subido ANTES de ver resultados, 04/12/2026)
+
+**Objetivo.** Mostrar en la Previa probabilidades del tipo «más de 9,5 córners: 58%», como las previas de redes
+sociales, pero **solo si se demuestra que aciertan**. Si no pasan, la página sigue mostrando solo los valores esperados y
+los hábitos, sin probabilidad.
+
+**Mercados (fijados).**
+- Córners totales del partido: líneas 8,5 / 9,5 / 10,5.
+- Remates totales del partido: líneas 22,5 / 24,5 / 26,5.
+- Remates a puerta totales del partido: líneas 7,5 / 8,5 / 9,5.
+
+**Predictor (fijado).**
+- μ = el «esperado» que ya muestra la página (`kalshi_nba/estadisticas._exp`):
+  - (ataque local + defensa visitante)/2 + (ataque visitante + defensa local)/2;
+  - con los últimos 10 partidos de cada equipo en todas las competiciones de clubes;
+  - se usan los de local / visitante si hay al menos 4.
+- Solo partidos anteriores al inicio.
+- μ se recalibra con una recta μ' = a + b·μ.
+- La distribución es binomial negativa con media μ' y dispersión r.
+- a, b y r se ajustan por máxima verosimilitud **solo con temporadas anteriores** a la evaluada (walk-forward por
+  temporada, temporada = julio–junio).
+
+**Referencia que hay que batir.** La frecuencia de cada línea en la misma competición en los 365 días previos, la
+«climatología»: lo que diría alguien que solo conoce la media de la liga.
+
+**Datos.**
+- Resultados y estadísticas de ESPN (`data/stats/`, 64 competiciones de clubes, desde 2018/19).
+- Partidos terminados con córners y remates de los dos equipos.
+- Cada equipo con al menos 4 partidos previos con dato.
+
+**Ventanas.** Desarrollo 2019/20–2022/23 (solo para mirar). Confirmación **una sola vez**: 2023/24 en adelante.
+
+**Criterio, por mercado (córners, remates, a puerta).** Pasa si, en confirmación:
+1. la mejora media de log loss (las tres líneas) frente a la climatología tiene IC95% > 0 (bootstrap pareado por fecha);
+2. el ECE (10 tramos, las tres líneas juntas) es ≤ 0,03.
+
+Si pasa, la página muestra esas probabilidades en la Previa (descriptivas: no entran en ningún pick). Si no pasa, no se
+muestran. En los dos casos se documenta aquí y en `FACTORES.md`.
+
+**Limitación conocida.** No hay histórico de cuotas de casas para córners y remates, así que **no se puede comparar con
+el mercado**: solo con la climatología. La página lo dirá.
+
+## Resultados
+
+Una sola ejecución de la evaluación (04/12/2026), `python -m kalshi_nba.lineas`. Un primer intento se detuvo con un
+error de formato de fechas antes de calcular ningún resultado.
+
+Comprobación previa (sin resultados): el «esperado» calculado aquí coincide con el de la página en 75 de 75 casos, con
+diferencias ≤ 0,05 por el redondeo de los promedios.
+
+| Mercado | Ventana | n | Mejora log loss frente a climatología | IC95% por fecha | ECE modelo / clima | Brier modelo / clima |
+|---|---|---|---|---|---|---|
+| Remates | Desarrollo | 32.161 | −0,0340 | [−0,0510; −0,0201] | 0,024 / 0,014 | 0,2241 / 0,2255 |
+| **Remates** | **Confirmación** | 37.063 | **+0,0110** | [+0,0091; +0,0131] ✅ | 0,022 / 0,018 | 0,2203 / 0,2259 |
+| A puerta | Desarrollo | 32.161 | −0,0048 | [−0,0084; −0,0016] | 0,023 / 0,011 | 0,2297 / 0,2292 |
+| **A puerta** | **Confirmación** | 37.063 | **+0,0034** | [+0,0018; +0,0052] ✅ | 0,017 / 0,012 | 0,2303 / 0,2320 |
+| Córners | Desarrollo | 32.161 | −0,0704 | [−0,0972; −0,0495] | 0,044 / 0,014 | 0,2448 / 0,2365 |
+| **Córners** | **Confirmación** | 37.063 | **−0,0040** | [−0,0057; −0,0023] ❌ | 0,023 / 0,009 | 0,2379 / 0,2363 |
+
+Por línea, en confirmación (probabilidad media prevista frente a frecuencia real):
+- Remates: 22,5 → 63,9% / 67,3%; 24,5 → 52,3% / 54,5%; 26,5 → 40,9% / 41,8%.
+- A puerta: 7,5 → 60,4% / 62,2%; 8,5 → 48,3% / 50,0%; 9,5 → 36,9% / 38,1%.
+- Córners: 8,5 → 59,4% / 62,1%; 9,5 → 49,1% / 50,7%; 10,5 → 39,2% / 39,5%.
+
+**Conclusión.**
+- **Remates y remates a puerta pasan.** Sus probabilidades se muestran en la Previa: tarjeta «Líneas · remates»,
+  descriptiva, no entra en ningún pick. Parámetros finales, ajustados con todos los datos, en
+  `kalshi_nba/lineas_params.json`.
+- **Córners no pasa** (resultado negativo). El esperado de córners de los dos equipos no predice mejor que la media de
+  la liga: los córners dependen poco de los equipos y mucho del partido. La página no da probabilidades de córners,
+  solo el valor esperado y los hábitos.
+
+**Notas.**
+- En desarrollo (2019–2023) los tres mercados son peores que la climatología. Esos años tienen muchos partidos sin
+  estadísticas (60–70% con dato), así que los promedios de cada equipo son menos fiables. Desde 2024 la cobertura es
+  del 81–92%.
+- Las probabilidades salen algo bajas en todas las líneas (1–3 puntos). Dentro del ECE pedido, pero conviene
+  recalibrar el nivel en una revisión futura.
+- No hay comparación con las casas: no tenemos cuotas históricas de remates.
