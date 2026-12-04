@@ -2,6 +2,7 @@
 
   python -m kalshi_lineup.nfl_epa descargar   # baja jugada a jugada 2015-hoy y el calendario a data/nflverse/
   python -m kalshi_lineup.nfl_epa             # evaluación pre-registrada -> reports/nfl_epa.json
+  python -m kalshi_lineup.nfl_epa pagina      # métricas actuales de los próximos partidos -> predictions/nfl_epa.json
 
 Datos abiertos de nflverse (github.com/nflverse). Sin fugas: cada partido usa solo partidos de días anteriores.
 """
@@ -135,9 +136,42 @@ def main():
     print(txt)
 
 
+SHOW = ("o_epa", "d_epa", "o_sr", "d_sr", "cpoe", "press", "to_c", "to_f")
+LOWER_BETTER = {"d_epa", "d_sr", "to_c"}
+
+
+def for_page(now=None, days: int = 8, out: Path = Path("predictions/nfl_epa.json")) -> int:
+    """Métricas por jugada de cada equipo (promedio exponencial hasta hoy) para los próximos partidos de NFL, con el
+    puesto en la liga (1 = mejor). Descriptivo: NO entra en el pick (NFL_EPA_RESEARCH.md: no concluyente)."""
+    from kalshi_nba.data import current_season, load_league
+    now = pd.Timestamp(now or pd.Timestamp.now(tz="UTC"))
+    season = current_season("nfl")
+    download(first=season - 1, last=season, force_recent=True)
+    games = load_league("nfl", first_season=season - 1, verbose=False, with_odds=False)
+    r = EPARater()
+    r.process(games[games["status"] == "STATUS_FINAL"], team_games(season - 1), espn_map())
+    cur = {t: v for t, v in r.s.items() if r.season.get(t) == max(r.season.values())}
+    rank = {k: {t: i + 1 for i, t in enumerate(sorted(cur, key=lambda t: cur[t][k], reverse=k not in LOWER_BETTER))} for k in SHOW}
+    emap = espn_map()
+    kick = pd.to_datetime(games["kickoff_utc"], utc=True)
+    up = games[(games["status"] != "STATUS_FINAL") & (kick >= now - pd.Timedelta(hours=6)) & (kick <= now + pd.Timedelta(days=days))]
+    res = {}
+    for e in up["event_id"].astype(str):
+        m = emap.get(e)
+        if not m or m[1] not in cur or m[2] not in cur:
+            continue
+        res[e] = {side: {**{k: round(float(cur[t][k]), 3) for k in SHOW}, "rk": {k: rank[k][t] for k in SHOW}}
+                  for side, t in (("h", m[1]), ("a", m[2]))}
+    out.write_text(json.dumps({"updated_utc": now.isoformat(), "n_equipos": len(cur), "games": res}, ensure_ascii=False) + "\n", encoding="utf-8")
+    print(f"nfl_epa.json: {len(res)} partidos")
+    return len(res)
+
+
 if __name__ == "__main__":
     import sys
     if len(sys.argv) > 1 and sys.argv[1] == "descargar":
         download()
+    elif len(sys.argv) > 1 and sys.argv[1] == "pagina":
+        for_page()
     else:
         main()
