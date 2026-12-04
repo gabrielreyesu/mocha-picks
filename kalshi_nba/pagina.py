@@ -347,7 +347,9 @@ def render(data: dict) -> str:
     return TEMPLATE.replace("__DATA__", payload).replace("__UPDATED__", html.escape(pd.Timestamp(data["updated"]).strftime("%d %b %Y %H:%M")))
 
 
-TEMPLATE = Path(__file__).with_name("pagina_template.html").read_text(encoding="utf-8")
+from .marca import apply as _marca  # noqa: E402
+
+TEMPLATE = _marca(Path(__file__).with_name("pagina_template.html").read_text(encoding="utf-8"))
 
 
 def main(out="docs/index.html"):
@@ -356,7 +358,7 @@ def main(out="docs/index.html"):
     p.parent.mkdir(parents=True, exist_ok=True)
     p.write_text(render(data), encoding="utf-8")
     (p.parent / ".nojekyll").write_text("", encoding="utf-8")
-    (p.parent / "legal.html").write_text(Path(__file__).with_name("legal.html").read_text(encoding="utf-8"), encoding="utf-8")
+    (p.parent / "legal.html").write_text(_marca(Path(__file__).with_name("legal.html").read_text(encoding="utf-8")), encoding="utf-8")
     print(f"{out} generado: {len(data['games'])} partidos")
 
 
