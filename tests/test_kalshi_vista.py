@@ -54,3 +54,28 @@ def test_casas_de_ligas_antes_y_despues_del_inicio(tmp_path, monkeypatch):
     assert abs(later[1]["mkt_H"] - out[1]["mkt_H"]) < 1e-9
     old = pagina._ligas_casas(r, now - pd.Timedelta(days=1), getter)    # simulación con otra fecha: no escribe
     assert len(pd.read_csv(tmp_path / "liga_casas.csv")) == 1 and old
+
+
+def test_descarta_cuota_recibida_al_inicio(tmp_path, monkeypatch):
+    import json
+    import pandas as pd
+    from kalshi_nba import pagina
+
+    monkeypatch.setattr(pagina, "P", tmp_path)
+    (tmp_path / "stats.json").write_text(json.dumps({"games": {"liga:1": {"eid": "77"}}}))
+    start = pd.Timestamp("2026-12-04T19:00Z")
+    before = start - pd.Timedelta(minutes=1)
+    games = pd.DataFrame({"match_id": [1], "competition": ["Bundesliga"], "kickoff_utc": [start]})
+    item = {"provider": {"name": "X"}, "homeTeamOdds": {"moneyLine": -400},
+            "drawOdds": {"moneyLine": 500}, "awayTeamOdds": {"moneyLine": 900}}
+    getter = lambda url: {"items": [item]}
+    path = tmp_path / "liga_casas.csv"
+
+    assert pagina._ligas_casas(games, before, getter, path, clock=lambda: start) == {}
+    assert not path.exists()
+    original = pagina._ligas_casas(games, before, getter, path, clock=lambda: before)
+    snapshot = path.read_bytes()
+    item["homeTeamOdds"]["moneyLine"] = -800
+    result = pagina._ligas_casas(games, before, getter, path, clock=lambda: start + pd.Timedelta(seconds=1))
+    assert result[1]["mkt_H"] == original[1]["mkt_H"]
+    assert path.read_bytes() == snapshot
