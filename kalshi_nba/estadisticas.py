@@ -209,7 +209,7 @@ def team_rows(events: list) -> pd.DataFrame:
             rows.append({"eid": e["id"], "t": pd.Timestamp(e["t"]), "code": e["code"], "team": m["id"], "name": m["n"],
                          "opp": o["n"], "ha": "N" if e.get("neutral") else ha, "gf": m["g"], "ga": o["g"],
                          "sh_f": m.get("sh"), "sh_a": o.get("sh"), "sot_f": m.get("sot"), "sot_a": o.get("sot"),
-                         "cor_f": m.get("cor"), "cor_a": o.get("cor"), "pos": m.get("pos"),
+                         "cor_f": m.get("cor"), "cor_a": o.get("cor"), "pos": m.get("pos"), "fou_f": m.get("fou"),
                          "car_f": (m.get("yc", 0) + m.get("rc", 0)) if e.get("cards_ok", True) else None,
                          "car_a": (o.get("yc", 0) + o.get("rc", 0)) if e.get("cards_ok", True) else None})
     d = pd.DataFrame(rows)
@@ -319,10 +319,13 @@ def _resolve(events: list, g: dict, pool: str):
     return hid, aid, (ev[0] if ev else None)
 
 
+NAMES: dict = {}
 POOL = {"nba": "nba", "nfl": "nfl", "liga": "soccer", "club": "soccer", "intl": "national"}
 
 
 def build(games: list, events: dict) -> dict:
+    global NAMES
+    NAMES = comp_names()
     rows = {k: team_rows(v) for k, v in events.items()}
     clubs, nat = soccer_codes()
     out = {}
@@ -341,6 +344,12 @@ def build(games: list, events: dict) -> dict:
         p["eid"] = (ev or {}).get("id")
         if pool in US_PATH and ev:
             p["rec"] = [ev["h"].get("rec"), ev["a"].get("rec")]
+        try:                                              # previa (descriptiva); un fallo nunca rompe las estadísticas
+            from .previa import previa
+            pc = code if pool != "national" else None
+            p["prev"] = previa(rows[pool], events[pool], hid, aid, g["t"], pc, NAMES.get(pc, g.get("comp") or ""), soccer)
+        except Exception as ex:  # noqa: BLE001
+            print("AVISO previa:", g.get("id"), type(ex).__name__, ex)
         out[f"{g['sport']}:{g['id']}"] = p
     return out
 

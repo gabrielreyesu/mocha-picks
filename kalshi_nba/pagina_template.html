@@ -117,6 +117,17 @@ dl{display:grid;grid-template-columns:auto 1fr;gap:4px 10px;font-size:13px;margi
 .rk .t2 img{width:14px;height:14px;object-fit:contain}
 .val{min-width:58px;text-align:center;padding:8px 10px;border-radius:10px;background:var(--accent);color:var(--on-accent);font-weight:800;font-size:16px;font-variant-numeric:tabular-nums}
 .val.lo{background:var(--panel3);color:var(--away)}
+/* ---- previa ---- */
+.pv .card{background:linear-gradient(180deg,var(--panel3),var(--panel));border:1px solid var(--line);border-radius:16px;padding:12px;margin-top:10px}
+.pv .card h4{margin:0 0 8px;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--good);border-left:3px solid var(--good);padding-left:7px}
+.pv .two2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.pv .big{font-size:26px;font-weight:800;font-variant-numeric:tabular-nums;line-height:1.1}.pv .big small{font-size:13px;color:var(--muted);font-weight:600}
+.pv .lbl{font-size:11px;color:var(--muted)}.pv .warn{color:var(--mid)}
+.pv .rk{display:inline-block;font-size:10px;font-weight:800;border-radius:6px;padding:0 5px;margin-left:4px;background:rgba(54,208,127,.15);color:var(--good)}
+.pv .rk.lo{background:rgba(255,93,108,.15);color:var(--bad)}.pv .rk.nu{background:rgba(255,255,255,.06);color:var(--muted)}
+.pv ul{margin:0;padding-left:18px}.pv li{margin:4px 0;font-size:13px}
+.pv table{width:100%;border-collapse:collapse;font-size:13px}.pv td{padding:5px 2px;border-top:1px solid var(--line)}.pv td.n{text-align:right;font-variant-numeric:tabular-nums;font-weight:700;width:32%;white-space:nowrap}
+.pv td.l{text-align:center;color:var(--muted);font-size:12px}
 /* ---- ventana del partido ---- */
 #detail{display:none}
 #detail.on{display:block;position:fixed;inset:0;z-index:20;background:var(--bg);overflow-y:auto;-webkit-overflow-scrolling:touch;padding-bottom:calc(24px + env(safe-area-inset-bottom))}
@@ -249,8 +260,8 @@ const SV = {
   pts: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3v18M5.6 5.6c3 3 3 9.8 0 12.8M18.4 5.6c-3 3-3 9.8 0 12.8"/></svg>',
   back: '<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m15 6-6 6 6 6"/></svg>'
 };
-const S = {off: 0, status: "all", sport: "all", view: "games", mkt: "all", comp: null, q: "", metric: "goals", order: "hi", tab: "analisis", split: "all", sel: null, league: null, lq: "", lopen: {}, topmode: "picks", sort: "hora", grp: true};
-try { Object.assign(S, JSON.parse(localStorage.getItem("mocha-ui") || "{}"), {off: 0, comp: null, q: "", sel: null, tab: "analisis"}); } catch (e) {}
+const S = {off: 0, status: "all", sport: "all", view: "games", mkt: "all", comp: null, q: "", metric: "goals", order: "hi", tab: "previa", split: "all", sel: null, league: null, lq: "", lopen: {}, topmode: "picks", sort: "hora", grp: true};
+try { Object.assign(S, JSON.parse(localStorage.getItem("mocha-ui") || "{}"), {off: 0, comp: null, q: "", sel: null, tab: "previa"}); } catch (e) {}
 const save = () => { try { localStorage.setItem("mocha-ui", JSON.stringify({status: S.status, sport: S.sport, mkt: S.mkt, metric: S.metric, order: S.order, split: S.split, topmode: S.topmode, sort: S.sort, grp: S.grp})); } catch (e) {} };
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const pc = v => v == null ? "—" : Math.round(100 * v) + "%";
@@ -447,16 +458,63 @@ function formTab(g) {
   if (rec && (rec[0] || rec[1])) h += `<div class="pre">Récord de la temporada: ${esc(g.home)} ${esc(rec[0] || "—")} · ${esc(g.away)} ${esc(rec[1] || "—")}</div>`;
   return h;
 }
+// ---- previa (pestaña al estilo de las previas de redes; descriptiva, no cambia el pick) ----
+const PV_LAB = {gf: ["Goles a favor", 1], ga: ["Goles en contra", 0], sh_f: ["Remates a favor", 1], sot_f: ["Remates a puerta", 1], sh_a: ["Remates concedidos", 0],
+  cor_f: ["Córners a favor", 1], cor_a: ["Córners en contra", 0], fou_f: ["Faltas cometidas", 0], car_f: ["Tarjetas", 0]};
+const PV_LAB_US = {gf: ["Puntos a favor", 1], ga: ["Puntos en contra", 0]};
+function rkBadge(x, n, goodHigh) {
+  if (!x || !n) return "";
+  const r = x[1], good = goodHigh ? r <= 3 : r >= n - 2, bad = goodHigh ? r >= n - 2 : r <= 3;
+  return `<span class="rk${bad ? " lo" : good ? "" : " nu"}" title="Puesto en la competición (1.º = el que más)">${r}.º</span>`;
+}
+function previaTab(g) {
+  const P = (g.st || {}).prev, s = sides(g), us = isUS(g);
+  if (!P) return `<div class="empty">Todavía no hay previa para este partido.</div>`;
+  const L = P[s.lk] || {}, R = P[s.rk] || {}, D = P.descanso || {}, T = P.tabla, RK = P.rangos || {}, n = P.n_equipos;
+  const name = k => k === "h" ? g.home : g.away;
+  let h = `<div class="pv">`;
+  // contexto: descanso y partido anterior
+  const rest = k => { const x = D[k]; if (!x) return `<div class="lbl">Sin partido anterior</div>`;
+    return `<div class="big ${x.dias <= (us ? 1 : 3) ? "warn" : ""}">${x.dias}<small> ${x.dias === 1 ? "día" : "días"} de descanso</small></div>
+      <div class="lbl">Último: ${esc(x.s)} vs ${esc(x.rival)} · ${esc(CN(x.c))}</div>`; };
+  h += `<div class="card"><h4>Contexto</h4><div class="two2"><div><b>${esc(name(s.lk))}</b>${rest(s.lk)}</div><div><b>${esc(name(s.rk))}</b>${rest(s.rk)}</div></div>
+    <div class="lbl" style="margin-top:6px">${us ? "1 día = partidos en días seguidos (back-to-back)." : "3 días o menos: partido entre semana (copa o Europa) antes de este."}</div></div>`;
+  if (T && (T.h || T.a)) {
+    const tb = k => { const x = T[k]; return x ? `<div class="big">${x.pos}.º<small> de ${T.n}</small></div><div class="lbl">${us ? `${x.pts} victorias en ${x.pj}` : `${x.pts} pts en ${x.pj} · DG ${x.dg > 0 ? "+" : ""}${x.dg}`}</div>
+      ${!us && x.ga_rk <= 3 ? `<div class="lbl" style="color:var(--good)">${x.ga_rk}.º menos goleado</div>` : ""}` : `<div class="lbl">—</div>`; };
+    h += `<div class="card"><h4>Clasificación · ${esc(P.comp)}</h4><div class="two2"><div><b>${esc(name(s.lk))}</b>${tb(s.lk)}</div><div><b>${esc(name(s.rk))}</b>${tb(s.rk)}</div></div></div>`;
+  }
+  if (L.u5 || R.u5) {
+    const f5 = x => x && x.u5 ? `<div class="big">${x.u5_pts}<small> /${us ? x.u5.length + " victorias" : 3 * x.u5.length + " puntos"}</small></div>
+      <div class="form" style="justify-content:flex-start">${x.u5.map(m => `<i class="f${m.r}" title="${esc(m.s + " vs " + m.o)}">${m.r}</i>`).join("")}</div>` : "";
+    h += `<div class="card"><h4>Últimos 5 en ${esc(P.comp)}</h4><div class="two2"><div><b>${esc(name(s.lk))}</b>${f5(L)}</div><div><b>${esc(name(s.rk))}</b>${f5(R)}</div></div></div>`;
+  }
+  if ((P.datos || []).length) h += `<div class="card"><h4>El dato</h4><ul>${P.datos.map(x => `<li>${esc(x)}</li>`).join("")}</ul></div>`;
+  const lab = us ? PV_LAB_US : PV_LAB, ks = Object.keys(lab).filter(k => (L.sede || {})[k] != null || (R.sede || {})[k] != null);
+  if (ks.length) {
+    const role = k => k === "h" ? "en casa" : "fuera";
+    h += `<div class="card"><h4>Temporada · ${esc(P.comp)}</h4><div class="lbl" style="margin-bottom:6px">Medias por partido: ${esc(name(s.lk))} ${role(s.lk)} (${L.pj_sede || 0} partidos) · ${esc(name(s.rk))} ${role(s.rk)} (${R.pj_sede || 0} partidos). El puesto es el de la competición en todos sus partidos.</div>
+      <table>${ks.map(k => `<tr><td class="n">${n1((L.sede || {})[k])}${rkBadge((RK[k] || {})[s.lk], n, lab[k][1])}</td><td class="l">${lab[k][0]}</td><td class="n" style="text-align:left">${n1((R.sede || {})[k])}${rkBadge((RK[k] || {})[s.rk], n, lab[k][1])}</td></tr>`).join("")}</table></div>`;
+  }
+  if (!us && ((L.goleadores || []).length || (R.goleadores || []).length)) {
+    const gl = x => (x.goleadores || []).length ? x.goleadores.map(([p, k]) => `<div class="lbl" style="color:var(--ink)">${esc(p)} <b>${k}</b></div>`).join("") : `<div class="lbl">—</div>`;
+    h += `<div class="card"><h4>Goleadores · ${esc(P.comp)}</h4><div class="two2"><div><b>${esc(name(s.lk))}</b>${gl(L)}</div><div><b>${esc(name(s.rk))}</b>${gl(R)}</div></div></div>`;
+  }
+  h += `<div class="card"><h4>Lo que dice el modelo</h4>${general(g)}</div>`;
+  h += `<div class="src">Previa con datos de ESPN: solo partidos terminados antes de este encuentro. Es informativa: el pick no cambia por ella.</div></div>`;
+  return h;
+}
 const P = v => pc(v), F = v => n1(v), CN = c => (DATA.codes || {})[c] || c;
-const TABS_SOCCER = [["analisis", "Análisis", "pick"], ["xi", "Alineac.", "form"], ["general", "General", "chart"], ["goals", "Goles", "ball"], ["shots", "Tiros", "shot"], ["corners", "Córners", "flag"], ["cards", "Tarjetas", "card"], ["form", "Forma", "form"]];
-const TABS_US = [["analisis", "Análisis", "pick"], ["xi", "Alineac.", "form"], ["general", "General", "chart"], ["pts", "Puntos", "pts"], ["form", "Forma", "form"]];
+const TABS_SOCCER = [["previa", "Previa", "chart"], ["analisis", "Análisis", "pick"], ["xi", "Alineac.", "form"], ["general", "General", "chart"], ["goals", "Goles", "ball"], ["shots", "Tiros", "shot"], ["corners", "Córners", "flag"], ["cards", "Tarjetas", "card"], ["form", "Forma", "form"]];
+const TABS_US = [["previa", "Previa", "chart"], ["analisis", "Análisis", "pick"], ["xi", "Alineac.", "form"], ["general", "General", "chart"], ["pts", "Puntos", "pts"], ["form", "Forma", "form"]];
 function detailHTML(g) {
   const s = sides(g), st = g.st || {}, t = new Date(g.t);
   const when = t.toLocaleDateString("es", {weekday: "long", day: "numeric", month: "long"}) + " · " + hhmm(g.t) + (st.venue ? " · " + st.venue : "");
   const tabs = isUS(g) ? TABS_US : TABS_SOCCER;
-  if (!tabs.some(x => x[0] === S.tab)) S.tab = "analisis";
+  if (!tabs.some(x => x[0] === S.tab)) S.tab = "previa";
   let body;
-  if (S.tab === "analisis") body = analysis(g) || general(g);
+  if (S.tab === "previa") body = previaTab(g);
+  else if (S.tab === "analisis") body = analysis(g) || general(g);
   else if (S.tab === "general") body = general(g);
   else if (S.tab === "xi") body = lineupTab(g);
   else if (S.tab === "form") body = formTab(g);
@@ -503,7 +561,7 @@ function drawDetail() {
   const m = document.querySelector(`#list .match[data-i="${S.sel}"]`); if (m) m.classList.add("sel");
 }
 function openGame(i) {
-  S.sel = i; S.tab = "analisis";
+  S.sel = i; S.tab = "previa";
   if (!wide()) history.pushState({d: 1}, "", "#" + gkey(DATA.games[i]));
   else history.replaceState(null, "", "#" + gkey(DATA.games[i]));
   drawDetail();
