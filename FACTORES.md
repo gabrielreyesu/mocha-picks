@@ -55,6 +55,7 @@ Estados: ✅ en producción · 🟡 aporta al modelo / en sombra · ⚪ no concl
 | Copas nacionales con categoría del equipo + divisiones inferiores (v2) | fútbol | ✅ | Todas juntas +0,081 [+0,063; +0,099], ECE 0,014 (2.993 partidos) | `NUEVAS_LIGAS.md` |
 | Libertadores y Sudamericana con el modelo recalibrado | fútbol | ✅ | Recalibración sin fugas: ECE 0,016 / 0,025, mejora +0,060 / +0,067 frente a la referencia | `NUEVAS_LIGAS.md` |
 | Cuotas de The Odds API para copas y ligas nuevas | fútbol | ⏳ | Conectado; se activa con el secreto ODDS_API_KEY | `kalshi_intl/odds_api.py` |
+| Muchas casas, una por una (DraftKings, FanDuel, BetMGM, Betway, Novig, Fliff…; The Odds API) | todos | ⏳ | Se registran desde el 04/12/2026 y se muestran en Análisis; prueba pre-registrada con ≥ 300 partidos | `CASAS_RESEARCH.md` |
 | Eliminatorias con prórroga = empate a 90' (copas europeas y selecciones) | fútbol | ✅ | Revisado: 2% de partidos afectados; el modelo sigue pasando (ECE 0,028/0,030); etiquetas corregidas en aciertos y evaluación | `CORRECCION_90MIN.md` |
 | Suspensiones (rojas y 5.ª amarilla) frente a las casas | fútbol | ❌ | -0.0000 [-0.0003; +0.0003] en 5,477 partidos: el mercado ya las incorpora | `SUSPENSIONES_RESEARCH.md` |
 | Ponderar casas (por casa) frente a la mediana | NBA/NFL | ❌ | NBA -0.0011, NFL -0.0010 (IC con 0). Lo que importa es el momento: la cuota de cierre gana a la de apertura | `CASAS_RESEARCH.md` |

@@ -77,6 +77,18 @@ def analyze(g: dict, fiab: dict | None = None, comp_names: dict | None = None) -
                 out["puntos"].append(f"Probabilidad de {lado} según cada fuente: {lista}.")
                 if otros:
                     out["contra"].append(f"No todas coinciden: {', '.join(otros)} {'ve' if len(otros) == 1 else 'ven'} otro resultado como el más probable.")
+        # 1b) contraste de muchas casas (cuotas por casa, sin margen)
+        lib = [(b, v[idx]) for b, v in (g.get("libros") or []) if idx is not None and len(v) > idx and v[idx] is not None]
+        if len(lib) >= 3:
+            lo_b, hi_b = min(lib, key=lambda x: x[1]), max(lib, key=lambda x: x[1])
+            n_lib = len(g["libros"])
+            fav_n = sum(max(range(len(v)), key=lambda i: v[i]) == idx for _, v in g["libros"])
+            cuantas = "todas" if fav_n == n_lib else ("ninguna" if fav_n == 0 else f"{fav_n} de {n_lib}")
+            txt = (f"Contraste de {len(lib)} casas: dan a {lado} entre {pc(lo_b[1])} ({lo_b[0]}) y {pc(hi_b[1])} ({hi_b[0]}); "
+                   f"{cuantas} {'lo ve' if cuantas == 'ninguna' else 'lo ven'} como lo más probable.")
+            (out["puntos"] if fav_n * 2 > n_lib else out["contra"]).append(txt)
+            if hi_b[1] - lo_b[1] >= 0.08:
+                out["contra"].append(f"Las casas no se ponen de acuerdo: {round(100 * (hi_b[1] - lo_b[1]))} puntos de diferencia entre la más alta y la más baja.")
         # 2) fiabilidad histórica del tramo
         dep = {"nba": "NBA", "nfl": "NFL"}.get(g["sport"])
         if dep and prob is not None and dep in fiab:

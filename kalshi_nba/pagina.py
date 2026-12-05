@@ -421,7 +421,16 @@ def collect(now=None, score_getter=None) -> dict:
         players = json.loads((P / "jugadores.json").read_text(encoding="utf-8")).get("picks", [])
     except (OSError, ValueError):
         players = []
+    try:                                                  # cuotas por casa (The Odds API) para el contraste de casas
+        from kalshi_external.casas_libro import latest as _libros
+        libros_df = pd.read_csv(P / "casas_por_casa.csv")
+    except (OSError, ValueError, ImportError):
+        libros_df = None
     for g in games:
+        try:
+            g["libros"] = _libros(g["home"], g["away"], g["t"], {g["sport"], g.get("code")}, df=libros_df) if libros_df is not None else []
+        except Exception:  # noqa: BLE001 - sin contraste, la página sigue
+            g["libros"] = []
         g["hlogo"], g["alogo"] = logos.team(g["sport"], g["home"]), logos.team(g["sport"], g["away"])
         g["clogo"] = logos.comp(g["sport"], g.get("code"))
         g["st"] = stats.get(f"{g['sport']}:{g['id']}")
