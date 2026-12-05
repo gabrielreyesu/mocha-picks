@@ -348,7 +348,7 @@ def build(games: list, events: dict) -> dict:
                 from .lineas import deltas_actuales, lineas_partido
                 if "lineas" not in DELTAS:                # una vez por ejecución
                     DELTAS["lineas"] = deltas_actuales(rows[pool], now)
-                p["lineas"] = lineas_partido(p.get("exp") or {}, code=code, deltas=DELTAS["lineas"])
+                p["lineas"] = lineas_partido(p.get("exp") or {}, code=code, deltas=DELTAS["lineas"], t=g["t"])
             except Exception as ex:  # noqa: BLE001
                 print("AVISO líneas:", g.get("id"), type(ex).__name__, ex)
         p["venue"] = (ev or {}).get("venue")
