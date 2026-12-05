@@ -3801,3 +3801,38 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-05,liga,401875523,Goles,Más de 2.5,0.6201,modelo,1
 2026-12-05,liga,401875523,Goles (línea segura),Más de 1.5,0.8493,modelo,1
 2026-12-05,liga,401875523,Ambos anotan,Sí,0.6414,modelo,0
+2026-12-05,liga,401885377,Ganador,FC Porto,0.6932,casas + modelo,0
+2026-12-05,liga,401885377,Doble oportunidad,FC Porto o empate,0.9031,casas + modelo,1
+2026-12-05,liga,401885377,Goles,Menos de 2.5,0.5619,casas + modelo,0
+2026-12-05,liga,401885377,Goles (línea segura),Más de 1.5,0.7601,modelo,1
+2026-12-05,liga,401885377,Ambos anotan,Sí,0.5272,modelo,1
+2026-12-05,liga,401899515,Ganador,Benevento,0.4494,casas + modelo,0
+2026-12-05,liga,401899515,Doble oportunidad,Benevento o empate,0.7288,casas + modelo,0
+2026-12-05,liga,401899515,Goles,Más de 2.5,0.5209,casas + modelo,1
+2026-12-05,liga,401899515,Goles (línea segura),Más de 1.5,0.7322,modelo,1
+2026-12-05,liga,401899515,Ambos anotan,No,0.5048,modelo,0
+2026-12-05,liga,401875527,Ganador,PSV Eindhoven,0.4744,casas + modelo,1
+2026-12-05,liga,401875527,Doble oportunidad,AZ Alkmaar o PSV Eindhoven (no empate),0.7771,casas + modelo,1
+2026-12-05,liga,401875527,Goles,Más de 2.5,0.5696,modelo,1
+2026-12-05,liga,401875527,Goles (línea segura),Más de 1.5,0.8336,modelo,1
+2026-12-05,liga,401875527,Ambos anotan,Sí,0.5918,modelo,1
+2026-12-05,liga,401885036,Ganador,Hertha Berlin,0.4881,casas + modelo,0
+2026-12-05,liga,401885036,Doble oportunidad,Hannover 96 o Hertha Berlin (no empate),0.7523,casas + modelo,0
+2026-12-05,liga,401885036,Goles,Más de 2.5,0.6058,casas + modelo,1
+2026-12-05,liga,401885036,Goles (línea segura),Más de 1.5,0.7629,modelo,1
+2026-12-05,liga,401885036,Ambos anotan,Sí,0.5988,modelo,1
+2026-12-05,liga,559610,Ganador,Strasbourg,0.4704,Kalshi + modelo,0
+2026-12-05,liga,559610,Doble oportunidad,Strasbourg o empate,0.7532,Kalshi + modelo,0
+2026-12-05,liga,559610,Goles,Menos de 2.5,0.5015,modelo,1
+2026-12-05,liga,559610,Goles (línea segura),Más de 1.5,0.749,modelo,1
+2026-12-05,liga,559610,Ambos anotan,Sí,0.5312,modelo,0
+2026-12-05,liga,558508,Ganador,Napoli,0.7602,Kalshi + modelo,0
+2026-12-05,liga,558508,Doble oportunidad,Napoli o empate,0.9165,Kalshi + modelo,0
+2026-12-05,liga,558508,Goles,Menos de 2.5,0.5069,modelo,1
+2026-12-05,liga,558508,Goles (línea segura),Más de 1.5,0.7485,modelo,0
+2026-12-05,liga,558508,Ambos anotan,Sí,0.5143,modelo,0
+2026-12-05,liga,401876674,Ganador,Saint-Étienne,0.5601,casas + modelo,0
+2026-12-05,liga,401876674,Doble oportunidad,Saint-Étienne o empate,0.8111,casas + modelo,1
+2026-12-05,liga,401876674,Goles,Menos de 2.5,0.5267,casas + modelo,1
+2026-12-05,liga,401876674,Goles (línea segura),Más de 1.5,0.7852,modelo,0
+2026-12-05,liga,401876674,Ambos anotan,Sí,0.5339,modelo,0
