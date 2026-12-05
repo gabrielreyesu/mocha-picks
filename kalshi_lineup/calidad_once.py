@@ -5,6 +5,7 @@ python -m kalshi_lineup.calidad_once  -> reports/calidad_once.json
 from __future__ import annotations
 
 import json
+import sys
 from collections import defaultdict, deque
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -132,6 +133,10 @@ def main():
                      **{f"ece_{k}": round(ece_top(P(x, k), y), 4) for k in keys},
                      **{f"brier_{k}": round(_brier(P(x, k), y), 4) for k in keys},
                      **{f"acierto_{k}": round(float((P(x, k).argmax(1) == y).mean()), 4) for k in keys}}
+    if "--por-liga" in sys.argv:              # DESGLOSE_LIGAS.md: mismas predicciones, agrupadas por liga
+        from kalshi_lineup.desglose import por_liga
+        yy = oos["y"].to_numpy(); cf = (oos["temporada"] > DEV[1]).to_numpy(); dv = (oos["temporada"] >= DEV[0]).to_numpy() & ~cf
+        res["por_liga"] = por_liga(_ll(P(oos, "t"), yy), _ll(P(oos, "v"), yy), oos["date"], oos["code"], dv, cf)
     c = res["confirmacion"]
     pasa = c["mejora_tiros_mas_q_vs_tiros"]["ic95_inf"] > 0 and c["ece_v"] <= c["ece_t"] + 0.005
     conf = oos[oos["temporada"] > DEV[1]].reset_index(drop=True)

@@ -66,9 +66,9 @@ def report(now=None) -> tuple[str, list]:
         if "s_H" in sn:
             sn = sn[sn["s_H"].notna() & (pd.to_datetime(sn["snapshot_utc"], utc=True) < pd.to_datetime(sn["kickoff_utc"], utc=True))]
             done = sn[pd.to_datetime(sn["kickoff_utc"], utc=True) < now]["event_id"].nunique()
-            L += ["", f"## Sombra de tiros (fútbol): {done} partidos ya jugados con sombra (objetivo 300)"]
-            if done >= 300:
-                alerts.append("Sombra de tiros: ya hay 300 partidos jugados → evaluarla (TIROS_RESEARCH.md) y pedir autorización si mejora")
+            L += ["", f"## Sombra de tiros (fútbol): {done} partidos ya jugados con sombra (1.ª evaluación con 399: aún sin IC95% > 0; la siguiente, con 800)"]
+            if done >= 800:
+                alerts.append("Sombra de tiros: 800 partidos jugados → segunda y última evaluación (TIROS_RESEARCH.md, python -m kalshi_intl.sombra_tiros)")
     s5 = P / "soccer_tiros_shadow.csv"
     if s5.exists():
         sh = pd.read_csv(s5, dtype={"match_id": str})

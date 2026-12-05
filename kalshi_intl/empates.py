@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import json
+import sys
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
@@ -71,6 +72,10 @@ def main():
     res["por_liga"] = {c: {"n": int(len(x)), "empate_real": round(float((x["y"] == 1).mean()), 4),
                            "empate_modelo": round(float(x["p_D"].mean()), 4),
                            "delta": round(fit_delta(P(x, "p"), x["y"].to_numpy()), 3)} for c, x in ev.groupby("code")}
+    if "--por-liga" in sys.argv:              # DESGLOSE_LIGAS.md: mismas predicciones, agrupadas por liga
+        from kalshi_lineup.desglose import por_liga
+        yy = ev["y"].to_numpy(); cf = (ev["temporada"] > DEV[1]).to_numpy(); dv = (ev["temporada"] >= DEV[0]).to_numpy() & ~cf
+        res["por_liga_regla"] = por_liga(_ll(P(ev, "p"), yy), _ll(P(ev, "a"), yy), ev["date"], ev["code"], dv, cf)
     c = res["confirmacion"]
     res["veredicto"] = "PASA_SOLO_SOMBRA" if c["mejora"]["ic95_inf"] > 0 and c["ece_ajuste"] <= c["ece_base"] + 0.005 else "NO_PASA"
     # descriptivo: casas de las 5 grandes

@@ -3,11 +3,12 @@
 Por árbitro, con partidos ANTERIORES: media encogida (k = 25) de (más de 2,5 real − prob. casas) y de
 (gana local real − prob. casas local). Prueba: logit(casas) + tendencia, walk-forward por temporada (prueba ≥ 2021/22;
 confirmación ≥ 2024/25). Éxito: IC95% > 0 en confirmación.
-  python -m kalshi_lineup.referees_soccer
+  python -m kalshi_lineup.referees_soccer [--por-liga]
 """
 from __future__ import annotations
 
 import json
+import sys
 from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -82,6 +83,10 @@ def main():
         res[name] = {"desarrollo": paired_bootstrap(logloss(a[dv]["p"], a[dv][y]), logloss(b[dv]["p"], b[dv][y]), a[dv]["date"]),
                      "confirmacion": {"n": int(hd.sum()), **paired_bootstrap(logloss(a[hd]["p"], a[hd][y]), logloss(b[hd]["p"], b[hd][y]), a[hd]["date"])}}
         res[name]["veredicto"] = "SUPERA_CRITERIO" if res[name]["confirmacion"]["ic95_inf"] > 0 else "NO_SUPERA_CRITERIO"
+        if "--por-liga" in sys.argv:          # DESGLOSE_LIGAS.md (mismas predicciones, solo se agrupa por competición)
+            from kalshi_lineup.desglose import por_liga
+            res[name]["por_liga"] = por_liga(logloss(a["p"], a[y]), logloss(b["p"], b[y]), a["date"], a["code"],
+                                             dv.to_numpy(), hd.to_numpy())
     print(json.dumps(res, indent=1, ensure_ascii=False))
 
 
