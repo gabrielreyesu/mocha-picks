@@ -3771,3 +3771,33 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-05,liga,401899512,Goles,Menos de 2.5,0.5262,casas + modelo,1
 2026-12-05,liga,401899512,Goles (línea segura),Más de 1.5,0.7459,modelo,1
 2026-12-05,liga,401899512,Ambos anotan,Sí,0.5361,modelo,1
+2026-12-05,liga,558501,Ganador,Inter,0.7118,Kalshi + casas + modelo,0
+2026-12-05,liga,558501,Doble oportunidad,Inter o empate,0.8737,Kalshi + casas + modelo,1
+2026-12-05,liga,558501,Goles,Más de 2.5,0.5709,modelo,1
+2026-12-05,liga,558501,Goles (línea segura),Más de 1.5,0.7883,modelo,1
+2026-12-05,liga,558501,Ambos anotan,Sí,0.564,modelo,1
+2026-12-05,club,401933789,Ganador,Leicester City,0.8848,casas + modelo,1
+2026-12-05,club,401933789,Doble oportunidad,Leicester City o empate,0.9613,casas + modelo,1
+2026-12-05,club,401933789,Goles,Más de 2.5,0.8013,modelo,1
+2026-12-05,club,401933789,Goles (línea segura),Más de 1.5,0.9148,modelo,1
+2026-12-05,club,401933789,Ambos anotan,Sí,0.5408,modelo,0
+2026-12-05,liga,564776,Ganador,Villarreal,0.4977,Kalshi + casas + modelo,1
+2026-12-05,liga,564776,Doble oportunidad,Villarreal o Sociedad (no empate),0.7728,Kalshi + casas + modelo,1
+2026-12-05,liga,564776,Goles,Más de 2.5,0.596,modelo,1
+2026-12-05,liga,564776,Goles (línea segura),Más de 1.5,0.8119,modelo,1
+2026-12-05,liga,564776,Ambos anotan,Sí,0.5785,modelo,1
+2026-12-05,liga,401878315,Ganador,Heart of Midlothian,0.6302,casas + modelo,1
+2026-12-05,liga,401878315,Doble oportunidad,Heart of Midlothian o empate,0.8306,casas + modelo,1
+2026-12-05,liga,401878315,Goles,Más de 2.5,0.5888,casas + modelo,1
+2026-12-05,liga,401878315,Goles (línea segura),Más de 1.5,0.8587,modelo,1
+2026-12-05,liga,401878315,Ambos anotan,Sí,0.5915,modelo,0
+2026-12-05,liga,401882294,Ganador,FC Andorra,0.4738,casas + modelo,1
+2026-12-05,liga,401882294,Doble oportunidad,FC Andorra o Real Oviedo (no empate),0.7372,casas + modelo,1
+2026-12-05,liga,401882294,Goles,Menos de 2.5,0.5414,casas + modelo,1
+2026-12-05,liga,401882294,Goles (línea segura),Más de 1.5,0.8116,modelo,0
+2026-12-05,liga,401882294,Ambos anotan,Sí,0.5884,modelo,0
+2026-12-05,liga,401875523,Ganador,NEC Nijmegen,0.4738,casas + modelo,1
+2026-12-05,liga,401875523,Doble oportunidad,Sparta Rotterdam o NEC Nijmegen (no empate),0.7759,casas + modelo,1
+2026-12-05,liga,401875523,Goles,Más de 2.5,0.6201,modelo,1
+2026-12-05,liga,401875523,Goles (línea segura),Más de 1.5,0.8493,modelo,1
+2026-12-05,liga,401875523,Ambos anotan,Sí,0.6414,modelo,0
