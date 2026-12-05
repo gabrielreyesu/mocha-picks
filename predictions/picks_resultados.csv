@@ -3866,3 +3866,10 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-05,liga,401875526,Goles,Más de 2.5,0.5639,casas + modelo,0
 2026-12-05,liga,401875526,Goles (línea segura),Más de 1.5,0.7756,modelo,0
 2026-12-05,liga,401875526,Ambos anotan,Sí,0.5858,modelo,0
+2026-12-05,club,401933791,Ganador,Barrow,0.5127,casas + modelo,0
+2026-12-05,club,401933791,Doble oportunidad,Barrow o empate,0.7587,casas + modelo,1
+2026-12-05,liga,401885382,Ganador,Braga,0.6425,casas + modelo,1
+2026-12-05,liga,401885382,Doble oportunidad,Braga o empate,0.8595,casas + modelo,1
+2026-12-05,liga,401885382,Goles,Más de 2.5,0.5351,casas + modelo,1
+2026-12-05,liga,401885382,Goles (línea segura),Más de 1.5,0.6901,modelo,1
+2026-12-05,liga,401885382,Ambos anotan,No,0.5305,modelo,0
