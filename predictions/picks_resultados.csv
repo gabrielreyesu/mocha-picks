@@ -3506,3 +3506,7 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-04,liga,401885376,Goles,Más de 2.5,0.712,modelo,1
 2026-12-04,liga,401885376,Goles (línea segura),Más de 1.5,0.8798,modelo,1
 2026-12-04,liga,401885376,Ambos anotan,No,0.5683,modelo,0
+2026-12-04,nba,401909450,Ganador,Philadelphia 76ers,0.5201,Kalshi + casas + modelo,0
+2026-12-04,nba,401909450,Hándicap,Philadelphia 76ers gana por más de 1.5,0.5,casas,0
+2026-12-04,nba,401909450,Total de puntos,Más de 226.5,0.5,casas,0
+2026-12-04,nba,401909450,Puntos (línea segura),Más de 212.5,0.7829,casas,0
