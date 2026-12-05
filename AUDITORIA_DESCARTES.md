@@ -47,6 +47,10 @@ por las demás. Se repetirán con el desglose por liga (o competición) antes de
 
 Mientras tanto, su estado ❌ es **provisional**.
 
+**Hecho el 04/12/2026** (`DESGLOSE_LIGAS.md`, PR #150): 8 quedan ❌ firmes. La **posesión** pasa a ⚪ solo en la
+**Bundesliga** (+0,0015 [+0,0002; +0,0026]), con sombra prospectiva propuesta. El Elo por liga queda firme por la regla,
+pero con LaLiga, Ligue 1 y Serie A positivas en las dos etapas (prueba nueva propuesta en `IDEAS.md`).
+
 Para no buscar efectos al azar en muchas ligas, el desglose se juzga con una regla fija:
 - una liga solo «aporta» si su IC95% es > 0 en confirmación **y** ya era positiva en desarrollo;
 - si ninguna lo cumple, el ❌ queda firme.

@@ -38,7 +38,8 @@ por liga o competición. Si no, ⚪ y se vuelve a probar (`AUDITORIA_DESCARTES.m
 | Factor | Deporte | Estado | Resultado | Dónde |
 |---|---|---|---|---|
 | Localía | todos | ✅ | En los modelos base | motores |
-| Sede neutral inferida | selecciones | ⚪ | Pocos partidos; repetir tras torneos | `research/intl-neutral-venues` |
+| Sede real (ESPN no marca el campo neutral; se deduce del país de la sede) | selecciones | 🟡 | +0,0050 [+0,0001; +0,0097]; brecha −7,5%. Pendiente de autorización para producción | `SEDE_RESEARCH.md` |
+| Sede real | copas europeas | ⚪ | +0,0017 [−0,0020; +0,0052]: solo cambia el 4% de partidos; repetir con más finales | `SEDE_RESEARCH.md` |
 | Qué se juega cada equipo (clasificación) | ligas | ⚪ | +0,0003, no significativo; aviso informativo | `STAKES_RESEARCH.md` |
 | Qué se juega cada equipo | Nations League | ❌ | Sin efecto | `STAKES_RESEARCH.md` |
 | Racha / forma reciente | todos | ✅/❌ | En el modelo base; variantes extra solo ayudan en NCAA y selecciones | `reports/variables_extra*.txt` |
@@ -57,15 +58,16 @@ por liga o competición. Si no, ⚪ y se vuelve a probar (`AUDITORIA_DESCARTES.m
 | Copas nacionales con categoría del equipo + divisiones inferiores (v2) | fútbol | ✅ | Todas juntas +0,081 [+0,063; +0,099], ECE 0,014 (2.993 partidos) | `NUEVAS_LIGAS.md` |
 | Libertadores y Sudamericana con el modelo recalibrado | fútbol | ✅ | Recalibración sin fugas: ECE 0,016 / 0,025, mejora +0,060 / +0,067 frente a la referencia | `NUEVAS_LIGAS.md` |
 | Cuotas de The Odds API para copas y ligas nuevas | fútbol | ⏳ | Conectado; se activa con el secreto ODDS_API_KEY | `kalshi_intl/odds_api.py` |
+| Muchas casas, una por una (DraftKings, FanDuel, BetMGM, Betway, Novig, Fliff…; The Odds API) | todos | ⏳ | Se registran desde el 04/12/2026 y se muestran en Análisis; prueba pre-registrada con ≥ 300 partidos | `CASAS_RESEARCH.md` |
 | Eliminatorias con prórroga = empate a 90' (copas europeas y selecciones) | fútbol | ✅ | Revisado: 2% de partidos afectados; el modelo sigue pasando (ECE 0,028/0,030); etiquetas corregidas en aciertos y evaluación | `CORRECCION_90MIN.md` |
 | Suspensiones (rojas y 5.ª amarilla) frente a las casas | fútbol | ❌ | -0.0000 [-0.0003; +0.0003] en 5,477 partidos: el mercado ya las incorpora | `SUSPENSIONES_RESEARCH.md` |
 | Ponderar casas (por casa) frente a la mediana | NBA/NFL | ⚪ | NBA -0.0011, NFL -0.0010 (IC con 0). Lo que importa es el momento: la cuota de cierre gana a la de apertura — **Auditoría 04/12: no concluyente** (NBA ❌ se mantiene; NFL ⚪: [−0,0047; +0,0024]) | `CASAS_RESEARCH.md` |
 | Precios tomados justo antes del partido (flujo prepartido) | todos | ⏳ | Activado: foto cada 30 min en las 2,5 h previas; se medirá frente a la foto diaria | `.github/workflows/prepartido.yml` |
 | Eficiencia ofensiva/defensiva y ritmo (box score) en el modelo | NBA | ❌ | Confirmación +0.0005 [-0.0001; +0.0012]: el Elo y la forma ya lo recogen | `EFICIENCIA_RESEARCH.md` |
-| Tiros y tiros a puerta (promedio exponencial) en el modelo | fútbol | 🟡 sombra | Confirmación +0.0050 [+0.0037; +0.0062] en 17,254 partidos; brecha con las casas −18%; frente al mercado no aporta | `TIROS_RESEARCH.md` |
+| Tiros y tiros a puerta (promedio exponencial) en el modelo | fútbol | 🟡 sombra | Confirmación +0.0050 [+0.0037; +0.0062] en 17,254 partidos; brecha con las casas −18%; frente al mercado no aporta. Sombra prospectiva (399 partidos): +0,0069 [−0,0019; +0,0134], brecha −20%, aún sin IC95% > 0; siguiente evaluación con 800 | `TIROS_RESEARCH.md` |
 | Tiros y tiros a puerta en el modelo de las 5 grandes (`kalshi_soccer`) | fútbol | 🟡 sombra | Confirmación +0,0067 [+0,0030; +0,0104] en 4.052 partidos; brecha con las casas −30%; frente al mercado no aporta | `TIROS5_RESEARCH.md` |
 | Córners, faltas, tarjetas y goles al descanso en el modelo de las 5 grandes (encima de los tiros) | fútbol | ❌ | Confirmación +0,0006 [−0,0008; +0,0019]; solas +0,0047 [+0,0016; +0,0077] pero repiten lo que dicen los tiros; brecha 0,0158 → 0,0153; frente a casas nada | `ESTADISTICAS_RESEARCH.md` |
-| Posesión y pases que acaban en tiro (ESPN) en el modelo de las 5 grandes (encima de los tiros) | fútbol | ❌ | Confirmación −0,0000 [−0,0007; +0,0007]; solas +0,0063 [+0,0032; +0,0091] pero miden lo mismo que los tiros; brecha 0,0158 sin cambio; frente a casas nada | `POSESION_RESEARCH.md` |
+| Posesión y pases que acaban en tiro (ESPN) en el modelo de las 5 grandes (encima de los tiros) | fútbol | ❌ (⚪ Bundesliga) | Confirmación −0,0000 [−0,0007; +0,0007]; solas +0,0063 [+0,0032; +0,0091] pero miden lo mismo que los tiros; brecha 0,0158 sin cambio; frente a casas nada | `POSESION_RESEARCH.md` Desglose por liga: la Bundesliga cumple la regla (+0,0015 [+0,0002; +0,0026]); sombra solo allí (DESGLOSE_LIGAS.md) |
 | Calidad del once (valoración de cada titular por el residuo del Elo de su equipo) en las 5 grandes | fútbol | ❌ | Confirmación −0,0002 [−0,0007; +0,0004] encima de los tiros; calidad absoluta +0,0001; frente a casas nada; con solo resultados la valoración individual es ruido | `CALIDAD_ONCE_RESEARCH.md` |
 | Escala logit de Poisson/DC para los favoritos claros (5 grandes) | fútbol | ❌ | El modelo se queda corto con favoritos de >75% (0,774 frente a 0,802 de las casas y 0,848 real), pero no es por la escala: −0,0001 [−0,0003; +0,0001]; es falta de información | `EXTREMOS_RESEARCH.md` |
 | Recalibración sin fugas del modelo en copas europeas | fútbol | ✅ propuesto | Confirmación +0,0025 [+0,0004; +0,0044], ECE 0,039 → 0,026, brecha −9% (en desarrollo −0,0002); activación propuesta en PR con autorización del dueño (04/12/2026) | `RECALIBRAR_INTL_RESEARCH.md` |
@@ -81,3 +83,4 @@ por liga o competición. Si no, ⚪ y se vuelve a probar (`AUDITORIA_DESCARTES.m
 | Probabilidades de líneas de córners (mismo método) | fútbol | ❌ | Confirmación −0,0040 [−0,0057; −0,0023] frente a la media de la liga: los promedios de los equipos no predicen mejor; no se muestran | `LINEAS_RESEARCH.md` |
 | Líneas de remates: calibrador reciente + nivel de cada liga (365 días) | fútbol | ✅ página | Segunda prueba, confirmación 2025/26+: +0,0015 [+0,0001; +0,0028] frente al calibrador anterior, ECE 0,041 → 0,026 | `LINEAS_RESEARCH.md` |
 | Líneas de remates a puerta: mismo ajuste | fútbol | ⚪ | +0,0011 [−0,0003; +0,0027]; aviso: desde 2025/26 ya no bate a la media de la liga, a revisar — **Auditoría 04/12: no concluyente** (extremo superior +0,0027) | `LINEAS_RESEARCH.md` |
+| Hándicap y total NBA/NFL: distribución empírica del error en vez de la normal | NBA/NFL | ❌ | Confirmación (2022+): NBA −0,0001 / −0,0002, NFL +0,0001 / −0,0008, todos con IC95% que incluye 0; la normal actual está bien calibrada (ECE 0,003–0,021) | `ALTLINES_RESEARCH.md` |

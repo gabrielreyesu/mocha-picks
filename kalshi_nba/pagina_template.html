@@ -193,7 +193,7 @@ dl{display:grid;grid-template-columns:auto 1fr;gap:4px 10px;font-size:13px;margi
 .an{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:12px 14px;margin-top:10px}
 .an h3{margin:0 0 4px;font-size:15px;display:flex;align-items:center;gap:6px}.an .tl{font-weight:700;margin-bottom:6px}
 .an ul{margin:4px 0 8px;padding-left:18px}.an li{margin:4px 0;font-size:14px;line-height:1.4}.an .k{font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.05em;margin-top:8px}
-.an .k.g{color:var(--good)}.an .k.w{color:var(--mid)}.an .k.m{color:var(--muted)}
+.tw{overflow-x:auto}.an .k.g{color:var(--good)}.an .k.w{color:var(--mid)}.an .k.m{color:var(--muted)}
 .an .ap{margin:4px 0 0;font-size:14px;line-height:1.5;color:var(--ink)}
 .an details summary{cursor:pointer;color:var(--away);font-weight:700;font-size:13px;margin-top:6px}
 .pitch{position:relative;background:repeating-linear-gradient(180deg,#0b2a19 0 34px,#0d311d 34px 68px);border:1px solid var(--line);border-radius:16px;padding:10px 4px;margin-top:10px;overflow:hidden}
@@ -355,6 +355,17 @@ function scorers(g) {
   const col = k => ev.filter(e => e.t === k).map(e => e.k === "g" ? `⚽ ${esc(e.p)} ${esc(e.m)}${e.pen ? " (p)" : ""}${e.og ? " (pp)" : ""}` : `<span class="rc">▮ ${esc(e.p)} ${esc(e.m)}</span>`).join("<br>");
   return `<div class="scorers"><div>${col(s.lk)}</div><div>${col(s.rk)}</div></div>`;
 }
+function librosHTML(g) {
+  const L = g.libros || []; if (L.length < 2) return "";
+  const three = L[0][1].length === 3, hd = three ? [g.home, "Empate", g.away] : [g.home, g.away];
+  const pct = v => v == null ? "—" : `${Math.round(100 * v)}%`;
+  const mx = hd.map((_, i) => Math.max(...L.map(x => x[1][i]))), mn = hd.map((_, i) => Math.min(...L.map(x => x[1][i])));
+  const row = x => `<tr><td>${esc(x[0])}</td>${x[1].map((v, i) => `<td style="text-align:right${v === mx[i] && mx[i] !== mn[i] ? ";color:var(--good);font-weight:700" : ""}">${pct(v)}</td>`).join("")}</tr>`;
+  return `<div class="k m" style="margin-top:12px">Contraste de casas (${L.length}, sin margen)</div>
+    <div class="tw"><table style="width:100%;font-size:13px;border-collapse:collapse"><tr><th style="text-align:left">Casa</th>${hd.map(h => `<th style="text-align:right">${esc(h)}</th>`).join("")}</tr>
+    ${L.map(row).join("")}</table></div>
+    <div class="src">En verde, la casa que más probabilidad da a cada resultado. Última cuota de cada casa antes del inicio (The Odds API).</div>`;
+}
 function analysis(g) {
   const a = g.an; if (!a) return "";
   const ul = l => `<ul>${l.map(x => `<li>${esc(x)}</li>`).join("")}</ul>`;
@@ -362,6 +373,7 @@ function analysis(g) {
     ${a.puntos.length ? `<div class="k g">Por qué</div>${ul(a.puntos)}` : ""}
     ${a.contra.length ? `<div class="k w">A tener en cuenta</div>${ul(a.contra)}` : ""}
     ${(a.secciones || []).map(x => `<div class="k m" style="margin-top:12px">${esc(x.t)}</div><p class="ap">${esc(x.x)}</p>`).join("")}
+    ${librosHTML(g)}
     <div class="src" style="margin-top:6px">Texto generado a partir de nuestros datos. No es una recomendación de apuesta.</div></section>`;
 }
 // ---- alineaciones ----
@@ -469,6 +481,17 @@ function formList(g, k) {
   return `<div class="games">${f.map(x => `<div class="gl"><i class="f${x.r}" style="font-style:normal;width:20px;height:20px;border-radius:5px;display:grid;place-items:center;font-size:10px;font-weight:800;color:#04110a">${x.r}</i>
     <div style="min-width:0"><div class="o">${x.ha === "L" ? "vs" : x.ha === "V" ? "en" : "vs"} ${esc(x.o)}</div><div class="m">${esc(x.d)} · ${esc(CN(x.c))}${x.ha === "N" ? " · neutral" : ""}</div></div><b>${esc(x.s)}</b></div>`).join("")}</div>`;
 }
+function histCard(g) {
+  const H = (g.st || {}).hist; if (!H || !H.n) return "";
+  const us = isUS(g), c = H.casa || {};
+  const ult = (H.ult || []).map(x => `<div class="gl"><span></span><div><div class="o">${x.loc ? esc(g.home) + " en casa" : esc(g.home) + " de visita"}</div><div class="m">${esc(x.d)} · ${esc(CN(x.c))}</div></div><b>${esc(x.s)}</b></div>`).join("");
+  return `<div class="card"><h4>Historial desde ${H.desde} · todas las competiciones</h4>
+    <div class="two2" style="grid-template-columns:${us ? "1fr 1fr" : "1fr auto 1fr"}"><div><b>${esc(g.home)}</b><div class="big">${H.w}<small> ${H.w === 1 ? "victoria" : "victorias"}</small></div></div>
+    ${us ? "" : `<div><b>Empates</b><div class="big">${H.d}</div></div>`}<div><b>${esc(g.away)}</b><div class="big">${H.l}<small> ${H.l === 1 ? "victoria" : "victorias"}</small></div></div></div>
+    <div class="lbl" style="margin-top:6px">${H.n} ${H.n === 1 ? "partido" : "partidos"} · media ${n1(H.gf)}-${n1(H.ga)}${c.n ? ` · ${esc(g.home)} como local: ${c.w} de ${c.n} ganados` : ""}${H.max && H.n >= 3 ? ` · mayor diferencia ${esc(H.max.s)} (${esc(H.max.d.slice(0, 4))})` : ""}</div>
+    <div class="games" style="margin-top:6px">${ult}</div>
+    ${us ? "" : `<div class="lbl">Prórroga y penales cuentan como empate.</div>`}</div>`;
+}
 function formTab(g) {
   const s = sides(g), st = g.st || {}, h2h = st.h2h || [];
   let h = `<div class="two"><div><div class="sec"><span class="sm">${badge(s.L, s.Lg)}</span>${esc(s.L)}</div>${formList(g, s.lk)}</div>
@@ -476,6 +499,7 @@ function formTab(g) {
   h += `<div class="sec">Enfrentamientos directos<span class="n">resultado de ${esc(g.home)}</span></div>`;
   h += h2h.length ? `<div class="games">${h2h.map(x => `<div class="gl"><span></span><div><div class="o">${x.ha === "L" ? esc(g.home) + " en casa" : x.ha === "V" ? esc(g.home) + " de visita" : "Sede neutral"}</div><div class="m">${esc(x.d)} · ${esc(CN(x.c))}</div></div><b>${esc(x.s)}</b></div>`).join("")}</div>`
     : `<div class="pre">Sin enfrentamientos en los datos recientes.</div>`;
+  h += histCard(g);
   const rec = st.rec;
   if (rec && (rec[0] || rec[1])) h += `<div class="pre">Récord de la temporada: ${esc(g.home)} ${esc(rec[0] || "—")} · ${esc(g.away)} ${esc(rec[1] || "—")}</div>`;
   return h;
@@ -629,6 +653,7 @@ function previaTab(g) {
       ${!us && x.ga_rk <= 3 ? `<div class="lbl" style="color:var(--good)">${x.ga_rk}.º menos goleado</div>` : ""}` : `<div class="lbl">—</div>`; };
     h += `<div class="card"><h4>Clasificación · ${esc(P.comp)}</h4><div class="two2"><div><b>${esc(name(s.lk))}</b>${tb(s.lk)}</div><div><b>${esc(name(s.rk))}</b>${tb(s.rk)}</div></div></div>`;
   }
+  h += histCard(g);
   if (L.u5 || R.u5) {
     const f5 = x => x && x.u5 ? `<div class="big">${x.u5_pts}<small> /${us ? x.u5.length + " victorias" : 3 * x.u5.length + " puntos"}</small></div>
       <div class="form" style="justify-content:flex-start">${x.u5.map(m => `<i class="f${m.r}" title="${esc(m.s + " vs " + m.o)}">${m.r}</i>`).join("")}</div>` : "";

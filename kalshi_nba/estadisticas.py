@@ -331,6 +331,10 @@ def build(games: list, events: dict) -> dict:
     rows = {k: team_rows(v) for k, v in events.items()}
     clubs, nat = soccer_codes()
     out = {}
+    try:                                                  # historial anterior: se conserva si falta la caché larga
+        old = json.loads(OUT.read_text(encoding="utf-8")).get("games", {})
+    except (OSError, ValueError):
+        old = {}
     now = pd.Timestamp.now(tz="UTC")
     for g in games:
         pool = POOL.get(g["sport"])
@@ -348,7 +352,7 @@ def build(games: list, events: dict) -> dict:
                 from .lineas import deltas_actuales, lineas_partido
                 if "lineas" not in DELTAS:                # una vez por ejecución
                     DELTAS["lineas"] = deltas_actuales(rows[pool], now)
-                p["lineas"] = lineas_partido(p.get("exp") or {}, code=code, deltas=DELTAS["lineas"])
+                p["lineas"] = lineas_partido(p.get("exp") or {}, code=code, deltas=DELTAS["lineas"], t=g["t"])
             except Exception as ex:  # noqa: BLE001
                 print("AVISO líneas:", g.get("id"), type(ex).__name__, ex)
         p["venue"] = (ev or {}).get("venue")
@@ -377,7 +381,15 @@ def build(games: list, events: dict) -> dict:
                         p["prev"]["rot"] = rot
         except Exception as ex:  # noqa: BLE001
             print("AVISO clave:", g.get("id"), type(ex).__name__, ex)
-        out[f"{g['sport']}:{g['id']}"] = p
+        key = f"{g['sport']}:{g['id']}"
+        try:                                              # historial largo de enfrentamientos (descriptivo)
+            from .historial import history, historial
+            p["hist"] = historial(history(pool), hid, aid, g["t"], soccer)
+        except Exception as ex:  # noqa: BLE001
+            print("AVISO historial:", g.get("id"), type(ex).__name__, ex)
+        if p.get("hist") is None and (old.get(key) or {}).get("hist") is not None:
+            p["hist"] = old[key]["hist"]
+        out[key] = p
     return out
 
 

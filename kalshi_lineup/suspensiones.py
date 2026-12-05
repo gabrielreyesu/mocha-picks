@@ -8,6 +8,7 @@ roja en su partido anterior de liga, o un jugador que llegó a la 5.ª (o 10.ª)
 from __future__ import annotations
 
 import json
+import sys
 from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -132,6 +133,12 @@ def main():
            "casas_recalibradas": round(float(ll(A, "q").mean()), 5), "casas_+_suspensiones": round(float(ll(B, "q").mean()), 5),
            "mejora_frente_a_casas": paired_bootstrap(ll(A, "q"), ll(B, "q"), A["date"]),
            "casas_crudas": round(float(ll(A, "mkt").mean()), 5)}
+    if "--por-liga" in sys.argv:              # DESGLOSE_LIGAS.md: mismas predicciones, agrupadas por liga
+        from kalshi_lineup.desglose import por_liga
+        conf = (A["date"] >= pd.Timestamp("2024-07-01")).to_numpy()
+        res["por_liga"] = por_liga(ll(A, "q"), ll(B, "q"), A["date"], A["code"], ~conf, conf)
+        res["periodos"] = {"desarrollo": [str(A["date"][~conf].min().date()), int((~conf).sum())],
+                           "confirmacion": [str(A["date"][conf].min().date()), int(conf.sum())]}
     # efecto descriptivo: ¿cuánto pesa una baja según el modelo con todo el periodo?
     from sklearn.linear_model import LogisticRegression
     full = LogisticRegression(C=10.0, max_iter=500).fit(_X(f, True), f["y"])
