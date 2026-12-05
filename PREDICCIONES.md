@@ -1,4 +1,4 @@
-# Mocha Picks — predicciones actualizadas 5 dic 2026 16:25 (hora Chicago)
+# Mocha Picks — predicciones actualizadas 5 dic 2026 17:22 (hora Chicago)
 
 📱 **Versión para el teléfono:** https://gabrielreyesu.github.io/mocha-picks/ (tarjetas, filtros por deporte y día, buscador).
 
@@ -20,9 +20,9 @@
 | sáb 5 dic 18:30 | Boston Celtics en Detroit Pistons | Detroit Pistons | 56% | 34% | 36% | 35% | 1.6 pts | 215 pts | 4 / 0 |
 | sáb 5 dic 21:00 | Memphis Grizzlies en Portland Trail Blazers | Portland Trail Blazers | 66% | 60% | 60% | 60% | 4.5 pts | 231 pts | 5 / 5 |
 | dom 6 dic 14:30 | Phoenix Suns en Houston Rockets | Houston Rockets | 71% | 78% | 78% | 77% | 6.7 pts | 230 pts | 0 / 2 |
-| dom 6 dic 16:00 | Milwaukee Bucks en Utah Jazz | Utah Jazz | 58% | 59% | 59% | 59% | 2.5 pts | 224 pts | 3 / 2 |
-| dom 6 dic 17:00 | Orlando Magic en Cleveland Cavaliers | Cleveland Cavaliers | 58% | 56% | 56% | 55% | 2.2 pts | 229 pts | 3 / 4 |
-| dom 6 dic 17:00 | Washington Wizards en New York Knicks | New York Knicks | 90% | 80% | 80% | 80% | 16.0 pts | 220 pts | 1 / 4 |
+| dom 6 dic 16:00 | Milwaukee Bucks en Utah Jazz | Utah Jazz | 58% | 58% | 58% | 59% | 2.5 pts | 224 pts | 3 / 2 |
+| dom 6 dic 17:00 | Orlando Magic en Cleveland Cavaliers | Cleveland Cavaliers | 58% | 54% | 52% | 55% | 2.2 pts | 229 pts | 3 / 4 |
+| dom 6 dic 17:00 | Washington Wizards en New York Knicks | New York Knicks | 90% | 82% | 82% | 82% | 16.0 pts | 220 pts | 1 / 4 |
 | dom 6 dic 18:00 | LA Clippers en Minnesota Timberwolves | Minnesota Timberwolves | 81% | 74% | 74% | 71% | 10.8 pts | 225 pts | 4 / 3 |
 | dom 6 dic 18:00 | Los Angeles Lakers en Oklahoma City Thunder | Oklahoma City Thunder | 53% | 44% | 44% | 45% | 0.9 pts | 229 pts | 5 / 0 |
 | dom 6 dic 20:00 | Sacramento Kings en Denver Nuggets | Denver Nuggets | 82% | 86% | 86% | 85% | 11.1 pts | 230 pts | 1 / 2 |
@@ -244,17 +244,17 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 
 | Hora (Chicago) | Competición | Partido | Mercado | Pick | Probabilidad | Confianza | Fuente | Kalshi |
 |---|---|---|---|---|---|---|---|---|
-| sáb 5 dic 18:30 | NBA | Boston Celtics en Detroit Pistons | Ganador | Boston Celtics | 67% | Media | Kalshi + casas + modelo | 66¢ |
+| sáb 5 dic 18:30 | NBA | Boston Celtics en Detroit Pistons | Ganador | Boston Celtics | 67% | Media | Kalshi + casas + modelo | 64¢ |
 | sáb 5 dic 18:30 | NBA | Boston Celtics en Detroit Pistons | Hándicap | Boston Celtics gana por más de 5.5 | 50% | Baja | casas | 50¢ |
-| sáb 5 dic 18:30 | NBA | Boston Celtics en Detroit Pistons | Total de puntos | Más de 206.5 | 50% | Baja | casas | 50¢ |
-| sáb 5 dic 18:30 | NBA | Boston Celtics en Detroit Pistons | Puntos (línea segura) | Más de 192.5 | 78% | Alta | casas | 80¢ |
+| sáb 5 dic 18:30 | NBA | Boston Celtics en Detroit Pistons | Total de puntos | Menos de 206.5 | 52% | Baja | casas | 52¢ |
+| sáb 5 dic 18:30 | NBA | Boston Celtics en Detroit Pistons | Puntos (línea segura) | Más de 192.5 | 77% | Alta | casas | 78¢ |
 | sáb 5 dic 18:30 | MLS | TBD Home vs Columbus Crew | Ganador | Columbus Crew | 37% | Baja | casas + modelo | — |
 | sáb 5 dic 18:30 | MLS | TBD Home vs Columbus Crew | Doble oportunidad | TBD Home o Columbus Crew (no empate) | 72% | Alta | casas + modelo | — |
-| sáb 5 dic 18:30 | MLS | TBD Home vs Columbus Crew | Goles | Más de 2.5 | 50% | Baja | casas + modelo | — |
+| sáb 5 dic 18:30 | MLS | TBD Home vs Columbus Crew | Goles | Menos de 2.5 | 51% | Baja | casas + modelo | — |
 | sáb 5 dic 18:30 | MLS | TBD Home vs Columbus Crew | Goles (línea segura) | Más de 1.5 | 79% | Alta | modelo | — |
 | sáb 5 dic 18:30 | MLS | TBD Home vs Columbus Crew | Ambos anotan | Sí | 56% | Media | modelo | — |
 | sáb 5 dic 21:00 | NBA | Memphis Grizzlies en Portland Trail Blazers | Ganador | Portland Trail Blazers | 59% | Media | Kalshi + casas + modelo | 60¢ |
-| sáb 5 dic 21:00 | NBA | Memphis Grizzlies en Portland Trail Blazers | Hándicap | Portland Trail Blazers gana por más de 3.5 | 50% | Baja | casas | 51¢ |
+| sáb 5 dic 21:00 | NBA | Memphis Grizzlies en Portland Trail Blazers | Hándicap | Portland Trail Blazers gana por más de 3.5 | 50% | Baja | casas | 52¢ |
 | sáb 5 dic 21:00 | NBA | Memphis Grizzlies en Portland Trail Blazers | Total de puntos | Menos de 224.5 | 52% | Baja | casas | 52¢ |
 | sáb 5 dic 21:00 | NBA | Memphis Grizzlies en Portland Trail Blazers | Puntos (línea segura) | Más de 210.5 | 77% | Alta | casas | 78¢ |
 | sáb 5 dic 21:00 | Liga MX | Cruz Azul vs Toluca | Ganador | Cruz Azul | 62% | Media | casas + modelo | — |
@@ -262,12 +262,12 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | sáb 5 dic 21:00 | Liga MX | Cruz Azul vs Toluca | Goles | Más de 2.5 | 64% | Media | modelo | — |
 | sáb 5 dic 21:00 | Liga MX | Cruz Azul vs Toluca | Goles (línea segura) | Más de 1.5 | 84% | Alta | modelo | — |
 | sáb 5 dic 21:00 | Liga MX | Cruz Azul vs Toluca | Ambos anotan | Sí | 64% | Media | modelo | — |
-| dom 6 dic 04:30 | Superliga de Turquía | Erzurum BB vs Kocaelispor | Ganador | Kocaelispor | 37% | Baja | casas + modelo | — |
+| dom 6 dic 04:30 | Superliga de Turquía | Erzurum BB vs Kocaelispor | Ganador | Kocaelispor | 38% | Baja | casas + modelo | — |
 | dom 6 dic 04:30 | Superliga de Turquía | Erzurum BB vs Kocaelispor | Doble oportunidad | Erzurum BB o Kocaelispor (no empate) | 70% | Media | casas + modelo | — |
 | dom 6 dic 04:30 | Superliga de Turquía | Erzurum BB vs Kocaelispor | Goles | Menos de 2.5 | 59% | Media | casas + modelo | — |
 | dom 6 dic 04:30 | Superliga de Turquía | Erzurum BB vs Kocaelispor | Goles (línea segura) | Más de 1.5 | 70% | Media | modelo | — |
 | dom 6 dic 04:30 | Superliga de Turquía | Erzurum BB vs Kocaelispor | Ambos anotan | No | 51% | Baja | modelo | — |
-| dom 6 dic 05:15 | Eredivisie | Heerenveen vs SC Cambuur | Ganador | Heerenveen | 64% | Media | casas + modelo | — |
+| dom 6 dic 05:15 | Eredivisie | Heerenveen vs SC Cambuur | Ganador | Heerenveen | 63% | Media | casas + modelo | — |
 | dom 6 dic 05:15 | Eredivisie | Heerenveen vs SC Cambuur | Doble oportunidad | Heerenveen o empate | 82% | Alta | casas + modelo | — |
 | dom 6 dic 05:15 | Eredivisie | Heerenveen vs SC Cambuur | Goles | Más de 2.5 | 67% | Media | modelo | — |
 | dom 6 dic 05:15 | Eredivisie | Heerenveen vs SC Cambuur | Goles (línea segura) | Más de 1.5 | 87% | Alta | modelo | — |
@@ -379,7 +379,7 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | dom 6 dic 09:15 | La Liga | Ath Bilbao vs Real Madrid | Ambos anotan | Sí | 51% | Baja | modelo | — |
 | dom 6 dic 09:15 | LaLiga 2 | Castellón vs Almería | Ganador | Castellón | 57% | Media | casas + modelo | — |
 | dom 6 dic 09:15 | LaLiga 2 | Castellón vs Almería | Doble oportunidad | Castellón o empate | 81% | Alta | casas + modelo | — |
-| dom 6 dic 09:15 | LaLiga 2 | Castellón vs Almería | Goles | Más de 2.5 | 56% | Media | casas + modelo | — |
+| dom 6 dic 09:15 | LaLiga 2 | Castellón vs Almería | Goles | Más de 2.5 | 54% | Baja | casas + modelo | — |
 | dom 6 dic 09:15 | LaLiga 2 | Castellón vs Almería | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
 | dom 6 dic 09:15 | LaLiga 2 | Castellón vs Almería | Ambos anotan | Sí | 55% | Media | modelo | — |
 | dom 6 dic 09:15 | FA Cup | Crewe Alexandra vs Plymouth Argyle | Ganador | Plymouth Argyle | 56% | Media | casas + modelo | — |
@@ -442,14 +442,14 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | dom 6 dic 11:30 | La Liga | Getafe vs Valencia | Goles | Menos de 2.5 | 59% | Media | modelo | — |
 | dom 6 dic 11:30 | La Liga | Getafe vs Valencia | Goles (línea segura) | Más de 1.5 | 66% | Media | modelo | — |
 | dom 6 dic 11:30 | La Liga | Getafe vs Valencia | Ambos anotan | No | 52% | Baja | modelo | — |
-| dom 6 dic 11:30 | LaLiga 2 | Sporting Gijón vs Granada | Ganador | Sporting Gijón | 39% | Baja | casas + modelo | — |
+| dom 6 dic 11:30 | LaLiga 2 | Sporting Gijón vs Granada | Ganador | Sporting Gijón | 38% | Baja | casas + modelo | — |
 | dom 6 dic 11:30 | LaLiga 2 | Sporting Gijón vs Granada | Doble oportunidad | Sporting Gijón o Granada (no empate) | 71% | Alta | casas + modelo | — |
 | dom 6 dic 11:30 | LaLiga 2 | Sporting Gijón vs Granada | Goles | Menos de 2.5 | 55% | Baja | casas + modelo | — |
 | dom 6 dic 11:30 | LaLiga 2 | Sporting Gijón vs Granada | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
 | dom 6 dic 11:30 | LaLiga 2 | Sporting Gijón vs Granada | Ambos anotan | Sí | 56% | Media | modelo | — |
 | dom 6 dic 11:30 | LaLiga 2 | Ceuta vs Albacete | Ganador | Albacete | 45% | Baja | casas + modelo | — |
 | dom 6 dic 11:30 | LaLiga 2 | Ceuta vs Albacete | Doble oportunidad | Ceuta o Albacete (no empate) | 74% | Alta | casas + modelo | — |
-| dom 6 dic 11:30 | LaLiga 2 | Ceuta vs Albacete | Goles | Más de 2.5 | 55% | Media | casas + modelo | — |
+| dom 6 dic 11:30 | LaLiga 2 | Ceuta vs Albacete | Goles | Más de 2.5 | 55% | Baja | casas + modelo | — |
 | dom 6 dic 11:30 | LaLiga 2 | Ceuta vs Albacete | Goles (línea segura) | Más de 1.5 | 78% | Alta | modelo | — |
 | dom 6 dic 11:30 | LaLiga 2 | Ceuta vs Albacete | Ambos anotan | Sí | 54% | Baja | modelo | — |
 | dom 6 dic 11:30 | FA Cup | Plymouth Parkway vs Barnet | Ganador | Barnet | 73% | Alta | casas + modelo | — |
@@ -496,7 +496,7 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | dom 6 dic 12:30 | Serie B | Virtus Entella vs Empoli | Goles (línea segura) | Más de 1.5 | 73% | Alta | modelo | — |
 | dom 6 dic 12:30 | Serie B | Virtus Entella vs Empoli | Ambos anotan | Sí | 50% | Baja | modelo | — |
 | dom 6 dic 13:45 | Ligue 1 | Marseille vs Nice | Ganador | Marseille | 51% | Baja | Kalshi + casas + modelo | 48¢ |
-| dom 6 dic 13:45 | Ligue 1 | Marseille vs Nice | Doble oportunidad | Marseille o Nice (no empate) | 77% | Alta | Kalshi + casas + modelo | — |
+| dom 6 dic 13:45 | Ligue 1 | Marseille vs Nice | Doble oportunidad | Marseille o Nice (no empate) | 76% | Alta | Kalshi + casas + modelo | — |
 | dom 6 dic 13:45 | Ligue 1 | Marseille vs Nice | Goles | Más de 2.5 | 59% | Media | modelo | — |
 | dom 6 dic 13:45 | Ligue 1 | Marseille vs Nice | Goles (línea segura) | Más de 1.5 | 81% | Alta | modelo | — |
 | dom 6 dic 13:45 | Ligue 1 | Marseille vs Nice | Ambos anotan | Sí | 55% | Media | modelo | — |
@@ -505,7 +505,7 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | dom 6 dic 13:45 | Serie A | Milan vs Parma | Goles | Menos de 2.5 | 51% | Baja | modelo | — |
 | dom 6 dic 13:45 | Serie A | Milan vs Parma | Goles (línea segura) | Más de 1.5 | 74% | Alta | modelo | — |
 | dom 6 dic 13:45 | Serie A | Milan vs Parma | Ambos anotan | Sí | 52% | Baja | modelo | — |
-| dom 6 dic 14:00 | La Liga | Ath Madrid vs Betis | Ganador | Ath Madrid | 62% | Media | Kalshi + casas + modelo | 60¢ |
+| dom 6 dic 14:00 | La Liga | Ath Madrid vs Betis | Ganador | Ath Madrid | 63% | Media | Kalshi + casas + modelo | 60¢ |
 | dom 6 dic 14:00 | La Liga | Ath Madrid vs Betis | Doble oportunidad | Ath Madrid o empate | 83% | Alta | Kalshi + casas + modelo | — |
 | dom 6 dic 14:00 | La Liga | Ath Madrid vs Betis | Goles | Menos de 2.5 | 51% | Baja | modelo | — |
 | dom 6 dic 14:00 | La Liga | Ath Madrid vs Betis | Goles (línea segura) | Más de 1.5 | 75% | Alta | modelo | — |
@@ -516,10 +516,10 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | dom 6 dic 14:00 | LaLiga 2 | Girona vs Real Valladolid | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |
 | dom 6 dic 14:00 | LaLiga 2 | Girona vs Real Valladolid | Ambos anotan | Sí | 53% | Baja | modelo | — |
 | dom 6 dic 14:30 | NBA | Phoenix Suns en Houston Rockets | Ganador | Houston Rockets | 78% | Alta | Kalshi + casas + modelo | 78¢ |
-| dom 6 dic 14:30 | NBA | Phoenix Suns en Houston Rockets | Hándicap | Houston Rockets gana por más de 9.5 | 50% | Baja | casas | 50¢ |
+| dom 6 dic 14:30 | NBA | Phoenix Suns en Houston Rockets | Hándicap | Houston Rockets gana por más de 9.5 | 50% | Baja | casas | 51¢ |
 | dom 6 dic 14:30 | NBA | Phoenix Suns en Houston Rockets | Hándicap seguro | Houston Rockets gana por más de 1.5 | 72% | Alta | casas | 74¢ |
-| dom 6 dic 14:30 | NBA | Phoenix Suns en Houston Rockets | Total de puntos | Más de 219.5 | 50% | Baja | casas | 54¢ |
-| dom 6 dic 14:30 | NBA | Phoenix Suns en Houston Rockets | Puntos (línea segura) | Más de 205.5 | 78% | Alta | casas | 80¢ |
+| dom 6 dic 14:30 | NBA | Phoenix Suns en Houston Rockets | Total de puntos | Menos de 221.5 | 52% | Baja | casas | 53¢ |
+| dom 6 dic 14:30 | NBA | Phoenix Suns en Houston Rockets | Puntos (línea segura) | Más de 207.5 | 77% | Alta | casas | 76¢ |
 | dom 6 dic 14:30 | MLS | FC Dallas vs TBD Away | Ganador | FC Dallas | 50% | Baja | casas + modelo | — |
 | dom 6 dic 14:30 | MLS | FC Dallas vs TBD Away | Doble oportunidad | FC Dallas o empate | 75% | Alta | casas + modelo | — |
 | dom 6 dic 14:30 | MLS | FC Dallas vs TBD Away | Goles | Más de 2.5 | 57% | Media | casas + modelo | — |
@@ -548,7 +548,7 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | dom 6 dic 15:25 | NFL | Buffalo Bills en New England Patriots | Hándicap seguro | Buffalo Bills gana por más de 1.5 | 71% | Alta | casas | 78¢ |
 | dom 6 dic 15:25 | NFL | Buffalo Bills en New England Patriots | Total de puntos | Más de 44.5 | 50% | Baja | casas | 48¢ |
 | dom 6 dic 15:25 | NFL | Buffalo Bills en New England Patriots | Puntos (línea segura) | Menos de 54.5 | 78% | Alta | casas | 78¢ |
-| dom 6 dic 16:00 | NBA | Milwaukee Bucks en Utah Jazz | Ganador | Utah Jazz | 59% | Media | Kalshi + casas + modelo | 59¢ |
+| dom 6 dic 16:00 | NBA | Milwaukee Bucks en Utah Jazz | Ganador | Utah Jazz | 59% | Media | Kalshi + casas + modelo | 58¢ |
 | dom 6 dic 16:00 | NBA | Milwaukee Bucks en Utah Jazz | Hándicap | Utah Jazz gana por más de 3.5 | 50% | Baja | casas | 48¢ |
 | dom 6 dic 16:00 | NBA | Milwaukee Bucks en Utah Jazz | Total de puntos | Menos de 230.5 | 52% | Baja | casas | 54¢ |
 | dom 6 dic 16:00 | NBA | Milwaukee Bucks en Utah Jazz | Puntos (línea segura) | Más de 216.5 | 77% | Alta | casas | 76¢ |
@@ -557,14 +557,14 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | dom 6 dic 16:00 | Liga Profesional Argentina | River Plate vs Independiente | Goles | Menos de 2.5 | 51% | Baja | casas + modelo | — |
 | dom 6 dic 16:00 | Liga Profesional Argentina | River Plate vs Independiente | Goles (línea segura) | Más de 1.5 | 74% | Alta | modelo | — |
 | dom 6 dic 16:00 | Liga Profesional Argentina | River Plate vs Independiente | Ambos anotan | No | 50% | Baja | modelo | — |
-| dom 6 dic 17:00 | NBA | Orlando Magic en Cleveland Cavaliers | Ganador | Cleveland Cavaliers | 55% | Baja | Kalshi + casas + modelo | 56¢ |
-| dom 6 dic 17:00 | NBA | Orlando Magic en Cleveland Cavaliers | Hándicap | Cleveland Cavaliers gana por más de 2.5 | 50% | Baja | casas | 50¢ |
+| dom 6 dic 17:00 | NBA | Orlando Magic en Cleveland Cavaliers | Ganador | Cleveland Cavaliers | 54% | Baja | Kalshi + casas + modelo | 54¢ |
+| dom 6 dic 17:00 | NBA | Orlando Magic en Cleveland Cavaliers | Hándicap | Cleveland Cavaliers gana por más de 1.5 | 50% | Baja | casas | 52¢ |
 | dom 6 dic 17:00 | NBA | Orlando Magic en Cleveland Cavaliers | Total de puntos | Menos de 222.5 | 52% | Baja | casas | 52¢ |
 | dom 6 dic 17:00 | NBA | Orlando Magic en Cleveland Cavaliers | Puntos (línea segura) | Más de 208.5 | 77% | Alta | casas | 77¢ |
-| dom 6 dic 17:00 | NBA | Washington Wizards en New York Knicks | Ganador | New York Knicks | 81% | Alta | Kalshi + casas + modelo | 80¢ |
-| dom 6 dic 17:00 | NBA | Washington Wizards en New York Knicks | Hándicap | New York Knicks gana por más de 11.5 | 50% | Baja | casas | 49¢ |
+| dom 6 dic 17:00 | NBA | Washington Wizards en New York Knicks | Ganador | New York Knicks | 83% | Alta | Kalshi + casas + modelo | 82¢ |
+| dom 6 dic 17:00 | NBA | Washington Wizards en New York Knicks | Hándicap | New York Knicks gana por más de 11.5 | 50% | Baja | casas | 50¢ |
 | dom 6 dic 17:00 | NBA | Washington Wizards en New York Knicks | Hándicap seguro | New York Knicks gana por más de 3.5 | 72% | Alta | casas | 75¢ |
-| dom 6 dic 17:00 | NBA | Washington Wizards en New York Knicks | Total de puntos | Más de 216.5 | 50% | Baja | casas | 48¢ |
+| dom 6 dic 17:00 | NBA | Washington Wizards en New York Knicks | Total de puntos | Más de 216.5 | 50% | Baja | casas | 50¢ |
 | dom 6 dic 17:00 | NBA | Washington Wizards en New York Knicks | Puntos (línea segura) | Más de 202.5 | 78% | Alta | casas | 79¢ |
 | dom 6 dic 17:30 | MLS | Vancouver Whitecaps vs TBD Away | Ganador | Vancouver Whitecaps | 72% | Alta | casas + modelo | — |
 | dom 6 dic 17:30 | MLS | Vancouver Whitecaps vs TBD Away | Doble oportunidad | Vancouver Whitecaps o empate | 88% | Alta | casas + modelo | — |
