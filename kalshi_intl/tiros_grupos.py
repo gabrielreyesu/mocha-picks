@@ -3,6 +3,7 @@ python -m kalshi_intl.tiros_grupos  -> reports/tiros_grupos.json"""
 from __future__ import annotations
 
 import json
+import sys
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
@@ -64,6 +65,10 @@ def run_group(grp: str) -> dict:
                      "acierto_tiros": round(float((P(x, "v").argmax(1) == y).mean()), 4)}
     c = res["confirmacion"]
     res["veredicto"] = "PASA_SOLO_SOMBRA" if c["mejora"]["ic95_inf"] > 0 and c["ece_tiros"] <= c["ece_base"] + 0.005 else "NO_PASA"
+    if "--por-liga" in sys.argv:              # DESGLOSE_LIGAS.md: mismas predicciones, agrupadas por competición
+        from kalshi_lineup.desglose import por_liga
+        yy = r["y"].to_numpy(); cf = (r["temporada"] > DEV[1]).to_numpy()
+        res["por_competicion"] = por_liga(_ll(P(r, "b"), yy), _ll(P(r, "v"), yy), r["date"], r["code"], ~cf, cf)
     # descriptivo: casas
     with ThreadPoolExecutor(8) as ex:
         mk = list(ex.map(lambda t: odds(t[0], str(t[1]), Path("data/intl/odds")), zip(r["code"], r["event_id"])))

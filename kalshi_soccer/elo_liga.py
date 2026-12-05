@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import json
+import sys
 from dataclasses import replace
 from itertools import product
 from pathlib import Path
@@ -74,6 +75,10 @@ def main():
                      "brier_elo_liga": round(float(((P(x, "v") - np.eye(3)[y]) ** 2).sum(1).mean()), 5),
                      "acierto_base": round(float((P(x, "b").argmax(1) == y).mean()), 4),
                      "acierto_elo_liga": round(float((P(x, "v").argmax(1) == y).mean()), 4)}
+    if "--por-liga" in sys.argv:              # DESGLOSE_LIGAS.md: mismas predicciones, agrupadas por liga
+        from kalshi_lineup.desglose import por_liga
+        yy = m["y"].to_numpy(); cf = (m["season"] > DEV[1]).to_numpy()
+        res["por_liga"] = por_liga(_ll(P(m, "b"), yy), _ll(P(m, "v"), yy), m["date"], m["competition"], ~cf, cf)
     c = res["confirmacion"]
     conf = m[m["season"] > DEV[1]].dropna(subset=["mkt_A", "mkt_D", "mkt_H"]).reset_index(drop=True)
     yc = conf["y"].to_numpy()
