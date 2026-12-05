@@ -3539,3 +3539,43 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-05,liga,401900868,Goles,Más de 2.5,0.5543,casas + modelo,1
 2026-12-05,liga,401900868,Goles (línea segura),Más de 1.5,0.7521,modelo,1
 2026-12-05,liga,401900868,Ambos anotan,Sí,0.5451,modelo,1
+2026-12-05,liga,560676,Ganador,Liverpool,0.5102,Kalshi + casas + modelo,0
+2026-12-05,liga,560676,Doble oportunidad,Chelsea o Liverpool (no empate),0.7656,Kalshi + casas + modelo,1
+2026-12-05,liga,560676,Goles,Más de 2.5,0.6082,modelo,1
+2026-12-05,liga,560676,Goles (línea segura),Más de 1.5,0.8183,modelo,1
+2026-12-05,liga,560676,Ambos anotan,Sí,0.5817,modelo,0
+2026-12-05,liga,401880114,Ganador,Millwall,0.4578,casas + modelo,1
+2026-12-05,liga,401880114,Doble oportunidad,Watford o Millwall (no empate),0.7325,casas + modelo,1
+2026-12-05,liga,401880114,Goles,Más de 2.5,0.546,casas + modelo,1
+2026-12-05,liga,401880114,Goles (línea segura),Más de 1.5,0.715,modelo,1
+2026-12-05,liga,401880114,Ambos anotan,Sí,0.5223,modelo,1
+2026-12-05,liga,401880124,Ganador,Bolton Wanderers,0.4383,casas + modelo,1
+2026-12-05,liga,401880124,Doble oportunidad,Bolton Wanderers o Blackburn Rovers (no empate),0.7438,casas + modelo,1
+2026-12-05,liga,401880124,Goles,Más de 2.5,0.559,casas + modelo,1
+2026-12-05,liga,401880124,Goles (línea segura),Más de 1.5,0.796,modelo,1
+2026-12-05,liga,401880124,Ambos anotan,Sí,0.5811,modelo,1
+2026-12-05,liga,401880123,Ganador,Swansea City,0.4062,casas + modelo,1
+2026-12-05,liga,401880123,Doble oportunidad,Bristol City o Swansea City (no empate),0.7312,casas + modelo,1
+2026-12-05,liga,401880123,Goles,Más de 2.5,0.533,casas + modelo,1
+2026-12-05,liga,401880123,Goles (línea segura),Más de 1.5,0.7252,modelo,1
+2026-12-05,liga,401880123,Ambos anotan,Sí,0.5289,modelo,1
+2026-12-05,liga,401880119,Ganador,Middlesbrough,0.8041,casas + modelo,0
+2026-12-05,liga,401880119,Doble oportunidad,Middlesbrough o empate,0.9302,casas + modelo,1
+2026-12-05,liga,401880119,Goles,Más de 2.5,0.5937,modelo,0
+2026-12-05,liga,401880119,Goles (línea segura),Más de 1.5,0.8023,modelo,1
+2026-12-05,liga,401880119,Ambos anotan,Sí,0.5344,modelo,1
+2026-12-05,liga,401888365,Ganador,Amed SFK,0.6319,casas + modelo,0
+2026-12-05,liga,401888365,Doble oportunidad,Amed SFK o empate,0.8429,casas + modelo,1
+2026-12-05,liga,401888365,Goles,Más de 2.5,0.5359,casas + modelo,0
+2026-12-05,liga,401888365,Goles (línea segura),Más de 1.5,0.8085,modelo,1
+2026-12-05,liga,401888365,Ambos anotan,Sí,0.5656,modelo,1
+2026-12-05,liga,401883096,Ganador,Real Sociedad II,0.4112,casas + modelo,1
+2026-12-05,liga,401883096,Doble oportunidad,Real Sociedad II o Leganés (no empate),0.7343,casas + modelo,1
+2026-12-05,liga,401883096,Goles,Más de 2.5,0.5339,casas + modelo,0
+2026-12-05,liga,401883096,Goles (línea segura),Más de 1.5,0.7833,modelo,1
+2026-12-05,liga,401883096,Ambos anotan,Sí,0.5673,modelo,0
+2026-12-05,liga,401876678,Ganador,Red Star FC 93,0.3677,casas + modelo,0
+2026-12-05,liga,401876678,Doble oportunidad,Dunkerque o Red Star FC 93 (no empate),0.7299,casas + modelo,1
+2026-12-05,liga,401876678,Goles,Más de 2.5,0.5647,casas + modelo,1
+2026-12-05,liga,401876678,Goles (línea segura),Más de 1.5,0.7358,modelo,1
+2026-12-05,liga,401876678,Ambos anotan,Sí,0.5389,modelo,1
