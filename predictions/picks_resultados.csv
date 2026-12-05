@@ -3851,3 +3851,18 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-05,liga,559604,Goles,Más de 2.5,0.5362,modelo,1
 2026-12-05,liga,559604,Goles (línea segura),Más de 1.5,0.7798,modelo,1
 2026-12-05,liga,559604,Ambos anotan,Sí,0.5203,modelo,1
+2026-12-05,liga,564773,Ganador,Barcelona,0.8573,Kalshi + casas + modelo,1
+2026-12-05,liga,564773,Doble oportunidad,Barcelona o empate,0.9525,Kalshi + casas + modelo,1
+2026-12-05,liga,564773,Goles,Menos de 2.5,0.5105,modelo,0
+2026-12-05,liga,564773,Goles (línea segura),Más de 1.5,0.7493,modelo,1
+2026-12-05,liga,564773,Ambos anotan,No,0.5126,modelo,0
+2026-12-05,liga,401883095,Ganador,Tenerife,0.4506,casas + modelo,0
+2026-12-05,liga,401883095,Doble oportunidad,Tenerife o empate,0.7509,casas + modelo,1
+2026-12-05,liga,401883095,Goles,Menos de 2.5,0.6089,casas + modelo,1
+2026-12-05,liga,401883095,Goles (línea segura),Más de 1.5,0.7708,modelo,1
+2026-12-05,liga,401883095,Ambos anotan,Sí,0.5297,modelo,1
+2026-12-05,liga,401875526,Ganador,Fortuna Sittard,0.4262,casas + modelo,0
+2026-12-05,liga,401875526,Doble oportunidad,Fortuna Sittard o PEC Zwolle (no empate),0.739,casas + modelo,0
+2026-12-05,liga,401875526,Goles,Más de 2.5,0.5639,casas + modelo,0
+2026-12-05,liga,401875526,Goles (línea segura),Más de 1.5,0.7756,modelo,0
+2026-12-05,liga,401875526,Ambos anotan,Sí,0.5858,modelo,0
