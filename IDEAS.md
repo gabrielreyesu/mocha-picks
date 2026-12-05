@@ -25,7 +25,7 @@ Estados: ⬜ pendiente · 🔄 en curso · ✅ hecho (aporta) · ❌ hecho (no a
 | 10 | Reentrenar los pesos del combinador con datos nuevos | todos | Cambian los mercados y las fuentes | ⬜ mensual |
 | 11 | Árbitros (totales) y clima (totales NFL) con más temporadas | NBA/NFL | Hubo señales sin confirmar | ⏳ nuevas temporadas |
 | 12 | Motivación de final de temporada (nada en juego / descenso / clasificación) | fútbol | Se descartó en ligas a mitad de temporada; revisar en mayo | ⏳ final de temporada |
-| 13 | Viaje y husos horarios en copas europeas y selecciones | fútbol | Probado en NBA/NFL, no en fútbol internacional | 🔄 en curso (VIAJES_FUTBOL_RESEARCH.md) |
+| 13 | Viaje y husos horarios en copas europeas y selecciones | fútbol | Probado en NBA/NFL, no en fútbol internacional | 🟡 copas: pasa → sombra; selecciones ⚪ (VIAJES_FUTBOL_RESEARCH.md) |
 | 25 | Sede real en fútbol internacional (ESPN no marca el campo neutral) | fútbol | El modelo daba ventaja de local en sedes neutrales | 🟡 selecciones pasa (+0,0050, brecha −7,5%), pendiente de autorización; copas europeas ⚪ (SEDE_RESEARCH.md) |
 | 14 | Mercado de córners y tarjetas con modelo propio frente a las casas (si hay cuotas) | fútbol | Mercados menos eficientes que el 1X2 | ⬜ |
 | 15 | Proyección propia de jugadores (NBA) frente a Kalshi en los picks de jugadores | NBA | Medir si nuestro modelo de jugador iguala al mercado (JUGADORES_RESEARCH.md) | ❌ muy por detrás de Kalshi; no aporta |
@@ -41,3 +41,4 @@ Estados: ⬜ pendiente · 🔄 en curso · ✅ hecho (aporta) · ❌ hecho (no a
 | 26 | Árbitro en LaLiga (goles +2,5): positivo en confirmación 2024/25+ (+0,0015, IC > 0) pero negativo en desarrollo | fútbol | Puede ser azar (1 de 16 cortes); revisar cuando termine 2026/27 | ⚪ curiosidad (DESGLOSE_LIGAS.md) |
 | 27 | Elo por liga solo en LaLiga, Ligue 1 y Serie A (signo positivo en desarrollo y confirmación; Serie A a −0,0001 del IC > 0) | fútbol | En conjunto lo tapan Premier y Bundesliga; probar solo donde apunta, en sombra 2026/27 con protocolo nuevo | ⚪ pendiente (DESGLOSE_LIGAS.md) |
 | 28 | Posesión y pases que acaban en tiro **solo en la Bundesliga**, encima de los tiros (única liga que cumple la regla del desglose) | fútbol | Puede ser azar (5 ligas, desarrollo +0,0002); confirmar en sombra prospectiva 2026/27 | ⚪ pendiente (DESGLOSE_LIGAS.md) |
+| 29 | Altitud de la sede (La Paz, Quito, Bogotá…) en eliminatorias CONMEBOL y Libertadores | fútbol | El viaje mejora mucho las eliminatorias CONMEBOL (+0,046 con 60 partidos); probablemente es la altitud | ⬜ |
