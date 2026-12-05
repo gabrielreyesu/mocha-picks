@@ -41,9 +41,10 @@ def fit(mu: np.ndarray, y: np.ndarray) -> tuple[float, float, float]:
     return float(a), float(b), float(np.exp(lr))
 
 
-def lineas_partido(exp: dict, params_path: Path = PARAMS, code: str | None = None, deltas: dict | None = None) -> dict | None:
+def lineas_partido(exp: dict, params_path: Path = PARAMS, code: str | None = None, deltas: dict | None = None, t=None) -> dict | None:
     """{mercado: [[línea, prob. de más]]} solo para los mercados que pasaron la validación pre-registrada.
-    Si el mercado lleva «nivel_liga» (segunda prueba, issue #131), se suma el desplazamiento δ de la competición."""
+    Si el mercado lleva «nivel_liga» (segunda prueba, issue #131), se suma el desplazamiento δ de la competición con
+    los partidos terminados en los 365 días ANTERIORES al inicio `t` (nunca partidos posteriores)."""
     try:
         P = json.loads(params_path.read_text(encoding="utf-8"))
     except (OSError, ValueError):
@@ -52,17 +53,34 @@ def lineas_partido(exp: dict, params_path: Path = PARAMS, code: str | None = Non
     for k, q in P.items():
         mu = exp.get(k)
         if q.get("pasa") and mu is not None:
-            d = ((deltas or {}).get(k) or {}).get(code, 0.0) if q.get("nivel_liga") else 0.0
+            d = delta_en(deltas, k, code, t) if q.get("nivel_liga") else 0.0
             out[k] = [[L, round(prob_over(mu, L, q["a"], q["b"], q["r"], d), 3)] for L in q["lineas"]]
     return out or None
 
 
-DELTA_DAYS, DELTA_MIN, DELTA_HIST = 365, 50, 730
+DELTA_DAYS, DELTA_MIN, DELTA_HIST = 365, 50, 800
+
+
+def _ns(t) -> np.datetime64:
+    t = pd.Timestamp(t)
+    return (t.tz_convert("UTC").tz_localize(None) if t.tzinfo else t).to_datetime64()
+
+
+def delta_en(deltas: dict | None, k: str, code: str | None, t) -> float:
+    """δ de la competición `code` para un partido que empieza en `t`: media de (real − (a + b·μ)) en sus partidos de
+    los 365 días previos (al menos 50); si no, 0."""
+    serie = ((deltas or {}).get(k) or {}).get(code)
+    if serie is None or t is None:
+        return 0.0
+    tt, cs = serie
+    q = _ns(t)
+    lo, hi = np.searchsorted(tt, q - np.timedelta64(DELTA_DAYS, "D"), side="left"), np.searchsorted(tt, q, side="left")
+    return float((cs[hi] - cs[lo]) / (hi - lo)) if hi - lo >= DELTA_MIN else 0.0
 
 
 def deltas_actuales(rows: pd.DataFrame, now, params_path: Path = PARAMS) -> dict:
-    """{mercado: {competición: δ}} para los mercados con «nivel_liga»: media de (real − (a + b·μ)) en los partidos de
-    esa competición de los últimos 365 días (al menos 50; si no, no hay δ). Solo partidos ya terminados."""
+    """Para los mercados con «nivel_liga»: {mercado: {competición: (horas de inicio, suma acumulada de residuos)}} con los
+    partidos terminados de los últimos ~2 años. `delta_en` saca de ahí el δ de cada partido según su hora de inicio."""
     try:
         P = json.loads(params_path.read_text(encoding="utf-8"))
     except (OSError, ValueError):
@@ -74,13 +92,12 @@ def deltas_actuales(rows: pd.DataFrame, now, params_path: Path = PARAMS) -> dict
     now = now.tz_localize("UTC") if now.tzinfo is None else now
     t = pd.to_datetime(rows["t"], utc=True)
     m = expected(rows[(t >= now - pd.Timedelta(days=DELTA_HIST)) & (t < now)].assign(t=t))
-    m = m[m["t"] >= now - pd.Timedelta(days=DELTA_DAYS)]
     out = {}
     for k in ks:
-        x = m[m[f"mu_{k}"].notna() & m[f"y_{k}"].notna()]
-        res = x[f"y_{k}"] - (P[k]["a"] + P[k]["b"] * x[f"mu_{k}"])
-        g = res.groupby(x["code"]).agg(["mean", "size"])
-        out[k] = {c: round(float(v), 3) for c, v in g.loc[g["size"] >= DELTA_MIN, "mean"].items()}
+        x = m[m[f"mu_{k}"].notna() & m[f"y_{k}"].notna()].sort_values("t")
+        x = x.assign(_r=x[f"y_{k}"] - (P[k]["a"] + P[k]["b"] * x[f"mu_{k}"]))
+        out[k] = {c: (g["t"].dt.tz_convert(None).to_numpy("datetime64[ns]"), np.concatenate([[0.0], np.cumsum(g["_r"].to_numpy(float))]))
+                  for c, g in x.groupby("code")}
     return out
 
 

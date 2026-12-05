@@ -59,6 +59,13 @@ jobs:
       - name: Picks de jugadores (Kalshi + proyección; si falla no detiene el resto)
         continue-on-error: true
         run: python -m kalshi_nba.jugadores
+      - name: Cuotas por casa (The Odds API; contraste de casas; si falla no detiene el resto)
+        continue-on-error: true
+        env:
+          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+          ODDS_BOOKS_REGIONS: ${{ vars.ODDS_BOOKS_REGIONS || 'us' }}          # más casas: us,us2,uk,eu,us_ex (1 crédito por región)
+          ODDS_BOOKS_MAX_CREDITS: ${{ vars.ODDS_BOOKS_MAX_CREDITS || '2' }}   # tope por corrida (plan gratis: 500 créditos/mes)
+        run: python -m kalshi_external.casas_libro
       - name: NFL eficiencia por jugada (nflverse; descriptiva; si falla no detiene el resto)
         continue-on-error: true
         run: python -m kalshi_lineup.nfl_epa pagina
@@ -76,6 +83,7 @@ jobs:
           python -m kalshi_nba.pagina
           python -m kalshi_nba.progreso
           git add PREDICCIONES.md docs/ predictions/combinadas.jsonl predictions/lineups.json predictions/picks_resultados.csv 2>/dev/null || git add PREDICCIONES.md docs/
+          git add predictions/liga_casas.csv 2>/dev/null || true      # fotos de cuotas de casas en ligas (pagina.py)
           git diff --cached --quiet || git commit -m "tabla $(date -u +%F)"
           for i in 1 2 3 4; do git pull --rebase -q && git push && exit 0; git rebase --abort 2>/dev/null; sleep $((i*15)); done
           exit 1

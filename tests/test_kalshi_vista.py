@@ -35,18 +35,47 @@ def test_casas_de_ligas_antes_y_despues_del_inicio(tmp_path, monkeypatch):
     import json
     import pandas as pd
     from kalshi_nba import pagina
-    pred = tmp_path / "predictions"; pred.mkdir()
-    (pred / "stats.json").write_text(json.dumps({"games": {"liga:1": {"eid": "77"}, "liga:2": {"eid": "88"}}}))
-    monkeypatch.setattr(pagina, "P", pred)
+    monkeypatch.setattr(pagina, "P", tmp_path)
+    (tmp_path / "stats.json").write_text(json.dumps({"games": {"liga:1": {"eid": "77"}, "liga:2": {"eid": "88"}}}))
+    now = pd.Timestamp.now(tz="UTC").floor("min")
     r = pd.DataFrame({"match_id": [1, 2], "competition": ["Bundesliga", "Premier League"],
-                      "kickoff_utc": ["2026-12-04 19:30:00+00:00", "2026-12-01 15:00:00+00:00"]})
+                      "kickoff_utc": [str(now + pd.Timedelta(hours=2)), str(now - pd.Timedelta(hours=2))]})
     item = {"provider": {"name": "X"}, "homeTeamOdds": {"moneyLine": -400}, "drawOdds": {"moneyLine": 500}, "awayTeamOdds": {"moneyLine": 900}}
     calls = []
     getter = lambda url: calls.append(url) or {"items": [item]}
-    cache = tmp_path / "odds"
-    out = pagina._ligas_casas(r, pd.Timestamp("2026-12-04T12:00Z"), getter, cache)
+    out = pagina._ligas_casas(r, now, getter)
     assert list(out) == [1] and abs(sum(out[1][f"mkt_{c}"] for c in "HDA") - 1) < 1e-9
-    assert len(calls) == 1 and "ger.1/events/77" in calls[0]     # el partido ya jugado no se descarga (sin cuotas en vivo)
-    later = pagina._ligas_casas(r, pd.Timestamp("2026-12-04T21:00Z"), getter, cache)
-    assert later[1] == out[1] and len(calls) == 1                # tras el inicio: solo lo guardado
-    assert pagina._ligas_casas(r, pd.Timestamp("2026-12-04T12:00Z"), False, cache) == {}
+    assert len(calls) == 1 and "ger.1/events/77" in calls[0]     # el partido ya empezado no se descarga (sin cuotas en vivo)
+    reg = pd.read_csv(tmp_path / "liga_casas.csv")
+    assert len(reg) == 1 and reg["match_id"].iloc[0] == 1
+    pagina._ligas_casas(r, now, getter)                          # mismas cuotas: no se repite la foto
+    assert len(pd.read_csv(tmp_path / "liga_casas.csv")) == 1
+    later = pagina._ligas_casas(r, now + pd.Timedelta(hours=3), False)   # tras el inicio, sin red: la última foto previa
+    assert abs(later[1]["mkt_H"] - out[1]["mkt_H"]) < 1e-9
+    old = pagina._ligas_casas(r, now - pd.Timedelta(days=1), getter)    # simulación con otra fecha: no escribe
+    assert len(pd.read_csv(tmp_path / "liga_casas.csv")) == 1 and old
+
+
+def test_descarta_cuota_recibida_al_inicio(tmp_path, monkeypatch):
+    import json
+    import pandas as pd
+    from kalshi_nba import pagina
+
+    monkeypatch.setattr(pagina, "P", tmp_path)
+    (tmp_path / "stats.json").write_text(json.dumps({"games": {"liga:1": {"eid": "77"}}}))
+    start = pd.Timestamp("2026-12-04T19:00Z")
+    before = start - pd.Timedelta(minutes=1)
+    games = pd.DataFrame({"match_id": [1], "competition": ["Bundesliga"], "kickoff_utc": [start]})
+    item = {"provider": {"name": "X"}, "homeTeamOdds": {"moneyLine": -400},
+            "drawOdds": {"moneyLine": 500}, "awayTeamOdds": {"moneyLine": 900}}
+    getter = lambda url: {"items": [item]}
+    path = tmp_path / "liga_casas.csv"
+
+    assert pagina._ligas_casas(games, before, getter, path, clock=lambda: start) == {}
+    assert not path.exists()
+    original = pagina._ligas_casas(games, before, getter, path, clock=lambda: before)
+    snapshot = path.read_bytes()
+    item["homeTeamOdds"]["moneyLine"] = -800
+    result = pagina._ligas_casas(games, before, getter, path, clock=lambda: start + pd.Timedelta(seconds=1))
+    assert result[1]["mkt_H"] == original[1]["mkt_H"]
+    assert path.read_bytes() == snapshot
