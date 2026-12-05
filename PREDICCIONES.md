@@ -1,4 +1,4 @@
-# Mocha Picks — predicciones actualizadas 4 dic 2026 18:56 (hora Chicago)
+# Mocha Picks — predicciones actualizadas 4 dic 2026 19:27 (hora Chicago)
 
 📱 **Versión para el teléfono:** https://gabrielreyesu.github.io/mocha-picks/ (tarjetas, filtros por deporte y día, buscador).
 
@@ -255,7 +255,7 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Hora (Chicago) | Competición | Partido | Mercado | Pick | Probabilidad | Confianza | Fuente | Kalshi |
 |---|---|---|---|---|---|---|---|---|
 | vie 4 dic 20:30 | NBA | San Antonio Spurs en Dallas Mavericks | Ganador | San Antonio Spurs | 76% | Alta | Kalshi + casas + modelo | 74¢ |
-| vie 4 dic 20:30 | NBA | San Antonio Spurs en Dallas Mavericks | Hándicap | San Antonio Spurs gana por más de 8.5 | 50% | Baja | casas | 51¢ |
+| vie 4 dic 20:30 | NBA | San Antonio Spurs en Dallas Mavericks | Hándicap | San Antonio Spurs gana por más de 8.5 | 50% | Baja | casas | 52¢ |
 | vie 4 dic 20:30 | NBA | San Antonio Spurs en Dallas Mavericks | Total de puntos | Más de 224.5 | 50% | Baja | casas | 50¢ |
 | vie 4 dic 20:30 | NBA | San Antonio Spurs en Dallas Mavericks | Puntos (línea segura) | Más de 210.5 | 78% | Alta | casas | 80¢ |
 | sáb 5 dic 04:30 | Superliga de Turquía | Konyaspor vs Gaziantep FK | Ganador | Konyaspor | 51% | Baja | casas + modelo | — |
@@ -718,4 +718,24 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | dom 6 dic 06:30 | 2. Bundesliga | St. Pauli vs 1. FC Heidenheim 1846 | Goles | Más de 2.5 | 52% | Baja | modelo | — |
 | dom 6 dic 06:30 | 2. Bundesliga | St. Pauli vs 1. FC Heidenheim 1846 | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
 | dom 6 dic 06:30 | 2. Bundesliga | St. Pauli vs 1. FC Heidenheim 1846 | Ambos anotan | Sí | 56% | Media | modelo | — |
+| dom 6 dic 07:00 | La Liga | Osasuna vs Elche | Ganador | Osasuna | 48% | Baja | Kalshi + casas + modelo | 48¢ |
+| dom 6 dic 07:00 | La Liga | Osasuna vs Elche | Doble oportunidad | Osasuna o empate | 75% | Alta | Kalshi + casas + modelo | — |
+| dom 6 dic 07:00 | La Liga | Osasuna vs Elche | Goles | Menos de 2.5 | 55% | Baja | casas + modelo | — |
+| dom 6 dic 07:00 | La Liga | Osasuna vs Elche | Goles (línea segura) | Más de 1.5 | 75% | Alta | modelo | — |
+| dom 6 dic 07:00 | La Liga | Osasuna vs Elche | Ambos anotan | Sí | 54% | Baja | modelo | — |
+| dom 6 dic 07:00 | Superliga de Turquía | Besiktas vs Samsunspor | Ganador | Besiktas | 80% | Alta | casas + modelo | — |
+| dom 6 dic 07:00 | Superliga de Turquía | Besiktas vs Samsunspor | Doble oportunidad | Besiktas o empate | 93% | Alta | casas + modelo | — |
+| dom 6 dic 07:00 | Superliga de Turquía | Besiktas vs Samsunspor | Goles | Más de 2.5 | 66% | Media | modelo | — |
+| dom 6 dic 07:00 | Superliga de Turquía | Besiktas vs Samsunspor | Goles (línea segura) | Más de 1.5 | 84% | Alta | modelo | — |
+| dom 6 dic 07:00 | Superliga de Turquía | Besiktas vs Samsunspor | Ambos anotan | Sí | 58% | Media | modelo | — |
+| dom 6 dic 07:00 | Superliga de Turquía | Genclerbirligi vs Eyupspor | Ganador | Genclerbirligi | 67% | Media | casas + modelo | — |
+| dom 6 dic 07:00 | Superliga de Turquía | Genclerbirligi vs Eyupspor | Doble oportunidad | Genclerbirligi o empate | 88% | Alta | casas + modelo | — |
+| dom 6 dic 07:00 | Superliga de Turquía | Genclerbirligi vs Eyupspor | Goles | Más de 2.5 | 52% | Baja | casas + modelo | — |
+| dom 6 dic 07:00 | Superliga de Turquía | Genclerbirligi vs Eyupspor | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
+| dom 6 dic 07:00 | Superliga de Turquía | Genclerbirligi vs Eyupspor | Ambos anotan | Sí | 52% | Baja | modelo | — |
+| dom 6 dic 07:00 | LaLiga 2 | RC Celta Fortuna vs Mallorca | Ganador | Mallorca | 57% | Media | casas + modelo | — |
+| dom 6 dic 07:00 | LaLiga 2 | RC Celta Fortuna vs Mallorca | Doble oportunidad | Mallorca o empate | 81% | Alta | casas + modelo | — |
+| dom 6 dic 07:00 | LaLiga 2 | RC Celta Fortuna vs Mallorca | Goles | Menos de 2.5 | 52% | Baja | modelo | — |
+| dom 6 dic 07:00 | LaLiga 2 | RC Celta Fortuna vs Mallorca | Goles (línea segura) | Más de 1.5 | 75% | Alta | modelo | — |
+| dom 6 dic 07:00 | LaLiga 2 | RC Celta Fortuna vs Mallorca | Ambos anotan | Sí | 53% | Baja | modelo | — |
 
