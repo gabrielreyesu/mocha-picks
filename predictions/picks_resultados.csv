@@ -3836,3 +3836,18 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-05,liga,401876674,Goles,Menos de 2.5,0.5267,casas + modelo,1
 2026-12-05,liga,401876674,Goles (línea segura),Más de 1.5,0.7852,modelo,0
 2026-12-05,liga,401876674,Ambos anotan,Sí,0.5339,modelo,0
+2026-12-05,liga,559605,Ganador,Lens,0.7432,Kalshi + modelo,0
+2026-12-05,liga,559605,Doble oportunidad,Lens o empate,0.908,Kalshi + modelo,0
+2026-12-05,liga,559605,Goles,Más de 2.5,0.5285,modelo,0
+2026-12-05,liga,559605,Goles (línea segura),Más de 1.5,0.7762,modelo,0
+2026-12-05,liga,559605,Ambos anotan,No,0.5029,modelo,1
+2026-12-05,liga,559611,Ganador,Paris FC,0.7013,Kalshi + modelo,0
+2026-12-05,liga,559611,Doble oportunidad,Paris FC o empate,0.8871,Kalshi + modelo,1
+2026-12-05,liga,559611,Goles,Más de 2.5,0.5629,modelo,0
+2026-12-05,liga,559611,Goles (línea segura),Más de 1.5,0.7937,modelo,0
+2026-12-05,liga,559611,Ambos anotan,Sí,0.5567,modelo,0
+2026-12-05,liga,559604,Ganador,Monaco,0.8118,Kalshi + modelo,1
+2026-12-05,liga,559604,Doble oportunidad,Monaco o empate,0.945,Kalshi + modelo,1
+2026-12-05,liga,559604,Goles,Más de 2.5,0.5362,modelo,1
+2026-12-05,liga,559604,Goles (línea segura),Más de 1.5,0.7798,modelo,1
+2026-12-05,liga,559604,Ambos anotan,Sí,0.5203,modelo,1
