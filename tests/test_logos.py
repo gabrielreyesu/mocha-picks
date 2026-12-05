@@ -31,6 +31,20 @@ class TestLogos(unittest.TestCase):
         self.assertEqual(L.comp("liga", "eng.1"), "pl"); self.assertEqual(L.comp("nba", None), "n")
         self.assertIsNone(Logos.load("/no/existe.json").team("nba", "X"))
 
+    def test_homonimos_manda_la_competicion(self):
+        def getter(url):
+            if "eng.1/teams" in url:
+                return {"sports": [{"leagues": [{"teams": [team("Liverpool", [["full", "dark"]])]}]}]}
+            if "conmebol.libertadores/teams" in url:
+                return {"sports": [{"leagues": [{"teams": [{"team": {"displayName": "Liverpool", "logos": [
+                    {"href": "https://x/uru.png", "rel": ["full", "dark"]}]}}]}]}]}
+            return {}
+        L = Logos(build(getter))
+        self.assertEqual(L.team("liga", "Liverpool", "eng.1"), "https://x/Liverpool/full-dark.png")
+        self.assertEqual(L.team("liga", "Liverpool"), "https://x/Liverpool/full-dark.png")       # sin código: la inglesa
+        self.assertEqual(L.team("ligas", "Liverpool", "conmebol.libertadores"), "https://x/uru.png")
+        self.assertEqual(L.team("intl", "Liverpool", "uefa.champions"), "https://x/Liverpool/full-dark.png")
+
 
 if __name__ == "__main__":
     unittest.main()
