@@ -84,6 +84,7 @@ jobs:
             python -m kalshi_nba.pagina
             python -m kalshi_nba.progreso
             git add PREDICCIONES.md docs/ predictions/final_shadow.csv; git add predictions/stats.json predictions/stakes_upcoming.csv predictions/combinadas.jsonl predictions/lineups.json predictions/picks_resultados.csv 2>/dev/null || true
+            git add predictions/liga_casas.csv 2>/dev/null || true      # fotos de cuotas de casas en ligas (pagina.py)
             git diff --cached --quiet && exit 0
             git commit -q -m "páginas $(date -u +%FT%H:%MZ)"
             git push && exit 0

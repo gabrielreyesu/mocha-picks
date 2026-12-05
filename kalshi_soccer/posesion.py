@@ -161,7 +161,7 @@ def main():
     rows = []
     for s in [x for x in sorted(sc["season"].unique()) if x >= DEV[0]]:
         tr, te = sc[sc["season"] < s], sc[sc["season"] == s]
-        rec = te[["date", "season", "y"] + [f"mkt_{c}" for c in CLASSES]].copy()
+        rec = te[["date", "season", "competition", "y"] + [f"mkt_{c}" for c in CLASSES]].copy()
         for k, cols in variants.items():
             rec[[f"{k}_A", f"{k}_D", f"{k}_H"]] = Soccer1X2(num_cols=cols).fit(tr).predict_proba(te)
         rows.append(rec)
@@ -177,6 +177,10 @@ def main():
                      **{f"ece_{k}": round(ece_top(P(x, k), y), 4) for k in variants},
                      **{f"brier_{k}": round(_brier(P(x, k), y), 4) for k in variants},
                      **{f"acierto_{k}": round(float((P(x, k).argmax(1) == y).mean()), 4) for k in variants}}
+    if "--por-liga" in sys.argv:              # DESGLOSE_LIGAS.md: mismas predicciones, agrupadas por liga
+        from kalshi_lineup.desglose import por_liga
+        yy = r["y"].to_numpy(); cf = (r["season"] > DEV[1]).to_numpy(); dv = (r["season"] >= DEV[0]).to_numpy() & ~cf
+        res["por_liga"] = por_liga(_ll(P(r, "t"), yy), _ll(P(r, "v"), yy), r["date"], r["competition"], dv, cf)
     c = res["confirmacion"]
     pasa = c["mejora_tiros_mas_pos_vs_tiros"]["ic95_inf"] > 0 and c["ece_v"] <= c["ece_t"] + 0.005
     m = sc.dropna(subset=[f"mkt_{c}" for c in CLASSES]).copy()
