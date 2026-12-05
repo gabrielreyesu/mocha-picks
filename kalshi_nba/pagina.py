@@ -398,7 +398,8 @@ def collect(now=None, score_getter=None) -> dict:
     except (OSError, ValueError):
         players = []
     for g in games:
-        g["hlogo"], g["alogo"] = logos.team(g["sport"], g["home"]), logos.team(g["sport"], g["away"])
+        g["hlogo"], g["alogo"] = (logos.team(g["sport"], g["home"], g.get("code")),
+                                  logos.team(g["sport"], g["away"], g.get("code")))
         g["clogo"] = logos.comp(g["sport"], g.get("code"))
         g["st"] = stats.get(f"{g['sport']}:{g['id']}")
         g["xi"] = lineups.get(f"{g['sport']}:{g['id']}")
