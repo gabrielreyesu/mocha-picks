@@ -335,8 +335,22 @@ def secciones(g: dict, comp_names: dict | None = None) -> list:
                         + f" y {n1(ex.get('cards'))} tarjetas" + (f" (media {n1(lg.get('cards'))})." if lg.get("cards") else "."))
             S.append({"t": "Cómo juegan", "x": txt})
 
-    # 7) enfrentamientos directos
+    # 7) enfrentamientos directos (historial largo + los más recientes)
     h2h = st.get("h2h") or []
+    hi = st.get("hist") or {}
+    if hi.get("n"):
+        cn = lambda c: comp_names.get(c, c)
+        txt = (f"Desde {hi['desde']} se enfrentaron {hi['n']} {'vez' if hi['n'] == 1 else 'veces'}: {home} ganó {hi['w']}"
+               + (f", empataron {hi['d']}" if not us else "") + f" y perdió {hi['l']} (media {n1(hi['gf'])}-{n1(hi['ga'])}).")
+        c = hi.get("casa") or {}
+        if c.get("n"):
+            txt += f" Como local ante este rival: {c['w']} ganados de {c['n']}."
+        if hi.get("max") and hi["n"] >= 3:
+            m = hi["max"]
+            txt += f" Mayor diferencia: {m['s']} ({m['d'][:4]}, {cn(m['c'])})."
+        S.append({"t": "Historial", "x": txt + " Es informativo: el mercado ya lo tiene en cuenta."})
+    elif hi.get("n") == 0 and not h2h:
+        S.append({"t": "Historial", "x": "No se han enfrentado desde 2016 en nuestros datos."})
     if h2h:
         parts = []
         for x in h2h:
@@ -346,7 +360,7 @@ def secciones(g: dict, comp_names: dict | None = None) -> list:
             parts.append(f"{x['d']}: {home} {r} {x['s']} {where} ({comp_names.get(x['c'], x['c'])})")
         S.append({"t": "Enfrentamientos directos", "x": "; ".join(parts) + ". Los enfrentamientos directos aportan poco por sí solos: "
                   "el mercado ya los tiene en cuenta."})
-    else:
+    elif not hi:
         S.append({"t": "Enfrentamientos directos", "x": "No hay enfrentamientos recientes entre ambos en nuestros datos."})
 
     # 8) bajas y descanso
