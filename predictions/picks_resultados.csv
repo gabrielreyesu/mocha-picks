@@ -3514,3 +3514,8 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-04,nba,401909451,Hándicap,San Antonio Spurs gana por más de 8.5,0.5,casas,0
 2026-12-04,nba,401909451,Total de puntos,Más de 224.5,0.5,casas,1
 2026-12-04,nba,401909451,Puntos (línea segura),Más de 210.5,0.7829,casas,1
+2026-12-05,liga,401888232,Ganador,Konyaspor,0.5057,casas + modelo,1
+2026-12-05,liga,401888232,Doble oportunidad,Konyaspor o empate,0.768,casas + modelo,1
+2026-12-05,liga,401888232,Goles,Más de 2.5,0.5142,casas + modelo,0
+2026-12-05,liga,401888232,Goles (línea segura),Más de 1.5,0.7161,modelo,1
+2026-12-05,liga,401888232,Ambos anotan,No,0.532,modelo,1
