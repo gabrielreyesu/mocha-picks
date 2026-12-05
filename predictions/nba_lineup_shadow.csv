@@ -1930,3 +1930,12 @@ snapshot_utc,event_id,kickoff_utc,home,away,p_base,p_lineup,lineup_gs,abs_gs,out
 2026-12-05T02:16:23.432334+00:00,401909453,2026-12-06T03:00Z,Portland Trail Blazers,Memphis Grizzlies,0.67258,0.64375,-2.052,-0.006,Robert Williams III; Damian Lillard; Yang Hansen,Cameron Boozer; Jerami Grant,5,1484.0
 2026-12-05T03:44:15.511309+00:00,401909452,2026-12-06T00:30Z,Detroit Pistons,Boston Celtics,0.55371,0.53009,-1.927,-1.852,Cade Cunningham; Taurean Prince,,2,1246.0
 2026-12-05T03:44:15.511309+00:00,401909453,2026-12-06T03:00Z,Portland Trail Blazers,Memphis Grizzlies,0.67261,0.6438,-2.052,-0.006,Yang Hansen; Damian Lillard; Robert Williams III,Jerami Grant; Cameron Boozer,5,1396.0
+2026-12-05T16:30:49.424617+00:00,401909452,2026-12-06T00:30Z,Detroit Pistons,Boston Celtics,0.55367,0.53002,-1.928,-1.852,Cade Cunningham; Taurean Prince,,2,479.0
+2026-12-05T16:30:49.424617+00:00,401909453,2026-12-06T03:00Z,Portland Trail Blazers,Memphis Grizzlies,0.67257,0.64376,-2.052,-0.006,Damian Lillard; Yang Hansen; Robert Williams III,Jerami Grant; Cameron Boozer,5,629.0
+2026-12-05T16:30:49.424617+00:00,401937096,2026-12-06T20:30Z,Houston Rockets,Phoenix Suns,0.74869,0.7542,-1.295,6.438,,,2,1679.0
+2026-12-05T16:30:49.424617+00:00,401937097,2026-12-06T22:00Z,Utah Jazz,Milwaukee Bucks,0.54738,0.55955,0.913,0.622,Svi Mykhailiuk,Kasparas Jakucionis; Myles Turner,2,1769.0
+2026-12-05T16:30:49.424617+00:00,401937098,2026-12-06T23:00Z,Cleveland Cavaliers,Orlando Magic,0.51904,0.55531,-0.628,3.766,Norchad Omier,,6,1829.0
+2026-12-05T16:30:49.424617+00:00,401937099,2026-12-06T23:00Z,New York Knicks,Washington Wizards,0.8487,0.80403,-0.353,-0.508,Andre Drummond,,4,1829.0
+2026-12-05T16:30:49.424617+00:00,401937100,2026-12-07T00:00Z,Minnesota Timberwolves,LA Clippers,0.80556,0.78515,-2.119,4.705,LaMelo Ball,Yanic Konan Niederhauser,5,1889.0
+2026-12-05T16:30:49.424617+00:00,401937101,2026-12-07T00:00Z,Oklahoma City Thunder,Los Angeles Lakers,0.5237,0.51017,-0.008,-3.026,Jaylin Williams,,4,1889.0
+2026-12-05T16:30:49.424617+00:00,401937102,2026-12-07T02:00Z,Denver Nuggets,Sacramento Kings,0.82707,0.85839,0.132,14.548,Spencer Jones,Zach LaVine,1,2009.0
