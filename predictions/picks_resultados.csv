@@ -3579,3 +3579,38 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-05,liga,401876678,Goles,Más de 2.5,0.5647,casas + modelo,1
 2026-12-05,liga,401876678,Goles (línea segura),Más de 1.5,0.7358,modelo,1
 2026-12-05,liga,401876678,Ambos anotan,Sí,0.5389,modelo,1
+2026-12-05,liga,558507,Ganador,Como,0.7391,Kalshi + casas + modelo,0
+2026-12-05,liga,558507,Doble oportunidad,Como o empate,0.9035,Kalshi + casas + modelo,0
+2026-12-05,liga,558507,Goles,Más de 2.5,0.5223,modelo,0
+2026-12-05,liga,558507,Goles (línea segura),Más de 1.5,0.7543,modelo,1
+2026-12-05,liga,558507,Ambos anotan,Sí,0.5125,modelo,0
+2026-12-05,liga,401899518,Ganador,Cesena,0.3864,casas + modelo,0
+2026-12-05,liga,401899518,Doble oportunidad,Cesena o empate,0.6933,casas + modelo,0
+2026-12-05,liga,401899518,Goles,Menos de 2.5,0.5285,casas + modelo,1
+2026-12-05,liga,401899518,Goles (línea segura),Más de 1.5,0.7137,modelo,1
+2026-12-05,liga,401899518,Ambos anotan,No,0.5191,modelo,1
+2026-12-05,liga,401899513,Ganador,Modena,0.7395,casas + modelo,1
+2026-12-05,liga,401899513,Doble oportunidad,Modena o empate,0.9123,casas + modelo,1
+2026-12-05,liga,401899513,Goles,Más de 2.5,0.5599,casas + modelo,1
+2026-12-05,liga,401899513,Goles (línea segura),Más de 1.5,0.7467,modelo,1
+2026-12-05,liga,401899513,Ambos anotan,Sí,0.5062,modelo,0
+2026-12-05,liga,401899514,Ganador,Mantova,0.5263,casas + modelo,0
+2026-12-05,liga,401899514,Doble oportunidad,Mantova o empate,0.7728,casas + modelo,1
+2026-12-05,liga,401899514,Goles,Más de 2.5,0.5773,casas + modelo,1
+2026-12-05,liga,401899514,Goles (línea segura),Más de 1.5,0.7332,modelo,1
+2026-12-05,liga,401899514,Ambos anotan,Sí,0.5302,modelo,1
+2026-12-05,liga,565881,Ganador,Freiburg,0.544,Kalshi + casas + modelo,0
+2026-12-05,liga,565881,Doble oportunidad,Freiburg o Hoffenheim (no empate),0.7726,Kalshi + casas + modelo,0
+2026-12-05,liga,565881,Goles,Más de 2.5,0.6511,modelo,0
+2026-12-05,liga,565881,Goles (línea segura),Más de 1.5,0.8542,modelo,1
+2026-12-05,liga,565881,Ambos anotan,Sí,0.6157,modelo,1
+2026-12-05,liga,565879,Ganador,RB Leipzig,0.6183,Kalshi + casas + modelo,0
+2026-12-05,liga,565879,Doble oportunidad,RB Leipzig o empate,0.8147,Kalshi + casas + modelo,0
+2026-12-05,liga,565879,Goles,Más de 2.5,0.6792,modelo,1
+2026-12-05,liga,565879,Goles (línea segura),Más de 1.5,0.8687,modelo,1
+2026-12-05,liga,565879,Ambos anotan,Sí,0.6101,modelo,1
+2026-12-05,liga,565875,Ganador,Union Berlin,0.4072,Kalshi + modelo,0
+2026-12-05,liga,565875,Doble oportunidad,Union Berlin o Hamburg (no empate),0.727,Kalshi + modelo,1
+2026-12-05,liga,565875,Goles,Más de 2.5,0.5557,modelo,1
+2026-12-05,liga,565875,Goles (línea segura),Más de 1.5,0.8026,modelo,1
+2026-12-05,liga,565875,Ambos anotan,Sí,0.5754,modelo,1
