@@ -3510,3 +3510,7 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-04,nba,401909450,Hándicap,Philadelphia 76ers gana por más de 1.5,0.5,casas,0
 2026-12-04,nba,401909450,Total de puntos,Más de 226.5,0.5,casas,0
 2026-12-04,nba,401909450,Puntos (línea segura),Más de 212.5,0.7829,casas,0
+2026-12-04,nba,401909451,Ganador,San Antonio Spurs,0.7583,Kalshi + casas + modelo,1
+2026-12-04,nba,401909451,Hándicap,San Antonio Spurs gana por más de 8.5,0.5,casas,0
+2026-12-04,nba,401909451,Total de puntos,Más de 224.5,0.5,casas,1
+2026-12-04,nba,401909451,Puntos (línea segura),Más de 210.5,0.7829,casas,1
