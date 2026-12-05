@@ -491,6 +491,7 @@ function histCard(g) {
     <div class="lbl" style="margin-top:6px">${H.n} ${H.n === 1 ? "partido" : "partidos"} · media ${n1(H.gf)}-${n1(H.ga)}${c.n ? ` · ${esc(g.home)} como local: ${c.w} de ${c.n} ganados` : ""}${H.max && H.n >= 3 ? ` · mayor diferencia ${esc(H.max.s)} (${esc(H.max.d.slice(0, 4))})` : ""}</div>
     <div class="games" style="margin-top:6px">${ult}</div>
     ${us ? "" : `<div class="lbl">Prórroga y penales cuentan como empate.</div>`}</div>`;
+}
 const EPA_LAB = [["o_epa", "EPA por jugada en ataque", 3], ["d_epa", "EPA por jugada concedido", 3], ["o_sr", "Jugadas con éxito (ataque)", "%"],
   ["d_sr", "Jugadas con éxito concedidas", "%"], ["cpoe", "Precisión del QB sobre lo esperado (CPOE)", 1], ["press", "Presión al QB rival", "%"],
   ["to_c", "Pérdidas por partido", 1], ["to_f", "Pérdidas forzadas por partido", 1]];
