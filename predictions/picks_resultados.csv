@@ -3898,3 +3898,16 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-06,liga,401888229,Ambos anotan,No,0.5072,modelo,0
 2026-12-06,liga,401875524,Ganador,Heerenveen,0.6137,casas + modelo,0
 2026-12-06,liga,401875524,Doble oportunidad,Heerenveen o empate,0.8133,casas + modelo,1
+2026-12-06,liga,401875524,Goles,Más de 2.5,0.673,modelo,1
+2026-12-06,liga,401875524,Goles (línea segura),Más de 1.5,0.868,modelo,1
+2026-12-06,liga,401875524,Ambos anotan,Sí,0.6541,modelo,1
+2026-12-06,liga,558499,Ganador,Genoa,0.4187,Kalshi + casas + modelo,0
+2026-12-06,liga,558499,Doble oportunidad,Genoa o empate,0.7345,Kalshi + casas + modelo,1
+2026-12-06,liga,558499,Goles,Menos de 2.5,0.6058,casas + modelo,0
+2026-12-06,liga,558499,Goles (línea segura),Más de 1.5,0.7544,modelo,1
+2026-12-06,liga,558499,Ambos anotan,Sí,0.5447,modelo,1
+2026-12-06,liga,401880122,Ganador,Burnley,0.5597,casas + modelo,0
+2026-12-06,liga,401880122,Doble oportunidad,Burnley o empate,0.791,casas + modelo,1
+2026-12-06,liga,401880122,Goles,Más de 2.5,0.5952,casas + modelo,0
+2026-12-06,liga,401880122,Goles (línea segura),Más de 1.5,0.7736,modelo,1
+2026-12-06,liga,401880122,Ambos anotan,Sí,0.564,modelo,1
