@@ -1,4 +1,4 @@
-# Mocha Picks — predicciones actualizadas 6 dic 2026 12:36 (hora Chicago)
+# Mocha Picks — predicciones actualizadas 6 dic 2026 12:57 (hora Chicago)
 
 📱 **Versión para el teléfono:** https://gabrielreyesu.github.io/mocha-picks/ (tarjetas, filtros por deporte y día, buscador).
 
@@ -261,23 +261,23 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | Hora (Chicago) | Competición | Partido | Mercado | Pick | Probabilidad | Confianza | Fuente | Kalshi |
 |---|---|---|---|---|---|---|---|---|
 | dom 6 dic 13:45 | Serie A | Milan vs Parma | Ganador | Milan | 79% | Alta | Kalshi + casas + modelo | 76¢ |
-| dom 6 dic 13:45 | Serie A | Milan vs Parma | Doble oportunidad | Milan o empate | 93% | Alta | Kalshi + casas + modelo | — |
+| dom 6 dic 13:45 | Serie A | Milan vs Parma | Doble oportunidad | Milan o empate | 94% | Alta | Kalshi + casas + modelo | — |
 | dom 6 dic 13:45 | Serie A | Milan vs Parma | Goles | Más de 2.5 | 61% | Media | casas + modelo | — |
 | dom 6 dic 13:45 | Serie A | Milan vs Parma | Goles (línea segura) | Más de 1.5 | 74% | Alta | modelo | — |
 | dom 6 dic 13:45 | Serie A | Milan vs Parma | Ambos anotan | Sí | 52% | Baja | modelo | — |
-| dom 6 dic 13:45 | Ligue 1 | Marseille vs Nice | Ganador | Marseille | 49% | Baja | Kalshi + casas + modelo | 48¢ |
+| dom 6 dic 13:45 | Ligue 1 | Marseille vs Nice | Ganador | Marseille | 49% | Baja | Kalshi + casas + modelo | 46¢ |
 | dom 6 dic 13:45 | Ligue 1 | Marseille vs Nice | Doble oportunidad | Marseille o Nice (no empate) | 75% | Alta | Kalshi + casas + modelo | — |
-| dom 6 dic 13:45 | Ligue 1 | Marseille vs Nice | Goles | Más de 2.5 | 59% | Media | casas + modelo | — |
+| dom 6 dic 13:45 | Ligue 1 | Marseille vs Nice | Goles | Más de 2.5 | 58% | Media | casas + modelo | — |
 | dom 6 dic 13:45 | Ligue 1 | Marseille vs Nice | Goles (línea segura) | Más de 1.5 | 81% | Alta | modelo | — |
 | dom 6 dic 13:45 | Ligue 1 | Marseille vs Nice | Ambos anotan | Sí | 55% | Media | modelo | — |
-| dom 6 dic 14:00 | La Liga | Ath Madrid vs Betis | Ganador | Ath Madrid | 66% | Media | Kalshi + casas + modelo | 64¢ |
-| dom 6 dic 14:00 | La Liga | Ath Madrid vs Betis | Doble oportunidad | Ath Madrid o empate | 86% | Alta | Kalshi + casas + modelo | — |
+| dom 6 dic 14:00 | La Liga | Ath Madrid vs Betis | Ganador | Ath Madrid | 64% | Media | Kalshi + casas + modelo | 64¢ |
+| dom 6 dic 14:00 | La Liga | Ath Madrid vs Betis | Doble oportunidad | Ath Madrid o empate | 85% | Alta | Kalshi + casas + modelo | — |
 | dom 6 dic 14:00 | La Liga | Ath Madrid vs Betis | Goles | Más de 2.5 | 61% | Media | casas + modelo | — |
 | dom 6 dic 14:00 | La Liga | Ath Madrid vs Betis | Goles (línea segura) | Más de 1.5 | 75% | Alta | modelo | — |
 | dom 6 dic 14:00 | La Liga | Ath Madrid vs Betis | Ambos anotan | Sí | 53% | Baja | modelo | — |
-| dom 6 dic 14:00 | LaLiga 2 | Girona vs Real Valladolid | Ganador | Girona | 60% | Media | casas + modelo | — |
+| dom 6 dic 14:00 | LaLiga 2 | Girona vs Real Valladolid | Ganador | Girona | 59% | Media | casas + modelo | — |
 | dom 6 dic 14:00 | LaLiga 2 | Girona vs Real Valladolid | Doble oportunidad | Girona o empate | 82% | Alta | casas + modelo | — |
-| dom 6 dic 14:00 | LaLiga 2 | Girona vs Real Valladolid | Goles | Más de 2.5 | 53% | Baja | casas + modelo | — |
+| dom 6 dic 14:00 | LaLiga 2 | Girona vs Real Valladolid | Goles | Más de 2.5 | 52% | Baja | casas + modelo | — |
 | dom 6 dic 14:00 | LaLiga 2 | Girona vs Real Valladolid | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |
 | dom 6 dic 14:00 | LaLiga 2 | Girona vs Real Valladolid | Ambos anotan | Sí | 53% | Baja | modelo | — |
 | dom 6 dic 14:30 | NBA | Phoenix Suns en Houston Rockets | Ganador | Houston Rockets | 79% | Alta | Kalshi + casas + modelo | 78¢ |

@@ -4040,3 +4040,8 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-06,liga,560672,Goles,Más de 2.5,0.5113,casas + modelo,0
 2026-12-06,liga,560672,Goles (línea segura),Más de 1.5,0.7559,modelo,1
 2026-12-06,liga,560672,Ambos anotan,Sí,0.5066,modelo,1
+2026-12-06,liga,558500,Ganador,Juventus,0.6911,Kalshi + casas + modelo,1
+2026-12-06,liga,558500,Doble oportunidad,Juventus o empate,0.8993,Kalshi + casas + modelo,1
+2026-12-06,liga,558500,Goles,Menos de 2.5,0.5486,casas + modelo,0
+2026-12-06,liga,558500,Goles (línea segura),Más de 1.5,0.7854,modelo,1
+2026-12-06,liga,558500,Ambos anotan,Sí,0.5502,modelo,0
