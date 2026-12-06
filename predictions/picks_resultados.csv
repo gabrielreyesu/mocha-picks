@@ -4003,3 +4003,23 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-06,club,401933792,Goles,Más de 2.5,0.6834,modelo,1
 2026-12-06,club,401933792,Goles (línea segura),Más de 1.5,0.88,modelo,1
 2026-12-06,club,401933792,Ambos anotan,Sí,0.5706,modelo,1
+2026-12-06,liga,401883099,Ganador,Castellón,0.6191,casas + modelo,1
+2026-12-06,liga,401883099,Doble oportunidad,Castellón o empate,0.8332,casas + modelo,1
+2026-12-06,liga,401883099,Goles,Más de 2.5,0.6108,casas + modelo,0
+2026-12-06,liga,401883099,Goles (línea segura),Más de 1.5,0.7675,modelo,1
+2026-12-06,liga,401883099,Ambos anotan,Sí,0.5541,modelo,0
+2026-12-06,liga,401885383,Ganador,Gil Vicente,0.459,casas + modelo,0
+2026-12-06,liga,401885383,Doble oportunidad,Gil Vicente o empate,0.7362,casas + modelo,0
+2026-12-06,liga,401885383,Goles,Menos de 2.5,0.5231,casas + modelo,1
+2026-12-06,liga,401885383,Goles (línea segura),Más de 1.5,0.7449,modelo,0
+2026-12-06,liga,401885383,Ambos anotan,Sí,0.5324,modelo,0
+2026-12-06,liga,401885378,Ganador,Rio Ave,0.3812,casas + modelo,0
+2026-12-06,liga,401885378,Doble oportunidad,Rio Ave o Casa Pia (no empate),0.7063,casas + modelo,0
+2026-12-06,liga,401885378,Goles,Menos de 2.5,0.5225,casas + modelo,0
+2026-12-06,liga,401885378,Goles (línea segura),Más de 1.5,0.7121,modelo,1
+2026-12-06,liga,401885378,Ambos anotan,Sí,0.514,modelo,1
+2026-12-06,liga,401888366,Ganador,Trabzonspor,0.7572,casas + modelo,1
+2026-12-06,liga,401888366,Doble oportunidad,Trabzonspor o empate,0.9067,casas + modelo,1
+2026-12-06,liga,401888366,Goles,Más de 2.5,0.6522,modelo,1
+2026-12-06,liga,401888366,Goles (línea segura),Más de 1.5,0.8546,modelo,1
+2026-12-06,liga,401888366,Ambos anotan,Sí,0.5701,modelo,0
