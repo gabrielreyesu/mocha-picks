@@ -3911,3 +3911,45 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-06,liga,401880122,Goles,Más de 2.5,0.5952,casas + modelo,0
 2026-12-06,liga,401880122,Goles (línea segura),Más de 1.5,0.7736,modelo,1
 2026-12-06,liga,401880122,Ambos anotan,Sí,0.564,modelo,1
+2026-12-06,club,401933795,Ganador,Blackpool,0.571,casas + modelo,1
+2026-12-06,club,401933795,Doble oportunidad,Salisbury FC o Blackpool (no empate),0.7877,casas + modelo,1
+2026-12-06,club,401933795,Goles,Más de 2.5,0.5829,casas + modelo,1
+2026-12-06,club,401933795,Goles (línea segura),Más de 1.5,0.8233,modelo,1
+2026-12-06,club,401933795,Ambos anotan,Sí,0.6513,modelo,0
+2026-12-06,liga,401885038,Ganador,VfL Wolfsburg,0.5176,casas + modelo,0
+2026-12-06,liga,401885038,Doble oportunidad,VfL Wolfsburg o 1. FC Magdeburg (no empate),0.7779,casas + modelo,1
+2026-12-06,liga,401885038,Goles,Más de 2.5,0.6794,modelo,1
+2026-12-06,liga,401885038,Goles (línea segura),Más de 1.5,0.8552,modelo,1
+2026-12-06,liga,401885038,Ambos anotan,Sí,0.6865,modelo,0
+2026-12-06,liga,401885037,Ganador,St. Pauli,0.4809,casas + modelo,1
+2026-12-06,liga,401885037,Doble oportunidad,St. Pauli o 1. FC Heidenheim 1846 (no empate),0.7603,casas + modelo,1
+2026-12-06,liga,401885037,Goles,Más de 2.5,0.5238,modelo,1
+2026-12-06,liga,401885037,Goles (línea segura),Más de 1.5,0.766,modelo,1
+2026-12-06,liga,401885037,Ambos anotan,Sí,0.5644,modelo,1
+2026-12-06,liga,401885035,Ganador,SV Darmstadt 98,0.4072,casas + modelo,1
+2026-12-06,liga,401885035,Doble oportunidad,SV Darmstadt 98 o TSV Eintracht Braunschweig (no empate),0.7371,casas + modelo,1
+2026-12-06,liga,401885035,Goles,Más de 2.5,0.5347,casas + modelo,0
+2026-12-06,liga,401885035,Goles (línea segura),Más de 1.5,0.7731,modelo,0
+2026-12-06,liga,401885035,Ambos anotan,Sí,0.541,modelo,0
+2026-12-06,liga,564768,Ganador,Osasuna,0.5184,Kalshi + casas + modelo,1
+2026-12-06,liga,564768,Doble oportunidad,Osasuna o empate,0.7898,Kalshi + casas + modelo,1
+2026-12-06,liga,564768,Goles,Menos de 2.5,0.5339,casas + modelo,1
+2026-12-06,liga,564768,Goles (línea segura),Más de 1.5,0.749,modelo,1
+2026-12-06,liga,564768,Ambos anotan,Sí,0.5412,modelo,0
+2026-12-06,liga,401888233,Ganador,Genclerbirligi,0.6894,casas + modelo,0
+2026-12-06,liga,401888233,Doble oportunidad,Genclerbirligi o empate,0.8861,casas + modelo,1
+2026-12-06,liga,401888233,Goles,Más de 2.5,0.5101,casas + modelo,0
+2026-12-06,liga,401888233,Goles (línea segura),Más de 1.5,0.7682,modelo,0
+2026-12-06,liga,401888233,Ambos anotan,Sí,0.516,modelo,0
+2026-12-06,liga,401888230,Ganador,Besiktas,0.8005,casas + modelo,1
+2026-12-06,liga,401888230,Doble oportunidad,Besiktas o empate,0.9277,casas + modelo,1
+2026-12-06,liga,401888230,Goles,Más de 2.5,0.663,modelo,1
+2026-12-06,liga,401888230,Goles (línea segura),Más de 1.5,0.8407,modelo,1
+2026-12-06,liga,401888230,Ambos anotan,Sí,0.578,modelo,1
+2026-12-06,liga,401883302,Ganador,Mallorca,0.5681,casas + modelo,1
+2026-12-06,liga,401883302,Doble oportunidad,Mallorca o empate,0.8058,casas + modelo,1
+2026-12-06,liga,401883302,Goles,Menos de 2.5,0.5202,modelo,1
+2026-12-06,liga,401883302,Goles (línea segura),Más de 1.5,0.7468,modelo,0
+2026-12-06,liga,401883302,Ambos anotan,Sí,0.5274,modelo,0
+2026-12-06,liga,401875525,Ganador,FC Twente,0.6821,casas + modelo,0
+2026-12-06,liga,401875525,Doble oportunidad,FC Twente o empate,0.8627,casas + modelo,1
