@@ -1,4 +1,4 @@
-# Mocha Picks — predicciones actualizadas 6 dic 2026 03:58 (hora Chicago)
+# Mocha Picks — predicciones actualizadas 6 dic 2026 04:58 (hora Chicago)
 
 📱 **Versión para el teléfono:** https://gabrielreyesu.github.io/mocha-picks/ (tarjetas, filtros por deporte y día, buscador).
 
@@ -269,19 +269,14 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 
 | Hora (Chicago) | Competición | Partido | Mercado | Pick | Probabilidad | Confianza | Fuente | Kalshi |
 |---|---|---|---|---|---|---|---|---|
-| dom 6 dic 04:30 | Superliga de Turquía | Erzurum BB vs Kocaelispor | Ganador | Kocaelispor | 38% | Baja | casas + modelo | — |
-| dom 6 dic 04:30 | Superliga de Turquía | Erzurum BB vs Kocaelispor | Doble oportunidad | Erzurum BB o Kocaelispor (no empate) | 69% | Media | casas + modelo | — |
-| dom 6 dic 04:30 | Superliga de Turquía | Erzurum BB vs Kocaelispor | Goles | Menos de 2.5 | 59% | Media | casas + modelo | — |
-| dom 6 dic 04:30 | Superliga de Turquía | Erzurum BB vs Kocaelispor | Goles (línea segura) | Más de 1.5 | 70% | Media | modelo | — |
-| dom 6 dic 04:30 | Superliga de Turquía | Erzurum BB vs Kocaelispor | Ambos anotan | No | 51% | Baja | modelo | — |
-| dom 6 dic 05:15 | Eredivisie | Heerenveen vs SC Cambuur | Ganador | Heerenveen | 62% | Media | casas + modelo | — |
+| dom 6 dic 05:15 | Eredivisie | Heerenveen vs SC Cambuur | Ganador | Heerenveen | 61% | Media | casas + modelo | — |
 | dom 6 dic 05:15 | Eredivisie | Heerenveen vs SC Cambuur | Doble oportunidad | Heerenveen o empate | 81% | Alta | casas + modelo | — |
 | dom 6 dic 05:15 | Eredivisie | Heerenveen vs SC Cambuur | Goles | Más de 2.5 | 67% | Media | modelo | — |
 | dom 6 dic 05:15 | Eredivisie | Heerenveen vs SC Cambuur | Goles (línea segura) | Más de 1.5 | 87% | Alta | modelo | — |
 | dom 6 dic 05:15 | Eredivisie | Heerenveen vs SC Cambuur | Ambos anotan | Sí | 65% | Media | modelo | — |
-| dom 6 dic 05:30 | Serie A | Genoa vs Torino | Ganador | Genoa | 41% | Baja | Kalshi + casas + modelo | 42¢ |
-| dom 6 dic 05:30 | Serie A | Genoa vs Torino | Doble oportunidad | Genoa o empate | 72% | Alta | Kalshi + casas + modelo | — |
-| dom 6 dic 05:30 | Serie A | Genoa vs Torino | Goles | Menos de 2.5 | 60% | Media | casas + modelo | — |
+| dom 6 dic 05:30 | Serie A | Genoa vs Torino | Ganador | Genoa | 42% | Baja | Kalshi + casas + modelo | 42¢ |
+| dom 6 dic 05:30 | Serie A | Genoa vs Torino | Doble oportunidad | Genoa o empate | 73% | Alta | Kalshi + casas + modelo | — |
+| dom 6 dic 05:30 | Serie A | Genoa vs Torino | Goles | Menos de 2.5 | 61% | Media | casas + modelo | — |
 | dom 6 dic 05:30 | Serie A | Genoa vs Torino | Goles (línea segura) | Más de 1.5 | 75% | Alta | modelo | — |
 | dom 6 dic 05:30 | Serie A | Genoa vs Torino | Ambos anotan | Sí | 54% | Baja | modelo | — |
 | dom 6 dic 06:00 | Championship | Burnley vs Preston North End | Ganador | Burnley | 54% | Baja | casas + modelo | — |
@@ -311,7 +306,7 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | dom 6 dic 06:30 | 2. Bundesliga | SV Darmstadt 98 vs TSV Eintracht Braunschweig | Ambos anotan | Sí | 54% | Baja | modelo | — |
 | dom 6 dic 07:00 | La Liga | Osasuna vs Elche | Ganador | Osasuna | 50% | Baja | Kalshi + casas + modelo | 50¢ |
 | dom 6 dic 07:00 | La Liga | Osasuna vs Elche | Doble oportunidad | Osasuna o empate | 78% | Alta | Kalshi + casas + modelo | — |
-| dom 6 dic 07:00 | La Liga | Osasuna vs Elche | Goles | Menos de 2.5 | 56% | Media | casas + modelo | — |
+| dom 6 dic 07:00 | La Liga | Osasuna vs Elche | Goles | Menos de 2.5 | 53% | Baja | casas + modelo | — |
 | dom 6 dic 07:00 | La Liga | Osasuna vs Elche | Goles (línea segura) | Más de 1.5 | 75% | Alta | modelo | — |
 | dom 6 dic 07:00 | La Liga | Osasuna vs Elche | Ambos anotan | Sí | 54% | Baja | modelo | — |
 | dom 6 dic 07:00 | LaLiga 2 | RC Celta Fortuna vs Mallorca | Ganador | Mallorca | 57% | Media | casas + modelo | — |
@@ -341,11 +336,11 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | dom 6 dic 07:30 | Eredivisie | Ajax Amsterdam vs FC Utrecht | Ambos anotan | Sí | 64% | Media | modelo | — |
 | dom 6 dic 08:00 | Premier League | Newcastle vs Sunderland | Ganador | Newcastle | 56% | Media | Kalshi + casas + modelo | 55¢ |
 | dom 6 dic 08:00 | Premier League | Newcastle vs Sunderland | Doble oportunidad | Newcastle o empate | 81% | Alta | Kalshi + casas + modelo | — |
-| dom 6 dic 08:00 | Premier League | Newcastle vs Sunderland | Goles | Menos de 2.5 | 54% | Baja | casas + modelo | — |
+| dom 6 dic 08:00 | Premier League | Newcastle vs Sunderland | Goles | Menos de 2.5 | 55% | Baja | casas + modelo | — |
 | dom 6 dic 08:00 | Premier League | Newcastle vs Sunderland | Goles (línea segura) | Más de 1.5 | 82% | Alta | modelo | — |
 | dom 6 dic 08:00 | Premier League | Newcastle vs Sunderland | Ambos anotan | Sí | 57% | Media | modelo | — |
 | dom 6 dic 08:00 | Premier League | Everton vs Fulham | Ganador | Everton | 41% | Baja | Kalshi + casas + modelo | 40¢ |
-| dom 6 dic 08:00 | Premier League | Everton vs Fulham | Doble oportunidad | Everton o Fulham (no empate) | 72% | Alta | Kalshi + casas + modelo | — |
+| dom 6 dic 08:00 | Premier League | Everton vs Fulham | Doble oportunidad | Everton o Fulham (no empate) | 71% | Alta | Kalshi + casas + modelo | — |
 | dom 6 dic 08:00 | Premier League | Everton vs Fulham | Goles | Menos de 2.5 | 53% | Baja | casas + modelo | — |
 | dom 6 dic 08:00 | Premier League | Everton vs Fulham | Goles (línea segura) | Más de 1.5 | 75% | Alta | modelo | — |
 | dom 6 dic 08:00 | Premier League | Everton vs Fulham | Ambos anotan | Sí | 52% | Baja | modelo | — |
@@ -361,7 +356,7 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | dom 6 dic 08:00 | Serie A | Lazio vs Atalanta | Ambos anotan | Sí | 56% | Media | modelo | — |
 | dom 6 dic 08:00 | Serie B | US Avellino vs Sudtirol | Ganador | US Avellino | 54% | Baja | casas + modelo | — |
 | dom 6 dic 08:00 | Serie B | US Avellino vs Sudtirol | Doble oportunidad | US Avellino o empate | 81% | Alta | casas + modelo | — |
-| dom 6 dic 08:00 | Serie B | US Avellino vs Sudtirol | Goles | Menos de 2.5 | 53% | Baja | casas + modelo | — |
+| dom 6 dic 08:00 | Serie B | US Avellino vs Sudtirol | Goles | Menos de 2.5 | 54% | Baja | casas + modelo | — |
 | dom 6 dic 08:00 | Serie B | US Avellino vs Sudtirol | Goles (línea segura) | Más de 1.5 | 74% | Alta | modelo | — |
 | dom 6 dic 08:00 | Serie B | US Avellino vs Sudtirol | Ambos anotan | Sí | 51% | Baja | modelo | — |
 | dom 6 dic 08:00 | Serie B | Cremonese vs Catanzaro | Ganador | Cremonese | 56% | Media | casas + modelo | — |
@@ -370,7 +365,7 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | dom 6 dic 08:00 | Serie B | Cremonese vs Catanzaro | Goles (línea segura) | Más de 1.5 | 74% | Alta | modelo | — |
 | dom 6 dic 08:00 | Serie B | Cremonese vs Catanzaro | Ambos anotan | Sí | 53% | Baja | modelo | — |
 | dom 6 dic 08:30 | Bundesliga | Schalke 04 vs Dortmund | Ganador | Dortmund | 65% | Media | Kalshi + casas + modelo | 58¢ |
-| dom 6 dic 08:30 | Bundesliga | Schalke 04 vs Dortmund | Doble oportunidad | Dortmund o empate | 85% | Alta | Kalshi + casas + modelo | — |
+| dom 6 dic 08:30 | Bundesliga | Schalke 04 vs Dortmund | Doble oportunidad | Dortmund o empate | 86% | Alta | Kalshi + casas + modelo | — |
 | dom 6 dic 08:30 | Bundesliga | Schalke 04 vs Dortmund | Goles | Más de 2.5 | 58% | Media | casas + modelo | — |
 | dom 6 dic 08:30 | Bundesliga | Schalke 04 vs Dortmund | Goles (línea segura) | Más de 1.5 | 79% | Alta | modelo | — |
 | dom 6 dic 08:30 | Bundesliga | Schalke 04 vs Dortmund | Ambos anotan | Sí | 54% | Baja | modelo | — |
@@ -406,7 +401,7 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | dom 6 dic 09:30 | Liga Portugal | Rio Ave vs Casa Pia | Ambos anotan | Sí | 51% | Baja | modelo | — |
 | dom 6 dic 09:45 | Eredivisie | ADO Den Haag vs Excelsior | Ganador | ADO Den Haag | 40% | Baja | casas + modelo | — |
 | dom 6 dic 09:45 | Eredivisie | ADO Den Haag vs Excelsior | Doble oportunidad | ADO Den Haag o Excelsior (no empate) | 74% | Alta | casas + modelo | — |
-| dom 6 dic 09:45 | Eredivisie | ADO Den Haag vs Excelsior | Goles | Más de 2.5 | 55% | Media | casas + modelo | — |
+| dom 6 dic 09:45 | Eredivisie | ADO Den Haag vs Excelsior | Goles | Más de 2.5 | 54% | Baja | casas + modelo | — |
 | dom 6 dic 09:45 | Eredivisie | ADO Den Haag vs Excelsior | Goles (línea segura) | Más de 1.5 | 82% | Alta | modelo | — |
 | dom 6 dic 09:45 | Eredivisie | ADO Den Haag vs Excelsior | Ambos anotan | Sí | 61% | Media | modelo | — |
 | dom 6 dic 10:00 | Superliga de Turquía | Trabzonspor vs Çorum FK | Ganador | Trabzonspor | 78% | Alta | casas + modelo | — |
@@ -424,7 +419,7 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | dom 6 dic 10:15 | Serie B | Hellas Verona vs Palermo | Goles | Más de 2.5 | 54% | Baja | casas + modelo | — |
 | dom 6 dic 10:15 | Serie B | Hellas Verona vs Palermo | Goles (línea segura) | Más de 1.5 | 82% | Alta | modelo | — |
 | dom 6 dic 10:15 | Serie B | Hellas Verona vs Palermo | Ambos anotan | Sí | 61% | Media | modelo | — |
-| dom 6 dic 10:30 | Bundesliga | Elversberg vs Stuttgart | Ganador | Stuttgart | 52% | Baja | Kalshi + casas + modelo | 50¢ |
+| dom 6 dic 10:30 | Bundesliga | Elversberg vs Stuttgart | Ganador | Stuttgart | 51% | Baja | Kalshi + casas + modelo | 50¢ |
 | dom 6 dic 10:30 | Bundesliga | Elversberg vs Stuttgart | Doble oportunidad | Elversberg o Stuttgart (no empate) | 78% | Alta | Kalshi + casas + modelo | — |
 | dom 6 dic 10:30 | Bundesliga | Elversberg vs Stuttgart | Goles | Más de 2.5 | 77% | Alta | modelo | — |
 | dom 6 dic 10:30 | Bundesliga | Elversberg vs Stuttgart | Goles (línea segura) | Más de 1.5 | 90% | Alta | modelo | — |
@@ -434,7 +429,7 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | dom 6 dic 10:30 | Premier League | Tottenham vs Arsenal | Goles | Más de 2.5 | 51% | Baja | casas + modelo | — |
 | dom 6 dic 10:30 | Premier League | Tottenham vs Arsenal | Goles (línea segura) | Más de 1.5 | 76% | Alta | modelo | — |
 | dom 6 dic 10:30 | Premier League | Tottenham vs Arsenal | Ambos anotan | Sí | 51% | Baja | modelo | — |
-| dom 6 dic 11:00 | Serie A | Juventus vs Udinese | Ganador | Juventus | 68% | Media | Kalshi + casas + modelo | 66¢ |
+| dom 6 dic 11:00 | Serie A | Juventus vs Udinese | Ganador | Juventus | 68% | Media | Kalshi + casas + modelo | 64¢ |
 | dom 6 dic 11:00 | Serie A | Juventus vs Udinese | Doble oportunidad | Juventus o empate | 89% | Alta | Kalshi + casas + modelo | — |
 | dom 6 dic 11:00 | Serie A | Juventus vs Udinese | Goles | Menos de 2.5 | 55% | Baja | casas + modelo | — |
 | dom 6 dic 11:00 | Serie A | Juventus vs Udinese | Goles (línea segura) | Más de 1.5 | 79% | Alta | modelo | — |
@@ -451,10 +446,10 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | dom 6 dic 11:30 | La Liga | Getafe vs Valencia | Ambos anotan | No | 52% | Baja | modelo | — |
 | dom 6 dic 11:30 | LaLiga 2 | Sporting Gijón vs Granada | Ganador | Sporting Gijón | 44% | Baja | casas + modelo | — |
 | dom 6 dic 11:30 | LaLiga 2 | Sporting Gijón vs Granada | Doble oportunidad | Sporting Gijón o empate | 72% | Alta | casas + modelo | — |
-| dom 6 dic 11:30 | LaLiga 2 | Sporting Gijón vs Granada | Goles | Menos de 2.5 | 55% | Baja | casas + modelo | — |
+| dom 6 dic 11:30 | LaLiga 2 | Sporting Gijón vs Granada | Goles | Menos de 2.5 | 56% | Media | casas + modelo | — |
 | dom 6 dic 11:30 | LaLiga 2 | Sporting Gijón vs Granada | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
 | dom 6 dic 11:30 | LaLiga 2 | Sporting Gijón vs Granada | Ambos anotan | Sí | 56% | Media | modelo | — |
-| dom 6 dic 11:30 | LaLiga 2 | Ceuta vs Albacete | Ganador | Albacete | 43% | Baja | casas + modelo | — |
+| dom 6 dic 11:30 | LaLiga 2 | Ceuta vs Albacete | Ganador | Albacete | 42% | Baja | casas + modelo | — |
 | dom 6 dic 11:30 | LaLiga 2 | Ceuta vs Albacete | Doble oportunidad | Ceuta o Albacete (no empate) | 74% | Alta | casas + modelo | — |
 | dom 6 dic 11:30 | LaLiga 2 | Ceuta vs Albacete | Goles | Más de 2.5 | 55% | Media | casas + modelo | — |
 | dom 6 dic 11:30 | LaLiga 2 | Ceuta vs Albacete | Goles (línea segura) | Más de 1.5 | 78% | Alta | modelo | — |
@@ -503,7 +498,7 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | dom 6 dic 12:30 | Serie B | Virtus Entella vs Empoli | Goles (línea segura) | Más de 1.5 | 73% | Alta | modelo | — |
 | dom 6 dic 12:30 | Serie B | Virtus Entella vs Empoli | Ambos anotan | Sí | 50% | Baja | modelo | — |
 | dom 6 dic 13:45 | Serie A | Milan vs Parma | Ganador | Milan | 80% | Alta | Kalshi + casas + modelo | 78¢ |
-| dom 6 dic 13:45 | Serie A | Milan vs Parma | Doble oportunidad | Milan o empate | 94% | Alta | Kalshi + casas + modelo | — |
+| dom 6 dic 13:45 | Serie A | Milan vs Parma | Doble oportunidad | Milan o empate | 93% | Alta | Kalshi + casas + modelo | — |
 | dom 6 dic 13:45 | Serie A | Milan vs Parma | Goles | Más de 2.5 | 63% | Media | casas + modelo | — |
 | dom 6 dic 13:45 | Serie A | Milan vs Parma | Goles (línea segura) | Más de 1.5 | 74% | Alta | modelo | — |
 | dom 6 dic 13:45 | Serie A | Milan vs Parma | Ambos anotan | Sí | 52% | Baja | modelo | — |
@@ -512,8 +507,8 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | dom 6 dic 13:45 | Ligue 1 | Marseille vs Nice | Goles | Más de 2.5 | 57% | Media | casas + modelo | — |
 | dom 6 dic 13:45 | Ligue 1 | Marseille vs Nice | Goles (línea segura) | Más de 1.5 | 81% | Alta | modelo | — |
 | dom 6 dic 13:45 | Ligue 1 | Marseille vs Nice | Ambos anotan | Sí | 55% | Media | modelo | — |
-| dom 6 dic 14:00 | La Liga | Ath Madrid vs Betis | Ganador | Ath Madrid | 66% | Media | Kalshi + casas + modelo | 64¢ |
-| dom 6 dic 14:00 | La Liga | Ath Madrid vs Betis | Doble oportunidad | Ath Madrid o empate | 86% | Alta | Kalshi + casas + modelo | — |
+| dom 6 dic 14:00 | La Liga | Ath Madrid vs Betis | Ganador | Ath Madrid | 67% | Media | Kalshi + casas + modelo | 64¢ |
+| dom 6 dic 14:00 | La Liga | Ath Madrid vs Betis | Doble oportunidad | Ath Madrid o empate | 87% | Alta | Kalshi + casas + modelo | — |
 | dom 6 dic 14:00 | La Liga | Ath Madrid vs Betis | Goles | Más de 2.5 | 61% | Media | casas + modelo | — |
 | dom 6 dic 14:00 | La Liga | Ath Madrid vs Betis | Goles (línea segura) | Más de 1.5 | 75% | Alta | modelo | — |
 | dom 6 dic 14:00 | La Liga | Ath Madrid vs Betis | Ambos anotan | Sí | 53% | Baja | modelo | — |
@@ -529,10 +524,10 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | dom 6 dic 14:30 | NBA | Phoenix Suns en Houston Rockets | Puntos (línea segura) | Más de 207.5 | 78% | Alta | casas | 78¢ |
 | dom 6 dic 14:30 | MLS | FC Dallas vs TBD Away | Ganador | FC Dallas | 50% | Baja | casas + modelo | — |
 | dom 6 dic 14:30 | MLS | FC Dallas vs TBD Away | Doble oportunidad | FC Dallas o empate | 76% | Alta | casas + modelo | — |
-| dom 6 dic 14:30 | MLS | FC Dallas vs TBD Away | Goles | Más de 2.5 | 54% | Baja | casas + modelo | — |
+| dom 6 dic 14:30 | MLS | FC Dallas vs TBD Away | Goles | Más de 2.5 | 53% | Baja | casas + modelo | — |
 | dom 6 dic 14:30 | MLS | FC Dallas vs TBD Away | Goles (línea segura) | Más de 1.5 | 79% | Alta | modelo | — |
 | dom 6 dic 14:30 | MLS | FC Dallas vs TBD Away | Ambos anotan | No | 51% | Baja | modelo | — |
-| dom 6 dic 14:30 | Liga Portugal | FC Famalicao vs Académico de Viseu | Ganador | FC Famalicao | 46% | Baja | casas + modelo | — |
+| dom 6 dic 14:30 | Liga Portugal | FC Famalicao vs Académico de Viseu | Ganador | FC Famalicao | 45% | Baja | casas + modelo | — |
 | dom 6 dic 14:30 | Liga Portugal | FC Famalicao vs Académico de Viseu | Doble oportunidad | FC Famalicao o empate | 75% | Alta | casas + modelo | — |
 | dom 6 dic 14:30 | Liga Portugal | FC Famalicao vs Académico de Viseu | Goles | Menos de 2.5 | 54% | Baja | casas + modelo | — |
 | dom 6 dic 14:30 | Liga Portugal | FC Famalicao vs Académico de Viseu | Goles (línea segura) | Más de 1.5 | 74% | Alta | modelo | — |
@@ -621,7 +616,7 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | lun 7 dic 11:00 | Superliga de Turquía | Kasimpasa vs Goztepe | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
 | lun 7 dic 11:00 | Superliga de Turquía | Kasimpasa vs Goztepe | Ambos anotan | Sí | 57% | Media | modelo | — |
 | lun 7 dic 11:30 | Serie A | Venezia vs Sassuolo | Ganador | Venezia | 42% | Baja | Kalshi + casas + modelo | 44¢ |
-| lun 7 dic 11:30 | Serie A | Venezia vs Sassuolo | Doble oportunidad | Venezia o Sassuolo (no empate) | 72% | Alta | Kalshi + casas + modelo | — |
+| lun 7 dic 11:30 | Serie A | Venezia vs Sassuolo | Doble oportunidad | Venezia o Sassuolo (no empate) | 73% | Alta | Kalshi + casas + modelo | — |
 | lun 7 dic 11:30 | Serie A | Venezia vs Sassuolo | Goles | Más de 2.5 | 55% | Baja | casas + modelo | — |
 | lun 7 dic 11:30 | Serie A | Venezia vs Sassuolo | Goles (línea segura) | Más de 1.5 | 72% | Alta | modelo | — |
 | lun 7 dic 11:30 | Serie A | Venezia vs Sassuolo | Ambos anotan | Sí | 52% | Baja | modelo | — |
@@ -636,7 +631,7 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | lun 7 dic 13:30 | FA Cup | Guiseley vs Notts County | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
 | lun 7 dic 13:30 | FA Cup | Guiseley vs Notts County | Ambos anotan | Sí | 57% | Media | modelo | — |
 | lun 7 dic 13:45 | Serie A | Fiorentina vs Cagliari | Ganador | Fiorentina | 57% | Media | Kalshi + casas + modelo | 56¢ |
-| lun 7 dic 13:45 | Serie A | Fiorentina vs Cagliari | Doble oportunidad | Fiorentina o empate | 80% | Alta | Kalshi + casas + modelo | — |
+| lun 7 dic 13:45 | Serie A | Fiorentina vs Cagliari | Doble oportunidad | Fiorentina o empate | 81% | Alta | Kalshi + casas + modelo | — |
 | lun 7 dic 13:45 | Serie A | Fiorentina vs Cagliari | Goles | Más de 2.5 | 57% | Media | casas + modelo | — |
 | lun 7 dic 13:45 | Serie A | Fiorentina vs Cagliari | Goles (línea segura) | Más de 1.5 | 74% | Alta | modelo | — |
 | lun 7 dic 13:45 | Serie A | Fiorentina vs Cagliari | Ambos anotan | Sí | 53% | Baja | modelo | — |
