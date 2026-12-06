@@ -3891,3 +3891,10 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-05,liga,401931985,Goles,Más de 2.5,0.6437,modelo,0
 2026-12-05,liga,401931985,Goles (línea segura),Más de 1.5,0.8403,modelo,1
 2026-12-05,liga,401931985,Ambos anotan,Sí,0.6402,modelo,0
+2026-12-06,liga,401888229,Ganador,Kocaelispor,0.3828,casas + modelo,0
+2026-12-06,liga,401888229,Doble oportunidad,Erzurum BB o Kocaelispor (no empate),0.6926,casas + modelo,0
+2026-12-06,liga,401888229,Goles,Menos de 2.5,0.5867,casas + modelo,0
+2026-12-06,liga,401888229,Goles (línea segura),Más de 1.5,0.6956,modelo,1
+2026-12-06,liga,401888229,Ambos anotan,No,0.5072,modelo,0
+2026-12-06,liga,401875524,Ganador,Heerenveen,0.6137,casas + modelo,0
+2026-12-06,liga,401875524,Doble oportunidad,Heerenveen o empate,0.8133,casas + modelo,1
