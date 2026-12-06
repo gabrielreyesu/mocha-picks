@@ -3953,3 +3953,11 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-06,liga,401883302,Ambos anotan,Sí,0.5274,modelo,0
 2026-12-06,liga,401875525,Ganador,FC Twente,0.6821,casas + modelo,0
 2026-12-06,liga,401875525,Doble oportunidad,FC Twente o empate,0.8627,casas + modelo,1
+2026-12-06,liga,401875528,Ganador,Ajax Amsterdam,0.7849,casas + modelo,1
+2026-12-06,liga,401875528,Doble oportunidad,Ajax Amsterdam o empate,0.9115,casas + modelo,1
+2026-12-06,liga,401875528,Goles,Más de 2.5,0.767,modelo,1
+2026-12-06,liga,401875528,Goles (línea segura),Más de 1.5,0.9026,modelo,1
+2026-12-06,liga,401875528,Ambos anotan,Sí,0.6403,modelo,0
+2026-12-06,liga,401875525,Goles,Más de 2.5,0.6412,modelo,1
+2026-12-06,liga,401875525,Goles (línea segura),Más de 1.5,0.851,modelo,1
+2026-12-06,liga,401875525,Ambos anotan,Sí,0.618,modelo,1
