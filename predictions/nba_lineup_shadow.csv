@@ -1999,3 +1999,14 @@ snapshot_utc,event_id,kickoff_utc,home,away,p_base,p_lineup,lineup_gs,abs_gs,out
 2026-12-06T03:41:22.977698+00:00,401937100,2026-12-07T00:00Z,Minnesota Timberwolves,LA Clippers,0.80554,0.7851,-2.116,4.699,LaMelo Ball,Yanic Konan Niederhauser,5,1219.0
 2026-12-06T03:41:22.977698+00:00,401937101,2026-12-07T00:00Z,Oklahoma City Thunder,Los Angeles Lakers,0.52363,0.51015,-0.008,-3.02,Jaylin Williams,,4,1219.0
 2026-12-06T03:41:22.977698+00:00,401937102,2026-12-07T02:00Z,Denver Nuggets,Sacramento Kings,0.82702,0.85827,0.131,14.531,Spencer Jones,Zach LaVine,1,1339.0
+2026-12-06T16:29:22.140592+00:00,401937096,2026-12-06T20:30Z,Houston Rockets,Phoenix Suns,0.74853,0.75397,-1.295,6.429,,,2,241.0
+2026-12-06T16:29:22.140592+00:00,401937097,2026-12-06T22:00Z,Utah Jazz,Milwaukee Bucks,0.54726,0.5853,2.741,2.448,Svi Mykhailiuk; Josh Green,Myles Turner; Kasparas Jakucionis,2,331.0
+2026-12-06T16:29:22.140592+00:00,401937098,2026-12-06T23:00Z,Cleveland Cavaliers,Orlando Magic,0.51885,0.55514,-0.622,3.763,Norchad Omier,,6,391.0
+2026-12-06T16:29:22.140592+00:00,401937099,2026-12-06T23:00Z,New York Knicks,Washington Wizards,0.84872,0.80503,-0.251,-0.398,Jordan Clarkson,,4,391.0
+2026-12-06T16:29:22.140592+00:00,401937100,2026-12-07T00:00Z,Minnesota Timberwolves,LA Clippers,0.80548,0.78503,-2.117,4.699,LaMelo Ball,Yanic Konan Niederhauser,5,451.0
+2026-12-06T16:29:22.140592+00:00,401937101,2026-12-07T00:00Z,Oklahoma City Thunder,Los Angeles Lakers,0.52349,0.51001,-0.009,-3.019,Jaylin Williams,,4,451.0
+2026-12-06T16:29:22.140592+00:00,401937102,2026-12-07T02:00Z,Denver Nuggets,Sacramento Kings,0.82689,0.85818,0.13,14.532,Spencer Jones,Zach LaVine,1,571.0
+2026-12-06T16:29:22.140592+00:00,401937103,2026-12-08T00:00Z,Indiana Pacers,Miami Heat,0.33709,0.33209,-0.075,-6.134,Quenton Jackson; Tyrese Haliburton,,1,1891.0
+2026-12-06T16:29:22.140592+00:00,401937104,2026-12-08T00:30Z,Toronto Raptors,Charlotte Hornets,0.63821,0.66045,0.503,4.35,RJ Barrett,,3,1921.0
+2026-12-06T16:29:22.140592+00:00,401937105,2026-12-08T01:00Z,Chicago Bulls,Brooklyn Nets,0.70157,0.71083,1.302,4.017,Norman Powell,Moritz Wagner; Nolan Traore,1,1951.0
+2026-12-06T16:29:22.140592+00:00,401937106,2026-12-08T01:00Z,New Orleans Pelicans,Golden State Warriors,0.45377,0.48889,-0.951,2.757,,Stephen Curry,3,1951.0
