@@ -4105,3 +4105,8 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-06,nfl,401873099,Hándicap,Green Bay Packers gana por más de 6.5,0.5,casas,1
 2026-12-06,nfl,401873099,Total de puntos,Más de 44.5,0.5,casas,1
 2026-12-06,nfl,401873099,Puntos (línea segura),Menos de 54.5,0.7791,casas,1
+2026-12-06,liga,558505,Ganador,Milan,0.7915,Kalshi + casas + modelo,1
+2026-12-06,liga,558505,Doble oportunidad,Milan o empate,0.9358,Kalshi + casas + modelo,1
+2026-12-06,liga,558505,Goles,Más de 2.5,0.6054,casas + modelo,0
+2026-12-06,liga,558505,Goles (línea segura),Más de 1.5,0.7409,modelo,0
+2026-12-06,liga,558505,Ambos anotan,Sí,0.5245,modelo,0
