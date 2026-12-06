@@ -4125,3 +4125,13 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-06,liga,401885380,Goles,Menos de 2.5,0.5639,casas + modelo,0
 2026-12-06,liga,401885380,Goles (línea segura),Más de 1.5,0.745,modelo,1
 2026-12-06,liga,401885380,Ambos anotan,Sí,0.5195,modelo,1
+2026-12-06,nba,401937096,Ganador,Houston Rockets,0.7871,Kalshi + casas + modelo,1
+2026-12-06,nba,401937096,Hándicap,Houston Rockets gana por más de 9.5,0.5,casas,1
+2026-12-06,nba,401937096,Hándicap seguro,Houston Rockets gana por más de 1.5,0.7248,casas,1
+2026-12-06,nba,401937096,Total de puntos,Más de 219.5,0.5,casas,1
+2026-12-06,nba,401937096,Puntos (línea segura),Más de 205.5,0.7829,casas,1
+2026-12-06,liga,401937600,Ganador,FC Dallas,0.481,casas + modelo,0
+2026-12-06,liga,401937600,Doble oportunidad,FC Dallas o empate,0.7437,casas + modelo,0
+2026-12-06,liga,401937600,Goles,Más de 2.5,0.5277,casas + modelo,0
+2026-12-06,liga,401937600,Goles (línea segura),Más de 1.5,0.7865,modelo,1
+2026-12-06,liga,401937600,Ambos anotan,No,0.5094,modelo,1
