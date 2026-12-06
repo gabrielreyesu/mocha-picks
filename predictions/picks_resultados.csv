@@ -4077,3 +4077,31 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-06,liga,401899510,Goles,Menos de 2.5,0.5201,casas + modelo,1
 2026-12-06,liga,401899510,Goles (línea segura),Más de 1.5,0.7306,modelo,1
 2026-12-06,liga,401899510,Ambos anotan,Sí,0.5007,modelo,1
+2026-12-06,nfl,401873102,Ganador,Washington Commanders,0.7113,Kalshi + casas + modelo,0
+2026-12-06,nfl,401873102,Hándicap,Washington Commanders gana por más de 3.5,0.5,casas,0
+2026-12-06,nfl,401873102,Total de puntos,Menos de 42.5,0.5307,casas,0
+2026-12-06,nfl,401873102,Puntos (línea segura),Menos de 50.5,0.7556,casas,1
+2026-12-06,nfl,401873101,Ganador,Tampa Bay Buccaneers,0.6969,Kalshi + casas + modelo,1
+2026-12-06,nfl,401873101,Hándicap,Los Angeles Chargers +6.5 (gana o pierde por menos de 6.5),0.5157,casas,0
+2026-12-06,nfl,401873101,Total de puntos,Más de 41.5,0.5,casas,0
+2026-12-06,nfl,401873101,Puntos (línea segura),Más de 31.5,0.7791,casas,1
+2026-12-06,nfl,401873095,Ganador,San Francisco 49ers,0.7821,Kalshi + casas + modelo,1
+2026-12-06,nfl,401873095,Hándicap,San Francisco 49ers gana por más de 7.5,0.5,casas,1
+2026-12-06,nfl,401873095,Total de puntos,Más de 47.5,0.5,casas,1
+2026-12-06,nfl,401873095,Puntos (línea segura),Más de 37.5,0.7791,casas,1
+2026-12-06,nfl,401873098,Ganador,Detroit Lions,0.7796,Kalshi + casas + modelo,1
+2026-12-06,nfl,401873098,Hándicap,Detroit Lions gana por más de 6.5,0.5,casas,1
+2026-12-06,nfl,401873098,Total de puntos,Más de 53.5,0.5307,casas,0
+2026-12-06,nfl,401873098,Puntos (línea segura),Más de 44.5,0.7791,casas,0
+2026-12-06,nfl,401873097,Ganador,Cincinnati Bengals,0.78,Kalshi + casas + modelo,0
+2026-12-06,nfl,401873097,Hándicap,Cleveland Browns +7.5 (gana o pierde por menos de 7.5),0.5157,casas,1
+2026-12-06,nfl,401873097,Total de puntos,Más de 39.5,0.5,casas,0
+2026-12-06,nfl,401873097,Puntos (línea segura),Más de 30.5,0.7556,casas,1
+2026-12-06,nfl,401873100,Ganador,Chicago Bears,0.5679,Kalshi + casas + modelo,1
+2026-12-06,nfl,401873100,Hándicap,Jacksonville Jaguars +3.5 (gana o pierde por menos de 3.5),0.5157,casas,0
+2026-12-06,nfl,401873100,Total de puntos,Menos de 43.5,0.5307,casas,1
+2026-12-06,nfl,401873100,Puntos (línea segura),Menos de 51.5,0.7556,casas,1
+2026-12-06,nfl,401873099,Ganador,Green Bay Packers,0.7454,Kalshi + casas + modelo,1
+2026-12-06,nfl,401873099,Hándicap,Green Bay Packers gana por más de 6.5,0.5,casas,1
+2026-12-06,nfl,401873099,Total de puntos,Más de 44.5,0.5,casas,1
+2026-12-06,nfl,401873099,Puntos (línea segura),Menos de 54.5,0.7791,casas,1
