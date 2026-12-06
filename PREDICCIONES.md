@@ -1,4 +1,4 @@
-# Mocha Picks — predicciones actualizadas 6 dic 2026 15:54 (hora Chicago)
+# Mocha Picks — predicciones actualizadas 6 dic 2026 16:52 (hora Chicago)
 
 📱 **Versión para el teléfono:** https://gabrielreyesu.github.io/mocha-picks/ (tarjetas, filtros por deporte y día, buscador).
 
@@ -17,10 +17,9 @@
 ## NBA
 | Fecha (hora Chicago) | Partido | Favorito del modelo | Modelo | Kalshi | Polymarket | Casas | Diferencia esperada | Total esperado | Bajas: local / visita |
 |---|---|---|---|---|---|---|---|---|---|
-| dom 6 dic 16:00 | Milwaukee Bucks en Utah Jazz | Utah Jazz | 58% | 57% | 58% | 57% | 2.5 pts | 224 pts | 4 / 2 |
-| dom 6 dic 17:00 | Orlando Magic en Cleveland Cavaliers | Cleveland Cavaliers | 58% | 50% | 50% | 50% | 2.2 pts | 229 pts | 3 / 4 |
-| dom 6 dic 17:00 | Washington Wizards en New York Knicks | New York Knicks | 90% | 76% | 76% | 79% | 16.0 pts | 220 pts | 1 / 4 |
-| dom 6 dic 18:00 | LA Clippers en Minnesota Timberwolves | Minnesota Timberwolves | 81% | 72% | 72% | 72% | 10.8 pts | 225 pts | 4 / 3 |
+| dom 6 dic 17:00 | Orlando Magic en Cleveland Cavaliers | Cleveland Cavaliers | 58% | 54% | 52% | 52% | 2.2 pts | 229 pts | 3 / 4 |
+| dom 6 dic 17:00 | Washington Wizards en New York Knicks | New York Knicks | 90% | 78% | 76% | 76% | 16.0 pts | 220 pts | 1 / 4 |
+| dom 6 dic 18:00 | LA Clippers en Minnesota Timberwolves | Minnesota Timberwolves | 81% | 70% | 70% | 69% | 10.8 pts | 225 pts | 4 / 3 |
 | dom 6 dic 18:00 | Los Angeles Lakers en Oklahoma City Thunder | Oklahoma City Thunder | 53% | 52% | 52% | 53% | 0.9 pts | 229 pts | 5 / 0 |
 | dom 6 dic 20:00 | Sacramento Kings en Denver Nuggets | Denver Nuggets | 82% | 88% | 88% | 87% | 11.1 pts | 230 pts | 1 / 2 |
 | lun 7 dic 18:00 | Miami Heat en Indiana Pacers | Miami Heat | 71% | 50% | 50% | — | 6.7 pts | 236 pts | 3 / 0 |
@@ -257,37 +256,28 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 
 | Hora (Chicago) | Competición | Partido | Mercado | Pick | Probabilidad | Confianza | Fuente | Kalshi |
 |---|---|---|---|---|---|---|---|---|
-| dom 6 dic 16:00 | NBA | Milwaukee Bucks en Utah Jazz | Ganador | Utah Jazz | 57% | Media | Kalshi + casas + modelo | 57¢ |
-| dom 6 dic 16:00 | NBA | Milwaukee Bucks en Utah Jazz | Hándicap | Utah Jazz gana por más de 2.5 | 50% | Baja | casas | 52¢ |
-| dom 6 dic 16:00 | NBA | Milwaukee Bucks en Utah Jazz | Total de puntos | Menos de 232.5 | 52% | Baja | casas | 56¢ |
-| dom 6 dic 16:00 | NBA | Milwaukee Bucks en Utah Jazz | Puntos (línea segura) | Más de 218.5 | 77% | Alta | casas | 75¢ |
-| dom 6 dic 16:00 | Liga Profesional Argentina | River Plate vs Independiente | Ganador | River Plate | 68% | Media | casas + modelo | — |
-| dom 6 dic 16:00 | Liga Profesional Argentina | River Plate vs Independiente | Doble oportunidad | River Plate o empate | 89% | Alta | casas + modelo | — |
-| dom 6 dic 16:00 | Liga Profesional Argentina | River Plate vs Independiente | Goles | Menos de 2.5 | 54% | Baja | casas + modelo | — |
-| dom 6 dic 16:00 | Liga Profesional Argentina | River Plate vs Independiente | Goles (línea segura) | Más de 1.5 | 74% | Alta | modelo | — |
-| dom 6 dic 16:00 | Liga Profesional Argentina | River Plate vs Independiente | Ambos anotan | No | 50% | Baja | modelo | — |
-| dom 6 dic 17:00 | NBA | Orlando Magic en Cleveland Cavaliers | Ganador | Orlando Magic | 51% | Baja | Kalshi + casas + modelo | 50¢ |
-| dom 6 dic 17:00 | NBA | Orlando Magic en Cleveland Cavaliers | Hándicap | Cleveland Cavaliers gana por más de 1.5 | 50% | Baja | casas | 47¢ |
-| dom 6 dic 17:00 | NBA | Orlando Magic en Cleveland Cavaliers | Total de puntos | Menos de 222.5 | 52% | Baja | casas | 52¢ |
-| dom 6 dic 17:00 | NBA | Orlando Magic en Cleveland Cavaliers | Puntos (línea segura) | Más de 208.5 | 77% | Alta | casas | 78¢ |
-| dom 6 dic 17:00 | NBA | Washington Wizards en New York Knicks | Ganador | New York Knicks | 78% | Alta | Kalshi + casas + modelo | 76¢ |
-| dom 6 dic 17:00 | NBA | Washington Wizards en New York Knicks | Hándicap | New York Knicks gana por más de 9.5 | 50% | Baja | casas | 48¢ |
+| dom 6 dic 17:00 | NBA | Orlando Magic en Cleveland Cavaliers | Ganador | Cleveland Cavaliers | 52% | Baja | Kalshi + casas + modelo | 54¢ |
+| dom 6 dic 17:00 | NBA | Orlando Magic en Cleveland Cavaliers | Hándicap | Cleveland Cavaliers gana por más de 1.5 | 50% | Baja | casas | 50¢ |
+| dom 6 dic 17:00 | NBA | Orlando Magic en Cleveland Cavaliers | Total de puntos | Menos de 222.5 | 52% | Baja | casas | 55¢ |
+| dom 6 dic 17:00 | NBA | Orlando Magic en Cleveland Cavaliers | Puntos (línea segura) | Más de 208.5 | 77% | Alta | casas | 75¢ |
+| dom 6 dic 17:00 | NBA | Washington Wizards en New York Knicks | Ganador | New York Knicks | 77% | Alta | Kalshi + casas + modelo | 78¢ |
+| dom 6 dic 17:00 | NBA | Washington Wizards en New York Knicks | Hándicap | New York Knicks gana por más de 9.5 | 50% | Baja | casas | 49¢ |
 | dom 6 dic 17:00 | NBA | Washington Wizards en New York Knicks | Hándicap seguro | New York Knicks gana por más de 1.5 | 72% | Alta | casas | 74¢ |
 | dom 6 dic 17:00 | NBA | Washington Wizards en New York Knicks | Total de puntos | Más de 216.5 | 50% | Baja | casas | 50¢ |
 | dom 6 dic 17:00 | NBA | Washington Wizards en New York Knicks | Puntos (línea segura) | Más de 202.5 | 78% | Alta | casas | 80¢ |
-| dom 6 dic 17:30 | MLS | Vancouver Whitecaps vs TBD Away | Ganador | Vancouver Whitecaps | 72% | Alta | casas + modelo | — |
-| dom 6 dic 17:30 | MLS | Vancouver Whitecaps vs TBD Away | Doble oportunidad | Vancouver Whitecaps o empate | 88% | Alta | casas + modelo | — |
+| dom 6 dic 17:30 | MLS | Vancouver Whitecaps vs TBD Away | Ganador | Vancouver Whitecaps | 73% | Alta | casas + modelo | — |
+| dom 6 dic 17:30 | MLS | Vancouver Whitecaps vs TBD Away | Doble oportunidad | Vancouver Whitecaps o empate | 89% | Alta | casas + modelo | — |
 | dom 6 dic 17:30 | MLS | Vancouver Whitecaps vs TBD Away | Goles | Más de 2.5 | 62% | Media | modelo | — |
 | dom 6 dic 17:30 | MLS | Vancouver Whitecaps vs TBD Away | Goles (línea segura) | Más de 1.5 | 82% | Alta | modelo | — |
 | dom 6 dic 17:30 | MLS | Vancouver Whitecaps vs TBD Away | Ambos anotan | No | 52% | Baja | modelo | — |
-| dom 6 dic 18:00 | NBA | LA Clippers en Minnesota Timberwolves | Ganador | Minnesota Timberwolves | 73% | Alta | Kalshi + casas + modelo | 72¢ |
-| dom 6 dic 18:00 | NBA | LA Clippers en Minnesota Timberwolves | Hándicap | Minnesota Timberwolves gana por más de 7.5 | 50% | Baja | casas | 48¢ |
+| dom 6 dic 18:00 | NBA | LA Clippers en Minnesota Timberwolves | Ganador | Minnesota Timberwolves | 69% | Media | Kalshi + casas + modelo | 70¢ |
+| dom 6 dic 18:00 | NBA | LA Clippers en Minnesota Timberwolves | Hándicap | Minnesota Timberwolves gana por más de 6.5 | 50% | Baja | casas | 50¢ |
 | dom 6 dic 18:00 | NBA | LA Clippers en Minnesota Timberwolves | Total de puntos | Más de 217.5 | 50% | Baja | casas | 49¢ |
-| dom 6 dic 18:00 | NBA | LA Clippers en Minnesota Timberwolves | Puntos (línea segura) | Más de 203.5 | 78% | Alta | casas | 79¢ |
+| dom 6 dic 18:00 | NBA | LA Clippers en Minnesota Timberwolves | Puntos (línea segura) | Más de 203.5 | 78% | Alta | casas | 80¢ |
 | dom 6 dic 18:00 | NBA | Los Angeles Lakers en Oklahoma City Thunder | Ganador | Oklahoma City Thunder | 51% | Baja | Kalshi + casas + modelo | 52¢ |
 | dom 6 dic 18:00 | NBA | Los Angeles Lakers en Oklahoma City Thunder | Hándicap | Oklahoma City Thunder gana por más de 1.5 | 50% | Baja | casas | 50¢ |
-| dom 6 dic 18:00 | NBA | Los Angeles Lakers en Oklahoma City Thunder | Total de puntos | Menos de 225.5 | 52% | Baja | casas | 55¢ |
-| dom 6 dic 18:00 | NBA | Los Angeles Lakers en Oklahoma City Thunder | Puntos (línea segura) | Más de 211.5 | 77% | Alta | casas | 76¢ |
+| dom 6 dic 18:00 | NBA | Los Angeles Lakers en Oklahoma City Thunder | Total de puntos | Más de 223.5 | 50% | Baja | casas | 50¢ |
+| dom 6 dic 18:00 | NBA | Los Angeles Lakers en Oklahoma City Thunder | Puntos (línea segura) | Más de 209.5 | 78% | Alta | casas | 79¢ |
 | dom 6 dic 19:00 | Liga Profesional Argentina | Rosario Central vs Boca Juniors | Ganador | Boca Juniors | 39% | Baja | casas + modelo | — |
 | dom 6 dic 19:00 | Liga Profesional Argentina | Rosario Central vs Boca Juniors | Doble oportunidad | Boca Juniors o empate | 71% | Alta | casas + modelo | — |
 | dom 6 dic 19:00 | Liga Profesional Argentina | Rosario Central vs Boca Juniors | Goles | Menos de 2.5 | 52% | Baja | modelo | — |
@@ -297,12 +287,12 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | dom 6 dic 19:20 | NFL | Houston Texans en Pittsburgh Steelers | Hándicap | Houston Texans gana por más de 2.5 | 50% | Baja | casas | 48¢ |
 | dom 6 dic 19:20 | NFL | Houston Texans en Pittsburgh Steelers | Total de puntos | Más de 35.5 | 53% | Baja | casas | 52¢ |
 | dom 6 dic 19:20 | NFL | Houston Texans en Pittsburgh Steelers | Puntos (línea segura) | Más de 26.5 | 78% | Alta | casas | 80¢ |
-| dom 6 dic 20:00 | NBA | Sacramento Kings en Denver Nuggets | Ganador | Denver Nuggets | 89% | Alta | Kalshi + casas + modelo | 88¢ |
+| dom 6 dic 20:00 | NBA | Sacramento Kings en Denver Nuggets | Ganador | Denver Nuggets | 88% | Alta | Kalshi + casas + modelo | 88¢ |
 | dom 6 dic 20:00 | NBA | Sacramento Kings en Denver Nuggets | Hándicap | Denver Nuggets gana por más de 14.5 | 50% | Baja | casas | 50¢ |
 | dom 6 dic 20:00 | NBA | Sacramento Kings en Denver Nuggets | Hándicap seguro | Denver Nuggets gana por más de 6.5 | 72% | Alta | casas | 74¢ |
 | dom 6 dic 20:00 | NBA | Sacramento Kings en Denver Nuggets | Total de puntos | Más de 230.5 | 50% | Baja | casas | 52¢ |
 | dom 6 dic 20:00 | NBA | Sacramento Kings en Denver Nuggets | Puntos (línea segura) | Más de 216.5 | 78% | Alta | casas | 79¢ |
-| dom 6 dic 20:07 | Liga MX | Guadalajara vs Monterrey | Ganador | Guadalajara | 54% | Baja | casas + modelo | — |
+| dom 6 dic 20:07 | Liga MX | Guadalajara vs Monterrey | Ganador | Guadalajara | 55% | Media | casas + modelo | — |
 | dom 6 dic 20:07 | Liga MX | Guadalajara vs Monterrey | Doble oportunidad | Guadalajara o empate | 79% | Alta | casas + modelo | — |
 | dom 6 dic 20:07 | Liga MX | Guadalajara vs Monterrey | Goles | Más de 2.5 | 51% | Baja | casas + modelo | — |
 | dom 6 dic 20:07 | Liga MX | Guadalajara vs Monterrey | Goles (línea segura) | Más de 1.5 | 75% | Alta | modelo | — |
@@ -352,9 +342,9 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | lun 7 dic 14:00 | La Liga | Sevilla vs Malaga | Goles | Más de 2.5 | 57% | Media | casas + modelo | — |
 | lun 7 dic 14:00 | La Liga | Sevilla vs Malaga | Goles (línea segura) | Más de 1.5 | 69% | Media | modelo | — |
 | lun 7 dic 14:00 | La Liga | Sevilla vs Malaga | Ambos anotan | No | 52% | Baja | modelo | — |
-| lun 7 dic 14:00 | Premiership de Escocia | Hibernian vs Rangers | Ganador | Rangers | 64% | Media | casas + modelo | — |
-| lun 7 dic 14:00 | Premiership de Escocia | Hibernian vs Rangers | Doble oportunidad | Rangers o empate | 85% | Alta | casas + modelo | — |
-| lun 7 dic 14:00 | Premiership de Escocia | Hibernian vs Rangers | Goles | Más de 2.5 | 60% | Media | casas + modelo | — |
+| lun 7 dic 14:00 | Premiership de Escocia | Hibernian vs Rangers | Ganador | Rangers | 66% | Media | casas + modelo | — |
+| lun 7 dic 14:00 | Premiership de Escocia | Hibernian vs Rangers | Doble oportunidad | Rangers o empate | 86% | Alta | casas + modelo | — |
+| lun 7 dic 14:00 | Premiership de Escocia | Hibernian vs Rangers | Goles | Más de 2.5 | 61% | Media | casas + modelo | — |
 | lun 7 dic 14:00 | Premiership de Escocia | Hibernian vs Rangers | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
 | lun 7 dic 14:00 | Premiership de Escocia | Hibernian vs Rangers | Ambos anotan | Sí | 53% | Baja | modelo | — |
 | lun 7 dic 14:15 | Liga Portugal | Alverca vs Moreirense | Ganador | Alverca | 52% | Baja | casas + modelo | — |
