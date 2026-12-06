@@ -4023,3 +4023,20 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-06,liga,401888366,Goles,Más de 2.5,0.6522,modelo,1
 2026-12-06,liga,401888366,Goles (línea segura),Más de 1.5,0.8546,modelo,1
 2026-12-06,liga,401888366,Ambos anotan,Sí,0.5701,modelo,0
+2026-12-06,club,401933794,Ganador,Plymouth Argyle,0.5104,casas + modelo,0
+2026-12-06,club,401933794,Doble oportunidad,Crewe Alexandra o Plymouth Argyle (no empate),0.7655,casas + modelo,0
+2026-12-06,liga,401899516,Ganador,Palermo,0.3772,casas + modelo,0
+2026-12-06,liga,401899516,Doble oportunidad,Hellas Verona o Palermo (no empate),0.7287,casas + modelo,0
+2026-12-06,liga,401899516,Goles,Más de 2.5,0.5186,casas + modelo,1
+2026-12-06,liga,401899516,Goles (línea segura),Más de 1.5,0.8171,modelo,1
+2026-12-06,liga,401899516,Ambos anotan,Sí,0.6072,modelo,1
+2026-12-06,liga,565880,Ganador,Stuttgart,0.4907,Kalshi + casas + modelo,0
+2026-12-06,liga,565880,Doble oportunidad,Elversberg o Stuttgart (no empate),0.7719,Kalshi + casas + modelo,1
+2026-12-06,liga,565880,Goles,Más de 2.5,0.7655,modelo,1
+2026-12-06,liga,565880,Goles (línea segura),Más de 1.5,0.898,modelo,1
+2026-12-06,liga,565880,Ambos anotan,Sí,0.6733,modelo,1
+2026-12-06,liga,560672,Ganador,Arsenal,0.5842,Kalshi + casas + modelo,0
+2026-12-06,liga,560672,Doble oportunidad,Arsenal o empate,0.8269,Kalshi + casas + modelo,1
+2026-12-06,liga,560672,Goles,Más de 2.5,0.5113,casas + modelo,0
+2026-12-06,liga,560672,Goles (línea segura),Más de 1.5,0.7559,modelo,1
+2026-12-06,liga,560672,Ambos anotan,Sí,0.5066,modelo,1
