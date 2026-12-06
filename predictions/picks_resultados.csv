@@ -3961,3 +3961,15 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-06,liga,401875525,Goles,Más de 2.5,0.6412,modelo,1
 2026-12-06,liga,401875525,Goles (línea segura),Más de 1.5,0.851,modelo,1
 2026-12-06,liga,401875525,Ambos anotan,Sí,0.618,modelo,1
+2026-12-06,liga,560681,Ganador,Everton,0.4221,Kalshi + casas + modelo,0
+2026-12-06,liga,560681,Doble oportunidad,Everton o empate,0.7138,Kalshi + casas + modelo,1
+2026-12-06,liga,560681,Goles,Menos de 2.5,0.5342,casas + modelo,0
+2026-12-06,liga,560681,Goles (línea segura),Más de 1.5,0.7509,modelo,1
+2026-12-06,liga,560681,Ambos anotan,Sí,0.5221,modelo,1
+2026-12-06,liga,401899517,Ganador,Cremonese,0.5635,casas + modelo,0
+2026-12-06,liga,401899517,Doble oportunidad,Cremonese o empate,0.8056,casas + modelo,1
+2026-12-06,liga,401899517,Goles,Más de 2.5,0.5257,casas + modelo,0
+2026-12-06,liga,401899517,Goles (línea segura),Más de 1.5,0.7436,modelo,1
+2026-12-06,liga,401899517,Ambos anotan,Sí,0.5264,modelo,1
+2026-12-06,liga,401875529,Ganador,ADO Den Haag,0.3933,casas + modelo,0
+2026-12-06,liga,401875529,Doble oportunidad,ADO Den Haag o Excelsior (no empate),0.7162,casas + modelo,0
