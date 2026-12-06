@@ -1984,3 +1984,11 @@ snapshot_utc,event_id,kickoff_utc,home,away,p_base,p_lineup,lineup_gs,abs_gs,out
 2026-12-06T00:29:01.889492+00:00,401937100,2026-12-07T00:00Z,Minnesota Timberwolves,LA Clippers,0.80556,0.78513,-2.116,4.699,LaMelo Ball,Yanic Konan Niederhauser,5,1411.0
 2026-12-06T00:29:01.889492+00:00,401937101,2026-12-07T00:00Z,Oklahoma City Thunder,Los Angeles Lakers,0.5237,0.51022,-0.008,-3.02,Jaylin Williams,,4,1411.0
 2026-12-06T00:29:01.889492+00:00,401937102,2026-12-07T02:00Z,Denver Nuggets,Sacramento Kings,0.82707,0.85832,0.131,14.531,Spencer Jones,Zach LaVine,1,1531.0
+2026-12-06T01:58:33.588364+00:00,401909453,2026-12-06T03:00Z,Portland Trail Blazers,Memphis Grizzlies,0.67257,0.64807,-1.725,0.32,Yang Hansen; Jrue Holiday; Damian Lillard,Jerami Grant; Cameron Boozer,5,61.0
+2026-12-06T01:58:33.588364+00:00,401937096,2026-12-06T20:30Z,Houston Rockets,Phoenix Suns,0.74869,0.75415,-1.295,6.429,,,2,1111.0
+2026-12-06T01:58:33.588364+00:00,401937097,2026-12-06T22:00Z,Utah Jazz,Milwaukee Bucks,0.54738,0.58536,2.741,2.448,Josh Green; Svi Mykhailiuk,Myles Turner; Kasparas Jakucionis,2,1201.0
+2026-12-06T01:58:33.588364+00:00,401937098,2026-12-06T23:00Z,Cleveland Cavaliers,Orlando Magic,0.51904,0.55533,-0.622,3.764,Norchad Omier,,6,1261.0
+2026-12-06T01:58:33.588364+00:00,401937099,2026-12-06T23:00Z,New York Knicks,Washington Wizards,0.8487,0.80501,-0.25,-0.397,Jordan Clarkson,,4,1261.0
+2026-12-06T01:58:33.588364+00:00,401937100,2026-12-07T00:00Z,Minnesota Timberwolves,LA Clippers,0.80556,0.78513,-2.116,4.699,LaMelo Ball,Yanic Konan Niederhauser,5,1321.0
+2026-12-06T01:58:33.588364+00:00,401937101,2026-12-07T00:00Z,Oklahoma City Thunder,Los Angeles Lakers,0.5237,0.51022,-0.008,-3.02,Jaylin Williams,,4,1321.0
+2026-12-06T01:58:33.588364+00:00,401937102,2026-12-07T02:00Z,Denver Nuggets,Sacramento Kings,0.82707,0.85832,0.131,14.531,Spencer Jones,Zach LaVine,1,1441.0
