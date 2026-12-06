@@ -4045,3 +4045,28 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-06,liga,558500,Goles,Menos de 2.5,0.5486,casas + modelo,0
 2026-12-06,liga,558500,Goles (línea segura),Más de 1.5,0.7854,modelo,1
 2026-12-06,liga,558500,Ambos anotan,Sí,0.5502,modelo,0
+2026-12-06,liga,401937455,Ganador,Charlotte FC,0.4198,casas + modelo,1
+2026-12-06,liga,401937455,Doble oportunidad,Charlotte FC o FC Cincinnati (no empate),0.7526,casas + modelo,1
+2026-12-06,liga,401937455,Goles,Más de 2.5,0.5878,modelo,1
+2026-12-06,liga,401937455,Goles (línea segura),Más de 1.5,0.8167,modelo,1
+2026-12-06,liga,401937455,Ambos anotan,Sí,0.6074,modelo,1
+2026-12-06,liga,564774,Ganador,Getafe,0.3474,Kalshi + casas + modelo,0
+2026-12-06,liga,564774,Doble oportunidad,Getafe o empate,0.683,Kalshi + casas + modelo,0
+2026-12-06,liga,564774,Goles,Menos de 2.5,0.5919,modelo,0
+2026-12-06,liga,564774,Goles (línea segura),Más de 1.5,0.6634,modelo,1
+2026-12-06,liga,564774,Ambos anotan,No,0.5248,modelo,1
+2026-12-06,liga,401882290,Ganador,Sporting Gijón,0.4376,casas + modelo,0
+2026-12-06,liga,401882290,Doble oportunidad,Sporting Gijón o empate,0.7205,casas + modelo,1
+2026-12-06,liga,401882290,Goles,Menos de 2.5,0.5452,casas + modelo,1
+2026-12-06,liga,401882290,Goles (línea segura),Más de 1.5,0.7659,modelo,0
+2026-12-06,liga,401882290,Ambos anotan,Sí,0.5587,modelo,0
+2026-12-06,liga,401882292,Ganador,Albacete,0.4369,casas + modelo,0
+2026-12-06,liga,401882292,Doble oportunidad,Ceuta o Albacete (no empate),0.7395,casas + modelo,0
+2026-12-06,liga,401882292,Goles,Más de 2.5,0.5481,casas + modelo,0
+2026-12-06,liga,401882292,Goles (línea segura),Más de 1.5,0.7754,modelo,0
+2026-12-06,liga,401882292,Ambos anotan,Sí,0.5362,modelo,0
+2026-12-06,liga,401885381,Ganador,Vitória de Guimaraes,0.4139,casas + modelo,0
+2026-12-06,liga,401885381,Doble oportunidad,Estoril o Vitória de Guimaraes (no empate),0.7233,casas + modelo,0
+2026-12-06,liga,401885381,Goles,Más de 2.5,0.5542,casas + modelo,0
+2026-12-06,liga,401885381,Goles (línea segura),Más de 1.5,0.7048,modelo,0
+2026-12-06,liga,401885381,Ambos anotan,No,0.5113,modelo,1
