@@ -4110,3 +4110,13 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-06,liga,558505,Goles,Más de 2.5,0.6054,casas + modelo,0
 2026-12-06,liga,558505,Goles (línea segura),Más de 1.5,0.7409,modelo,0
 2026-12-06,liga,558505,Ambos anotan,Sí,0.5245,modelo,0
+2026-12-06,liga,559607,Ganador,Marseille,0.4901,Kalshi + casas + modelo,1
+2026-12-06,liga,559607,Doble oportunidad,Marseille o Nice (no empate),0.7469,Kalshi + casas + modelo,1
+2026-12-06,liga,559607,Goles,Más de 2.5,0.5753,casas + modelo,0
+2026-12-06,liga,559607,Goles (línea segura),Más de 1.5,0.8102,modelo,0
+2026-12-06,liga,559607,Ambos anotan,Sí,0.5503,modelo,0
+2026-12-06,liga,401883097,Ganador,Girona,0.5937,casas + modelo,1
+2026-12-06,liga,401883097,Doble oportunidad,Girona o empate,0.8155,casas + modelo,1
+2026-12-06,liga,401883097,Goles,Más de 2.5,0.5394,casas + modelo,0
+2026-12-06,liga,401883097,Goles (línea segura),Más de 1.5,0.8036,modelo,1
+2026-12-06,liga,401883097,Ambos anotan,Sí,0.5328,modelo,0

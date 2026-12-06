@@ -1,4 +1,4 @@
-# Mocha Picks — predicciones actualizadas 6 dic 2026 15:40 (hora Chicago)
+# Mocha Picks — predicciones actualizadas 6 dic 2026 15:54 (hora Chicago)
 
 📱 **Versión para el teléfono:** https://gabrielreyesu.github.io/mocha-picks/ (tarjetas, filtros por deporte y día, buscador).
 
@@ -262,8 +262,8 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | dom 6 dic 16:00 | NBA | Milwaukee Bucks en Utah Jazz | Total de puntos | Menos de 232.5 | 52% | Baja | casas | 56¢ |
 | dom 6 dic 16:00 | NBA | Milwaukee Bucks en Utah Jazz | Puntos (línea segura) | Más de 218.5 | 77% | Alta | casas | 75¢ |
 | dom 6 dic 16:00 | Liga Profesional Argentina | River Plate vs Independiente | Ganador | River Plate | 68% | Media | casas + modelo | — |
-| dom 6 dic 16:00 | Liga Profesional Argentina | River Plate vs Independiente | Doble oportunidad | River Plate o empate | 88% | Alta | casas + modelo | — |
-| dom 6 dic 16:00 | Liga Profesional Argentina | River Plate vs Independiente | Goles | Más de 2.5 | 50% | Baja | casas + modelo | — |
+| dom 6 dic 16:00 | Liga Profesional Argentina | River Plate vs Independiente | Doble oportunidad | River Plate o empate | 89% | Alta | casas + modelo | — |
+| dom 6 dic 16:00 | Liga Profesional Argentina | River Plate vs Independiente | Goles | Menos de 2.5 | 54% | Baja | casas + modelo | — |
 | dom 6 dic 16:00 | Liga Profesional Argentina | River Plate vs Independiente | Goles (línea segura) | Más de 1.5 | 74% | Alta | modelo | — |
 | dom 6 dic 16:00 | Liga Profesional Argentina | River Plate vs Independiente | Ambos anotan | No | 50% | Baja | modelo | — |
 | dom 6 dic 17:00 | NBA | Orlando Magic en Cleveland Cavaliers | Ganador | Orlando Magic | 51% | Baja | Kalshi + casas + modelo | 50¢ |
@@ -288,8 +288,8 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | dom 6 dic 18:00 | NBA | Los Angeles Lakers en Oklahoma City Thunder | Hándicap | Oklahoma City Thunder gana por más de 1.5 | 50% | Baja | casas | 50¢ |
 | dom 6 dic 18:00 | NBA | Los Angeles Lakers en Oklahoma City Thunder | Total de puntos | Menos de 225.5 | 52% | Baja | casas | 55¢ |
 | dom 6 dic 18:00 | NBA | Los Angeles Lakers en Oklahoma City Thunder | Puntos (línea segura) | Más de 211.5 | 77% | Alta | casas | 76¢ |
-| dom 6 dic 19:00 | Liga Profesional Argentina | Rosario Central vs Boca Juniors | Ganador | Boca Juniors | 38% | Baja | casas + modelo | — |
-| dom 6 dic 19:00 | Liga Profesional Argentina | Rosario Central vs Boca Juniors | Doble oportunidad | Boca Juniors o empate | 70% | Media | casas + modelo | — |
+| dom 6 dic 19:00 | Liga Profesional Argentina | Rosario Central vs Boca Juniors | Ganador | Boca Juniors | 39% | Baja | casas + modelo | — |
+| dom 6 dic 19:00 | Liga Profesional Argentina | Rosario Central vs Boca Juniors | Doble oportunidad | Boca Juniors o empate | 71% | Alta | casas + modelo | — |
 | dom 6 dic 19:00 | Liga Profesional Argentina | Rosario Central vs Boca Juniors | Goles | Menos de 2.5 | 52% | Baja | modelo | — |
 | dom 6 dic 19:00 | Liga Profesional Argentina | Rosario Central vs Boca Juniors | Goles (línea segura) | Más de 1.5 | 74% | Alta | modelo | — |
 | dom 6 dic 19:00 | Liga Profesional Argentina | Rosario Central vs Boca Juniors | Ambos anotan | Sí | 53% | Baja | modelo | — |
@@ -302,8 +302,8 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | dom 6 dic 20:00 | NBA | Sacramento Kings en Denver Nuggets | Hándicap seguro | Denver Nuggets gana por más de 6.5 | 72% | Alta | casas | 74¢ |
 | dom 6 dic 20:00 | NBA | Sacramento Kings en Denver Nuggets | Total de puntos | Más de 230.5 | 50% | Baja | casas | 52¢ |
 | dom 6 dic 20:00 | NBA | Sacramento Kings en Denver Nuggets | Puntos (línea segura) | Más de 216.5 | 78% | Alta | casas | 79¢ |
-| dom 6 dic 20:07 | Liga MX | Guadalajara vs Monterrey | Ganador | Guadalajara | 51% | Baja | casas + modelo | — |
-| dom 6 dic 20:07 | Liga MX | Guadalajara vs Monterrey | Doble oportunidad | Guadalajara o empate | 77% | Alta | casas + modelo | — |
+| dom 6 dic 20:07 | Liga MX | Guadalajara vs Monterrey | Ganador | Guadalajara | 54% | Baja | casas + modelo | — |
+| dom 6 dic 20:07 | Liga MX | Guadalajara vs Monterrey | Doble oportunidad | Guadalajara o empate | 79% | Alta | casas + modelo | — |
 | dom 6 dic 20:07 | Liga MX | Guadalajara vs Monterrey | Goles | Más de 2.5 | 51% | Baja | casas + modelo | — |
 | dom 6 dic 20:07 | Liga MX | Guadalajara vs Monterrey | Goles (línea segura) | Más de 1.5 | 75% | Alta | modelo | — |
 | dom 6 dic 20:07 | Liga MX | Guadalajara vs Monterrey | Ambos anotan | Sí | 53% | Baja | modelo | — |
