@@ -1,22 +1,15 @@
 liga,kickoff_utc,partido,resultado,p_modelo,ask,ventaja_bruta,volumen_evento
-Serie A,2026-12-06T14:00:00+00:00,Lazio - Atalanta,Lazio,0.5147,0.01,0.5047,2900542.8099999996
-La Liga,2026-12-06T15:15:00+00:00,Ath Bilbao - Real Madrid,Real Madrid,0.5658,0.29,0.2758,4166029.37
-Serie A,2026-12-06T14:00:00+00:00,Lazio - Atalanta,Atalanta,0.2117,0.01,0.2017,2900542.8099999996
+La Liga,2026-12-06T15:15:00+00:00,Ath Bilbao - Real Madrid,Real Madrid,0.5658,0.28,0.2858,10442039.280000001
 Serie A,2026-12-07T19:45:00+00:00,Fiorentina - Cagliari,Cagliari,0.3094,0.19,0.1194,2010.3999999999999
-Premier League,2026-12-06T16:30:00+00:00,Tottenham - Arsenal,Arsenal,0.6308,0.52,0.1108,489012.72
-Ligue 1,2026-12-06T19:45:00+00:00,Marseille - Nice,Marseille,0.5645,0.48,0.0845,8568.220000000001
-Serie A,2026-12-07T17:30:00+00:00,Venezia - Sassuolo,Sassuolo,0.3745,0.29,0.0845,1296.62
-Serie A,2026-12-06T19:45:00+00:00,Milan - Parma,Empate,0.2259,0.16,0.0659,53326.94
-La Liga,2026-12-06T17:30:00+00:00,Getafe - Valencia,Getafe,0.3993,0.35,0.0493,22952.74
-La Liga,2026-12-07T20:00:00+00:00,Sevilla - Malaga,Empate,0.2554,0.21,0.0454,3724.99
-La Liga,2026-12-06T20:00:00+00:00,Ath Madrid - Betis,Empate,0.2628,0.22,0.0428,96777.32
+Serie A,2026-12-07T17:30:00+00:00,Venezia - Sassuolo,Sassuolo,0.3745,0.29,0.0845,1307.06
+Ligue 1,2026-12-06T19:45:00+00:00,Marseille - Nice,Marseille,0.5645,0.48,0.0845,9535.97
+Serie A,2026-12-06T19:45:00+00:00,Milan - Parma,Empate,0.2259,0.16,0.0659,57882.56
+La Liga,2026-12-07T20:00:00+00:00,Sevilla - Malaga,Empate,0.2554,0.21,0.0454,5833.95
+La Liga,2026-12-06T20:00:00+00:00,Ath Madrid - Betis,Empate,0.2628,0.22,0.0428,131185.7
 Serie A,2026-12-07T19:45:00+00:00,Fiorentina - Cagliari,Empate,0.2914,0.25,0.0414,2010.3999999999999
-La Liga,2026-12-06T20:00:00+00:00,Ath Madrid - Betis,Betis,0.1889,0.15,0.0389,96777.32
-Bundesliga,2026-12-06T16:30:00+00:00,Elversberg - Stuttgart,Elversberg,0.3338,0.3,0.0338,5199.13
-Bundesliga,2026-12-06T16:30:00+00:00,Elversberg - Stuttgart,Empate,0.2715,0.24,0.0315,5199.13
-Serie A,2026-12-06T19:45:00+00:00,Milan - Parma,Parma,0.0973,0.08,0.0173,53326.94
-Ligue 1,2026-12-06T16:15:00+00:00,Rennes - Brest,Rennes,0.4995,0.49,0.0095,22778.0
-Serie A,2026-12-06T17:00:00+00:00,Juventus - Udinese,Empate,0.2385,0.23,0.0085,30187.47
-Serie A,2026-12-06T17:00:00+00:00,Juventus - Udinese,Udinese,0.1358,0.13,0.0058,30187.47
-Serie A,2026-12-07T17:30:00+00:00,Venezia - Sassuolo,Empate,0.2945,0.29,0.0045,1296.62
-Ligue 1,2026-12-06T16:15:00+00:00,Rennes - Brest,Empate,0.2519,0.25,0.0019,22778.0
+La Liga,2026-12-06T17:30:00+00:00,Getafe - Valencia,Getafe,0.3993,0.36,0.0393,34760.58
+La Liga,2026-12-06T20:00:00+00:00,Ath Madrid - Betis,Betis,0.1889,0.15,0.0389,131185.7
+Serie A,2026-12-06T19:45:00+00:00,Milan - Parma,Parma,0.0973,0.08,0.0173,57882.56
+Serie A,2026-12-06T17:00:00+00:00,Juventus - Udinese,Udinese,0.1358,0.12,0.0158,108059.20999999999
+Serie A,2026-12-06T17:00:00+00:00,Juventus - Udinese,Empate,0.2385,0.23,0.0085,108059.20999999999
+Serie A,2026-12-07T17:30:00+00:00,Venezia - Sassuolo,Empate,0.2945,0.29,0.0045,1307.06

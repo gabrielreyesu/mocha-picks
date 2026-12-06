@@ -3973,3 +3973,33 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-06,liga,401899517,Ambos anotan,Sí,0.5264,modelo,1
 2026-12-06,liga,401875529,Ganador,ADO Den Haag,0.3933,casas + modelo,0
 2026-12-06,liga,401875529,Doble oportunidad,ADO Den Haag o Excelsior (no empate),0.7162,casas + modelo,0
+2026-12-06,liga,560675,Ganador,Newcastle,0.5675,Kalshi + casas + modelo,0
+2026-12-06,liga,560675,Doble oportunidad,Newcastle o empate,0.8135,Kalshi + casas + modelo,0
+2026-12-06,liga,560675,Goles,Menos de 2.5,0.5453,casas + modelo,1
+2026-12-06,liga,560675,Goles (línea segura),Más de 1.5,0.8244,modelo,0
+2026-12-06,liga,560675,Ambos anotan,Sí,0.5718,modelo,0
+2026-12-06,liga,559603,Ganador,Lyon,0.5265,Kalshi + casas + modelo,1
+2026-12-06,liga,559603,Doble oportunidad,Lyon o empate,0.7835,Kalshi + casas + modelo,1
+2026-12-06,liga,559603,Goles,Más de 2.5,0.5075,casas + modelo,1
+2026-12-06,liga,559603,Goles (línea segura),Más de 1.5,0.7234,modelo,1
+2026-12-06,liga,559603,Ambos anotan,Sí,0.5113,modelo,1
+2026-12-06,liga,558504,Ganador,Lazio,0.5201,Kalshi + casas + modelo,0
+2026-12-06,liga,558504,Doble oportunidad,Lazio o empate,0.7615,Kalshi + casas + modelo,1
+2026-12-06,liga,558504,Goles,Más de 2.5,0.5158,modelo,1
+2026-12-06,liga,558504,Goles (línea segura),Más de 1.5,0.7605,modelo,1
+2026-12-06,liga,558504,Ambos anotan,Sí,0.5564,modelo,1
+2026-12-06,liga,401899519,Ganador,US Avellino,0.5402,casas + modelo,0
+2026-12-06,liga,401899519,Doble oportunidad,US Avellino o empate,0.8057,casas + modelo,1
+2026-12-06,liga,401899519,Goles,Menos de 2.5,0.5373,casas + modelo,1
+2026-12-06,liga,401899519,Goles (línea segura),Más de 1.5,0.735,modelo,1
+2026-12-06,liga,401899519,Ambos anotan,Sí,0.5098,modelo,1
+2026-12-06,liga,565876,Ganador,Dortmund,0.6654,Kalshi + casas + modelo,1
+2026-12-06,liga,565876,Doble oportunidad,Dortmund o empate,0.8613,Kalshi + casas + modelo,1
+2026-12-06,liga,565876,Goles,Más de 2.5,0.5894,casas + modelo,0
+2026-12-06,liga,565876,Goles (línea segura),Más de 1.5,0.7871,modelo,0
+2026-12-06,liga,565876,Ambos anotan,Sí,0.5423,modelo,0
+2026-12-06,club,401933792,Ganador,Luton Town,0.766,casas + modelo,1
+2026-12-06,club,401933792,Doble oportunidad,Luton Town o empate,0.9112,casas + modelo,1
+2026-12-06,club,401933792,Goles,Más de 2.5,0.6834,modelo,1
+2026-12-06,club,401933792,Goles (línea segura),Más de 1.5,0.88,modelo,1
+2026-12-06,club,401933792,Ambos anotan,Sí,0.5706,modelo,1
