@@ -4208,3 +4208,8 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-07,liga,401900898,Goles,Más de 2.5,0.5498,casas + modelo,0
 2026-12-07,liga,401900898,Goles (línea segura),Más de 1.5,0.7694,modelo,1
 2026-12-07,liga,401900898,Ambos anotan,Sí,0.551,modelo,1
+2026-12-07,liga,401882293,Ganador,Burgos,0.503,casas + modelo,1
+2026-12-07,liga,401882293,Doble oportunidad,Burgos o empate,0.7742,casas + modelo,1
+2026-12-07,liga,401882293,Goles,Menos de 2.5,0.5734,casas + modelo,0
+2026-12-07,liga,401882293,Goles (línea segura),Más de 1.5,0.7785,modelo,1
+2026-12-07,liga,401882293,Ambos anotan,Sí,0.5253,modelo,1
