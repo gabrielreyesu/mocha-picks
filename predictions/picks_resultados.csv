@@ -4135,3 +4135,30 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-06,liga,401937600,Goles,Más de 2.5,0.5277,casas + modelo,0
 2026-12-06,liga,401937600,Goles (línea segura),Más de 1.5,0.7865,modelo,1
 2026-12-06,liga,401937600,Ambos anotan,No,0.5094,modelo,1
+2026-12-06,nfl,401873103,Ganador,Denver Broncos,0.9044,Kalshi + casas + modelo,1
+2026-12-06,nfl,401873103,Hándicap,Denver Broncos gana por más de 16.5,0.5,casas,1
+2026-12-06,nfl,401873103,Hándicap seguro,Denver Broncos gana por más de 9.5,0.7092,casas,1
+2026-12-06,nfl,401873103,Total de puntos,Más de 37.5,0.5,casas,1
+2026-12-06,nfl,401873103,Puntos (línea segura),Más de 27.5,0.7791,casas,1
+2026-12-06,nfl,401873104,Ganador,Philadelphia Eagles,0.6762,Kalshi + casas + modelo,0
+2026-12-06,nfl,401873104,Hándicap,Philadelphia Eagles gana por más de 3.5,0.5,casas,0
+2026-12-06,nfl,401873104,Total de puntos,Más de 38.5,0.5,casas,1
+2026-12-06,nfl,401873104,Puntos (línea segura),Más de 29.5,0.7556,casas,1
+2026-12-06,nfl,401873105,Ganador,Buffalo Bills,0.8117,Kalshi + casas + modelo,0
+2026-12-06,nfl,401873105,Hándicap,Buffalo Bills gana por más de 7.5,0.5314,casas,0
+2026-12-06,nfl,401873105,Hándicap seguro,Buffalo Bills gana por más de 1.5,0.7092,casas,0
+2026-12-06,nfl,401873105,Total de puntos,Más de 44.5,0.5,casas,1
+2026-12-06,nfl,401873105,Puntos (línea segura),Menos de 54.5,0.7791,casas,1
+2026-12-06,nfl,401873106,Ganador,Minnesota Vikings,0.7031,Kalshi + casas + modelo,1
+2026-12-06,nfl,401873106,Hándicap,Minnesota Vikings gana por más de 6.5,0.5,casas,1
+2026-12-06,nfl,401873106,Total de puntos,Más de 44.5,0.5,casas,1
+2026-12-06,nfl,401873106,Puntos (línea segura),Más de 34.5,0.7791,casas,1
+2026-12-06,nba,401937097,Ganador,Utah Jazz,0.5719,Kalshi + casas + modelo,1
+2026-12-06,nba,401937097,Hándicap,Utah Jazz gana por más de 2.5,0.5,casas,1
+2026-12-06,nba,401937097,Total de puntos,Menos de 232.5,0.5223,casas,0
+2026-12-06,nba,401937097,Puntos (línea segura),Más de 218.5,0.7662,casas,1
+2026-12-06,liga,401937453,Ganador,River Plate,0.6808,casas + modelo,1
+2026-12-06,liga,401937453,Doble oportunidad,River Plate o empate,0.8886,casas + modelo,1
+2026-12-06,liga,401937453,Goles,Menos de 2.5,0.5351,casas + modelo,0
+2026-12-06,liga,401937453,Goles (línea segura),Más de 1.5,0.7399,modelo,1
+2026-12-06,liga,401937453,Ambos anotan,No,0.503,modelo,0
