@@ -2066,3 +2066,9 @@ snapshot_utc,event_id,kickoff_utc,home,away,p_base,p_lineup,lineup_gs,abs_gs,out
 2026-12-07T16:43:21.707451+00:00,401937106,2026-12-08T01:00Z,New Orleans Pelicans,Golden State Warriors,0.45466,0.48923,-1.001,2.707,,Gary Payton II; Stephen Curry,3,497.0
 2026-12-07T16:43:21.707451+00:00,401937079,2026-12-09T00:00Z,Atlanta Hawks,Boston Celtics,0.46155,0.51594,2.036,3.03,Luguentz Dort; CJ McCollum,,3,1877.0
 2026-12-07T16:43:21.707451+00:00,401937080,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs,0.33746,0.29113,-2.383,-9.801,Cameron Boozer; Jerami Grant,,5,2027.0
+2026-12-07T18:44:38.276325+00:00,401937103,2026-12-08T00:00Z,Indiana Pacers,Miami Heat,0.33674,0.3515,1.442,-4.612,Quenton Jackson,,2,315.0
+2026-12-07T18:44:38.276325+00:00,401937104,2026-12-08T00:30Z,Toronto Raptors,Charlotte Hornets,0.63788,0.65899,0.415,4.257,RJ Barrett; Trayce Jackson-Davis,,2,345.0
+2026-12-07T18:44:38.276325+00:00,401937105,2026-12-08T01:00Z,Chicago Bulls,Brooklyn Nets,0.70191,0.71102,1.297,4.004,Norman Powell,Moritz Wagner; Nolan Traore,1,375.0
+2026-12-07T18:44:38.276325+00:00,401937106,2026-12-08T01:00Z,New Orleans Pelicans,Golden State Warriors,0.45466,0.49763,-0.42,3.289,Karlo Matkovic; Bennedict Mathurin,Stephen Curry; Gary Payton II,3,375.0
+2026-12-07T18:44:38.276325+00:00,401937079,2026-12-09T00:00Z,Atlanta Hawks,Boston Celtics,0.46155,0.51594,2.036,3.03,Luguentz Dort; CJ McCollum,,3,1755.0
+2026-12-07T18:44:38.276325+00:00,401937080,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs,0.33746,0.29113,-2.383,-9.801,Jerami Grant; Cameron Boozer,,5,1905.0
