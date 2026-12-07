@@ -1,4 +1,4 @@
-# Mocha Picks — predicciones actualizadas 6 dic 2026 18:43 (hora Chicago)
+# Mocha Picks — predicciones actualizadas 6 dic 2026 19:16 (hora Chicago)
 
 📱 **Versión para el teléfono:** https://gabrielreyesu.github.io/mocha-picks/ (tarjetas, filtros por deporte y día, buscador).
 
@@ -18,10 +18,10 @@
 | Fecha (hora Chicago) | Partido | Favorito del modelo | Modelo | Kalshi | Polymarket | Casas | Diferencia esperada | Total esperado | Bajas: local / visita |
 |---|---|---|---|---|---|---|---|---|---|
 | dom 6 dic 20:00 | Sacramento Kings en Denver Nuggets | Denver Nuggets | 82% | 88% | 88% | 86% | 11.1 pts | 230 pts | 1 / 2 |
-| lun 7 dic 18:00 | Miami Heat en Indiana Pacers | Miami Heat | 71% | 48% | 48% | — | 6.7 pts | 236 pts | 3 / 0 |
+| lun 7 dic 18:00 | Miami Heat en Indiana Pacers | Miami Heat | 71% | 50% | 49% | — | 6.7 pts | 236 pts | 3 / 0 |
 | lun 7 dic 18:30 | Charlotte Hornets en Toronto Raptors | Toronto Raptors | 66% | 68% | 68% | — | 5.1 pts | 219 pts | 3 / 1 |
-| lun 7 dic 19:00 | Brooklyn Nets en Chicago Bulls | Chicago Bulls | 72% | 60% | 60% | — | 7.0 pts | 235 pts | 2 / 2 |
-| lun 7 dic 19:00 | Golden State Warriors en New Orleans Pelicans | Golden State Warriors | 60% | 62% | 62% | — | 3.0 pts | 229 pts | 0 / 4 |
+| lun 7 dic 19:00 | Brooklyn Nets en Chicago Bulls | Chicago Bulls | 72% | 60% | 59% | — | 7.0 pts | 235 pts | 2 / 2 |
+| lun 7 dic 19:00 | Golden State Warriors en New Orleans Pelicans | Golden State Warriors | 60% | 60% | 58% | — | 3.0 pts | 229 pts | 0 / 4 |
 | mar 8 dic 18:00 | Boston Celtics en Atlanta Hawks | Boston Celtics | 54% | 60% | 60% | 61% | 1.3 pts | 217 pts | 4 / 0 |
 | mar 8 dic 20:30 | San Antonio Spurs en Memphis Grizzlies | San Antonio Spurs | 66% | 74% | 74% | 71% | 4.8 pts | 224 pts | 5 / 2 |
 | jue 10 dic 18:00 | Chicago Bulls en Orlando Magic | Orlando Magic | 66% | 72% | 72% | — | 4.9 pts | 227 pts | 4 / 2 |
@@ -255,11 +255,6 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 
 | Hora (Chicago) | Competición | Partido | Mercado | Pick | Probabilidad | Confianza | Fuente | Kalshi |
 |---|---|---|---|---|---|---|---|---|
-| dom 6 dic 19:00 | Liga Profesional Argentina | Rosario Central vs Boca Juniors | Ganador | Boca Juniors | 40% | Baja | casas + modelo | — |
-| dom 6 dic 19:00 | Liga Profesional Argentina | Rosario Central vs Boca Juniors | Doble oportunidad | Boca Juniors o empate | 72% | Alta | casas + modelo | — |
-| dom 6 dic 19:00 | Liga Profesional Argentina | Rosario Central vs Boca Juniors | Goles | Menos de 2.5 | 61% | Media | casas + modelo | — |
-| dom 6 dic 19:00 | Liga Profesional Argentina | Rosario Central vs Boca Juniors | Goles (línea segura) | Más de 1.5 | 74% | Alta | modelo | — |
-| dom 6 dic 19:00 | Liga Profesional Argentina | Rosario Central vs Boca Juniors | Ambos anotan | Sí | 53% | Baja | modelo | — |
 | dom 6 dic 19:20 | NFL | Houston Texans en Pittsburgh Steelers | Ganador | Houston Texans | 55% | Media | Kalshi + casas + modelo | 55¢ |
 | dom 6 dic 19:20 | NFL | Houston Texans en Pittsburgh Steelers | Hándicap | Houston Texans gana por más de 2.5 | 50% | Baja | casas | 48¢ |
 | dom 6 dic 19:20 | NFL | Houston Texans en Pittsburgh Steelers | Total de puntos | Más de 35.5 | 53% | Baja | casas | 52¢ |
@@ -291,7 +286,7 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | lun 7 dic 11:00 | Superliga de Turquía | Kasimpasa vs Goztepe | Ambos anotan | Sí | 57% | Media | modelo | — |
 | lun 7 dic 11:30 | Serie A | Venezia vs Sassuolo | Ganador | Venezia | 41% | Baja | Kalshi + casas + modelo | 44¢ |
 | lun 7 dic 11:30 | Serie A | Venezia vs Sassuolo | Doble oportunidad | Venezia o Sassuolo (no empate) | 72% | Alta | Kalshi + casas + modelo | — |
-| lun 7 dic 11:30 | Serie A | Venezia vs Sassuolo | Goles | Más de 2.5 | 53% | Baja | casas + modelo | — |
+| lun 7 dic 11:30 | Serie A | Venezia vs Sassuolo | Goles | Más de 2.5 | 52% | Baja | casas + modelo | — |
 | lun 7 dic 11:30 | Serie A | Venezia vs Sassuolo | Goles (línea segura) | Más de 1.5 | 72% | Alta | modelo | — |
 | lun 7 dic 11:30 | Serie A | Venezia vs Sassuolo | Ambos anotan | Sí | 52% | Baja | modelo | — |
 | lun 7 dic 11:30 | LaLiga 2 | Córdoba vs Las Palmas | Ganador | Córdoba | 53% | Baja | casas + modelo | — |
@@ -329,10 +324,10 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | lun 7 dic 14:15 | Liga Portugal | Alverca vs Moreirense | Goles | Menos de 2.5 | 54% | Baja | casas + modelo | — |
 | lun 7 dic 14:15 | Liga Portugal | Alverca vs Moreirense | Goles (línea segura) | Más de 1.5 | 75% | Alta | modelo | — |
 | lun 7 dic 14:15 | Liga Portugal | Alverca vs Moreirense | Ambos anotan | Sí | 52% | Baja | modelo | — |
-| lun 7 dic 18:00 | NBA | Miami Heat en Indiana Pacers | Ganador | Indiana Pacers | 51% | Baja | Kalshi + modelo | 52¢ |
+| lun 7 dic 18:00 | NBA | Miami Heat en Indiana Pacers | Ganador | Miami Heat | 50% | Baja | Kalshi + modelo | 50¢ |
 | lun 7 dic 18:30 | NBA | Charlotte Hornets en Toronto Raptors | Ganador | Toronto Raptors | 68% | Media | Kalshi + modelo | 68¢ |
 | lun 7 dic 19:00 | NBA | Brooklyn Nets en Chicago Bulls | Ganador | Chicago Bulls | 59% | Media | Kalshi + modelo | 60¢ |
-| lun 7 dic 19:00 | NBA | Golden State Warriors en New Orleans Pelicans | Ganador | Golden State Warriors | 63% | Media | Kalshi + modelo | 61¢ |
+| lun 7 dic 19:00 | NBA | Golden State Warriors en New Orleans Pelicans | Ganador | Golden State Warriors | 62% | Media | Kalshi + modelo | 58¢ |
 | lun 7 dic 19:15 | NFL | Dallas Cowboys en Seattle Seahawks | Ganador | Seattle Seahawks | 71% | Alta | Kalshi + casas + modelo | 74¢ |
 | lun 7 dic 19:15 | NFL | Dallas Cowboys en Seattle Seahawks | Hándicap | Dallas Cowboys +7.5 (gana o pierde por menos de 7.5) | 52% | Baja | casas | 56¢ |
 | lun 7 dic 19:15 | NFL | Dallas Cowboys en Seattle Seahawks | Total de puntos | Más de 51.5 | 50% | Baja | casas | 50¢ |
