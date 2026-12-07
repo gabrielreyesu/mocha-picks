@@ -1,4 +1,4 @@
-# Mocha Picks — predicciones actualizadas 7 dic 2026 11:37 (hora Chicago)
+# Mocha Picks — predicciones actualizadas 7 dic 2026 12:39 (hora Chicago)
 
 📱 **Versión para el teléfono:** https://gabrielreyesu.github.io/mocha-picks/ (tarjetas, filtros por deporte y día, buscador).
 
@@ -167,8 +167,8 @@
 ## Fútbol: copas europeas (Champions, Europa League, Conference)
 | Fecha (hora Chicago) | Competición | Partido | Modelo: local / empate / visita | Kalshi | Casas | Goles: +1.5 / +2.5 / +3.5 | Ambos anotan | Gana por 2+: local / visita | Bajas: local / visita |
 |---|---|---|---|---|---|---|---|---|---|
-| mar 8 dic 11:45 | Champions League | Viking FK vs Feyenoord Rotterdam | 62% / 19% / 18% | 40% / 24% / 36% | 39% / 24% / 37% | 88% / 73% / 49% | 68% | 43% / 6% | Sin datos de bajas |
-| mar 8 dic 11:45 | Champions League | Villarreal vs Sabah FK | 67% / 20% / 13% | — / — / — | 80% / 12% / 8% | 83% / 60% / 39% | 53% | 48% / 4% | Sin datos de bajas |
+| mar 8 dic 11:45 | Champions League | Viking FK vs Feyenoord Rotterdam | 62% / 19% / 18% | 42% / 24% / 34% | 41% / 24% / 34% | 88% / 73% / 49% | 68% | 43% / 6% | Sin datos de bajas |
+| mar 8 dic 11:45 | Champions League | Villarreal vs Sabah FK | 67% / 20% / 13% | — / — / — | 81% / 11% / 7% | 83% / 60% / 39% | 53% | 48% / 4% | Sin datos de bajas |
 | mar 8 dic 14:00 | Champions League | Bayern Munich vs Slavia Prague | 94% / 4% / 1% | 86% / 10% / 6% | 83% / 11% / 6% | 92% / 86% / 60% | 43% | 78% / 0% | Sin datos de bajas |
 | mar 8 dic 14:00 | Champions League | Barcelona vs Manchester City | 57% / 21% / 23% | 50% / 20% / 30% | 48% / 22% / 31% | 88% / 74% / 49% | 70% | 35% / 10% | Sin datos de bajas |
 | mar 8 dic 14:00 | Champions League | Aston Villa vs Paris Saint-Germain | 30% / 24% / 46% | — / — / — | 26% / 23% / 51% | 85% / 65% / 42% | 66% | 15% / 25% | Sin datos de bajas |
@@ -256,7 +256,7 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 
 | Hora (Chicago) | Competición | Partido | Mercado | Pick | Probabilidad | Confianza | Fuente | Kalshi |
 |---|---|---|---|---|---|---|---|---|
-| lun 7 dic 13:30 | FA Cup | Guiseley vs Notts County | Ganador | Notts County | 66% | Media | casas + modelo | — |
+| lun 7 dic 13:30 | FA Cup | Guiseley vs Notts County | Ganador | Notts County | 67% | Media | casas + modelo | — |
 | lun 7 dic 13:30 | FA Cup | Guiseley vs Notts County | Doble oportunidad | Notts County o empate | 86% | Alta | casas + modelo | — |
 | lun 7 dic 13:30 | FA Cup | Guiseley vs Notts County | Goles | Más de 2.5 | 60% | Media | casas + modelo | — |
 | lun 7 dic 13:30 | FA Cup | Guiseley vs Notts County | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
@@ -268,7 +268,7 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | lun 7 dic 13:45 | Serie A | Fiorentina vs Cagliari | Ambos anotan | Sí | 53% | Baja | modelo | — |
 | lun 7 dic 13:45 | Ligue 2 | Rodez Aveyron vs Stade de Reims | Ganador | Stade de Reims | 42% | Baja | casas + modelo | — |
 | lun 7 dic 13:45 | Ligue 2 | Rodez Aveyron vs Stade de Reims | Doble oportunidad | Rodez Aveyron o Stade de Reims (no empate) | 75% | Alta | casas + modelo | — |
-| lun 7 dic 13:45 | Ligue 2 | Rodez Aveyron vs Stade de Reims | Goles | Más de 2.5 | 61% | Media | casas + modelo | — |
+| lun 7 dic 13:45 | Ligue 2 | Rodez Aveyron vs Stade de Reims | Goles | Más de 2.5 | 62% | Media | casas + modelo | — |
 | lun 7 dic 13:45 | Ligue 2 | Rodez Aveyron vs Stade de Reims | Goles (línea segura) | Más de 1.5 | 79% | Alta | modelo | — |
 | lun 7 dic 13:45 | Ligue 2 | Rodez Aveyron vs Stade de Reims | Ambos anotan | Sí | 59% | Media | modelo | — |
 | lun 7 dic 14:00 | La Liga | Sevilla vs Malaga | Ganador | Sevilla | 71% | Alta | Kalshi + casas + modelo | 68¢ |
@@ -276,7 +276,7 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | lun 7 dic 14:00 | La Liga | Sevilla vs Malaga | Goles | Más de 2.5 | 58% | Media | casas + modelo | — |
 | lun 7 dic 14:00 | La Liga | Sevilla vs Malaga | Goles (línea segura) | Más de 1.5 | 69% | Media | modelo | — |
 | lun 7 dic 14:00 | La Liga | Sevilla vs Malaga | Ambos anotan | No | 52% | Baja | modelo | — |
-| lun 7 dic 14:00 | Premiership de Escocia | Hibernian vs Rangers | Ganador | Rangers | 67% | Media | casas + modelo | — |
+| lun 7 dic 14:00 | Premiership de Escocia | Hibernian vs Rangers | Ganador | Rangers | 66% | Media | casas + modelo | — |
 | lun 7 dic 14:00 | Premiership de Escocia | Hibernian vs Rangers | Doble oportunidad | Rangers o empate | 86% | Alta | casas + modelo | — |
 | lun 7 dic 14:00 | Premiership de Escocia | Hibernian vs Rangers | Goles | Más de 2.5 | 60% | Media | casas + modelo | — |
 | lun 7 dic 14:00 | Premiership de Escocia | Hibernian vs Rangers | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
@@ -326,12 +326,12 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | mar 8 dic 10:15 | Serie B | Ascoli vs Juve Stabia | Goles | Más de 2.5 | 56% | Media | casas + modelo | — |
 | mar 8 dic 10:15 | Serie B | Ascoli vs Juve Stabia | Goles (línea segura) | Más de 1.5 | 75% | Alta | modelo | — |
 | mar 8 dic 10:15 | Serie B | Ascoli vs Juve Stabia | Ambos anotan | Sí | 51% | Baja | modelo | — |
-| mar 8 dic 11:45 | Champions League | Villarreal vs Sabah FK | Ganador | Villarreal | 85% | Alta | casas + modelo | — |
-| mar 8 dic 11:45 | Champions League | Villarreal vs Sabah FK | Doble oportunidad | Villarreal o empate | 94% | Alta | casas + modelo | — |
+| mar 8 dic 11:45 | Champions League | Villarreal vs Sabah FK | Ganador | Villarreal | 86% | Alta | casas + modelo | — |
+| mar 8 dic 11:45 | Champions League | Villarreal vs Sabah FK | Doble oportunidad | Villarreal o empate | 95% | Alta | casas + modelo | — |
 | mar 8 dic 11:45 | Champions League | Villarreal vs Sabah FK | Goles | Más de 2.5 | 60% | Media | modelo | — |
 | mar 8 dic 11:45 | Champions League | Villarreal vs Sabah FK | Goles (línea segura) | Más de 1.5 | 83% | Alta | modelo | — |
 | mar 8 dic 11:45 | Champions League | Villarreal vs Sabah FK | Ambos anotan | Sí | 53% | Baja | modelo | — |
-| mar 8 dic 11:45 | Champions League | Viking FK vs Feyenoord Rotterdam | Ganador | Viking FK | 44% | Baja | Kalshi + casas + modelo | 40¢ |
+| mar 8 dic 11:45 | Champions League | Viking FK vs Feyenoord Rotterdam | Ganador | Viking FK | 46% | Baja | Kalshi + casas + modelo | 42¢ |
 | mar 8 dic 11:45 | Champions League | Viking FK vs Feyenoord Rotterdam | Doble oportunidad | Viking FK o Feyenoord Rotterdam (no empate) | 78% | Alta | Kalshi + casas + modelo | — |
 | mar 8 dic 11:45 | Champions League | Viking FK vs Feyenoord Rotterdam | Goles | Más de 2.5 | 73% | Alta | modelo | — |
 | mar 8 dic 11:45 | Champions League | Viking FK vs Feyenoord Rotterdam | Goles (línea segura) | Más de 1.5 | 88% | Alta | modelo | — |
