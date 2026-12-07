@@ -1,4 +1,4 @@
-# Mocha Picks — predicciones actualizadas 7 dic 2026 02:45 (hora Chicago)
+# Mocha Picks — predicciones actualizadas 7 dic 2026 06:03 (hora Chicago)
 
 📱 **Versión para el teléfono:** https://gabrielreyesu.github.io/mocha-picks/ (tarjetas, filtros por deporte y día, buscador).
 
@@ -257,14 +257,14 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 
 | Hora (Chicago) | Competición | Partido | Mercado | Pick | Probabilidad | Confianza | Fuente | Kalshi |
 |---|---|---|---|---|---|---|---|---|
-| lun 7 dic 07:40 | Liga Saudí | Abha vs Al Kholood | Ganador | Al Kholood | 48% | Baja | casas + modelo | — |
+| lun 7 dic 07:40 | Liga Saudí | Abha vs Al Kholood | Ganador | Al Kholood | 47% | Baja | casas + modelo | — |
 | lun 7 dic 07:40 | Liga Saudí | Abha vs Al Kholood | Doble oportunidad | Al Kholood o empate | 74% | Alta | casas + modelo | — |
 | lun 7 dic 07:40 | Liga Saudí | Abha vs Al Kholood | Goles | Más de 2.5 | 51% | Baja | casas + modelo | — |
 | lun 7 dic 07:40 | Liga Saudí | Abha vs Al Kholood | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
 | lun 7 dic 07:40 | Liga Saudí | Abha vs Al Kholood | Ambos anotan | Sí | 55% | Media | modelo | — |
 | lun 7 dic 09:15 | LaLiga 2 | Burgos vs Cádiz | Ganador | Burgos | 50% | Baja | casas + modelo | — |
 | lun 7 dic 09:15 | LaLiga 2 | Burgos vs Cádiz | Doble oportunidad | Burgos o empate | 77% | Alta | casas + modelo | — |
-| lun 7 dic 09:15 | LaLiga 2 | Burgos vs Cádiz | Goles | Menos de 2.5 | 56% | Media | casas + modelo | — |
+| lun 7 dic 09:15 | LaLiga 2 | Burgos vs Cádiz | Goles | Menos de 2.5 | 57% | Media | casas + modelo | — |
 | lun 7 dic 09:15 | LaLiga 2 | Burgos vs Cádiz | Goles (línea segura) | Más de 1.5 | 78% | Alta | modelo | — |
 | lun 7 dic 09:15 | LaLiga 2 | Burgos vs Cádiz | Ambos anotan | Sí | 53% | Baja | modelo | — |
 | lun 7 dic 11:00 | Superliga de Turquía | Kasimpasa vs Goztepe | Ganador | Kasimpasa | 37% | Baja | casas + modelo | — |
@@ -284,10 +284,10 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | lun 7 dic 11:30 | LaLiga 2 | Córdoba vs Las Palmas | Ambos anotan | Sí | 58% | Media | modelo | — |
 | lun 7 dic 13:30 | FA Cup | Guiseley vs Notts County | Ganador | Notts County | 66% | Media | casas + modelo | — |
 | lun 7 dic 13:30 | FA Cup | Guiseley vs Notts County | Doble oportunidad | Notts County o empate | 86% | Alta | casas + modelo | — |
-| lun 7 dic 13:30 | FA Cup | Guiseley vs Notts County | Goles | Más de 2.5 | 61% | Media | casas + modelo | — |
+| lun 7 dic 13:30 | FA Cup | Guiseley vs Notts County | Goles | Más de 2.5 | 60% | Media | casas + modelo | — |
 | lun 7 dic 13:30 | FA Cup | Guiseley vs Notts County | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
 | lun 7 dic 13:30 | FA Cup | Guiseley vs Notts County | Ambos anotan | Sí | 57% | Media | modelo | — |
-| lun 7 dic 13:45 | Serie A | Fiorentina vs Cagliari | Ganador | Fiorentina | 56% | Media | Kalshi + casas + modelo | 56¢ |
+| lun 7 dic 13:45 | Serie A | Fiorentina vs Cagliari | Ganador | Fiorentina | 55% | Media | Kalshi + casas + modelo | 56¢ |
 | lun 7 dic 13:45 | Serie A | Fiorentina vs Cagliari | Doble oportunidad | Fiorentina o empate | 80% | Alta | Kalshi + casas + modelo | — |
 | lun 7 dic 13:45 | Serie A | Fiorentina vs Cagliari | Goles | Más de 2.5 | 55% | Media | casas + modelo | — |
 | lun 7 dic 13:45 | Serie A | Fiorentina vs Cagliari | Goles (línea segura) | Más de 1.5 | 74% | Alta | modelo | — |
@@ -299,17 +299,17 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | lun 7 dic 13:45 | Ligue 2 | Rodez Aveyron vs Stade de Reims | Ambos anotan | Sí | 59% | Media | modelo | — |
 | lun 7 dic 14:00 | La Liga | Sevilla vs Malaga | Ganador | Sevilla | 70% | Media | Kalshi + casas + modelo | 68¢ |
 | lun 7 dic 14:00 | La Liga | Sevilla vs Malaga | Doble oportunidad | Sevilla o empate | 89% | Alta | Kalshi + casas + modelo | — |
-| lun 7 dic 14:00 | La Liga | Sevilla vs Malaga | Goles | Más de 2.5 | 56% | Media | casas + modelo | — |
+| lun 7 dic 14:00 | La Liga | Sevilla vs Malaga | Goles | Más de 2.5 | 57% | Media | casas + modelo | — |
 | lun 7 dic 14:00 | La Liga | Sevilla vs Malaga | Goles (línea segura) | Más de 1.5 | 69% | Media | modelo | — |
 | lun 7 dic 14:00 | La Liga | Sevilla vs Malaga | Ambos anotan | No | 52% | Baja | modelo | — |
 | lun 7 dic 14:00 | Premiership de Escocia | Hibernian vs Rangers | Ganador | Rangers | 66% | Media | casas + modelo | — |
 | lun 7 dic 14:00 | Premiership de Escocia | Hibernian vs Rangers | Doble oportunidad | Rangers o empate | 86% | Alta | casas + modelo | — |
-| lun 7 dic 14:00 | Premiership de Escocia | Hibernian vs Rangers | Goles | Más de 2.5 | 60% | Media | casas + modelo | — |
+| lun 7 dic 14:00 | Premiership de Escocia | Hibernian vs Rangers | Goles | Más de 2.5 | 59% | Media | casas + modelo | — |
 | lun 7 dic 14:00 | Premiership de Escocia | Hibernian vs Rangers | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
 | lun 7 dic 14:00 | Premiership de Escocia | Hibernian vs Rangers | Ambos anotan | Sí | 53% | Baja | modelo | — |
-| lun 7 dic 14:15 | Liga Portugal | Alverca vs Moreirense | Ganador | Alverca | 52% | Baja | casas + modelo | — |
-| lun 7 dic 14:15 | Liga Portugal | Alverca vs Moreirense | Doble oportunidad | Alverca o empate | 79% | Alta | casas + modelo | — |
-| lun 7 dic 14:15 | Liga Portugal | Alverca vs Moreirense | Goles | Menos de 2.5 | 55% | Baja | casas + modelo | — |
+| lun 7 dic 14:15 | Liga Portugal | Alverca vs Moreirense | Ganador | Alverca | 51% | Baja | casas + modelo | — |
+| lun 7 dic 14:15 | Liga Portugal | Alverca vs Moreirense | Doble oportunidad | Alverca o empate | 78% | Alta | casas + modelo | — |
+| lun 7 dic 14:15 | Liga Portugal | Alverca vs Moreirense | Goles | Menos de 2.5 | 56% | Media | casas + modelo | — |
 | lun 7 dic 14:15 | Liga Portugal | Alverca vs Moreirense | Goles (línea segura) | Más de 1.5 | 75% | Alta | modelo | — |
 | lun 7 dic 14:15 | Liga Portugal | Alverca vs Moreirense | Ambos anotan | Sí | 52% | Baja | modelo | — |
 | lun 7 dic 18:00 | NBA | Miami Heat en Indiana Pacers | Ganador | Indiana Pacers | 51% | Baja | Kalshi + casas + modelo | 50¢ |
@@ -332,8 +332,8 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | lun 7 dic 19:15 | NFL | Dallas Cowboys en Seattle Seahawks | Hándicap | Seattle Seahawks gana por más de 6.5 | 50% | Baja | casas | 52¢ |
 | lun 7 dic 19:15 | NFL | Dallas Cowboys en Seattle Seahawks | Total de puntos | Más de 51.5 | 50% | Baja | casas | 50¢ |
 | lun 7 dic 19:15 | NFL | Dallas Cowboys en Seattle Seahawks | Puntos (línea segura) | Más de 42.5 | 76% | Alta | casas | 76¢ |
-| mar 8 dic 05:30 | Serie B | Benevento vs Padova | Ganador | Benevento | 62% | Media | casas + modelo | — |
-| mar 8 dic 05:30 | Serie B | Benevento vs Padova | Doble oportunidad | Benevento o empate | 84% | Alta | casas + modelo | — |
+| mar 8 dic 05:30 | Serie B | Benevento vs Padova | Ganador | Benevento | 63% | Media | casas + modelo | — |
+| mar 8 dic 05:30 | Serie B | Benevento vs Padova | Doble oportunidad | Benevento o empate | 85% | Alta | casas + modelo | — |
 | mar 8 dic 05:30 | Serie B | Benevento vs Padova | Goles | Más de 2.5 | 53% | Baja | casas + modelo | — |
 | mar 8 dic 05:30 | Serie B | Benevento vs Padova | Goles (línea segura) | Más de 1.5 | 75% | Alta | modelo | — |
 | mar 8 dic 05:30 | Serie B | Benevento vs Padova | Ambos anotan | Sí | 52% | Baja | modelo | — |
@@ -442,4 +442,8 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | mar 8 dic 14:00 | Championship | Birmingham City vs Watford | Goles | Más de 2.5 | 58% | Media | casas + modelo | — |
 | mar 8 dic 14:00 | Championship | Birmingham City vs Watford | Goles (línea segura) | Más de 1.5 | 79% | Alta | modelo | — |
 | mar 8 dic 14:00 | Championship | Birmingham City vs Watford | Ambos anotan | No | 51% | Baja | modelo | — |
+| mar 8 dic 18:00 | NBA | Boston Celtics en Atlanta Hawks | Ganador | Boston Celtics | 61% | Media | Kalshi + casas + modelo | 60¢ |
+| mar 8 dic 18:00 | NBA | Boston Celtics en Atlanta Hawks | Hándicap | Boston Celtics gana por más de 3.5 | 50% | Baja | casas | 51¢ |
+| mar 8 dic 18:00 | NBA | Boston Celtics en Atlanta Hawks | Total de puntos | Más de 214.5 | 50% | Baja | casas | 52¢ |
+| mar 8 dic 18:00 | NBA | Boston Celtics en Atlanta Hawks | Puntos (línea segura) | Más de 200.5 | 78% | Alta | casas | 80¢ |
 
