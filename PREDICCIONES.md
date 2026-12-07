@@ -1,4 +1,4 @@
-# Mocha Picks — predicciones actualizadas 7 dic 2026 09:57 (hora Chicago)
+# Mocha Picks — predicciones actualizadas 7 dic 2026 10:17 (hora Chicago)
 
 📱 **Versión para el teléfono:** https://gabrielreyesu.github.io/mocha-picks/ (tarjetas, filtros por deporte y día, buscador).
 
@@ -262,12 +262,12 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | lun 7 dic 11:00 | Superliga de Turquía | Kasimpasa vs Goztepe | Goles | Más de 2.5 | 53% | Baja | modelo | — |
 | lun 7 dic 11:00 | Superliga de Turquía | Kasimpasa vs Goztepe | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
 | lun 7 dic 11:00 | Superliga de Turquía | Kasimpasa vs Goztepe | Ambos anotan | Sí | 57% | Media | modelo | — |
-| lun 7 dic 11:30 | Serie A | Venezia vs Sassuolo | Ganador | Venezia | 40% | Baja | Kalshi + casas + modelo | 42¢ |
+| lun 7 dic 11:30 | Serie A | Venezia vs Sassuolo | Ganador | Venezia | 39% | Baja | Kalshi + casas + modelo | 42¢ |
 | lun 7 dic 11:30 | Serie A | Venezia vs Sassuolo | Doble oportunidad | Venezia o Sassuolo (no empate) | 72% | Alta | Kalshi + casas + modelo | — |
 | lun 7 dic 11:30 | Serie A | Venezia vs Sassuolo | Goles | Más de 2.5 | 52% | Baja | casas + modelo | — |
 | lun 7 dic 11:30 | Serie A | Venezia vs Sassuolo | Goles (línea segura) | Más de 1.5 | 72% | Alta | modelo | — |
 | lun 7 dic 11:30 | Serie A | Venezia vs Sassuolo | Ambos anotan | Sí | 52% | Baja | modelo | — |
-| lun 7 dic 11:30 | LaLiga 2 | Córdoba vs Las Palmas | Ganador | Córdoba | 55% | Media | casas + modelo | — |
+| lun 7 dic 11:30 | LaLiga 2 | Córdoba vs Las Palmas | Ganador | Córdoba | 54% | Baja | casas + modelo | — |
 | lun 7 dic 11:30 | LaLiga 2 | Córdoba vs Las Palmas | Doble oportunidad | Córdoba o Las Palmas (no empate) | 78% | Alta | casas + modelo | — |
 | lun 7 dic 11:30 | LaLiga 2 | Córdoba vs Las Palmas | Goles | Más de 2.5 | 54% | Baja | modelo | — |
 | lun 7 dic 11:30 | LaLiga 2 | Córdoba vs Las Palmas | Goles (línea segura) | Más de 1.5 | 81% | Alta | modelo | — |
@@ -277,24 +277,24 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | lun 7 dic 13:30 | FA Cup | Guiseley vs Notts County | Goles | Más de 2.5 | 60% | Media | casas + modelo | — |
 | lun 7 dic 13:30 | FA Cup | Guiseley vs Notts County | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
 | lun 7 dic 13:30 | FA Cup | Guiseley vs Notts County | Ambos anotan | Sí | 57% | Media | modelo | — |
-| lun 7 dic 13:45 | Serie A | Fiorentina vs Cagliari | Ganador | Fiorentina | 56% | Media | Kalshi + casas + modelo | 56¢ |
-| lun 7 dic 13:45 | Serie A | Fiorentina vs Cagliari | Doble oportunidad | Fiorentina o empate | 80% | Alta | Kalshi + casas + modelo | — |
+| lun 7 dic 13:45 | Serie A | Fiorentina vs Cagliari | Ganador | Fiorentina | 57% | Media | Kalshi + casas + modelo | 57¢ |
+| lun 7 dic 13:45 | Serie A | Fiorentina vs Cagliari | Doble oportunidad | Fiorentina o empate | 81% | Alta | Kalshi + casas + modelo | — |
 | lun 7 dic 13:45 | Serie A | Fiorentina vs Cagliari | Goles | Más de 2.5 | 55% | Media | casas + modelo | — |
 | lun 7 dic 13:45 | Serie A | Fiorentina vs Cagliari | Goles (línea segura) | Más de 1.5 | 74% | Alta | modelo | — |
 | lun 7 dic 13:45 | Serie A | Fiorentina vs Cagliari | Ambos anotan | Sí | 53% | Baja | modelo | — |
-| lun 7 dic 13:45 | Ligue 2 | Rodez Aveyron vs Stade de Reims | Ganador | Stade de Reims | 45% | Baja | casas + modelo | — |
+| lun 7 dic 13:45 | Ligue 2 | Rodez Aveyron vs Stade de Reims | Ganador | Stade de Reims | 42% | Baja | casas + modelo | — |
 | lun 7 dic 13:45 | Ligue 2 | Rodez Aveyron vs Stade de Reims | Doble oportunidad | Rodez Aveyron o Stade de Reims (no empate) | 75% | Alta | casas + modelo | — |
-| lun 7 dic 13:45 | Ligue 2 | Rodez Aveyron vs Stade de Reims | Goles | Más de 2.5 | 60% | Media | casas + modelo | — |
+| lun 7 dic 13:45 | Ligue 2 | Rodez Aveyron vs Stade de Reims | Goles | Más de 2.5 | 61% | Media | casas + modelo | — |
 | lun 7 dic 13:45 | Ligue 2 | Rodez Aveyron vs Stade de Reims | Goles (línea segura) | Más de 1.5 | 79% | Alta | modelo | — |
 | lun 7 dic 13:45 | Ligue 2 | Rodez Aveyron vs Stade de Reims | Ambos anotan | Sí | 59% | Media | modelo | — |
-| lun 7 dic 14:00 | La Liga | Sevilla vs Malaga | Ganador | Sevilla | 70% | Media | Kalshi + casas + modelo | 68¢ |
-| lun 7 dic 14:00 | La Liga | Sevilla vs Malaga | Doble oportunidad | Sevilla o empate | 89% | Alta | Kalshi + casas + modelo | — |
-| lun 7 dic 14:00 | La Liga | Sevilla vs Malaga | Goles | Más de 2.5 | 57% | Media | casas + modelo | — |
+| lun 7 dic 14:00 | La Liga | Sevilla vs Malaga | Ganador | Sevilla | 71% | Alta | Kalshi + casas + modelo | 68¢ |
+| lun 7 dic 14:00 | La Liga | Sevilla vs Malaga | Doble oportunidad | Sevilla o empate | 90% | Alta | Kalshi + casas + modelo | — |
+| lun 7 dic 14:00 | La Liga | Sevilla vs Malaga | Goles | Más de 2.5 | 58% | Media | casas + modelo | — |
 | lun 7 dic 14:00 | La Liga | Sevilla vs Malaga | Goles (línea segura) | Más de 1.5 | 69% | Media | modelo | — |
 | lun 7 dic 14:00 | La Liga | Sevilla vs Malaga | Ambos anotan | No | 52% | Baja | modelo | — |
-| lun 7 dic 14:00 | Premiership de Escocia | Hibernian vs Rangers | Ganador | Rangers | 68% | Media | casas + modelo | — |
-| lun 7 dic 14:00 | Premiership de Escocia | Hibernian vs Rangers | Doble oportunidad | Rangers o empate | 87% | Alta | casas + modelo | — |
-| lun 7 dic 14:00 | Premiership de Escocia | Hibernian vs Rangers | Goles | Más de 2.5 | 59% | Media | casas + modelo | — |
+| lun 7 dic 14:00 | Premiership de Escocia | Hibernian vs Rangers | Ganador | Rangers | 67% | Media | casas + modelo | — |
+| lun 7 dic 14:00 | Premiership de Escocia | Hibernian vs Rangers | Doble oportunidad | Rangers o empate | 86% | Alta | casas + modelo | — |
+| lun 7 dic 14:00 | Premiership de Escocia | Hibernian vs Rangers | Goles | Más de 2.5 | 60% | Media | casas + modelo | — |
 | lun 7 dic 14:00 | Premiership de Escocia | Hibernian vs Rangers | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
 | lun 7 dic 14:00 | Premiership de Escocia | Hibernian vs Rangers | Ambos anotan | Sí | 53% | Baja | modelo | — |
 | lun 7 dic 14:15 | Liga Portugal | Alverca vs Moreirense | Ganador | Alverca | 52% | Baja | casas + modelo | — |
