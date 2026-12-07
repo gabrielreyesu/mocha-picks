@@ -4218,3 +4218,18 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-07,liga,401888235,Goles,Más de 2.5,0.5327,modelo,0
 2026-12-07,liga,401888235,Goles (línea segura),Más de 1.5,0.7726,modelo,1
 2026-12-07,liga,401888235,Ambos anotan,Sí,0.575,modelo,1
+2026-12-07,liga,558506,Ganador,Venezia,0.3938,Kalshi + casas + modelo,1
+2026-12-07,liga,558506,Doble oportunidad,Venezia o Sassuolo (no empate),0.7162,Kalshi + casas + modelo,1
+2026-12-07,liga,558506,Goles,Más de 2.5,0.5222,casas + modelo,1
+2026-12-07,liga,558506,Goles (línea segura),Más de 1.5,0.7173,modelo,1
+2026-12-07,liga,558506,Ambos anotan,Sí,0.5215,modelo,1
+2026-12-07,liga,401883098,Ganador,Córdoba,0.5421,casas + modelo,1
+2026-12-07,liga,401883098,Doble oportunidad,Córdoba o Las Palmas (no empate),0.7765,casas + modelo,1
+2026-12-07,liga,401883098,Goles,Más de 2.5,0.5391,modelo,1
+2026-12-07,liga,401883098,Goles (línea segura),Más de 1.5,0.8096,modelo,1
+2026-12-07,liga,401883098,Ambos anotan,Sí,0.5834,modelo,1
+2026-12-07,club,401933801,Ganador,Notts County,0.672,casas + modelo,1
+2026-12-07,club,401933801,Doble oportunidad,Notts County o empate,0.8633,casas + modelo,1
+2026-12-07,club,401933801,Goles,Más de 2.5,0.602,casas + modelo,1
+2026-12-07,club,401933801,Goles (línea segura),Más de 1.5,0.7705,modelo,1
+2026-12-07,club,401933801,Ambos anotan,Sí,0.5721,modelo,1
