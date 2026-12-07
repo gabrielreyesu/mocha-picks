@@ -2047,3 +2047,8 @@ snapshot_utc,event_id,kickoff_utc,home,away,p_base,p_lineup,lineup_gs,abs_gs,out
 2026-12-06T23:27:50.047692+00:00,401937104,2026-12-08T00:30Z,Toronto Raptors,Charlotte Hornets,0.63823,0.65931,0.414,4.261,RJ Barrett; Trayce Jackson-Davis,,2,1502.0
 2026-12-06T23:27:50.047692+00:00,401937105,2026-12-08T01:00Z,Chicago Bulls,Brooklyn Nets,0.7016,0.71087,1.302,4.017,Norman Powell,Nolan Traore; Moritz Wagner,1,1532.0
 2026-12-06T23:27:50.047692+00:00,401937106,2026-12-08T01:00Z,New Orleans Pelicans,Golden State Warriors,0.4538,0.48896,-0.951,2.757,,Stephen Curry,3,1532.0
+2026-12-07T00:29:27.754652+00:00,401937102,2026-12-07T02:00Z,Denver Nuggets,Sacramento Kings,0.82696,0.85817,0.13,14.514,Spencer Jones,Zach LaVine,1,91.0
+2026-12-07T00:29:27.754652+00:00,401937103,2026-12-08T00:00Z,Indiana Pacers,Miami Heat,0.33713,0.35189,1.443,-4.612,Quenton Jackson,,2,1411.0
+2026-12-07T00:29:27.754652+00:00,401937104,2026-12-08T00:30Z,Toronto Raptors,Charlotte Hornets,0.63832,0.65938,0.415,4.257,RJ Barrett; Trayce Jackson-Davis,,2,1441.0
+2026-12-07T00:29:27.754652+00:00,401937105,2026-12-08T01:00Z,Chicago Bulls,Brooklyn Nets,0.70168,0.71083,1.297,4.004,Norman Powell,Nolan Traore; Moritz Wagner,1,1471.0
+2026-12-07T00:29:27.754652+00:00,401937106,2026-12-08T01:00Z,New Orleans Pelicans,Golden State Warriors,0.45385,0.48901,-0.95,2.758,,Stephen Curry,3,1471.0
