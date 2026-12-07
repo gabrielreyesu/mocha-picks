@@ -4162,3 +4162,30 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-06,liga,401937453,Goles,Menos de 2.5,0.5351,casas + modelo,0
 2026-12-06,liga,401937453,Goles (línea segura),Más de 1.5,0.7399,modelo,1
 2026-12-06,liga,401937453,Ambos anotan,No,0.503,modelo,0
+2026-12-06,nba,401937098,Ganador,Cleveland Cavaliers,0.5205,Kalshi + casas + modelo,0
+2026-12-06,nba,401937098,Hándicap,Cleveland Cavaliers gana por más de 1.5,0.5,casas,0
+2026-12-06,nba,401937098,Total de puntos,Menos de 222.5,0.5223,casas,0
+2026-12-06,nba,401937098,Puntos (línea segura),Más de 208.5,0.7662,casas,1
+2026-12-06,nba,401937099,Ganador,New York Knicks,0.7716,Kalshi + casas + modelo,0
+2026-12-06,nba,401937099,Hándicap,New York Knicks gana por más de 9.5,0.5,casas,0
+2026-12-06,nba,401937099,Hándicap seguro,New York Knicks gana por más de 1.5,0.7248,casas,0
+2026-12-06,nba,401937099,Total de puntos,Más de 216.5,0.5,casas,1
+2026-12-06,nba,401937099,Puntos (línea segura),Más de 202.5,0.7829,casas,1
+2026-12-06,liga,401937447,Ganador,Vancouver Whitecaps,0.7273,casas + modelo,1
+2026-12-06,liga,401937447,Doble oportunidad,Vancouver Whitecaps o empate,0.8912,casas + modelo,1
+2026-12-06,liga,401937447,Goles,Más de 2.5,0.6206,modelo,1
+2026-12-06,liga,401937447,Goles (línea segura),Más de 1.5,0.8197,modelo,1
+2026-12-06,liga,401937447,Ambos anotan,No,0.5209,modelo,0
+2026-12-06,nba,401937100,Ganador,Minnesota Timberwolves,0.6555,Kalshi + casas + modelo,1
+2026-12-06,nba,401937100,Hándicap,Minnesota Timberwolves gana por más de 5.5,0.5,casas,0
+2026-12-06,nba,401937100,Total de puntos,Más de 217.5,0.5,casas,0
+2026-12-06,nba,401937100,Puntos (línea segura),Más de 203.5,0.7829,casas,1
+2026-12-06,nba,401937101,Ganador,Oklahoma City Thunder,0.5145,Kalshi + casas + modelo,0
+2026-12-06,nba,401937101,Hándicap,Oklahoma City Thunder gana por más de 1.5,0.5,casas,0
+2026-12-06,nba,401937101,Total de puntos,Más de 223.5,0.5,casas,1
+2026-12-06,nba,401937101,Puntos (línea segura),Más de 209.5,0.7829,casas,1
+2026-12-06,liga,401937487,Ganador,Boca Juniors,0.4029,casas + modelo,0
+2026-12-06,liga,401937487,Doble oportunidad,Boca Juniors o empate,0.717,casas + modelo,0
+2026-12-06,liga,401937487,Goles,Menos de 2.5,0.6148,casas + modelo,1
+2026-12-06,liga,401937487,Goles (línea segura),Más de 1.5,0.7389,modelo,1
+2026-12-06,liga,401937487,Ambos anotan,Sí,0.5343,modelo,0
