@@ -1,4 +1,4 @@
-# Mocha Picks — predicciones actualizadas 7 dic 2026 15:52 (hora Chicago)
+# Mocha Picks — predicciones actualizadas 7 dic 2026 16:41 (hora Chicago)
 
 📱 **Versión para el teléfono:** https://gabrielreyesu.github.io/mocha-picks/ (tarjetas, filtros por deporte y día, buscador).
 
@@ -17,10 +17,10 @@
 ## NBA
 | Fecha (hora Chicago) | Partido | Favorito del modelo | Modelo | Kalshi | Polymarket | Casas | Diferencia esperada | Total esperado | Bajas: local / visita |
 |---|---|---|---|---|---|---|---|---|---|
-| lun 7 dic 18:00 | Miami Heat en Indiana Pacers | Miami Heat | 71% | 45% | 46% | 46% | 6.7 pts | 236 pts | 3 / 0 |
-| lun 7 dic 18:30 | Charlotte Hornets en Toronto Raptors | Toronto Raptors | 66% | 70% | 70% | 69% | 5.1 pts | 219 pts | 3 / 1 |
+| lun 7 dic 18:00 | Miami Heat en Indiana Pacers | Miami Heat | 71% | 40% | 38% | 39% | 6.7 pts | 236 pts | 3 / 0 |
+| lun 7 dic 18:30 | Charlotte Hornets en Toronto Raptors | Toronto Raptors | 66% | 68% | 68% | — | 5.1 pts | 219 pts | 3 / 1 |
 | lun 7 dic 19:00 | Brooklyn Nets en Chicago Bulls | Chicago Bulls | 72% | 57% | 59% | 57% | 7.0 pts | 235 pts | 2 / 2 |
-| lun 7 dic 19:00 | Golden State Warriors en New Orleans Pelicans | Golden State Warriors | 60% | 57% | 58% | 58% | 3.0 pts | 229 pts | 0 / 4 |
+| lun 7 dic 19:00 | Golden State Warriors en New Orleans Pelicans | Golden State Warriors | 60% | 56% | 57% | 58% | 3.0 pts | 229 pts | 0 / 4 |
 | mar 8 dic 18:00 | Boston Celtics en Atlanta Hawks | Boston Celtics | 54% | 61% | 62% | 60% | 1.3 pts | 217 pts | 4 / 0 |
 | mar 8 dic 20:30 | San Antonio Spurs en Memphis Grizzlies | San Antonio Spurs | 66% | 73% | 74% | 73% | 4.8 pts | 224 pts | 5 / 2 |
 | jue 10 dic 18:00 | Detroit Pistons en Philadelphia 76ers | Detroit Pistons | 51% | 31% | 33% | — | 0.4 pts | 226 pts | 3 / 3 |
@@ -254,19 +254,19 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 
 | Hora (Chicago) | Competición | Partido | Mercado | Pick | Probabilidad | Confianza | Fuente | Kalshi |
 |---|---|---|---|---|---|---|---|---|
-| lun 7 dic 18:00 | NBA | Miami Heat en Indiana Pacers | Ganador | Indiana Pacers | 55% | Baja | Kalshi + casas + modelo | 55¢ |
-| lun 7 dic 18:00 | NBA | Miami Heat en Indiana Pacers | Hándicap | Indiana Pacers gana por más de 2.5 | 50% | Baja | casas | 49¢ |
-| lun 7 dic 18:00 | NBA | Miami Heat en Indiana Pacers | Total de puntos | Menos de 236.5 | 52% | Baja | casas | 54¢ |
-| lun 7 dic 18:00 | NBA | Miami Heat en Indiana Pacers | Puntos (línea segura) | Más de 222.5 | 77% | Alta | casas | 78¢ |
-| lun 7 dic 18:30 | NBA | Charlotte Hornets en Toronto Raptors | Ganador | Toronto Raptors | 70% | Media | Kalshi + casas + modelo | 70¢ |
-| lun 7 dic 18:30 | NBA | Charlotte Hornets en Toronto Raptors | Hándicap | Toronto Raptors gana por más de 6.5 | 50% | Baja | casas | 50¢ |
-| lun 7 dic 18:30 | NBA | Charlotte Hornets en Toronto Raptors | Total de puntos | Más de 207.5 | 50% | Baja | casas | 50¢ |
-| lun 7 dic 18:30 | NBA | Charlotte Hornets en Toronto Raptors | Puntos (línea segura) | Más de 193.5 | 78% | Alta | casas | 80¢ |
+| lun 7 dic 18:00 | NBA | Miami Heat en Indiana Pacers | Ganador | Indiana Pacers | 62% | Media | Kalshi + casas + modelo | 60¢ |
+| lun 7 dic 18:00 | NBA | Miami Heat en Indiana Pacers | Hándicap | Indiana Pacers gana por más de 4.5 | 50% | Baja | casas | 46¢ |
+| lun 7 dic 18:00 | NBA | Miami Heat en Indiana Pacers | Total de puntos | Menos de 234.5 | 52% | Baja | casas | 50¢ |
+| lun 7 dic 18:00 | NBA | Miami Heat en Indiana Pacers | Puntos (línea segura) | Más de 220.5 | 77% | Alta | casas | 80¢ |
+| lun 7 dic 18:30 | NBA | Charlotte Hornets en Toronto Raptors | Ganador | Toronto Raptors | 68% | Media | Kalshi + modelo | 68¢ |
+| lun 7 dic 18:30 | NBA | Charlotte Hornets en Toronto Raptors | Hándicap | Charlotte Hornets +4.5 (gana o pierde por menos de 4.5) | 51% | Baja | modelo | 44¢ |
+| lun 7 dic 18:30 | NBA | Charlotte Hornets en Toronto Raptors | Total de puntos | Más de 217.5 | 51% | Baja | modelo | 29¢ |
+| lun 7 dic 18:30 | NBA | Charlotte Hornets en Toronto Raptors | Puntos (línea segura) | Menos de 231.5 | 76% | Alta | modelo | 91¢ |
 | lun 7 dic 19:00 | NBA | Brooklyn Nets en Chicago Bulls | Ganador | Chicago Bulls | 57% | Media | Kalshi + casas + modelo | 57¢ |
-| lun 7 dic 19:00 | NBA | Brooklyn Nets en Chicago Bulls | Hándicap | Chicago Bulls gana por más de 3.5 | 50% | Baja | casas | 46¢ |
+| lun 7 dic 19:00 | NBA | Brooklyn Nets en Chicago Bulls | Hándicap | Chicago Bulls gana por más de 2.5 | 50% | Baja | casas | 52¢ |
 | lun 7 dic 19:00 | NBA | Brooklyn Nets en Chicago Bulls | Total de puntos | Menos de 230.5 | 52% | Baja | casas | 55¢ |
 | lun 7 dic 19:00 | NBA | Brooklyn Nets en Chicago Bulls | Puntos (línea segura) | Más de 216.5 | 77% | Alta | casas | 76¢ |
-| lun 7 dic 19:00 | NBA | Golden State Warriors en New Orleans Pelicans | Ganador | Golden State Warriors | 59% | Media | Kalshi + casas + modelo | 57¢ |
+| lun 7 dic 19:00 | NBA | Golden State Warriors en New Orleans Pelicans | Ganador | Golden State Warriors | 59% | Media | Kalshi + casas + modelo | 56¢ |
 | lun 7 dic 19:00 | NBA | Golden State Warriors en New Orleans Pelicans | Hándicap | Golden State Warriors gana por más de 3.5 | 50% | Baja | casas | 46¢ |
 | lun 7 dic 19:00 | NBA | Golden State Warriors en New Orleans Pelicans | Total de puntos | Más de 235.5 | 50% | Baja | casas | 48¢ |
 | lun 7 dic 19:00 | NBA | Golden State Warriors en New Orleans Pelicans | Puntos (línea segura) | Más de 221.5 | 78% | Alta | casas | 77¢ |
