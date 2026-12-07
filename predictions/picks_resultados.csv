@@ -4203,3 +4203,8 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-06,liga,401931987,Goles,Más de 2.5,0.512,casas + modelo,0
 2026-12-06,liga,401931987,Goles (línea segura),Más de 1.5,0.7456,modelo,1
 2026-12-06,liga,401931987,Ambos anotan,Sí,0.5343,modelo,1
+2026-12-07,liga,401900898,Ganador,Al Kholood,0.4608,casas + modelo,0
+2026-12-07,liga,401900898,Doble oportunidad,Abha o Al Kholood (no empate),0.7399,casas + modelo,0
+2026-12-07,liga,401900898,Goles,Más de 2.5,0.5498,casas + modelo,0
+2026-12-07,liga,401900898,Goles (línea segura),Más de 1.5,0.7694,modelo,1
+2026-12-07,liga,401900898,Ambos anotan,Sí,0.551,modelo,1
