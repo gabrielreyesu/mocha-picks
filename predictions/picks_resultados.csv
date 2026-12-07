@@ -4243,3 +4243,18 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-07,liga,401876675,Goles,Más de 2.5,0.6161,casas + modelo,0
 2026-12-07,liga,401876675,Goles (línea segura),Más de 1.5,0.79,modelo,0
 2026-12-07,liga,401876675,Ambos anotan,Sí,0.5942,modelo,0
+2026-12-07,liga,564769,Ganador,Sevilla,0.711,Kalshi + casas + modelo,1
+2026-12-07,liga,564769,Doble oportunidad,Sevilla o empate,0.9025,Kalshi + casas + modelo,1
+2026-12-07,liga,564769,Goles,Más de 2.5,0.5783,casas + modelo,1
+2026-12-07,liga,564769,Goles (línea segura),Más de 1.5,0.6879,modelo,1
+2026-12-07,liga,564769,Ambos anotan,No,0.5191,modelo,0
+2026-12-07,liga,401878317,Ganador,Rangers,0.6574,casas + modelo,1
+2026-12-07,liga,401878317,Doble oportunidad,Rangers o empate,0.8563,casas + modelo,1
+2026-12-07,liga,401878317,Goles,Más de 2.5,0.5971,casas + modelo,1
+2026-12-07,liga,401878317,Goles (línea segura),Más de 1.5,0.7695,modelo,1
+2026-12-07,liga,401878317,Ambos anotan,Sí,0.5296,modelo,1
+2026-12-07,liga,401885384,Ganador,Alverca,0.5184,casas + modelo,1
+2026-12-07,liga,401885384,Doble oportunidad,Alverca o empate,0.7886,casas + modelo,1
+2026-12-07,liga,401885384,Goles,Menos de 2.5,0.5512,casas + modelo,0
+2026-12-07,liga,401885384,Goles (línea segura),Más de 1.5,0.747,modelo,1
+2026-12-07,liga,401885384,Ambos anotan,Sí,0.5163,modelo,1
