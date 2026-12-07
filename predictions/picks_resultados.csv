@@ -4189,3 +4189,17 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-06,liga,401937487,Goles,Menos de 2.5,0.6148,casas + modelo,1
 2026-12-06,liga,401937487,Goles (línea segura),Más de 1.5,0.7389,modelo,1
 2026-12-06,liga,401937487,Ambos anotan,Sí,0.5343,modelo,0
+2026-12-06,nfl,401873107,Ganador,Houston Texans,0.5504,Kalshi + casas + modelo,0
+2026-12-06,nfl,401873107,Hándicap,Houston Texans gana por más de 2.5,0.5,casas,0
+2026-12-06,nfl,401873107,Total de puntos,Más de 35.5,0.5307,casas,0
+2026-12-06,nfl,401873107,Puntos (línea segura),Más de 26.5,0.7791,casas,0
+2026-12-06,nba,401937102,Ganador,Denver Nuggets,0.8821,Kalshi + casas + modelo,1
+2026-12-06,nba,401937102,Hándicap,Denver Nuggets gana por más de 14.5,0.5,casas,0
+2026-12-06,nba,401937102,Hándicap seguro,Denver Nuggets gana por más de 6.5,0.7248,casas,1
+2026-12-06,nba,401937102,Total de puntos,Más de 230.5,0.5,casas,0
+2026-12-06,nba,401937102,Puntos (línea segura),Más de 216.5,0.7829,casas,1
+2026-12-06,liga,401931987,Ganador,Guadalajara,0.5477,casas + modelo,0
+2026-12-06,liga,401931987,Doble oportunidad,Guadalajara o empate,0.7907,casas + modelo,1
+2026-12-06,liga,401931987,Goles,Más de 2.5,0.512,casas + modelo,0
+2026-12-06,liga,401931987,Goles (línea segura),Más de 1.5,0.7456,modelo,1
+2026-12-06,liga,401931987,Ambos anotan,Sí,0.5343,modelo,1
