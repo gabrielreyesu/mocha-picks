@@ -4233,3 +4233,13 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-07,club,401933801,Goles,Más de 2.5,0.602,casas + modelo,1
 2026-12-07,club,401933801,Goles (línea segura),Más de 1.5,0.7705,modelo,1
 2026-12-07,club,401933801,Ambos anotan,Sí,0.5721,modelo,1
+2026-12-07,liga,558503,Ganador,Fiorentina,0.5676,Kalshi + casas + modelo,1
+2026-12-07,liga,558503,Doble oportunidad,Fiorentina o empate,0.8104,Kalshi + casas + modelo,1
+2026-12-07,liga,558503,Goles,Más de 2.5,0.5416,casas + modelo,1
+2026-12-07,liga,558503,Goles (línea segura),Más de 1.5,0.7427,modelo,1
+2026-12-07,liga,558503,Ambos anotan,Sí,0.5336,modelo,1
+2026-12-07,liga,401876675,Ganador,Stade de Reims,0.4243,casas + modelo,1
+2026-12-07,liga,401876675,Doble oportunidad,Rodez Aveyron o Stade de Reims (no empate),0.7465,casas + modelo,1
+2026-12-07,liga,401876675,Goles,Más de 2.5,0.6161,casas + modelo,0
+2026-12-07,liga,401876675,Goles (línea segura),Más de 1.5,0.79,modelo,0
+2026-12-07,liga,401876675,Ambos anotan,Sí,0.5942,modelo,0
