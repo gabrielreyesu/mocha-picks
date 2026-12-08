@@ -4298,3 +4298,13 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-08,liga,401899508,Goles,Menos de 2.5,0.5091,casas + modelo,0
 2026-12-08,liga,401899508,Goles (línea segura),Más de 1.5,0.753,modelo,1
 2026-12-08,liga,401899508,Ambos anotan,Sí,0.5097,modelo,1
+2026-12-08,club,401915372,Ganador,Villarreal,0.8388,casas + modelo,1
+2026-12-08,club,401915372,Doble oportunidad,Villarreal o empate,0.9393,casas + modelo,1
+2026-12-08,club,401915372,Goles,Más de 2.5,0.6012,modelo,1
+2026-12-08,club,401915372,Goles (línea segura),Más de 1.5,0.8328,modelo,1
+2026-12-08,club,401915372,Ambos anotan,Sí,0.5346,modelo,1
+2026-12-08,club,401915290,Ganador,Viking FK,0.4831,Kalshi + casas + modelo,1
+2026-12-08,club,401915290,Doble oportunidad,Viking FK o Feyenoord Rotterdam (no empate),0.7771,Kalshi + casas + modelo,1
+2026-12-08,club,401915290,Goles,Más de 2.5,0.7325,modelo,1
+2026-12-08,club,401915290,Goles (línea segura),Más de 1.5,0.8812,modelo,1
+2026-12-08,club,401915290,Ambos anotan,Sí,0.678,modelo,1
