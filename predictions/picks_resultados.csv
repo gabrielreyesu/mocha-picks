@@ -4343,3 +4343,48 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-08,liga,401880105,Goles,Menos de 2.5,0.5687,casas + modelo,1
 2026-12-08,liga,401880105,Goles (línea segura),Más de 1.5,0.7447,modelo,1
 2026-12-08,liga,401880105,Ambos anotan,Sí,0.5041,modelo,0
+2026-12-08,club,401915287,Ganador,Napoli,0.5493,Kalshi + casas + modelo,1
+2026-12-08,club,401915287,Doble oportunidad,Napoli o Club Brugge (no empate),0.7921,Kalshi + casas + modelo,1
+2026-12-08,club,401915287,Goles,Más de 2.5,0.6401,modelo,1
+2026-12-08,club,401915287,Goles (línea segura),Más de 1.5,0.8343,modelo,1
+2026-12-08,club,401915287,Ambos anotan,Sí,0.6569,modelo,1
+2026-12-08,club,401915286,Ganador,Paris Saint-Germain,0.5362,casas + modelo,0
+2026-12-08,club,401915286,Doble oportunidad,Aston Villa o Paris Saint-Germain (no empate),0.7723,casas + modelo,0
+2026-12-08,club,401915286,Goles,Más de 2.5,0.6533,modelo,0
+2026-12-08,club,401915286,Goles (línea segura),Más de 1.5,0.8495,modelo,1
+2026-12-08,club,401915286,Ambos anotan,Sí,0.664,modelo,1
+2026-12-08,club,401915285,Ganador,Barcelona,0.5013,Kalshi + casas + modelo,1
+2026-12-08,club,401915285,Doble oportunidad,Barcelona o Manchester City (no empate),0.7897,Kalshi + casas + modelo,1
+2026-12-08,club,401915285,Goles,Más de 2.5,0.7355,modelo,1
+2026-12-08,club,401915285,Goles (línea segura),Más de 1.5,0.882,modelo,1
+2026-12-08,club,401915285,Ambos anotan,Sí,0.7035,modelo,1
+2026-12-08,club,401915284,Ganador,Bayern Munich,0.896,Kalshi + casas + modelo,0
+2026-12-08,club,401915284,Doble oportunidad,Bayern Munich o empate,0.9679,Kalshi + casas + modelo,0
+2026-12-08,club,401915284,Goles,Más de 2.5,0.8624,modelo,1
+2026-12-08,club,401915284,Goles (línea segura),Más de 1.5,0.9214,modelo,1
+2026-12-08,club,401915284,Ambos anotan,No,0.5741,modelo,0
+2026-12-08,club,401915289,Ganador,Galatasaray,0.3807,Kalshi + casas + modelo,0
+2026-12-08,club,401915289,Doble oportunidad,AEK Athens o Galatasaray (no empate),0.7351,Kalshi + casas + modelo,0
+2026-12-08,club,401915289,Goles,Más de 2.5,0.5671,casas + modelo,1
+2026-12-08,club,401915289,Goles (línea segura),Más de 1.5,0.8198,modelo,1
+2026-12-08,club,401915289,Ambos anotan,Sí,0.5933,modelo,1
+2026-12-08,club,401915371,Ganador,Manchester United,0.4862,Kalshi + casas + modelo,0
+2026-12-08,club,401915371,Doble oportunidad,Manchester United o RB Leipzig (no empate),0.7867,Kalshi + casas + modelo,0
+2026-12-08,club,401915371,Goles,Más de 2.5,0.6381,modelo,0
+2026-12-08,club,401915371,Goles (línea segura),Más de 1.5,0.862,modelo,1
+2026-12-08,club,401915371,Ambos anotan,Sí,0.6543,modelo,1
+2026-12-08,liga,401880112,Ganador,Birmingham City,0.701,casas + modelo,0
+2026-12-08,liga,401880112,Doble oportunidad,Birmingham City o empate,0.8872,casas + modelo,1
+2026-12-08,liga,401880112,Goles,Más de 2.5,0.5578,casas + modelo,1
+2026-12-08,liga,401880112,Goles (línea segura),Más de 1.5,0.7925,modelo,1
+2026-12-08,liga,401880112,Ambos anotan,No,0.512,modelo,0
+2026-12-08,liga,401880106,Ganador,West Ham United,0.3969,casas + modelo,0
+2026-12-08,liga,401880106,Doble oportunidad,West Ham United o Middlesbrough (no empate),0.738,casas + modelo,1
+2026-12-08,liga,401880106,Goles,Más de 2.5,0.581,casas + modelo,0
+2026-12-08,liga,401880106,Goles (línea segura),Más de 1.5,0.7748,modelo,1
+2026-12-08,liga,401880106,Ambos anotan,Sí,0.6355,modelo,0
+2026-12-08,club,401915288,Ganador,AS Roma,0.6895,Kalshi + casas + modelo,0
+2026-12-08,club,401915288,Doble oportunidad,AS Roma o empate,0.8602,Kalshi + casas + modelo,1
+2026-12-08,club,401915288,Goles,Más de 2.5,0.6285,modelo,0
+2026-12-08,club,401915288,Goles (línea segura),Más de 1.5,0.85,modelo,0
+2026-12-08,club,401915288,Ambos anotan,Sí,0.6364,modelo,0
