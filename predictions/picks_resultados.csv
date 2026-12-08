@@ -4274,3 +4274,7 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-07,nba,401937105,Hándicap,Chicago Bulls gana por más de 1.5,0.5,casas,0
 2026-12-07,nba,401937105,Total de puntos,Más de 226.5,0.5,casas,0
 2026-12-07,nba,401937105,Puntos (línea segura),Más de 212.5,0.7829,casas,0
+2026-12-07,nfl,401873108,Ganador,Seattle Seahawks,0.6816,Kalshi + casas + modelo,1
+2026-12-07,nfl,401873108,Hándicap,Dallas Cowboys +6.5 (gana o pierde por menos de 6.5),0.5157,casas,0
+2026-12-07,nfl,401873108,Total de puntos,Más de 51.5,0.5,casas,0
+2026-12-07,nfl,401873108,Puntos (línea segura),Más de 42.5,0.7556,casas,1
