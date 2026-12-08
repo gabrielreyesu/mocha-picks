@@ -1,6 +1,6 @@
 {
   "status": "SHADOW_ONLY_PRODUCTION_UNCHANGED",
-  "updated_utc": "2026-12-08T03:56:07.899140+00:00",
+  "updated_utc": "2026-12-08T08:33:13.962002+00:00",
   "promotion_rule": "Por deporte: n >= 200 partidos resueltos con mercado e IC95% de mejora_logloss completamente > 0; la activación requiere autorización explícita.",
   "warnings": [],
   "by_sport": [
@@ -63,22 +63,22 @@
     },
     {
       "sport": "nfl",
-      "n": 54,
-      "con_mercado": 54,
-      "acierto_modelo": 0.62963,
-      "acierto_final": 0.66667,
-      "logloss_modelo": 0.60477,
-      "logloss_final": 0.6046,
-      "mejora_logloss": 0.00018,
-      "ic95_inf": -0.0454,
-      "ic95_sup": 0.04556,
-      "brecha_n": 54,
-      "logloss_modelo_con_mercado": 0.60477,
-      "logloss_mercado": 0.59249,
-      "acierto_mercado": 0.64815,
-      "brecha": 0.01229,
-      "brecha_ic95_inf": -0.0238,
-      "brecha_ic95_sup": 0.0484
+      "n": 55,
+      "con_mercado": 55,
+      "acierto_modelo": 0.63636,
+      "acierto_final": 0.67273,
+      "logloss_modelo": 0.60103,
+      "logloss_final": 0.60057,
+      "mejora_logloss": 0.00046,
+      "ic95_inf": -0.04291,
+      "ic95_sup": 0.04451,
+      "brecha_n": 55,
+      "logloss_modelo_con_mercado": 0.60103,
+      "logloss_mercado": 0.58829,
+      "acierto_mercado": 0.65455,
+      "brecha": 0.01275,
+      "brecha_ic95_inf": -0.02125,
+      "brecha_ic95_sup": 0.04792
     }
   ]
 }
