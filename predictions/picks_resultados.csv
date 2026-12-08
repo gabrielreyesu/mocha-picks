@@ -4278,3 +4278,8 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-07,nfl,401873108,Hándicap,Dallas Cowboys +6.5 (gana o pierde por menos de 6.5),0.5157,casas,0
 2026-12-07,nfl,401873108,Total de puntos,Más de 51.5,0.5,casas,0
 2026-12-07,nfl,401873108,Puntos (línea segura),Más de 42.5,0.7556,casas,1
+2026-12-08,liga,401899507,Ganador,Benevento,0.63,casas + modelo,1
+2026-12-08,liga,401899507,Doble oportunidad,Benevento o empate,0.8487,casas + modelo,1
+2026-12-08,liga,401899507,Goles,Más de 2.5,0.5389,casas + modelo,1
+2026-12-08,liga,401899507,Goles (línea segura),Más de 1.5,0.7454,modelo,1
+2026-12-08,liga,401899507,Ambos anotan,Sí,0.515,modelo,1
