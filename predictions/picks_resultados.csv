@@ -4308,3 +4308,38 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-08,club,401915290,Goles,Más de 2.5,0.7325,modelo,1
 2026-12-08,club,401915290,Goles (línea segura),Más de 1.5,0.8812,modelo,1
 2026-12-08,club,401915290,Ambos anotan,Sí,0.678,modelo,1
+2026-12-08,liga,401899500,Ganador,Modena,0.4535,casas + modelo,0
+2026-12-08,liga,401899500,Doble oportunidad,Modena o empate,0.7531,casas + modelo,0
+2026-12-08,liga,401899500,Goles,Menos de 2.5,0.5637,casas + modelo,1
+2026-12-08,liga,401899500,Goles (línea segura),Más de 1.5,0.7533,modelo,0
+2026-12-08,liga,401899500,Ambos anotan,Sí,0.5415,modelo,0
+2026-12-08,liga,401880111,Ganador,Norwich City,0.5136,casas + modelo,0
+2026-12-08,liga,401880111,Doble oportunidad,Norwich City o empate,0.7596,casas + modelo,1
+2026-12-08,liga,401880111,Goles,Más de 2.5,0.5601,casas + modelo,1
+2026-12-08,liga,401880111,Goles (línea segura),Más de 1.5,0.7812,modelo,1
+2026-12-08,liga,401880111,Ambos anotan,Sí,0.6231,modelo,1
+2026-12-08,liga,401880110,Ganador,Millwall,0.3786,casas + modelo,0
+2026-12-08,liga,401880110,Doble oportunidad,Millwall o Sheffield United (no empate),0.7181,casas + modelo,0
+2026-12-08,liga,401880110,Goles,Menos de 2.5,0.5059,casas + modelo,0
+2026-12-08,liga,401880110,Goles (línea segura),Más de 1.5,0.7437,modelo,1
+2026-12-08,liga,401880110,Ambos anotan,Sí,0.5381,modelo,1
+2026-12-08,liga,401880109,Ganador,Wolverhampton Wanderers,0.4704,casas + modelo,1
+2026-12-08,liga,401880109,Doble oportunidad,Queens Park Rangers o Wolverhampton Wanderers (no empate),0.7364,casas + modelo,1
+2026-12-08,liga,401880109,Goles,Más de 2.5,0.5499,casas + modelo,0
+2026-12-08,liga,401880109,Goles (línea segura),Más de 1.5,0.7515,modelo,0
+2026-12-08,liga,401880109,Ambos anotan,Sí,0.5306,modelo,0
+2026-12-08,liga,401880108,Ganador,Swansea City,0.6115,casas + modelo,0
+2026-12-08,liga,401880108,Doble oportunidad,Swansea City o empate,0.8219,casas + modelo,0
+2026-12-08,liga,401880108,Goles,Más de 2.5,0.5803,casas + modelo,1
+2026-12-08,liga,401880108,Goles (línea segura),Más de 1.5,0.8243,modelo,1
+2026-12-08,liga,401880108,Ambos anotan,Sí,0.5928,modelo,1
+2026-12-08,liga,401880107,Ganador,West Bromwich Albion,0.6488,casas + modelo,0
+2026-12-08,liga,401880107,Doble oportunidad,West Bromwich Albion o empate,0.8438,casas + modelo,1
+2026-12-08,liga,401880107,Goles,Más de 2.5,0.5488,modelo,0
+2026-12-08,liga,401880107,Goles (línea segura),Más de 1.5,0.8268,modelo,1
+2026-12-08,liga,401880107,Ambos anotan,Sí,0.5711,modelo,1
+2026-12-08,liga,401880105,Ganador,Wrexham,0.5996,casas + modelo,1
+2026-12-08,liga,401880105,Doble oportunidad,Wrexham o empate,0.8455,casas + modelo,1
+2026-12-08,liga,401880105,Goles,Menos de 2.5,0.5687,casas + modelo,1
+2026-12-08,liga,401880105,Goles (línea segura),Más de 1.5,0.7447,modelo,1
+2026-12-08,liga,401880105,Ambos anotan,Sí,0.5041,modelo,0
