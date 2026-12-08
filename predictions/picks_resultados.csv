@@ -4293,3 +4293,8 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-08,liga,401899506,Goles,Menos de 2.5,0.5079,casas + modelo,1
 2026-12-08,liga,401899506,Goles (línea segura),Más de 1.5,0.7253,modelo,1
 2026-12-08,liga,401899506,Ambos anotan,Sí,0.5237,modelo,0
+2026-12-08,liga,401899508,Ganador,Ascoli,0.5709,casas + modelo,0
+2026-12-08,liga,401899508,Doble oportunidad,Ascoli o empate,0.8252,casas + modelo,1
+2026-12-08,liga,401899508,Goles,Menos de 2.5,0.5091,casas + modelo,0
+2026-12-08,liga,401899508,Goles (línea segura),Más de 1.5,0.753,modelo,1
+2026-12-08,liga,401899508,Ambos anotan,Sí,0.5097,modelo,1
