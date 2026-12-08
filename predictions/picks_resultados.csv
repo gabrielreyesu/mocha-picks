@@ -4258,3 +4258,19 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-07,liga,401885384,Goles,Menos de 2.5,0.5512,casas + modelo,0
 2026-12-07,liga,401885384,Goles (línea segura),Más de 1.5,0.747,modelo,1
 2026-12-07,liga,401885384,Ambos anotan,Sí,0.5163,modelo,1
+2026-12-07,nba,401937103,Ganador,Indiana Pacers,0.6178,Kalshi + casas + modelo,1
+2026-12-07,nba,401937103,Hándicap,Indiana Pacers gana por más de 4.5,0.5,casas,1
+2026-12-07,nba,401937103,Total de puntos,Menos de 234.5,0.5223,casas,0
+2026-12-07,nba,401937103,Puntos (línea segura),Más de 220.5,0.7662,casas,1
+2026-12-07,nba,401937104,Ganador,Toronto Raptors,0.6794,Kalshi + casas + modelo,1
+2026-12-07,nba,401937104,Hándicap,Toronto Raptors gana por más de 5.5,0.5,casas,1
+2026-12-07,nba,401937104,Total de puntos,Más de 207.5,0.5,casas,1
+2026-12-07,nba,401937104,Puntos (línea segura),Más de 193.5,0.7829,casas,1
+2026-12-07,nba,401937106,Ganador,Golden State Warriors,0.581,Kalshi + casas + modelo,1
+2026-12-07,nba,401937106,Hándicap,Golden State Warriors gana por más de 2.5,0.5,casas,0
+2026-12-07,nba,401937106,Total de puntos,Menos de 235.5,0.5223,casas,0
+2026-12-07,nba,401937106,Puntos (línea segura),Más de 221.5,0.7662,casas,1
+2026-12-07,nba,401937105,Ganador,Chicago Bulls,0.5158,Kalshi + casas + modelo,0
+2026-12-07,nba,401937105,Hándicap,Chicago Bulls gana por más de 1.5,0.5,casas,0
+2026-12-07,nba,401937105,Total de puntos,Más de 226.5,0.5,casas,0
+2026-12-07,nba,401937105,Puntos (línea segura),Más de 212.5,0.7829,casas,0
