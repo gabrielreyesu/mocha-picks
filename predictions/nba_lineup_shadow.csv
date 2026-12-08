@@ -2094,3 +2094,5 @@ snapshot_utc,event_id,kickoff_utc,home,away,p_base,p_lineup,lineup_gs,abs_gs,out
 2026-12-08T00:38:48.149483+00:00,401937106,2026-12-08T01:00Z,New Orleans Pelicans,Golden State Warriors,0.45466,0.43892,-4.505,-0.797,Karlo Matkovic; Bennedict Mathurin,Gary Payton II,3,21.0
 2026-12-08T00:38:48.149483+00:00,401937079,2026-12-09T00:00Z,Atlanta Hawks,Boston Celtics,0.46155,0.5159,2.033,3.027,Luguentz Dort; CJ McCollum,,3,1401.0
 2026-12-08T00:38:48.149483+00:00,401937080,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs,0.33746,0.29117,-2.379,-9.797,Jerami Grant; Cameron Boozer,,5,1551.0
+2026-12-08T02:06:23.081312+00:00,401937079,2026-12-09T00:00Z,Atlanta Hawks,Boston Celtics,0.46155,0.5159,2.033,3.027,Luguentz Dort; CJ McCollum,,3,1314.0
+2026-12-08T02:06:23.081312+00:00,401937080,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs,0.33746,0.29117,-2.379,-9.797,Cameron Boozer; Jerami Grant,,5,1464.0
