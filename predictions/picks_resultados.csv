@@ -4283,3 +4283,8 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-08,liga,401899507,Goles,Más de 2.5,0.5389,casas + modelo,1
 2026-12-08,liga,401899507,Goles (línea segura),Más de 1.5,0.7454,modelo,1
 2026-12-08,liga,401899507,Ambos anotan,Sí,0.515,modelo,1
+2026-12-08,liga,401899502,Ganador,Mantova,0.4858,casas + modelo,1
+2026-12-08,liga,401899502,Doble oportunidad,Mantova o empate,0.7438,casas + modelo,1
+2026-12-08,liga,401899502,Goles,Más de 2.5,0.5179,casas + modelo,1
+2026-12-08,liga,401899502,Goles (línea segura),Más de 1.5,0.7455,modelo,1
+2026-12-08,liga,401899502,Ambos anotan,Sí,0.5618,modelo,1
