@@ -1,4 +1,4 @@
-# Mocha Picks — predicciones actualizadas 8 dic 2026 15:48 (hora Chicago)
+# Mocha Picks — predicciones actualizadas 8 dic 2026 17:04 (hora Chicago)
 
 📱 **Versión para el teléfono:** https://gabrielreyesu.github.io/mocha-picks/ (tarjetas, filtros por deporte y día, buscador).
 
@@ -254,10 +254,10 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 |---|---|---|---|---|---|---|---|---|
 | mar 8 dic 18:00 | NBA | Boston Celtics en Atlanta Hawks | Ganador | Boston Celtics | 66% | Media | Kalshi + casas + modelo | 64¢ |
 | mar 8 dic 18:00 | NBA | Boston Celtics en Atlanta Hawks | Hándicap | Boston Celtics gana por más de 5.5 | 50% | Baja | casas | 48¢ |
-| mar 8 dic 18:00 | NBA | Boston Celtics en Atlanta Hawks | Total de puntos | Menos de 218.5 | 52% | Baja | casas | 54¢ |
+| mar 8 dic 18:00 | NBA | Boston Celtics en Atlanta Hawks | Total de puntos | Menos de 218.5 | 52% | Baja | casas | 53¢ |
 | mar 8 dic 18:00 | NBA | Boston Celtics en Atlanta Hawks | Puntos (línea segura) | Más de 204.5 | 77% | Alta | casas | 78¢ |
 | mar 8 dic 20:30 | NBA | San Antonio Spurs en Memphis Grizzlies | Ganador | San Antonio Spurs | 79% | Alta | Kalshi + casas + modelo | 78¢ |
-| mar 8 dic 20:30 | NBA | San Antonio Spurs en Memphis Grizzlies | Hándicap | San Antonio Spurs gana por más de 9.5 | 50% | Baja | casas | 50¢ |
+| mar 8 dic 20:30 | NBA | San Antonio Spurs en Memphis Grizzlies | Hándicap | San Antonio Spurs gana por más de 9.5 | 50% | Baja | casas | 52¢ |
 | mar 8 dic 20:30 | NBA | San Antonio Spurs en Memphis Grizzlies | Hándicap seguro | San Antonio Spurs gana por más de 1.5 | 72% | Alta | casas | 76¢ |
 | mar 8 dic 20:30 | NBA | San Antonio Spurs en Memphis Grizzlies | Total de puntos | Menos de 218.5 | 52% | Baja | casas | 54¢ |
 | mar 8 dic 20:30 | NBA | San Antonio Spurs en Memphis Grizzlies | Puntos (línea segura) | Más de 204.5 | 77% | Alta | casas | 78¢ |
