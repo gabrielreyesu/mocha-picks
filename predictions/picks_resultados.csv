@@ -4288,3 +4288,8 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-08,liga,401899502,Goles,Más de 2.5,0.5179,casas + modelo,1
 2026-12-08,liga,401899502,Goles (línea segura),Más de 1.5,0.7455,modelo,1
 2026-12-08,liga,401899502,Ambos anotan,Sí,0.5618,modelo,1
+2026-12-08,liga,401899506,Ganador,Pisa,0.3621,casas + modelo,0
+2026-12-08,liga,401899506,Doble oportunidad,Carrarese o Pisa (no empate),0.6976,casas + modelo,1
+2026-12-08,liga,401899506,Goles,Menos de 2.5,0.5079,casas + modelo,1
+2026-12-08,liga,401899506,Goles (línea segura),Más de 1.5,0.7253,modelo,1
+2026-12-08,liga,401899506,Ambos anotan,Sí,0.5237,modelo,0
