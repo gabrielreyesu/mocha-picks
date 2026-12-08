@@ -1,4 +1,4 @@
-# Mocha Picks — predicciones actualizadas 8 dic 2026 13:43 (hora Chicago)
+# Mocha Picks — predicciones actualizadas 8 dic 2026 15:48 (hora Chicago)
 
 📱 **Versión para el teléfono:** https://gabrielreyesu.github.io/mocha-picks/ (tarjetas, filtros por deporte y día, buscador).
 
@@ -19,63 +19,63 @@
 |---|---|---|---|---|---|---|---|---|---|
 | mar 8 dic 18:00 | Boston Celtics en Atlanta Hawks | Boston Celtics | 54% | 64% | 64% | 64% | 1.3 pts | 217 pts | 5 / 0 |
 | mar 8 dic 20:30 | San Antonio Spurs en Memphis Grizzlies | San Antonio Spurs | 66% | 78% | 78% | 77% | 4.8 pts | 224 pts | 5 / 2 |
-| jue 10 dic 18:00 | Detroit Pistons en Philadelphia 76ers | Detroit Pistons | 51% | 38% | 38% | — | 0.4 pts | 226 pts | 3 / 3 |
-| jue 10 dic 18:00 | New York Knicks en Charlotte Hornets | New York Knicks | 66% | 68% | 68% | — | 5.0 pts | 217 pts | 1 / 1 |
+| jue 10 dic 18:00 | Detroit Pistons en Philadelphia 76ers | Detroit Pistons | 51% | 37% | 39% | — | 0.4 pts | 226 pts | 3 / 3 |
+| jue 10 dic 18:00 | New York Knicks en Charlotte Hornets | New York Knicks | 66% | 70% | 68% | — | 5.0 pts | 217 pts | 1 / 1 |
 | jue 10 dic 18:00 | Chicago Bulls en Orlando Magic | Orlando Magic | 66% | 75% | 76% | — | 4.9 pts | 227 pts | 4 / 3 |
-| jue 10 dic 18:00 | Indiana Pacers en Washington Wizards | Indiana Pacers | 56% | 66% | 66% | — | 1.9 pts | 229 pts | 4 / 3 |
-| jue 10 dic 18:30 | Cleveland Cavaliers en Miami Heat | Miami Heat | 68% | 55% | 56% | — | 5.6 pts | 239 pts | 1 / 3 |
+| jue 10 dic 18:00 | Indiana Pacers en Washington Wizards | Indiana Pacers | 56% | 64% | 62% | — | 1.9 pts | 229 pts | 4 / 3 |
+| jue 10 dic 18:30 | Cleveland Cavaliers en Miami Heat | Miami Heat | 68% | 52% | 54% | — | 5.6 pts | 239 pts | 1 / 3 |
 | jue 10 dic 18:30 | New Orleans Pelicans en Brooklyn Nets | Brooklyn Nets | 52% | 52% | 52% | — | 0.8 pts | 234 pts | 2 / 2 |
-| jue 10 dic 19:00 | Toronto Raptors en Milwaukee Bucks | Toronto Raptors | 59% | 68% | 68% | — | 2.7 pts | 227 pts | 1 / 3 |
-| jue 10 dic 19:00 | Portland Trail Blazers en Dallas Mavericks | Portland Trail Blazers | 58% | 53% | 55% | — | 2.2 pts | 223 pts | 4 / 4 |
-| jue 10 dic 20:00 | Oklahoma City Thunder en Phoenix Suns | Oklahoma City Thunder | 52% | 58% | 58% | — | 0.4 pts | 226 pts | 2 / 5 |
-| jue 10 dic 21:00 | Denver Nuggets en Golden State Warriors | Denver Nuggets | 55% | 48% | 52% | — | 1.3 pts | 226 pts | 4 / 1 |
-| jue 10 dic 21:00 | Utah Jazz en Los Angeles Lakers | Los Angeles Lakers | 82% | 82% | 80% | — | 11.1 pts | 226 pts | 0 / 4 |
+| jue 10 dic 19:00 | Toronto Raptors en Milwaukee Bucks | Toronto Raptors | 59% | 70% | 70% | — | 2.7 pts | 227 pts | 1 / 3 |
+| jue 10 dic 19:00 | Portland Trail Blazers en Dallas Mavericks | Portland Trail Blazers | 58% | 53% | 54% | — | 2.2 pts | 223 pts | 4 / 4 |
+| jue 10 dic 20:00 | Oklahoma City Thunder en Phoenix Suns | Oklahoma City Thunder | 52% | 59% | 58% | — | 0.4 pts | 226 pts | 2 / 5 |
+| jue 10 dic 21:00 | Denver Nuggets en Golden State Warriors | Denver Nuggets | 55% | 43% | 43% | — | 1.3 pts | 226 pts | 4 / 1 |
+| jue 10 dic 21:00 | Utah Jazz en Los Angeles Lakers | Los Angeles Lakers | 82% | 78% | 78% | — | 11.1 pts | 226 pts | 0 / 4 |
 | jue 10 dic 21:00 | Minnesota Timberwolves en Sacramento Kings | Minnesota Timberwolves | 84% | 79% | 78% | — | 12.2 pts | 223 pts | 2 / 4 |
-| jue 10 dic 21:30 | Houston Rockets en LA Clippers | Houston Rockets | 73% | 79% | 79% | — | 7.3 pts | 230 pts | 3 / 0 |
-| sáb 12 dic 16:00 | Milwaukee Bucks en Memphis Grizzlies | Memphis Grizzlies | 73% | 76% | 75% | — | 7.7 pts | 227 pts | 5 / 1 |
-| sáb 12 dic 18:00 | Charlotte Hornets en Washington Wizards | Charlotte Hornets | 59% | — | 38% | — | 2.4 pts | 224 pts | 4 / 1 |
-| sáb 12 dic 18:30 | Orlando Magic en Philadelphia 76ers | Philadelphia 76ers | 60% | — | 66% | — | 2.9 pts | 224 pts | 3 / 4 |
+| jue 10 dic 21:30 | Houston Rockets en LA Clippers | Houston Rockets | 73% | 80% | 79% | — | 7.3 pts | 230 pts | 3 / 0 |
+| sáb 12 dic 16:00 | Milwaukee Bucks en Memphis Grizzlies | Memphis Grizzlies | 73% | 78% | 78% | — | 7.7 pts | 227 pts | 5 / 1 |
+| sáb 12 dic 18:00 | Charlotte Hornets en Washington Wizards | Charlotte Hornets | 59% | — | 36% | — | 2.4 pts | 224 pts | 4 / 1 |
+| sáb 12 dic 18:30 | Orlando Magic en Philadelphia 76ers | Philadelphia 76ers | 60% | — | 65% | — | 2.9 pts | 224 pts | 3 / 4 |
 | sáb 12 dic 19:00 | Golden State Warriors en Cleveland Cavaliers | Cleveland Cavaliers | 65% | — | 62% | — | 4.6 pts | 229 pts | 3 / 4 |
-| sáb 12 dic 19:30 | New York Knicks en Miami Heat | Miami Heat | 53% | — | 56% | — | 1.1 pts | 229 pts | 1 / 1 |
+| sáb 12 dic 19:30 | New York Knicks en Miami Heat | Miami Heat | 53% | — | 58% | — | 1.1 pts | 229 pts | 1 / 1 |
 | sáb 12 dic 20:00 | Minnesota Timberwolves en Phoenix Suns | Minnesota Timberwolves | 61% | — | 57% | — | 3.3 pts | 223 pts | 2 / 4 |
-| sáb 12 dic 20:30 | Denver Nuggets en Utah Jazz | Denver Nuggets | 63% | — | 80% | — | 3.9 pts | 228 pts | 4 / 1 |
-| sáb 12 dic 21:00 | Atlanta Hawks en Portland Trail Blazers | Portland Trail Blazers | 58% | 58% | 60% | — | 2.3 pts | 226 pts | 4 / 5 |
-| dom 13 dic 14:00 | Boston Celtics en Brooklyn Nets | Boston Celtics | 81% | 82% | 82% | — | 10.7 pts | 223 pts | 2 / 0 |
-| dom 13 dic 14:30 | Toronto Raptors en Oklahoma City Thunder | Oklahoma City Thunder | 66% | — | 58% | — | 4.8 pts | 227 pts | 5 / 3 |
-| dom 13 dic 16:00 | Detroit Pistons en Indiana Pacers | Detroit Pistons | 70% | 52% | 52% | — | 5.9 pts | 225 pts | 3 / 3 |
+| sáb 12 dic 20:30 | Denver Nuggets en Utah Jazz | Denver Nuggets | 63% | — | 77% | — | 3.9 pts | 228 pts | 4 / 1 |
+| sáb 12 dic 21:00 | Atlanta Hawks en Portland Trail Blazers | Portland Trail Blazers | 58% | 58% | 58% | — | 2.3 pts | 226 pts | 4 / 5 |
+| dom 13 dic 14:00 | Boston Celtics en Brooklyn Nets | Boston Celtics | 81% | 82% | 80% | — | 10.7 pts | 223 pts | 2 / 0 |
+| dom 13 dic 14:30 | Toronto Raptors en Oklahoma City Thunder | Oklahoma City Thunder | 66% | — | 57% | — | 4.8 pts | 227 pts | 5 / 3 |
+| dom 13 dic 16:00 | Detroit Pistons en Indiana Pacers | Detroit Pistons | 70% | 51% | 52% | — | 5.9 pts | 225 pts | 3 / 3 |
 | dom 13 dic 17:00 | Houston Rockets en Chicago Bulls | Houston Rockets | 69% | — | 77% | — | 5.8 pts | 235 pts | 3 / 0 |
-| dom 13 dic 18:00 | LA Clippers en San Antonio Spurs | San Antonio Spurs | 86% | 84% | 82% | — | 13.2 pts | 228 pts | 2 / 3 |
-| dom 13 dic 20:00 | New Orleans Pelicans en Sacramento Kings | New Orleans Pelicans | 55% | — | 55% | — | 1.4 pts | 228 pts | 2 / 2 |
-| lun 14 dic 18:00 | Brooklyn Nets en Detroit Pistons | Detroit Pistons | 86% | — | 75% | — | 13.0 pts | 227 pts | 3 / 2 |
-| lun 14 dic 18:00 | Toronto Raptors en Charlotte Hornets | Toronto Raptors | 51% | — | 57% | — | 0.5 pts | 219 pts | 1 / 3 |
-| lun 14 dic 18:00 | Philadelphia 76ers en Orlando Magic | Orlando Magic | 55% | — | 49% | — | 1.5 pts | 224 pts | 4 / 3 |
-| lun 14 dic 18:30 | Washington Wizards en Boston Celtics | Boston Celtics | 87% | — | 77% | — | 14.4 pts | 222 pts | 0 / 4 |
+| dom 13 dic 18:00 | LA Clippers en San Antonio Spurs | San Antonio Spurs | 86% | 85% | 82% | — | 13.2 pts | 228 pts | 2 / 3 |
+| dom 13 dic 20:00 | New Orleans Pelicans en Sacramento Kings | New Orleans Pelicans | 55% | — | 57% | — | 1.4 pts | 228 pts | 2 / 2 |
+| lun 14 dic 18:00 | Brooklyn Nets en Detroit Pistons | Detroit Pistons | 86% | — | 76% | — | 13.0 pts | 227 pts | 3 / 2 |
+| lun 14 dic 18:00 | Toronto Raptors en Charlotte Hornets | Toronto Raptors | 51% | — | 56% | — | 0.5 pts | 219 pts | 1 / 3 |
+| lun 14 dic 18:00 | Philadelphia 76ers en Orlando Magic | Orlando Magic | 55% | — | 48% | — | 1.5 pts | 224 pts | 4 / 3 |
+| lun 14 dic 18:30 | Washington Wizards en Boston Celtics | Boston Celtics | 87% | — | 80% | — | 14.4 pts | 222 pts | 0 / 4 |
 | lun 14 dic 19:00 | Miami Heat en Chicago Bulls | Miami Heat | 64% | — | 70% | — | 4.0 pts | 238 pts | 3 / 1 |
-| lun 14 dic 19:00 | Milwaukee Bucks en Dallas Mavericks | Dallas Mavericks | 69% | — | 73% | — | 6.1 pts | 229 pts | 4 / 1 |
+| lun 14 dic 19:00 | Milwaukee Bucks en Dallas Mavericks | Dallas Mavericks | 69% | — | 74% | — | 6.1 pts | 229 pts | 4 / 1 |
 | lun 14 dic 19:00 | Golden State Warriors en Memphis Grizzlies | Memphis Grizzlies | 69% | — | 62% | — | 6.4 pts | 222 pts | 5 / 4 |
 | lun 14 dic 19:30 | New York Knicks en Houston Rockets | Houston Rockets | 64% | — | 55% | — | 4.4 pts | 225 pts | 0 / 1 |
 | lun 14 dic 20:00 | Minnesota Timberwolves en Utah Jazz | Minnesota Timberwolves | 74% | — | 72% | — | 7.5 pts | 224 pts | 4 / 4 |
-| lun 14 dic 20:00 | Atlanta Hawks en Phoenix Suns | Atlanta Hawks | 56% | — | 52% | — | 1.6 pts | 226 pts | 2 / 5 |
-| lun 14 dic 21:00 | New Orleans Pelicans en Los Angeles Lakers | Los Angeles Lakers | 84% | — | 77% | — | 12.3 pts | 231 pts | 0 / 2 |
+| lun 14 dic 20:00 | Atlanta Hawks en Phoenix Suns | Atlanta Hawks | 56% | — | 53% | — | 1.6 pts | 226 pts | 2 / 5 |
+| lun 14 dic 21:00 | New Orleans Pelicans en Los Angeles Lakers | Los Angeles Lakers | 84% | — | 76% | — | 12.3 pts | 231 pts | 0 / 2 |
 
 ## NFL
 | Fecha (hora Chicago) | Partido | Favorito del modelo | Modelo | Kalshi | Polymarket | Casas | Diferencia esperada | Total esperado | Bajas: local / visita |
 |---|---|---|---|---|---|---|---|---|---|
-| jue 10 dic 19:15 | Minnesota Vikings en New England Patriots | Minnesota Vikings | 51% | 68% | 70% | 66% | 0.2 pts | 45 pts | 5 / 3 |
-| dom 13 dic 12:00 | Tampa Bay Buccaneers en Baltimore Ravens | Tampa Bay Buccaneers | 52% | 44% | 44% | 45% | 0.7 pts | 44 pts | 5 / 2 |
+| jue 10 dic 19:15 | Minnesota Vikings en New England Patriots | Minnesota Vikings | 51% | 68% | 70% | 67% | 0.2 pts | 45 pts | 5 / 3 |
+| dom 13 dic 12:00 | Tampa Bay Buccaneers en Baltimore Ravens | Tampa Bay Buccaneers | 52% | 44% | 44% | 44% | 0.7 pts | 44 pts | 5 / 2 |
 | dom 13 dic 12:00 | New Orleans Saints en Carolina Panthers | Carolina Panthers | 64% | 70% | 70% | 69% | 4.5 pts | 45 pts | 2 / 4 |
 | dom 13 dic 12:00 | Kansas City Chiefs en Cincinnati Bengals | Cincinnati Bengals | 60% | 42% | 42% | 44% | 2.8 pts | 47 pts | 2 / 7 |
-| dom 13 dic 12:00 | Atlanta Falcons en Cleveland Browns | Cleveland Browns | 62% | 68% | 68% | 67% | 4.0 pts | 43 pts | 4 / 4 |
-| dom 13 dic 12:00 | Tennessee Titans en Detroit Lions | Detroit Lions | 88% | 80% | 80% | 79% | 14.8 pts | 50 pts | 6 / 7 |
+| dom 13 dic 12:00 | Atlanta Falcons en Cleveland Browns | Cleveland Browns | 62% | 68% | 68% | 66% | 4.0 pts | 43 pts | 4 / 4 |
+| dom 13 dic 12:00 | Tennessee Titans en Detroit Lions | Detroit Lions | 88% | 80% | 80% | 78% | 14.8 pts | 50 pts | 6 / 7 |
 | dom 13 dic 12:00 | Chicago Bears en Miami Dolphins | Chicago Bears | 82% | 92% | 92% | 92% | 10.5 pts | 43 pts | 9 / 4 |
-| dom 13 dic 12:00 | Denver Broncos en New York Jets | Denver Broncos | 73% | 57% | 60% | 61% | 6.9 pts | 44 pts | 2 / 2 |
-| dom 13 dic 12:00 | Indianapolis Colts en Philadelphia Eagles | Philadelphia Eagles | 62% | 60% | 60% | 58% | 4.0 pts | 43 pts | 5 / 7 |
+| dom 13 dic 12:00 | Denver Broncos en New York Jets | Denver Broncos | 73% | 57% | 58% | 58% | 6.9 pts | 44 pts | 2 / 2 |
+| dom 13 dic 12:00 | Indianapolis Colts en Philadelphia Eagles | Philadelphia Eagles | 62% | 60% | 60% | 59% | 4.0 pts | 43 pts | 5 / 7 |
 | dom 13 dic 12:00 | Houston Texans en Washington Commanders | Houston Texans | 54% | 57% | 57% | 57% | 1.0 pts | 46 pts | 4 / 5 |
-| dom 13 dic 15:05 | Los Angeles Chargers en Las Vegas Raiders | Las Vegas Raiders | 70% | 62% | 62% | 62% | 6.0 pts | 46 pts | 7 / 6 |
+| dom 13 dic 15:05 | Los Angeles Chargers en Las Vegas Raiders | Las Vegas Raiders | 70% | 60% | 60% | 58% | 6.0 pts | 46 pts | 7 / 6 |
 | dom 13 dic 15:25 | Los Angeles Rams en San Francisco 49ers | San Francisco 49ers | 63% | — | 70% | — | 3.7 pts | 49 pts | 5 / 4 |
-| dom 13 dic 15:25 | New York Giants en Seattle Seahawks | Seattle Seahawks | 76% | 74% | 74% | 73% | 7.9 pts | 46 pts | 8 / 7 |
+| dom 13 dic 15:25 | New York Giants en Seattle Seahawks | Seattle Seahawks | 76% | 74% | 74% | 74% | 7.9 pts | 46 pts | 8 / 7 |
 | dom 13 dic 19:20 | Buffalo Bills en Green Bay Packers | Buffalo Bills | 67% | 56% | 57% | 57% | 4.9 pts | 47 pts | 2 / 2 |
-| lun 14 dic 19:15 | Pittsburgh Steelers en Jacksonville Jaguars | Jacksonville Jaguars | 61% | 74% | 72% | 69% | 3.6 pts | 47 pts | 8 / 4 |
+| lun 14 dic 19:15 | Pittsburgh Steelers en Jacksonville Jaguars | Jacksonville Jaguars | 61% | 74% | 72% | 71% | 3.6 pts | 47 pts | 8 / 4 |
 
 ## Fútbol: ligas (Premier, La Liga, Serie A, Bundesliga, Ligue 1)
 | Fecha (hora Chicago) | Liga | Partido | Modelo: local / empate / visita | Kalshi: local / empate / visita | Goles: +1.5 / +2.5 / +3.5 | Ambos anotan | Gana por 2+: local / visita | Bajas: local / visita |
@@ -172,23 +172,17 @@
 ## Fútbol: copas europeas (Champions, Europa League, Conference)
 | Fecha (hora Chicago) | Competición | Partido | Modelo: local / empate / visita | Kalshi | Casas | Goles: +1.5 / +2.5 / +3.5 | Ambos anotan | Gana por 2+: local / visita | Bajas: local / visita |
 |---|---|---|---|---|---|---|---|---|---|
-| mar 8 dic 14:00 | Champions League | Bayern Munich vs Slavia Prague | 94% / 4% / 1% | 84% / 11% / 6% | 82% / 11% / 6% | 92% / 86% / 60% | 43% | 78% / 0% | Sin datos de bajas |
-| mar 8 dic 14:00 | Champions League | Barcelona vs Manchester City | 57% / 21% / 23% | 48% / 22% / 30% | 47% / 23% / 30% | 88% / 74% / 49% | 70% | 35% / 10% | Sin datos de bajas |
-| mar 8 dic 14:00 | Champions League | Aston Villa vs Paris Saint-Germain | 30% / 24% / 46% | — / — / — | 26% / 25% / 49% | 85% / 65% / 42% | 66% | 15% / 25% | Sin datos de bajas |
-| mar 8 dic 14:00 | Champions League | Napoli vs Club Brugge | 32% / 24% / 43% | 56% / 22% / 22% | 55% / 22% / 23% | 83% / 64% / 39% | 66% | 17% / 20% | Sin datos de bajas |
-| mar 8 dic 14:00 | Champions League | AS Roma vs Sporting CP | 50% / 24% / 26% | 68% / 18% / 15% | 65% / 19% / 16% | 85% / 63% / 42% | 64% | 31% / 10% | Sin datos de bajas |
-| mar 8 dic 14:00 | Champions League | AEK Athens vs Galatasaray | 31% / 26% / 43% | 38% / 28% / 34% | 38% / 28% / 35% | 82% / 56% / 37% | 59% | 14% / 24% | Sin datos de bajas |
-| mar 8 dic 14:00 | Champions League | Manchester United vs RB Leipzig | 44% / 24% / 31% | 48% / 22% / 30% | 47% / 23% / 30% | 86% / 64% / 44% | 65% | 26% / 14% | Sin datos de bajas |
 | mié 9 dic 11:45 | Champions League | Slovan Bratislava vs Shakhtar Donetsk | 25% / 27% / 47% | 18% / 22% / 60% | 19% / 23% / 58% | 75% / 49% / 27% | 53% | 10% / 25% | Sin datos de bajas |
 | mié 9 dic 11:45 | Champions League | Real Betis vs Como | 36% / 27% / 37% | 38% / 24% / 38% | 37% / 25% / 37% | 83% / 55% / 39% | 59% | 19% / 19% | Sin datos de bajas |
-| mié 9 dic 14:00 | Champions League | Lens vs Bodo/Glimt | 29% / 26% / 45% | — / — / — | 41% / 24% / 35% | 82% / 56% / 37% | 59% | 12% / 27% | Sin datos de bajas |
-| mié 9 dic 14:00 | Champions League | Liverpool vs FC Porto | 59% / 22% / 19% | 66% / 20% / 16% | 64% / 20% / 16% | 84% / 61% / 41% | 59% | 34% / 9% | Sin datos de bajas |
-| mié 9 dic 14:00 | Champions League | Borussia Dortmund vs Internazionale | 39% / 27% / 33% | 39% / 24% / 36% | 39% / 25% / 36% | 79% / 53% / 33% | 57% | 18% / 17% | Sin datos de bajas |
-| mié 9 dic 14:00 | Champions League | Arsenal vs Real Madrid | 54% / 24% / 22% | 44% / 24% / 32% | 45% / 24% / 31% | 83% / 60% / 38% | 60% | 33% / 9% | Sin datos de bajas |
-| mié 9 dic 14:00 | Champions League | PSV Eindhoven vs Atlético Madrid | 33% / 26% / 41% | 29% / 22% / 49% | 28% / 23% / 49% | 81% / 56% / 36% | 60% | 19% / 18% | Sin datos de bajas |
-| mié 9 dic 14:00 | Champions League | VfB Stuttgart vs Lille | 44% / 29% / 28% | 52% / 22% / 24% | 53% / 23% / 24% | 74% / 45% / 26% | 50% | 22% / 11% | Sin datos de bajas |
 | mié 9 dic 14:00 | Champions League | LASK Linz vs Fenerbahce | 32% / 24% / 44% | 34% / 24% / 42% | 34% / 26% / 41% | 83% / 65% / 39% | 66% | 16% / 22% | Sin datos de bajas |
+| mié 9 dic 14:00 | Champions League | VfB Stuttgart vs Lille | 44% / 29% / 28% | 52% / 22% / 24% | 53% / 23% / 24% | 74% / 45% / 26% | 50% | 22% / 11% | Sin datos de bajas |
+| mié 9 dic 14:00 | Champions League | PSV Eindhoven vs Atlético Madrid | 33% / 26% / 41% | 29% / 22% / 49% | 28% / 23% / 49% | 81% / 56% / 36% | 60% | 19% / 18% | Sin datos de bajas |
+| mié 9 dic 14:00 | Champions League | Arsenal vs Real Madrid | 54% / 24% / 22% | 44% / 24% / 32% | 45% / 24% / 31% | 83% / 60% / 38% | 60% | 33% / 9% | Sin datos de bajas |
+| mié 9 dic 14:00 | Champions League | Borussia Dortmund vs Internazionale | 39% / 27% / 33% | 39% / 24% / 36% | 39% / 25% / 36% | 79% / 53% / 33% | 57% | 18% / 17% | Sin datos de bajas |
+| mié 9 dic 14:00 | Champions League | Liverpool vs FC Porto | 59% / 22% / 19% | 66% / 20% / 16% | 64% / 20% / 16% | 84% / 61% / 41% | 59% | 34% / 9% | Sin datos de bajas |
+| mié 9 dic 14:00 | Champions League | Lens vs Bodo/Glimt | 29% / 26% / 45% | — / — / — | 41% / 24% / 35% | 82% / 56% / 37% | 59% | 12% / 27% | Sin datos de bajas |
 | jue 10 dic 09:30 | Conference League | Kairat Almaty vs Universitatea Craiova | 30% / 28% / 42% | — / — / — | 32% / 30% / 39% | 76% / 50% / 28% | 55% | 13% / 21% | Sin datos de bajas |
+| jue 10 dic 11:45 | Conference League | F.C. København vs FC Lugano | 59% / 23% / 17% | — / — / — | 52% / 25% / 23% | 79% / 55% / 33% | 54% | 35% / 6% | Sin datos de bajas |
 | jue 10 dic 11:45 | Conference League | Iberia 1999 vs Red Star Belgrade | 32% / 29% / 39% | — / — / — | 16% / 21% / 63% | 71% / 44% / 23% | 50% | 13% / 18% | Sin datos de bajas |
 | jue 10 dic 11:45 | Conference League | Lincoln Red Imps vs FC Midtjylland | 14% / 21% / 65% | 11% / 18% / 70% | — / — / — | 82% / 61% / 37% | 55% | 5% / 42% | Sin datos de bajas |
 | jue 10 dic 11:45 | Conference League | SK Brann vs Braga | 29% / 27% / 44% | 24% / 24% / 51% | 24% / 25% / 51% | 79% / 53% / 33% | 57% | 12% / 24% | Sin datos de bajas |
@@ -197,7 +191,6 @@
 | jue 10 dic 11:45 | Conference League | KuPS Kuopio vs CSKA Sofia | 40% / 29% / 30% | — / — / — | 24% / 25% / 51% | 71% / 44% / 23% | 50% | 19% / 13% | Sin datos de bajas |
 | jue 10 dic 11:45 | Conference League | Riga FC vs Atalanta | 23% / 25% / 52% | 19% / 22% / 59% | 20% / 22% / 58% | 79% / 54% / 33% | 56% | 8% / 31% | Sin datos de bajas |
 | jue 10 dic 11:45 | Conference League | SC Freiburg vs Panathinaikos | 54% / 24% / 22% | 53% / 24% / 22% | 53% / 24% / 23% | 80% / 58% / 34% | 58% | 28% / 10% | Sin datos de bajas |
-| jue 10 dic 11:45 | Conference League | F.C. København vs FC Lugano | 59% / 23% / 17% | — / — / — | 52% / 25% / 23% | 79% / 55% / 33% | 54% | 35% / 6% | Sin datos de bajas |
 | jue 10 dic 11:45 | Europa League | Ararat-Armenia vs NEC Nijmegen | 32% / 26% / 42% | 14% / 17% / 69% | 15% / 17% / 68% | 80% / 57% / 34% | 60% | 14% / 22% | Sin datos de bajas |
 | jue 10 dic 11:45 | Europa League | Hapoel Be'er vs Juventus | 21% / 24% / 55% | — / — / — | 11% / 16% / 73% | 80% / 56% / 34% | 56% | 8% / 32% | Sin datos de bajas |
 | jue 10 dic 11:45 | Europa League | Omonia Nicosia vs Celtic | 50% / 24% / 26% | 30% / 24% / 44% | 31% / 26% / 44% | 85% / 61% / 42% | 62% | 30% / 11% | Sin datos de bajas |
@@ -208,22 +201,22 @@
 | jue 10 dic 11:45 | Europa League | NK Celje vs Olympiacos | 26% / 26% / 47% | 15% / 22% / 64% | 17% / 22% / 62% | 78% / 54% / 31% | 57% | 10% / 26% | Sin datos de bajas |
 | jue 10 dic 11:45 | Europa League | Anderlecht vs TSG Hoffenheim | 39% / 27% / 33% | 37% / 25% / 38% | 37% / 25% / 38% | 77% / 52% / 30% | 56% | 22% / 13% | Sin datos de bajas |
 | jue 10 dic 14:00 | Conference League | Egnatia vs Kauno Zalgiris | 49% / 27% / 24% | 54% / 25% / 21% | 53% / 25% / 21% | 74% / 48% / 27% | 52% | 26% / 9% | Sin datos de bajas |
-| jue 10 dic 14:00 | Conference League | Sint-Truidense vs Ajax Amsterdam | 31% / 25% / 44% | — / — / — | 28% / 25% / 47% | 83% / 61% / 38% | 64% | 14% / 24% | Sin datos de bajas |
 | jue 10 dic 14:00 | Conference League | AGF vs FC Twente | 36% / 27% / 38% | — / — / — | 23% / 25% / 52% | 79% / 55% / 32% | 59% | 18% / 17% | Sin datos de bajas |
-| jue 10 dic 14:00 | Conference League | Heart of Midlothian vs Borac Banja Luka | 48% / 26% / 26% | 66% / 19% / 14% | 64% / 20% / 16% | 82% / 55% / 36% | 58% | 32% / 9% | Sin datos de bajas |
 | jue 10 dic 14:00 | Conference League | FC Thun vs KAA Gent | 29% / 28% / 44% | 26% / 25% / 49% | 26% / 25% / 49% | 75% / 49% / 27% | 54% | 12% / 21% | Sin datos de bajas |
-| jue 10 dic 14:00 | Conference League | Mjällby AIF vs Pafos | 36% / 30% / 34% | 36% / 28% / 36% | 37% / 28% / 35% | 71% / 43% / 22% | 50% | 15% / 16% | Sin datos de bajas |
+| jue 10 dic 14:00 | Conference League | Heart of Midlothian vs Borac Banja Luka | 48% / 26% / 26% | 66% / 19% / 14% | 64% / 20% / 16% | 82% / 55% / 36% | 58% | 32% / 9% | Sin datos de bajas |
 | jue 10 dic 14:00 | Conference League | Hajduk Split vs FC Nordsjælland | 33% / 27% / 39% | — / — / — | 42% / 28% / 31% | 76% / 52% / 28% | 57% | 16% / 17% | Sin datos de bajas |
-| jue 10 dic 14:00 | Europa League | Levski Sofia vs Lillestrom | 45% / 28% / 27% | — / — / — | 56% / 24% / 20% | 74% / 47% / 26% | 52% | 23% / 11% | Sin datos de bajas |
 | jue 10 dic 14:00 | Conference League | Brighton & Hove Albion vs AS Monaco | 66% / 21% / 13% | 64% / 20% / 16% | 62% / 21% / 17% | 77% / 58% / 29% | 52% | 35% / 6% | Sin datos de bajas |
+| jue 10 dic 14:00 | Conference League | Sint-Truidense vs Ajax Amsterdam | 31% / 25% / 44% | — / — / — | 28% / 25% / 47% | 83% / 61% / 38% | 64% | 14% / 24% | Sin datos de bajas |
+| jue 10 dic 14:00 | Conference League | Mjällby AIF vs Pafos | 36% / 30% / 34% | 36% / 28% / 36% | 37% / 28% / 35% | 71% / 43% / 22% | 50% | 15% / 16% | Sin datos de bajas |
+| jue 10 dic 14:00 | Europa League | RB Salzburg vs Sparta Prague | 51% / 26% / 23% | 48% / 24% / 28% | 48% / 24% / 28% | 80% / 53% / 34% | 55% | 31% / 9% | Sin datos de bajas |
+| jue 10 dic 14:00 | Europa League | AC Milan vs Sunderland | 55% / 24% / 20% | 55% / 24% / 20% | 54% / 24% / 22% | 77% / 55% / 30% | 56% | 32% / 7% | Sin datos de bajas |
 | jue 10 dic 14:00 | Europa League | Bayer Leverkusen vs Besiktas | 63% / 21% / 16% | 63% / 19% / 18% | 61% / 20% / 19% | 87% / 65% / 45% | 60% | 43% / 6% | Sin datos de bajas |
 | jue 10 dic 14:00 | Europa League | Benfica vs OFI Crete | 86% / 10% / 4% | 86% / 9% / 4% | 84% / 10% / 6% | 89% / 74% / 52% | 46% | 68% / 1% | Sin datos de bajas |
 | jue 10 dic 14:00 | Europa League | Real Sociedad vs Torreense | 67% / 19% / 14% | 82% / 12% / 6% | 79% / 15% / 6% | 84% / 65% / 40% | 58% | 38% / 7% | Sin datos de bajas |
-| jue 10 dic 14:00 | Europa League | RB Salzburg vs Sparta Prague | 51% / 26% / 23% | 48% / 24% / 28% | 48% / 24% / 28% | 80% / 53% / 34% | 55% | 31% / 9% | Sin datos de bajas |
 | jue 10 dic 14:00 | Europa League | AFC Bournemouth vs Viktoria Plzen | 77% / 16% / 7% | 80% / 12% / 8% | 79% / 13% / 8% | 81% / 61% / 35% | 45% | 52% / 2% | Sin datos de bajas |
 | jue 10 dic 14:00 | Europa League | Lech Poznan vs Ferencvaros | 36% / 28% / 36% | 34% / 27% / 39% | 35% / 27% / 38% | 76% / 51% / 29% | 56% | 17% / 17% | Sin datos de bajas |
 | jue 10 dic 14:00 | Europa League | Lyon vs Union St.-Gilloise | 32% / 27% / 40% | — / — / — | 44% / 27% / 29% | 77% / 53% / 29% | 57% | 13% / 22% | Sin datos de bajas |
-| jue 10 dic 14:00 | Europa League | AC Milan vs Sunderland | 55% / 24% / 20% | 55% / 24% / 20% | 54% / 24% / 22% | 77% / 55% / 30% | 56% | 32% / 7% | Sin datos de bajas |
+| jue 10 dic 14:00 | Europa League | Levski Sofia vs Lillestrom | 45% / 28% / 27% | — / — / — | 56% / 24% / 20% | 74% / 47% / 26% | 52% | 23% / 11% | Sin datos de bajas |
 | jue 17 dic 14:00 | Conference League | FC Nordsjælland vs KuPS Kuopio | 61% / 23% / 16% | — / — / — | — / — / — | 78% / 56% / 31% | 53% | 36% / 6% | Sin datos de bajas |
 | jue 17 dic 14:00 | Conference League | AS Monaco vs Lincoln Red Imps | 81% / 13% / 6% | 86% / 29% / 4% | — / — / — | 87% / 68% / 47% | 46% | 62% / 1% | Sin datos de bajas |
 | jue 17 dic 14:00 | Conference League | Atalanta vs Mjällby AIF | 69% / 19% / 11% | 55% / 29% / 33% | — / — / — | 82% / 59% / 37% | 51% | 47% / 4% | Sin datos de bajas |
@@ -259,90 +252,15 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 
 | Hora (Chicago) | Competición | Partido | Mercado | Pick | Probabilidad | Confianza | Fuente | Kalshi |
 |---|---|---|---|---|---|---|---|---|
-| mar 8 dic 13:45 | Championship | West Bromwich Albion vs Cardiff City | Ganador | West Bromwich Albion | 65% | Media | casas + modelo | — |
-| mar 8 dic 13:45 | Championship | West Bromwich Albion vs Cardiff City | Doble oportunidad | West Bromwich Albion o empate | 84% | Alta | casas + modelo | — |
-| mar 8 dic 13:45 | Championship | West Bromwich Albion vs Cardiff City | Goles | Más de 2.5 | 55% | Baja | modelo | — |
-| mar 8 dic 13:45 | Championship | West Bromwich Albion vs Cardiff City | Goles (línea segura) | Más de 1.5 | 83% | Alta | modelo | — |
-| mar 8 dic 13:45 | Championship | West Bromwich Albion vs Cardiff City | Ambos anotan | Sí | 57% | Media | modelo | — |
-| mar 8 dic 13:45 | Championship | Wrexham vs Charlton Athletic | Ganador | Wrexham | 60% | Media | casas + modelo | — |
-| mar 8 dic 13:45 | Championship | Wrexham vs Charlton Athletic | Doble oportunidad | Wrexham o empate | 85% | Alta | casas + modelo | — |
-| mar 8 dic 13:45 | Championship | Wrexham vs Charlton Athletic | Goles | Menos de 2.5 | 57% | Media | casas + modelo | — |
-| mar 8 dic 13:45 | Championship | Wrexham vs Charlton Athletic | Goles (línea segura) | Más de 1.5 | 74% | Alta | modelo | — |
-| mar 8 dic 13:45 | Championship | Wrexham vs Charlton Athletic | Ambos anotan | Sí | 50% | Baja | modelo | — |
-| mar 8 dic 13:45 | Championship | Queens Park Rangers vs Wolverhampton Wanderers | Ganador | Wolverhampton Wanderers | 47% | Baja | casas + modelo | — |
-| mar 8 dic 13:45 | Championship | Queens Park Rangers vs Wolverhampton Wanderers | Doble oportunidad | Queens Park Rangers o Wolverhampton Wanderers (no empate) | 74% | Alta | casas + modelo | — |
-| mar 8 dic 13:45 | Championship | Queens Park Rangers vs Wolverhampton Wanderers | Goles | Más de 2.5 | 55% | Baja | casas + modelo | — |
-| mar 8 dic 13:45 | Championship | Queens Park Rangers vs Wolverhampton Wanderers | Goles (línea segura) | Más de 1.5 | 75% | Alta | modelo | — |
-| mar 8 dic 13:45 | Championship | Queens Park Rangers vs Wolverhampton Wanderers | Ambos anotan | Sí | 53% | Baja | modelo | — |
-| mar 8 dic 13:45 | Championship | Millwall vs Sheffield United | Ganador | Millwall | 38% | Baja | casas + modelo | — |
-| mar 8 dic 13:45 | Championship | Millwall vs Sheffield United | Doble oportunidad | Millwall o Sheffield United (no empate) | 72% | Alta | casas + modelo | — |
-| mar 8 dic 13:45 | Championship | Millwall vs Sheffield United | Goles | Menos de 2.5 | 51% | Baja | casas + modelo | — |
-| mar 8 dic 13:45 | Championship | Millwall vs Sheffield United | Goles (línea segura) | Más de 1.5 | 74% | Alta | modelo | — |
-| mar 8 dic 13:45 | Championship | Millwall vs Sheffield United | Ambos anotan | Sí | 54% | Baja | modelo | — |
-| mar 8 dic 13:45 | Championship | Blackburn Rovers vs Norwich City | Ganador | Norwich City | 51% | Baja | casas + modelo | — |
-| mar 8 dic 13:45 | Championship | Blackburn Rovers vs Norwich City | Doble oportunidad | Norwich City o empate | 76% | Alta | casas + modelo | — |
-| mar 8 dic 13:45 | Championship | Blackburn Rovers vs Norwich City | Goles | Más de 2.5 | 56% | Media | casas + modelo | — |
-| mar 8 dic 13:45 | Championship | Blackburn Rovers vs Norwich City | Goles (línea segura) | Más de 1.5 | 78% | Alta | modelo | — |
-| mar 8 dic 13:45 | Championship | Blackburn Rovers vs Norwich City | Ambos anotan | Sí | 62% | Media | modelo | — |
-| mar 8 dic 13:45 | Championship | Swansea City vs Bolton Wanderers | Ganador | Swansea City | 61% | Media | casas + modelo | — |
-| mar 8 dic 13:45 | Championship | Swansea City vs Bolton Wanderers | Doble oportunidad | Swansea City o empate | 82% | Alta | casas + modelo | — |
-| mar 8 dic 13:45 | Championship | Swansea City vs Bolton Wanderers | Goles | Más de 2.5 | 58% | Media | casas + modelo | — |
-| mar 8 dic 13:45 | Championship | Swansea City vs Bolton Wanderers | Goles (línea segura) | Más de 1.5 | 82% | Alta | modelo | — |
-| mar 8 dic 13:45 | Championship | Swansea City vs Bolton Wanderers | Ambos anotan | Sí | 59% | Media | modelo | — |
-| mar 8 dic 14:00 | Champions League | AEK Athens vs Galatasaray | Ganador | Galatasaray | 38% | Baja | Kalshi + casas + modelo | 34¢ |
-| mar 8 dic 14:00 | Champions League | AEK Athens vs Galatasaray | Doble oportunidad | AEK Athens o Galatasaray (no empate) | 74% | Alta | Kalshi + casas + modelo | — |
-| mar 8 dic 14:00 | Champions League | AEK Athens vs Galatasaray | Goles | Más de 2.5 | 57% | Media | casas + modelo | — |
-| mar 8 dic 14:00 | Champions League | AEK Athens vs Galatasaray | Goles (línea segura) | Más de 1.5 | 82% | Alta | modelo | — |
-| mar 8 dic 14:00 | Champions League | AEK Athens vs Galatasaray | Ambos anotan | Sí | 59% | Media | modelo | — |
-| mar 8 dic 14:00 | Champions League | Aston Villa vs Paris Saint-Germain | Ganador | Paris Saint-Germain | 54% | Baja | casas + modelo | — |
-| mar 8 dic 14:00 | Champions League | Aston Villa vs Paris Saint-Germain | Doble oportunidad | Aston Villa o Paris Saint-Germain (no empate) | 77% | Alta | casas + modelo | — |
-| mar 8 dic 14:00 | Champions League | Aston Villa vs Paris Saint-Germain | Goles | Más de 2.5 | 65% | Media | modelo | — |
-| mar 8 dic 14:00 | Champions League | Aston Villa vs Paris Saint-Germain | Goles (línea segura) | Más de 1.5 | 85% | Alta | modelo | — |
-| mar 8 dic 14:00 | Champions League | Aston Villa vs Paris Saint-Germain | Ambos anotan | Sí | 66% | Media | modelo | — |
-| mar 8 dic 14:00 | Championship | West Ham United vs Middlesbrough | Ganador | West Ham United | 40% | Baja | casas + modelo | — |
-| mar 8 dic 14:00 | Championship | West Ham United vs Middlesbrough | Doble oportunidad | West Ham United o Middlesbrough (no empate) | 74% | Alta | casas + modelo | — |
-| mar 8 dic 14:00 | Championship | West Ham United vs Middlesbrough | Goles | Más de 2.5 | 58% | Media | casas + modelo | — |
-| mar 8 dic 14:00 | Championship | West Ham United vs Middlesbrough | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
-| mar 8 dic 14:00 | Championship | West Ham United vs Middlesbrough | Ambos anotan | Sí | 64% | Media | modelo | — |
-| mar 8 dic 14:00 | Championship | Birmingham City vs Watford | Ganador | Birmingham City | 70% | Alta | casas + modelo | — |
-| mar 8 dic 14:00 | Championship | Birmingham City vs Watford | Doble oportunidad | Birmingham City o empate | 89% | Alta | casas + modelo | — |
-| mar 8 dic 14:00 | Championship | Birmingham City vs Watford | Goles | Más de 2.5 | 56% | Media | casas + modelo | — |
-| mar 8 dic 14:00 | Championship | Birmingham City vs Watford | Goles (línea segura) | Más de 1.5 | 79% | Alta | modelo | — |
-| mar 8 dic 14:00 | Championship | Birmingham City vs Watford | Ambos anotan | No | 51% | Baja | modelo | — |
-| mar 8 dic 14:00 | Champions League | Manchester United vs RB Leipzig | Ganador | Manchester United | 49% | Baja | Kalshi + casas + modelo | 48¢ |
-| mar 8 dic 14:00 | Champions League | Manchester United vs RB Leipzig | Doble oportunidad | Manchester United o RB Leipzig (no empate) | 79% | Alta | Kalshi + casas + modelo | — |
-| mar 8 dic 14:00 | Champions League | Manchester United vs RB Leipzig | Goles | Más de 2.5 | 64% | Media | modelo | — |
-| mar 8 dic 14:00 | Champions League | Manchester United vs RB Leipzig | Goles (línea segura) | Más de 1.5 | 86% | Alta | modelo | — |
-| mar 8 dic 14:00 | Champions League | Manchester United vs RB Leipzig | Ambos anotan | Sí | 65% | Media | modelo | — |
-| mar 8 dic 14:00 | Champions League | AS Roma vs Sporting CP | Ganador | AS Roma | 69% | Media | Kalshi + casas + modelo | 68¢ |
-| mar 8 dic 14:00 | Champions League | AS Roma vs Sporting CP | Doble oportunidad | AS Roma o empate | 86% | Alta | Kalshi + casas + modelo | — |
-| mar 8 dic 14:00 | Champions League | AS Roma vs Sporting CP | Goles | Más de 2.5 | 63% | Media | modelo | — |
-| mar 8 dic 14:00 | Champions League | AS Roma vs Sporting CP | Goles (línea segura) | Más de 1.5 | 85% | Alta | modelo | — |
-| mar 8 dic 14:00 | Champions League | AS Roma vs Sporting CP | Ambos anotan | Sí | 64% | Media | modelo | — |
-| mar 8 dic 14:00 | Champions League | Napoli vs Club Brugge | Ganador | Napoli | 55% | Baja | Kalshi + casas + modelo | 56¢ |
-| mar 8 dic 14:00 | Champions League | Napoli vs Club Brugge | Doble oportunidad | Napoli o Club Brugge (no empate) | 79% | Alta | Kalshi + casas + modelo | — |
-| mar 8 dic 14:00 | Champions League | Napoli vs Club Brugge | Goles | Más de 2.5 | 64% | Media | modelo | — |
-| mar 8 dic 14:00 | Champions League | Napoli vs Club Brugge | Goles (línea segura) | Más de 1.5 | 83% | Alta | modelo | — |
-| mar 8 dic 14:00 | Champions League | Napoli vs Club Brugge | Ambos anotan | Sí | 66% | Media | modelo | — |
-| mar 8 dic 14:00 | Champions League | Bayern Munich vs Slavia Prague | Ganador | Bayern Munich | 90% | Alta | Kalshi + casas + modelo | 84¢ |
-| mar 8 dic 14:00 | Champions League | Bayern Munich vs Slavia Prague | Doble oportunidad | Bayern Munich o empate | 97% | Alta | Kalshi + casas + modelo | — |
-| mar 8 dic 14:00 | Champions League | Bayern Munich vs Slavia Prague | Goles | Más de 2.5 | 86% | Alta | modelo | — |
-| mar 8 dic 14:00 | Champions League | Bayern Munich vs Slavia Prague | Goles (línea segura) | Más de 1.5 | 92% | Alta | modelo | — |
-| mar 8 dic 14:00 | Champions League | Bayern Munich vs Slavia Prague | Ambos anotan | No | 57% | Media | modelo | — |
-| mar 8 dic 14:00 | Champions League | Barcelona vs Manchester City | Ganador | Barcelona | 50% | Baja | Kalshi + casas + modelo | 48¢ |
-| mar 8 dic 14:00 | Champions League | Barcelona vs Manchester City | Doble oportunidad | Barcelona o Manchester City (no empate) | 79% | Alta | Kalshi + casas + modelo | — |
-| mar 8 dic 14:00 | Champions League | Barcelona vs Manchester City | Goles | Más de 2.5 | 74% | Alta | modelo | — |
-| mar 8 dic 14:00 | Champions League | Barcelona vs Manchester City | Goles (línea segura) | Más de 1.5 | 88% | Alta | modelo | — |
-| mar 8 dic 14:00 | Champions League | Barcelona vs Manchester City | Ambos anotan | Sí | 70% | Alta | modelo | — |
 | mar 8 dic 18:00 | NBA | Boston Celtics en Atlanta Hawks | Ganador | Boston Celtics | 66% | Media | Kalshi + casas + modelo | 64¢ |
 | mar 8 dic 18:00 | NBA | Boston Celtics en Atlanta Hawks | Hándicap | Boston Celtics gana por más de 5.5 | 50% | Baja | casas | 48¢ |
 | mar 8 dic 18:00 | NBA | Boston Celtics en Atlanta Hawks | Total de puntos | Menos de 218.5 | 52% | Baja | casas | 54¢ |
 | mar 8 dic 18:00 | NBA | Boston Celtics en Atlanta Hawks | Puntos (línea segura) | Más de 204.5 | 77% | Alta | casas | 78¢ |
-| mar 8 dic 20:30 | NBA | San Antonio Spurs en Memphis Grizzlies | Ganador | San Antonio Spurs | 80% | Alta | Kalshi + casas + modelo | 78¢ |
+| mar 8 dic 20:30 | NBA | San Antonio Spurs en Memphis Grizzlies | Ganador | San Antonio Spurs | 79% | Alta | Kalshi + casas + modelo | 78¢ |
 | mar 8 dic 20:30 | NBA | San Antonio Spurs en Memphis Grizzlies | Hándicap | San Antonio Spurs gana por más de 9.5 | 50% | Baja | casas | 50¢ |
 | mar 8 dic 20:30 | NBA | San Antonio Spurs en Memphis Grizzlies | Hándicap seguro | San Antonio Spurs gana por más de 1.5 | 72% | Alta | casas | 76¢ |
 | mar 8 dic 20:30 | NBA | San Antonio Spurs en Memphis Grizzlies | Total de puntos | Menos de 218.5 | 52% | Baja | casas | 54¢ |
-| mar 8 dic 20:30 | NBA | San Antonio Spurs en Memphis Grizzlies | Puntos (línea segura) | Más de 204.5 | 77% | Alta | casas | 80¢ |
+| mar 8 dic 20:30 | NBA | San Antonio Spurs en Memphis Grizzlies | Puntos (línea segura) | Más de 204.5 | 77% | Alta | casas | 78¢ |
 | mié 9 dic 11:45 | Champions League | Slovan Bratislava vs Shakhtar Donetsk | Ganador | Shakhtar Donetsk | 64% | Media | Kalshi + casas + modelo | 60¢ |
 | mié 9 dic 11:45 | Champions League | Slovan Bratislava vs Shakhtar Donetsk | Doble oportunidad | Shakhtar Donetsk o empate | 85% | Alta | Kalshi + casas + modelo | — |
 | mié 9 dic 11:45 | Champions League | Slovan Bratislava vs Shakhtar Donetsk | Goles | Más de 2.5 | 60% | Media | casas + modelo | — |
@@ -388,71 +306,71 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | mié 9 dic 13:45 | Championship | Preston North End vs Portsmouth | Goles | Menos de 2.5 | 54% | Baja | casas + modelo | — |
 | mié 9 dic 13:45 | Championship | Preston North End vs Portsmouth | Goles (línea segura) | Más de 1.5 | 72% | Alta | modelo | — |
 | mié 9 dic 13:45 | Championship | Preston North End vs Portsmouth | Ambos anotan | Sí | 52% | Baja | modelo | — |
-| mié 9 dic 13:45 | Championship | Lincoln City vs Stoke City | Ganador | Stoke City | 42% | Baja | casas + modelo | — |
-| mié 9 dic 13:45 | Championship | Lincoln City vs Stoke City | Doble oportunidad | Lincoln City o Stoke City (no empate) | 72% | Alta | casas + modelo | — |
-| mié 9 dic 13:45 | Championship | Lincoln City vs Stoke City | Goles | Menos de 2.5 | 54% | Baja | casas + modelo | — |
-| mié 9 dic 13:45 | Championship | Lincoln City vs Stoke City | Goles (línea segura) | Más de 1.5 | 74% | Alta | modelo | — |
-| mié 9 dic 13:45 | Championship | Lincoln City vs Stoke City | Ambos anotan | Sí | 54% | Baja | modelo | — |
 | mié 9 dic 13:45 | Championship | Derby County vs Bristol City | Ganador | Derby County | 37% | Baja | casas + modelo | — |
 | mié 9 dic 13:45 | Championship | Derby County vs Bristol City | Doble oportunidad | Derby County o Bristol City (no empate) | 72% | Alta | casas + modelo | — |
 | mié 9 dic 13:45 | Championship | Derby County vs Bristol City | Goles | Más de 2.5 | 50% | Baja | casas + modelo | — |
 | mié 9 dic 13:45 | Championship | Derby County vs Bristol City | Goles (línea segura) | Más de 1.5 | 72% | Alta | modelo | — |
 | mié 9 dic 13:45 | Championship | Derby County vs Bristol City | Ambos anotan | Sí | 51% | Baja | modelo | — |
-| mié 9 dic 14:00 | Champions League | Liverpool vs FC Porto | Ganador | Liverpool | 68% | Media | Kalshi + casas + modelo | 66¢ |
-| mié 9 dic 14:00 | Champions League | Liverpool vs FC Porto | Doble oportunidad | Liverpool o empate | 86% | Alta | Kalshi + casas + modelo | — |
-| mié 9 dic 14:00 | Champions League | Liverpool vs FC Porto | Goles | Más de 2.5 | 61% | Media | modelo | — |
-| mié 9 dic 14:00 | Champions League | Liverpool vs FC Porto | Goles (línea segura) | Más de 1.5 | 84% | Alta | modelo | — |
-| mié 9 dic 14:00 | Champions League | Liverpool vs FC Porto | Ambos anotan | Sí | 59% | Media | modelo | — |
-| mié 9 dic 14:00 | Champions League | Borussia Dortmund vs Internazionale | Ganador | Internazionale | 38% | Baja | Kalshi + casas + modelo | 36¢ |
-| mié 9 dic 14:00 | Champions League | Borussia Dortmund vs Internazionale | Doble oportunidad | Borussia Dortmund o Internazionale (no empate) | 76% | Alta | Kalshi + casas + modelo | — |
-| mié 9 dic 14:00 | Champions League | Borussia Dortmund vs Internazionale | Goles | Más de 2.5 | 53% | Baja | modelo | — |
-| mié 9 dic 14:00 | Champions League | Borussia Dortmund vs Internazionale | Goles (línea segura) | Más de 1.5 | 79% | Alta | modelo | — |
-| mié 9 dic 14:00 | Champions League | Borussia Dortmund vs Internazionale | Ambos anotan | Sí | 57% | Media | modelo | — |
+| mié 9 dic 13:45 | Championship | Lincoln City vs Stoke City | Ganador | Stoke City | 42% | Baja | casas + modelo | — |
+| mié 9 dic 13:45 | Championship | Lincoln City vs Stoke City | Doble oportunidad | Lincoln City o Stoke City (no empate) | 72% | Alta | casas + modelo | — |
+| mié 9 dic 13:45 | Championship | Lincoln City vs Stoke City | Goles | Menos de 2.5 | 54% | Baja | casas + modelo | — |
+| mié 9 dic 13:45 | Championship | Lincoln City vs Stoke City | Goles (línea segura) | Más de 1.5 | 74% | Alta | modelo | — |
+| mié 9 dic 13:45 | Championship | Lincoln City vs Stoke City | Ambos anotan | Sí | 54% | Baja | modelo | — |
 | mié 9 dic 14:00 | Champions League | LASK Linz vs Fenerbahce | Ganador | Fenerbahce | 45% | Baja | Kalshi + casas + modelo | 42¢ |
 | mié 9 dic 14:00 | Champions League | LASK Linz vs Fenerbahce | Doble oportunidad | LASK Linz o Fenerbahce (no empate) | 76% | Alta | Kalshi + casas + modelo | — |
 | mié 9 dic 14:00 | Champions League | LASK Linz vs Fenerbahce | Goles | Más de 2.5 | 65% | Media | modelo | — |
 | mié 9 dic 14:00 | Champions League | LASK Linz vs Fenerbahce | Goles (línea segura) | Más de 1.5 | 83% | Alta | modelo | — |
 | mié 9 dic 14:00 | Champions League | LASK Linz vs Fenerbahce | Ambos anotan | Sí | 66% | Media | modelo | — |
-| mié 9 dic 14:00 | Champions League | PSV Eindhoven vs Atlético Madrid | Ganador | Atlético Madrid | 52% | Baja | Kalshi + casas + modelo | 49¢ |
-| mié 9 dic 14:00 | Champions League | PSV Eindhoven vs Atlético Madrid | Doble oportunidad | PSV Eindhoven o Atlético Madrid (no empate) | 79% | Alta | Kalshi + casas + modelo | — |
-| mié 9 dic 14:00 | Champions League | PSV Eindhoven vs Atlético Madrid | Goles | Más de 2.5 | 56% | Media | modelo | — |
-| mié 9 dic 14:00 | Champions League | PSV Eindhoven vs Atlético Madrid | Goles (línea segura) | Más de 1.5 | 81% | Alta | modelo | — |
-| mié 9 dic 14:00 | Champions League | PSV Eindhoven vs Atlético Madrid | Ambos anotan | Sí | 60% | Media | modelo | — |
-| mié 9 dic 14:00 | LaLiga 2 | Granada vs Tenerife | Ganador | Granada | 52% | Baja | casas + modelo | — |
-| mié 9 dic 14:00 | LaLiga 2 | Granada vs Tenerife | Doble oportunidad | Granada o empate | 78% | Alta | casas + modelo | — |
-| mié 9 dic 14:00 | LaLiga 2 | Granada vs Tenerife | Goles | Menos de 2.5 | 57% | Media | casas + modelo | — |
-| mié 9 dic 14:00 | LaLiga 2 | Granada vs Tenerife | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
-| mié 9 dic 14:00 | LaLiga 2 | Granada vs Tenerife | Ambos anotan | Sí | 55% | Media | modelo | — |
-| mié 9 dic 14:00 | Championship | Southampton vs Burnley | Ganador | Southampton | 64% | Media | casas + modelo | — |
-| mié 9 dic 14:00 | Championship | Southampton vs Burnley | Doble oportunidad | Southampton o empate | 84% | Alta | casas + modelo | — |
-| mié 9 dic 14:00 | Championship | Southampton vs Burnley | Goles | Más de 2.5 | 61% | Media | modelo | — |
-| mié 9 dic 14:00 | Championship | Southampton vs Burnley | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |
-| mié 9 dic 14:00 | Championship | Southampton vs Burnley | Ambos anotan | Sí | 51% | Baja | modelo | — |
 | mié 9 dic 14:00 | Champions League | VfB Stuttgart vs Lille | Ganador | VfB Stuttgart | 54% | Baja | Kalshi + casas + modelo | 52¢ |
 | mié 9 dic 14:00 | Champions League | VfB Stuttgart vs Lille | Doble oportunidad | VfB Stuttgart o Lille (no empate) | 78% | Alta | Kalshi + casas + modelo | — |
 | mié 9 dic 14:00 | Champions League | VfB Stuttgart vs Lille | Goles | Menos de 2.5 | 55% | Media | modelo | — |
 | mié 9 dic 14:00 | Champions League | VfB Stuttgart vs Lille | Goles (línea segura) | Más de 1.5 | 74% | Alta | modelo | — |
 | mié 9 dic 14:00 | Champions League | VfB Stuttgart vs Lille | Ambos anotan | Sí | 50% | Baja | modelo | — |
+| mié 9 dic 14:00 | Champions League | PSV Eindhoven vs Atlético Madrid | Ganador | Atlético Madrid | 52% | Baja | Kalshi + casas + modelo | 49¢ |
+| mié 9 dic 14:00 | Champions League | PSV Eindhoven vs Atlético Madrid | Doble oportunidad | PSV Eindhoven o Atlético Madrid (no empate) | 79% | Alta | Kalshi + casas + modelo | — |
+| mié 9 dic 14:00 | Champions League | PSV Eindhoven vs Atlético Madrid | Goles | Más de 2.5 | 56% | Media | modelo | — |
+| mié 9 dic 14:00 | Champions League | PSV Eindhoven vs Atlético Madrid | Goles (línea segura) | Más de 1.5 | 81% | Alta | modelo | — |
+| mié 9 dic 14:00 | Champions League | PSV Eindhoven vs Atlético Madrid | Ambos anotan | Sí | 60% | Media | modelo | — |
 | mié 9 dic 14:00 | LaLiga 2 | FC Andorra vs Mallorca | Ganador | FC Andorra | 36% | Baja | casas + modelo | — |
 | mié 9 dic 14:00 | LaLiga 2 | FC Andorra vs Mallorca | Doble oportunidad | FC Andorra o Mallorca (no empate) | 71% | Alta | casas + modelo | — |
 | mié 9 dic 14:00 | LaLiga 2 | FC Andorra vs Mallorca | Goles | Menos de 2.5 | 53% | Baja | casas + modelo | — |
 | mié 9 dic 14:00 | LaLiga 2 | FC Andorra vs Mallorca | Goles (línea segura) | Más de 1.5 | 73% | Alta | modelo | — |
 | mié 9 dic 14:00 | LaLiga 2 | FC Andorra vs Mallorca | Ambos anotan | Sí | 52% | Baja | modelo | — |
+| mié 9 dic 14:00 | Champions League | Borussia Dortmund vs Internazionale | Ganador | Internazionale | 38% | Baja | Kalshi + casas + modelo | 36¢ |
+| mié 9 dic 14:00 | Champions League | Borussia Dortmund vs Internazionale | Doble oportunidad | Borussia Dortmund o Internazionale (no empate) | 76% | Alta | Kalshi + casas + modelo | — |
+| mié 9 dic 14:00 | Champions League | Borussia Dortmund vs Internazionale | Goles | Más de 2.5 | 53% | Baja | modelo | — |
+| mié 9 dic 14:00 | Champions League | Borussia Dortmund vs Internazionale | Goles (línea segura) | Más de 1.5 | 79% | Alta | modelo | — |
+| mié 9 dic 14:00 | Champions League | Borussia Dortmund vs Internazionale | Ambos anotan | Sí | 57% | Media | modelo | — |
+| mié 9 dic 14:00 | Champions League | Liverpool vs FC Porto | Ganador | Liverpool | 68% | Media | Kalshi + casas + modelo | 66¢ |
+| mié 9 dic 14:00 | Champions League | Liverpool vs FC Porto | Doble oportunidad | Liverpool o empate | 86% | Alta | Kalshi + casas + modelo | — |
+| mié 9 dic 14:00 | Champions League | Liverpool vs FC Porto | Goles | Más de 2.5 | 61% | Media | modelo | — |
+| mié 9 dic 14:00 | Champions League | Liverpool vs FC Porto | Goles (línea segura) | Más de 1.5 | 84% | Alta | modelo | — |
+| mié 9 dic 14:00 | Champions League | Liverpool vs FC Porto | Ambos anotan | Sí | 59% | Media | modelo | — |
 | mié 9 dic 14:00 | Champions League | Arsenal vs Real Madrid | Ganador | Arsenal | 47% | Baja | Kalshi + casas + modelo | 44¢ |
 | mié 9 dic 14:00 | Champions League | Arsenal vs Real Madrid | Doble oportunidad | Arsenal o Real Madrid (no empate) | 78% | Alta | Kalshi + casas + modelo | — |
 | mié 9 dic 14:00 | Champions League | Arsenal vs Real Madrid | Goles | Más de 2.5 | 61% | Media | casas + modelo | — |
 | mié 9 dic 14:00 | Champions League | Arsenal vs Real Madrid | Goles (línea segura) | Más de 1.5 | 83% | Alta | modelo | — |
 | mié 9 dic 14:00 | Champions League | Arsenal vs Real Madrid | Ambos anotan | Sí | 60% | Media | modelo | — |
-| mié 9 dic 14:00 | Champions League | Lens vs Bodo/Glimt | Ganador | Bodo/Glimt | 40% | Baja | casas + modelo | — |
-| mié 9 dic 14:00 | Champions League | Lens vs Bodo/Glimt | Doble oportunidad | Lens o Bodo/Glimt (no empate) | 77% | Alta | casas + modelo | — |
-| mié 9 dic 14:00 | Champions League | Lens vs Bodo/Glimt | Goles | Más de 2.5 | 56% | Media | modelo | — |
-| mié 9 dic 14:00 | Champions League | Lens vs Bodo/Glimt | Goles (línea segura) | Más de 1.5 | 82% | Alta | modelo | — |
-| mié 9 dic 14:00 | Champions League | Lens vs Bodo/Glimt | Ambos anotan | Sí | 59% | Media | modelo | — |
 | mié 9 dic 14:00 | LaLiga 2 | Castellón vs Eibar | Ganador | Castellón | 62% | Media | casas + modelo | — |
 | mié 9 dic 14:00 | LaLiga 2 | Castellón vs Eibar | Doble oportunidad | Castellón o empate | 84% | Alta | casas + modelo | — |
 | mié 9 dic 14:00 | LaLiga 2 | Castellón vs Eibar | Goles | Más de 2.5 | 57% | Media | casas + modelo | — |
 | mié 9 dic 14:00 | LaLiga 2 | Castellón vs Eibar | Goles (línea segura) | Más de 1.5 | 76% | Alta | modelo | — |
 | mié 9 dic 14:00 | LaLiga 2 | Castellón vs Eibar | Ambos anotan | Sí | 55% | Baja | modelo | — |
+| mié 9 dic 14:00 | Championship | Southampton vs Burnley | Ganador | Southampton | 64% | Media | casas + modelo | — |
+| mié 9 dic 14:00 | Championship | Southampton vs Burnley | Doble oportunidad | Southampton o empate | 84% | Alta | casas + modelo | — |
+| mié 9 dic 14:00 | Championship | Southampton vs Burnley | Goles | Más de 2.5 | 61% | Media | modelo | — |
+| mié 9 dic 14:00 | Championship | Southampton vs Burnley | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |
+| mié 9 dic 14:00 | Championship | Southampton vs Burnley | Ambos anotan | Sí | 51% | Baja | modelo | — |
+| mié 9 dic 14:00 | LaLiga 2 | Granada vs Tenerife | Ganador | Granada | 52% | Baja | casas + modelo | — |
+| mié 9 dic 14:00 | LaLiga 2 | Granada vs Tenerife | Doble oportunidad | Granada o empate | 78% | Alta | casas + modelo | — |
+| mié 9 dic 14:00 | LaLiga 2 | Granada vs Tenerife | Goles | Menos de 2.5 | 57% | Media | casas + modelo | — |
+| mié 9 dic 14:00 | LaLiga 2 | Granada vs Tenerife | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
+| mié 9 dic 14:00 | LaLiga 2 | Granada vs Tenerife | Ambos anotan | Sí | 55% | Media | modelo | — |
+| mié 9 dic 14:00 | Champions League | Lens vs Bodo/Glimt | Ganador | Bodo/Glimt | 40% | Baja | casas + modelo | — |
+| mié 9 dic 14:00 | Champions League | Lens vs Bodo/Glimt | Doble oportunidad | Lens o Bodo/Glimt (no empate) | 77% | Alta | casas + modelo | — |
+| mié 9 dic 14:00 | Champions League | Lens vs Bodo/Glimt | Goles | Más de 2.5 | 56% | Media | modelo | — |
+| mié 9 dic 14:00 | Champions League | Lens vs Bodo/Glimt | Goles (línea segura) | Más de 1.5 | 82% | Alta | modelo | — |
+| mié 9 dic 14:00 | Champions League | Lens vs Bodo/Glimt | Ambos anotan | Sí | 59% | Media | modelo | — |
 | mié 9 dic 17:00 | Amistoso | Peru vs Panama | Ganador | Peru | 58% | Media | Kalshi + modelo | 57¢ |
 | mié 9 dic 17:00 | Amistoso | Peru vs Panama | Doble oportunidad | Peru o empate | 81% | Alta | Kalshi + modelo | — |
 
