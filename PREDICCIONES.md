@@ -1,4 +1,4 @@
-# Mocha Picks — predicciones actualizadas 9 dic 2026 14:28 (hora Chicago)
+# Mocha Picks — predicciones actualizadas 9 dic 2026 14:32 (hora Chicago)
 
 📱 **Versión para el teléfono:** https://gabrielreyesu.github.io/mocha-picks/ (tarjetas, filtros por deporte y día, buscador).
 
@@ -266,76 +266,76 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | jue 10 dic 11:30 | Liga Saudí | Al Diriyah vs Al Fayha | Goles | Más de 2.5 | 59% | Media | casas + modelo | — |
 | jue 10 dic 11:30 | Liga Saudí | Al Diriyah vs Al Fayha | Goles (línea segura) | Más de 1.5 | 74% | Alta | modelo | — |
 | jue 10 dic 11:30 | Liga Saudí | Al Diriyah vs Al Fayha | Ambos anotan | Sí | 52% | Baja | modelo | — |
-| jue 10 dic 11:45 | Europa League | Hapoel Be'er vs Juventus | Ganador | Juventus | 80% | Alta | casas + modelo | — |
-| jue 10 dic 11:45 | Europa League | Hapoel Be'er vs Juventus | Doble oportunidad | Juventus o empate | 93% | Alta | casas + modelo | — |
-| jue 10 dic 11:45 | Europa League | Hapoel Be'er vs Juventus | Goles | Más de 2.5 | 56% | Media | modelo | — |
-| jue 10 dic 11:45 | Europa League | Hapoel Be'er vs Juventus | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |
-| jue 10 dic 11:45 | Europa League | Hapoel Be'er vs Juventus | Ambos anotan | Sí | 56% | Media | modelo | — |
-| jue 10 dic 11:45 | Europa League | Omonia Nicosia vs Celtic | Ganador | Celtic | 45% | Baja | Kalshi + casas + modelo | 44¢ |
-| jue 10 dic 11:45 | Europa League | Omonia Nicosia vs Celtic | Doble oportunidad | Omonia Nicosia o Celtic (no empate) | 76% | Alta | Kalshi + casas + modelo | — |
-| jue 10 dic 11:45 | Europa League | Omonia Nicosia vs Celtic | Goles | Más de 2.5 | 61% | Media | casas + modelo | — |
-| jue 10 dic 11:45 | Europa League | Omonia Nicosia vs Celtic | Goles (línea segura) | Más de 1.5 | 85% | Alta | modelo | — |
-| jue 10 dic 11:45 | Europa League | Omonia Nicosia vs Celtic | Ambos anotan | Sí | 62% | Media | modelo | — |
-| jue 10 dic 11:45 | Europa League | Stade Rennais vs Dinamo Zagreb | Ganador | Stade Rennais | 57% | Media | Kalshi + casas + modelo | 55¢ |
-| jue 10 dic 11:45 | Europa League | Stade Rennais vs Dinamo Zagreb | Doble oportunidad | Stade Rennais o empate | 79% | Alta | Kalshi + casas + modelo | — |
-| jue 10 dic 11:45 | Europa League | Stade Rennais vs Dinamo Zagreb | Goles | Más de 2.5 | 59% | Media | casas + modelo | — |
-| jue 10 dic 11:45 | Europa League | Stade Rennais vs Dinamo Zagreb | Goles (línea segura) | Más de 1.5 | 83% | Alta | modelo | — |
-| jue 10 dic 11:45 | Europa League | Stade Rennais vs Dinamo Zagreb | Ambos anotan | Sí | 57% | Media | modelo | — |
-| jue 10 dic 11:45 | Europa League | Ararat-Armenia vs NEC Nijmegen | Ganador | NEC Nijmegen | 72% | Alta | Kalshi + casas + modelo | 68¢ |
-| jue 10 dic 11:45 | Europa League | Ararat-Armenia vs NEC Nijmegen | Doble oportunidad | NEC Nijmegen o empate | 88% | Alta | Kalshi + casas + modelo | — |
-| jue 10 dic 11:45 | Europa League | Ararat-Armenia vs NEC Nijmegen | Goles | Más de 2.5 | 57% | Media | modelo | — |
-| jue 10 dic 11:45 | Europa League | Ararat-Armenia vs NEC Nijmegen | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |
-| jue 10 dic 11:45 | Europa League | Ararat-Armenia vs NEC Nijmegen | Ambos anotan | Sí | 60% | Media | modelo | — |
-| jue 10 dic 11:45 | Europa League | Marseille vs Celta Vigo | Ganador | Marseille | 41% | Baja | Kalshi + casas + modelo | 40¢ |
-| jue 10 dic 11:45 | Europa League | Marseille vs Celta Vigo | Doble oportunidad | Marseille o Celta Vigo (no empate) | 74% | Alta | Kalshi + casas + modelo | — |
-| jue 10 dic 11:45 | Europa League | Marseille vs Celta Vigo | Goles | Más de 2.5 | 54% | Baja | casas + modelo | — |
-| jue 10 dic 11:45 | Europa League | Marseille vs Celta Vigo | Goles (línea segura) | Más de 1.5 | 75% | Alta | modelo | — |
-| jue 10 dic 11:45 | Europa League | Marseille vs Celta Vigo | Ambos anotan | Sí | 54% | Baja | modelo | — |
-| jue 10 dic 11:45 | Conference League | Trabzonspor vs Jablonec | Ganador | Trabzonspor | 72% | Alta | Kalshi + casas + modelo | 68¢ |
-| jue 10 dic 11:45 | Conference League | Trabzonspor vs Jablonec | Doble oportunidad | Trabzonspor o empate | 88% | Alta | Kalshi + casas + modelo | — |
-| jue 10 dic 11:45 | Conference League | Trabzonspor vs Jablonec | Goles | Más de 2.5 | 54% | Baja | modelo | — |
-| jue 10 dic 11:45 | Conference League | Trabzonspor vs Jablonec | Goles (línea segura) | Más de 1.5 | 79% | Alta | modelo | — |
-| jue 10 dic 11:45 | Conference League | Trabzonspor vs Jablonec | Ambos anotan | No | 50% | Baja | modelo | — |
-| jue 10 dic 11:45 | Conference League | Riga FC vs Atalanta | Ganador | Atalanta | 67% | Media | Kalshi + casas + modelo | 61¢ |
-| jue 10 dic 11:45 | Conference League | Riga FC vs Atalanta | Doble oportunidad | Atalanta o empate | 86% | Alta | Kalshi + casas + modelo | — |
-| jue 10 dic 11:45 | Conference League | Riga FC vs Atalanta | Goles | Más de 2.5 | 62% | Media | casas + modelo | — |
-| jue 10 dic 11:45 | Conference League | Riga FC vs Atalanta | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |
-| jue 10 dic 11:45 | Conference League | Riga FC vs Atalanta | Ambos anotan | Sí | 56% | Media | modelo | — |
-| jue 10 dic 11:45 | Conference League | KuPS Kuopio vs CSKA Sofia | Ganador | CSKA Sofia | 52% | Baja | casas + modelo | — |
-| jue 10 dic 11:45 | Conference League | KuPS Kuopio vs CSKA Sofia | Doble oportunidad | CSKA Sofia o empate | 76% | Alta | casas + modelo | — |
-| jue 10 dic 11:45 | Conference League | KuPS Kuopio vs CSKA Sofia | Goles | Más de 2.5 | 57% | Media | casas + modelo | — |
-| jue 10 dic 11:45 | Conference League | KuPS Kuopio vs CSKA Sofia | Goles (línea segura) | Más de 1.5 | 71% | Alta | modelo | — |
-| jue 10 dic 11:45 | Conference League | KuPS Kuopio vs CSKA Sofia | Ambos anotan | Sí | 50% | Baja | modelo | — |
 | jue 10 dic 11:45 | Conference League | SK Brann vs Braga | Ganador | Braga | 57% | Media | Kalshi + casas + modelo | 52¢ |
 | jue 10 dic 11:45 | Conference League | SK Brann vs Braga | Doble oportunidad | Braga o empate | 80% | Alta | Kalshi + casas + modelo | — |
 | jue 10 dic 11:45 | Conference League | SK Brann vs Braga | Goles | Más de 2.5 | 59% | Media | casas + modelo | — |
 | jue 10 dic 11:45 | Conference League | SK Brann vs Braga | Goles (línea segura) | Más de 1.5 | 79% | Alta | modelo | — |
 | jue 10 dic 11:45 | Conference League | SK Brann vs Braga | Ambos anotan | Sí | 57% | Media | modelo | — |
-| jue 10 dic 11:45 | Conference League | Lincoln Red Imps vs FC Midtjylland | Ganador | FC Midtjylland | 77% | Alta | Kalshi + modelo | 74¢ |
-| jue 10 dic 11:45 | Conference League | Lincoln Red Imps vs FC Midtjylland | Doble oportunidad | FC Midtjylland o empate | 92% | Alta | Kalshi + modelo | — |
-| jue 10 dic 11:45 | Conference League | Lincoln Red Imps vs FC Midtjylland | Goles | Más de 2.5 | 61% | Media | modelo | — |
-| jue 10 dic 11:45 | Conference League | Lincoln Red Imps vs FC Midtjylland | Goles (línea segura) | Más de 1.5 | 82% | Alta | modelo | — |
-| jue 10 dic 11:45 | Conference League | Lincoln Red Imps vs FC Midtjylland | Ambos anotan | Sí | 55% | Media | modelo | — |
 | jue 10 dic 11:45 | Conference League | Iberia 1999 vs Red Star Belgrade | Ganador | Red Star Belgrade | 66% | Media | casas + modelo | — |
 | jue 10 dic 11:45 | Conference League | Iberia 1999 vs Red Star Belgrade | Doble oportunidad | Red Star Belgrade o empate | 86% | Alta | casas + modelo | — |
 | jue 10 dic 11:45 | Conference League | Iberia 1999 vs Red Star Belgrade | Goles | Más de 2.5 | 62% | Media | casas + modelo | — |
 | jue 10 dic 11:45 | Conference League | Iberia 1999 vs Red Star Belgrade | Goles (línea segura) | Más de 1.5 | 71% | Alta | modelo | — |
 | jue 10 dic 11:45 | Conference League | Iberia 1999 vs Red Star Belgrade | Ambos anotan | Sí | 50% | Baja | modelo | — |
-| jue 10 dic 11:45 | Europa League | Anderlecht vs TSG Hoffenheim | Ganador | TSG Hoffenheim | 39% | Baja | Kalshi + casas + modelo | 38¢ |
-| jue 10 dic 11:45 | Europa League | Anderlecht vs TSG Hoffenheim | Doble oportunidad | Anderlecht o TSG Hoffenheim (no empate) | 76% | Alta | Kalshi + casas + modelo | — |
-| jue 10 dic 11:45 | Europa League | Anderlecht vs TSG Hoffenheim | Goles | Más de 2.5 | 52% | Baja | modelo | — |
-| jue 10 dic 11:45 | Europa League | Anderlecht vs TSG Hoffenheim | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
-| jue 10 dic 11:45 | Europa League | Anderlecht vs TSG Hoffenheim | Ambos anotan | Sí | 56% | Media | modelo | — |
+| jue 10 dic 11:45 | Conference League | KuPS Kuopio vs CSKA Sofia | Ganador | CSKA Sofia | 52% | Baja | casas + modelo | — |
+| jue 10 dic 11:45 | Conference League | KuPS Kuopio vs CSKA Sofia | Doble oportunidad | CSKA Sofia o empate | 76% | Alta | casas + modelo | — |
+| jue 10 dic 11:45 | Conference League | KuPS Kuopio vs CSKA Sofia | Goles | Más de 2.5 | 57% | Media | casas + modelo | — |
+| jue 10 dic 11:45 | Conference League | KuPS Kuopio vs CSKA Sofia | Goles (línea segura) | Más de 1.5 | 71% | Alta | modelo | — |
+| jue 10 dic 11:45 | Conference League | KuPS Kuopio vs CSKA Sofia | Ambos anotan | Sí | 50% | Baja | modelo | — |
+| jue 10 dic 11:45 | Conference League | Riga FC vs Atalanta | Ganador | Atalanta | 67% | Media | Kalshi + casas + modelo | 61¢ |
+| jue 10 dic 11:45 | Conference League | Riga FC vs Atalanta | Doble oportunidad | Atalanta o empate | 86% | Alta | Kalshi + casas + modelo | — |
+| jue 10 dic 11:45 | Conference League | Riga FC vs Atalanta | Goles | Más de 2.5 | 62% | Media | casas + modelo | — |
+| jue 10 dic 11:45 | Conference League | Riga FC vs Atalanta | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |
+| jue 10 dic 11:45 | Conference League | Riga FC vs Atalanta | Ambos anotan | Sí | 56% | Media | modelo | — |
 | jue 10 dic 11:45 | Conference League | SC Freiburg vs Panathinaikos | Ganador | SC Freiburg | 56% | Media | Kalshi + casas + modelo | 54¢ |
 | jue 10 dic 11:45 | Conference League | SC Freiburg vs Panathinaikos | Doble oportunidad | SC Freiburg o empate | 79% | Alta | Kalshi + casas + modelo | — |
 | jue 10 dic 11:45 | Conference League | SC Freiburg vs Panathinaikos | Goles | Más de 2.5 | 53% | Baja | casas + modelo | — |
 | jue 10 dic 11:45 | Conference League | SC Freiburg vs Panathinaikos | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |
 | jue 10 dic 11:45 | Conference League | SC Freiburg vs Panathinaikos | Ambos anotan | Sí | 58% | Media | modelo | — |
+| jue 10 dic 11:45 | Europa League | Omonia Nicosia vs Celtic | Ganador | Celtic | 45% | Baja | Kalshi + casas + modelo | 44¢ |
+| jue 10 dic 11:45 | Europa League | Omonia Nicosia vs Celtic | Doble oportunidad | Omonia Nicosia o Celtic (no empate) | 76% | Alta | Kalshi + casas + modelo | — |
+| jue 10 dic 11:45 | Europa League | Omonia Nicosia vs Celtic | Goles | Más de 2.5 | 61% | Media | casas + modelo | — |
+| jue 10 dic 11:45 | Europa League | Omonia Nicosia vs Celtic | Goles (línea segura) | Más de 1.5 | 85% | Alta | modelo | — |
+| jue 10 dic 11:45 | Europa League | Omonia Nicosia vs Celtic | Ambos anotan | Sí | 62% | Media | modelo | — |
+| jue 10 dic 11:45 | Europa League | Anderlecht vs TSG Hoffenheim | Ganador | TSG Hoffenheim | 39% | Baja | Kalshi + casas + modelo | 38¢ |
+| jue 10 dic 11:45 | Europa League | Anderlecht vs TSG Hoffenheim | Doble oportunidad | Anderlecht o TSG Hoffenheim (no empate) | 76% | Alta | Kalshi + casas + modelo | — |
+| jue 10 dic 11:45 | Europa League | Anderlecht vs TSG Hoffenheim | Goles | Más de 2.5 | 52% | Baja | modelo | — |
+| jue 10 dic 11:45 | Europa League | Anderlecht vs TSG Hoffenheim | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
+| jue 10 dic 11:45 | Europa League | Anderlecht vs TSG Hoffenheim | Ambos anotan | Sí | 56% | Media | modelo | — |
 | jue 10 dic 11:45 | Europa League | AZ Alkmaar vs SK Sturm Graz | Ganador | AZ Alkmaar | 73% | Alta | Kalshi + casas + modelo | 70¢ |
 | jue 10 dic 11:45 | Europa League | AZ Alkmaar vs SK Sturm Graz | Doble oportunidad | AZ Alkmaar o empate | 89% | Alta | Kalshi + casas + modelo | — |
 | jue 10 dic 11:45 | Europa League | AZ Alkmaar vs SK Sturm Graz | Goles | Más de 2.5 | 59% | Media | modelo | — |
 | jue 10 dic 11:45 | Europa League | AZ Alkmaar vs SK Sturm Graz | Goles (línea segura) | Más de 1.5 | 83% | Alta | modelo | — |
 | jue 10 dic 11:45 | Europa League | AZ Alkmaar vs SK Sturm Graz | Ambos anotan | Sí | 57% | Media | modelo | — |
+| jue 10 dic 11:45 | Europa League | Ararat-Armenia vs NEC Nijmegen | Ganador | NEC Nijmegen | 72% | Alta | Kalshi + casas + modelo | 68¢ |
+| jue 10 dic 11:45 | Europa League | Ararat-Armenia vs NEC Nijmegen | Doble oportunidad | NEC Nijmegen o empate | 88% | Alta | Kalshi + casas + modelo | — |
+| jue 10 dic 11:45 | Europa League | Ararat-Armenia vs NEC Nijmegen | Goles | Más de 2.5 | 57% | Media | modelo | — |
+| jue 10 dic 11:45 | Europa League | Ararat-Armenia vs NEC Nijmegen | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |
+| jue 10 dic 11:45 | Europa League | Ararat-Armenia vs NEC Nijmegen | Ambos anotan | Sí | 60% | Media | modelo | — |
+| jue 10 dic 11:45 | Europa League | Hapoel Be'er vs Juventus | Ganador | Juventus | 80% | Alta | casas + modelo | — |
+| jue 10 dic 11:45 | Europa League | Hapoel Be'er vs Juventus | Doble oportunidad | Juventus o empate | 93% | Alta | casas + modelo | — |
+| jue 10 dic 11:45 | Europa League | Hapoel Be'er vs Juventus | Goles | Más de 2.5 | 56% | Media | modelo | — |
+| jue 10 dic 11:45 | Europa League | Hapoel Be'er vs Juventus | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |
+| jue 10 dic 11:45 | Europa League | Hapoel Be'er vs Juventus | Ambos anotan | Sí | 56% | Media | modelo | — |
+| jue 10 dic 11:45 | Europa League | Stade Rennais vs Dinamo Zagreb | Ganador | Stade Rennais | 57% | Media | Kalshi + casas + modelo | 55¢ |
+| jue 10 dic 11:45 | Europa League | Stade Rennais vs Dinamo Zagreb | Doble oportunidad | Stade Rennais o empate | 79% | Alta | Kalshi + casas + modelo | — |
+| jue 10 dic 11:45 | Europa League | Stade Rennais vs Dinamo Zagreb | Goles | Más de 2.5 | 59% | Media | casas + modelo | — |
+| jue 10 dic 11:45 | Europa League | Stade Rennais vs Dinamo Zagreb | Goles (línea segura) | Más de 1.5 | 83% | Alta | modelo | — |
+| jue 10 dic 11:45 | Europa League | Stade Rennais vs Dinamo Zagreb | Ambos anotan | Sí | 57% | Media | modelo | — |
+| jue 10 dic 11:45 | Europa League | Marseille vs Celta Vigo | Ganador | Marseille | 41% | Baja | Kalshi + casas + modelo | 40¢ |
+| jue 10 dic 11:45 | Europa League | Marseille vs Celta Vigo | Doble oportunidad | Marseille o Celta Vigo (no empate) | 74% | Alta | Kalshi + casas + modelo | — |
+| jue 10 dic 11:45 | Europa League | Marseille vs Celta Vigo | Goles | Más de 2.5 | 54% | Baja | casas + modelo | — |
+| jue 10 dic 11:45 | Europa League | Marseille vs Celta Vigo | Goles (línea segura) | Más de 1.5 | 75% | Alta | modelo | — |
+| jue 10 dic 11:45 | Europa League | Marseille vs Celta Vigo | Ambos anotan | Sí | 54% | Baja | modelo | — |
+| jue 10 dic 11:45 | Conference League | Lincoln Red Imps vs FC Midtjylland | Ganador | FC Midtjylland | 77% | Alta | Kalshi + modelo | 74¢ |
+| jue 10 dic 11:45 | Conference League | Lincoln Red Imps vs FC Midtjylland | Doble oportunidad | FC Midtjylland o empate | 92% | Alta | Kalshi + modelo | — |
+| jue 10 dic 11:45 | Conference League | Lincoln Red Imps vs FC Midtjylland | Goles | Más de 2.5 | 61% | Media | modelo | — |
+| jue 10 dic 11:45 | Conference League | Lincoln Red Imps vs FC Midtjylland | Goles (línea segura) | Más de 1.5 | 82% | Alta | modelo | — |
+| jue 10 dic 11:45 | Conference League | Lincoln Red Imps vs FC Midtjylland | Ambos anotan | Sí | 55% | Media | modelo | — |
+| jue 10 dic 11:45 | Conference League | Trabzonspor vs Jablonec | Ganador | Trabzonspor | 72% | Alta | Kalshi + casas + modelo | 68¢ |
+| jue 10 dic 11:45 | Conference League | Trabzonspor vs Jablonec | Doble oportunidad | Trabzonspor o empate | 88% | Alta | Kalshi + casas + modelo | — |
+| jue 10 dic 11:45 | Conference League | Trabzonspor vs Jablonec | Goles | Más de 2.5 | 54% | Baja | modelo | — |
+| jue 10 dic 11:45 | Conference League | Trabzonspor vs Jablonec | Goles (línea segura) | Más de 1.5 | 79% | Alta | modelo | — |
+| jue 10 dic 11:45 | Conference League | Trabzonspor vs Jablonec | Ambos anotan | No | 50% | Baja | modelo | — |
 | jue 10 dic 11:45 | Conference League | Getafe vs Inter D'Escaldes | Ganador | Getafe | 81% | Alta | casas + modelo | — |
 | jue 10 dic 11:45 | Conference League | Getafe vs Inter D'Escaldes | Doble oportunidad | Getafe o empate | 94% | Alta | casas + modelo | — |
 | jue 10 dic 11:45 | Conference League | Getafe vs Inter D'Escaldes | Goles | Más de 2.5 | 59% | Media | casas + modelo | — |
@@ -356,21 +356,16 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | jue 10 dic 11:45 | Europa League | NK Celje vs Olympiacos | Goles | Más de 2.5 | 58% | Media | casas + modelo | — |
 | jue 10 dic 11:45 | Europa League | NK Celje vs Olympiacos | Goles (línea segura) | Más de 1.5 | 78% | Alta | modelo | — |
 | jue 10 dic 11:45 | Europa League | NK Celje vs Olympiacos | Ambos anotan | Sí | 57% | Media | modelo | — |
-| jue 10 dic 14:00 | Europa League | Benfica vs OFI Crete | Ganador | Benfica | 90% | Alta | Kalshi + casas + modelo | 86¢ |
-| jue 10 dic 14:00 | Europa League | Benfica vs OFI Crete | Doble oportunidad | Benfica o empate | 97% | Alta | Kalshi + casas + modelo | — |
-| jue 10 dic 14:00 | Europa League | Benfica vs OFI Crete | Goles | Más de 2.5 | 74% | Alta | modelo | — |
-| jue 10 dic 14:00 | Europa League | Benfica vs OFI Crete | Goles (línea segura) | Más de 1.5 | 89% | Alta | modelo | — |
-| jue 10 dic 14:00 | Europa League | Benfica vs OFI Crete | Ambos anotan | No | 54% | Baja | modelo | — |
 | jue 10 dic 14:00 | Europa League | Real Sociedad vs Torreense | Ganador | Real Sociedad | 87% | Alta | Kalshi + casas + modelo | 85¢ |
 | jue 10 dic 14:00 | Europa League | Real Sociedad vs Torreense | Doble oportunidad | Real Sociedad o empate | 96% | Alta | Kalshi + casas + modelo | — |
 | jue 10 dic 14:00 | Europa League | Real Sociedad vs Torreense | Goles | Más de 2.5 | 65% | Media | modelo | — |
 | jue 10 dic 14:00 | Europa League | Real Sociedad vs Torreense | Goles (línea segura) | Más de 1.5 | 84% | Alta | modelo | — |
 | jue 10 dic 14:00 | Europa League | Real Sociedad vs Torreense | Ambos anotan | Sí | 58% | Media | modelo | — |
-| jue 10 dic 14:00 | Europa League | RB Salzburg vs Sparta Prague | Ganador | RB Salzburg | 50% | Baja | Kalshi + casas + modelo | 48¢ |
-| jue 10 dic 14:00 | Europa League | RB Salzburg vs Sparta Prague | Doble oportunidad | RB Salzburg o Sparta Prague (no empate) | 77% | Alta | Kalshi + casas + modelo | — |
-| jue 10 dic 14:00 | Europa League | RB Salzburg vs Sparta Prague | Goles | Más de 2.5 | 53% | Baja | modelo | — |
-| jue 10 dic 14:00 | Europa League | RB Salzburg vs Sparta Prague | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |
-| jue 10 dic 14:00 | Europa League | RB Salzburg vs Sparta Prague | Ambos anotan | Sí | 55% | Media | modelo | — |
+| jue 10 dic 14:00 | Europa League | Bayer Leverkusen vs Besiktas | Ganador | Bayer Leverkusen | 69% | Media | Kalshi + casas + modelo | 64¢ |
+| jue 10 dic 14:00 | Europa League | Bayer Leverkusen vs Besiktas | Doble oportunidad | Bayer Leverkusen o empate | 86% | Alta | Kalshi + casas + modelo | — |
+| jue 10 dic 14:00 | Europa League | Bayer Leverkusen vs Besiktas | Goles | Más de 2.5 | 65% | Media | modelo | — |
+| jue 10 dic 14:00 | Europa League | Bayer Leverkusen vs Besiktas | Goles (línea segura) | Más de 1.5 | 87% | Alta | modelo | — |
+| jue 10 dic 14:00 | Europa League | Bayer Leverkusen vs Besiktas | Ambos anotan | Sí | 60% | Media | modelo | — |
 | jue 10 dic 14:00 | Europa League | AC Milan vs Sunderland | Ganador | AC Milan | 58% | Media | Kalshi + casas + modelo | 56¢ |
 | jue 10 dic 14:00 | Europa League | AC Milan vs Sunderland | Doble oportunidad | AC Milan o empate | 81% | Alta | Kalshi + casas + modelo | — |
 | jue 10 dic 14:00 | Europa League | AC Milan vs Sunderland | Goles | Más de 2.5 | 50% | Baja | casas + modelo | — |
@@ -391,36 +386,11 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | jue 10 dic 14:00 | Conference League | Sint-Truidense vs Ajax Amsterdam | Goles | Más de 2.5 | 61% | Media | modelo | — |
 | jue 10 dic 14:00 | Conference League | Sint-Truidense vs Ajax Amsterdam | Goles (línea segura) | Más de 1.5 | 83% | Alta | modelo | — |
 | jue 10 dic 14:00 | Conference League | Sint-Truidense vs Ajax Amsterdam | Ambos anotan | Sí | 64% | Media | modelo | — |
-| jue 10 dic 14:00 | Europa League | Bayer Leverkusen vs Besiktas | Ganador | Bayer Leverkusen | 69% | Media | Kalshi + casas + modelo | 64¢ |
-| jue 10 dic 14:00 | Europa League | Bayer Leverkusen vs Besiktas | Doble oportunidad | Bayer Leverkusen o empate | 86% | Alta | Kalshi + casas + modelo | — |
-| jue 10 dic 14:00 | Europa League | Bayer Leverkusen vs Besiktas | Goles | Más de 2.5 | 65% | Media | modelo | — |
-| jue 10 dic 14:00 | Europa League | Bayer Leverkusen vs Besiktas | Goles (línea segura) | Más de 1.5 | 87% | Alta | modelo | — |
-| jue 10 dic 14:00 | Europa League | Bayer Leverkusen vs Besiktas | Ambos anotan | Sí | 60% | Media | modelo | — |
 | jue 10 dic 14:00 | Conference League | Egnatia vs Kauno Zalgiris | Ganador | Egnatia | 56% | Media | Kalshi + casas + modelo | 54¢ |
 | jue 10 dic 14:00 | Conference League | Egnatia vs Kauno Zalgiris | Doble oportunidad | Egnatia o empate | 80% | Alta | Kalshi + casas + modelo | — |
 | jue 10 dic 14:00 | Conference League | Egnatia vs Kauno Zalgiris | Goles | Más de 2.5 | 54% | Baja | casas + modelo | — |
 | jue 10 dic 14:00 | Conference League | Egnatia vs Kauno Zalgiris | Goles (línea segura) | Más de 1.5 | 74% | Alta | modelo | — |
 | jue 10 dic 14:00 | Conference League | Egnatia vs Kauno Zalgiris | Ambos anotan | Sí | 52% | Baja | modelo | — |
-| jue 10 dic 14:00 | Conference League | Brighton & Hove Albion vs AS Monaco | Ganador | Brighton & Hove Albion | 68% | Media | Kalshi + casas + modelo | 64¢ |
-| jue 10 dic 14:00 | Conference League | Brighton & Hove Albion vs AS Monaco | Doble oportunidad | Brighton & Hove Albion o empate | 87% | Alta | Kalshi + casas + modelo | — |
-| jue 10 dic 14:00 | Conference League | Brighton & Hove Albion vs AS Monaco | Goles | Más de 2.5 | 61% | Media | casas + modelo | — |
-| jue 10 dic 14:00 | Conference League | Brighton & Hove Albion vs AS Monaco | Goles (línea segura) | Más de 1.5 | 76% | Alta | modelo | — |
-| jue 10 dic 14:00 | Conference League | Brighton & Hove Albion vs AS Monaco | Ambos anotan | Sí | 52% | Baja | modelo | — |
-| jue 10 dic 14:00 | Europa League | Lech Poznan vs Ferencvaros | Ganador | Ferencvaros | 42% | Baja | Kalshi + casas + modelo | 39¢ |
-| jue 10 dic 14:00 | Europa League | Lech Poznan vs Ferencvaros | Doble oportunidad | Lech Poznan o Ferencvaros (no empate) | 74% | Alta | Kalshi + casas + modelo | — |
-| jue 10 dic 14:00 | Europa League | Lech Poznan vs Ferencvaros | Goles | Más de 2.5 | 56% | Media | casas + modelo | — |
-| jue 10 dic 14:00 | Europa League | Lech Poznan vs Ferencvaros | Goles (línea segura) | Más de 1.5 | 76% | Alta | modelo | — |
-| jue 10 dic 14:00 | Europa League | Lech Poznan vs Ferencvaros | Ambos anotan | Sí | 56% | Media | modelo | — |
-| jue 10 dic 14:00 | Europa League | Lyon vs Union St.-Gilloise | Ganador | Lyon | 39% | Baja | casas + modelo | — |
-| jue 10 dic 14:00 | Europa League | Lyon vs Union St.-Gilloise | Doble oportunidad | Lyon o Union St.-Gilloise (no empate) | 73% | Alta | casas + modelo | — |
-| jue 10 dic 14:00 | Europa League | Lyon vs Union St.-Gilloise | Goles | Más de 2.5 | 52% | Baja | casas + modelo | — |
-| jue 10 dic 14:00 | Europa League | Lyon vs Union St.-Gilloise | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
-| jue 10 dic 14:00 | Europa League | Lyon vs Union St.-Gilloise | Ambos anotan | Sí | 57% | Media | modelo | — |
-| jue 10 dic 14:00 | Europa League | AFC Bournemouth vs Viktoria Plzen | Ganador | AFC Bournemouth | 83% | Alta | Kalshi + casas + modelo | 78¢ |
-| jue 10 dic 14:00 | Europa League | AFC Bournemouth vs Viktoria Plzen | Doble oportunidad | AFC Bournemouth o empate | 94% | Alta | Kalshi + casas + modelo | — |
-| jue 10 dic 14:00 | Europa League | AFC Bournemouth vs Viktoria Plzen | Goles | Más de 2.5 | 61% | Media | modelo | — |
-| jue 10 dic 14:00 | Europa League | AFC Bournemouth vs Viktoria Plzen | Goles (línea segura) | Más de 1.5 | 81% | Alta | modelo | — |
-| jue 10 dic 14:00 | Europa League | AFC Bournemouth vs Viktoria Plzen | Ambos anotan | No | 55% | Media | modelo | — |
 | jue 10 dic 14:00 | Conference League | AGF vs FC Twente | Ganador | FC Twente | 49% | Baja | casas + modelo | — |
 | jue 10 dic 14:00 | Conference League | AGF vs FC Twente | Doble oportunidad | AGF o FC Twente (no empate) | 75% | Alta | casas + modelo | — |
 | jue 10 dic 14:00 | Conference League | AGF vs FC Twente | Goles | Más de 2.5 | 58% | Media | casas + modelo | — |
@@ -441,6 +411,36 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | jue 10 dic 14:00 | Conference League | FC Thun vs KAA Gent | Goles | Más de 2.5 | 57% | Media | casas + modelo | — |
 | jue 10 dic 14:00 | Conference League | FC Thun vs KAA Gent | Goles (línea segura) | Más de 1.5 | 75% | Alta | modelo | — |
 | jue 10 dic 14:00 | Conference League | FC Thun vs KAA Gent | Ambos anotan | Sí | 54% | Baja | modelo | — |
+| jue 10 dic 14:00 | Europa League | AFC Bournemouth vs Viktoria Plzen | Ganador | AFC Bournemouth | 83% | Alta | Kalshi + casas + modelo | 78¢ |
+| jue 10 dic 14:00 | Europa League | AFC Bournemouth vs Viktoria Plzen | Doble oportunidad | AFC Bournemouth o empate | 94% | Alta | Kalshi + casas + modelo | — |
+| jue 10 dic 14:00 | Europa League | AFC Bournemouth vs Viktoria Plzen | Goles | Más de 2.5 | 61% | Media | modelo | — |
+| jue 10 dic 14:00 | Europa League | AFC Bournemouth vs Viktoria Plzen | Goles (línea segura) | Más de 1.5 | 81% | Alta | modelo | — |
+| jue 10 dic 14:00 | Europa League | AFC Bournemouth vs Viktoria Plzen | Ambos anotan | No | 55% | Media | modelo | — |
+| jue 10 dic 14:00 | Conference League | Brighton & Hove Albion vs AS Monaco | Ganador | Brighton & Hove Albion | 68% | Media | Kalshi + casas + modelo | 64¢ |
+| jue 10 dic 14:00 | Conference League | Brighton & Hove Albion vs AS Monaco | Doble oportunidad | Brighton & Hove Albion o empate | 87% | Alta | Kalshi + casas + modelo | — |
+| jue 10 dic 14:00 | Conference League | Brighton & Hove Albion vs AS Monaco | Goles | Más de 2.5 | 61% | Media | casas + modelo | — |
+| jue 10 dic 14:00 | Conference League | Brighton & Hove Albion vs AS Monaco | Goles (línea segura) | Más de 1.5 | 76% | Alta | modelo | — |
+| jue 10 dic 14:00 | Conference League | Brighton & Hove Albion vs AS Monaco | Ambos anotan | Sí | 52% | Baja | modelo | — |
+| jue 10 dic 14:00 | Europa League | Lyon vs Union St.-Gilloise | Ganador | Lyon | 39% | Baja | casas + modelo | — |
+| jue 10 dic 14:00 | Europa League | Lyon vs Union St.-Gilloise | Doble oportunidad | Lyon o Union St.-Gilloise (no empate) | 73% | Alta | casas + modelo | — |
+| jue 10 dic 14:00 | Europa League | Lyon vs Union St.-Gilloise | Goles | Más de 2.5 | 52% | Baja | casas + modelo | — |
+| jue 10 dic 14:00 | Europa League | Lyon vs Union St.-Gilloise | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
+| jue 10 dic 14:00 | Europa League | Lyon vs Union St.-Gilloise | Ambos anotan | Sí | 57% | Media | modelo | — |
+| jue 10 dic 14:00 | Europa League | Lech Poznan vs Ferencvaros | Ganador | Ferencvaros | 42% | Baja | Kalshi + casas + modelo | 39¢ |
+| jue 10 dic 14:00 | Europa League | Lech Poznan vs Ferencvaros | Doble oportunidad | Lech Poznan o Ferencvaros (no empate) | 74% | Alta | Kalshi + casas + modelo | — |
+| jue 10 dic 14:00 | Europa League | Lech Poznan vs Ferencvaros | Goles | Más de 2.5 | 56% | Media | casas + modelo | — |
+| jue 10 dic 14:00 | Europa League | Lech Poznan vs Ferencvaros | Goles (línea segura) | Más de 1.5 | 76% | Alta | modelo | — |
+| jue 10 dic 14:00 | Europa League | Lech Poznan vs Ferencvaros | Ambos anotan | Sí | 56% | Media | modelo | — |
+| jue 10 dic 14:00 | Europa League | Benfica vs OFI Crete | Ganador | Benfica | 90% | Alta | Kalshi + casas + modelo | 86¢ |
+| jue 10 dic 14:00 | Europa League | Benfica vs OFI Crete | Doble oportunidad | Benfica o empate | 97% | Alta | Kalshi + casas + modelo | — |
+| jue 10 dic 14:00 | Europa League | Benfica vs OFI Crete | Goles | Más de 2.5 | 74% | Alta | modelo | — |
+| jue 10 dic 14:00 | Europa League | Benfica vs OFI Crete | Goles (línea segura) | Más de 1.5 | 89% | Alta | modelo | — |
+| jue 10 dic 14:00 | Europa League | Benfica vs OFI Crete | Ambos anotan | No | 54% | Baja | modelo | — |
+| jue 10 dic 14:00 | Europa League | RB Salzburg vs Sparta Prague | Ganador | RB Salzburg | 50% | Baja | Kalshi + casas + modelo | 48¢ |
+| jue 10 dic 14:00 | Europa League | RB Salzburg vs Sparta Prague | Doble oportunidad | RB Salzburg o Sparta Prague (no empate) | 77% | Alta | Kalshi + casas + modelo | — |
+| jue 10 dic 14:00 | Europa League | RB Salzburg vs Sparta Prague | Goles | Más de 2.5 | 53% | Baja | modelo | — |
+| jue 10 dic 14:00 | Europa League | RB Salzburg vs Sparta Prague | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |
+| jue 10 dic 14:00 | Europa League | RB Salzburg vs Sparta Prague | Ambos anotan | Sí | 55% | Media | modelo | — |
 | jue 10 dic 18:00 | NBA | New York Knicks en Charlotte Hornets | Ganador | New York Knicks | 68% | Media | Kalshi + casas + modelo | 66¢ |
 | jue 10 dic 18:00 | NBA | New York Knicks en Charlotte Hornets | Hándicap | New York Knicks gana por más de 5.5 | 50% | Baja | casas | 52¢ |
 | jue 10 dic 18:00 | NBA | New York Knicks en Charlotte Hornets | Total de puntos | Menos de 208.5 | 52% | Baja | casas | 51¢ |
@@ -454,11 +454,11 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | jue 10 dic 18:00 | NBA | Indiana Pacers en Washington Wizards | Hándicap | Indiana Pacers gana por más de 4.5 | 50% | Baja | casas | 52¢ |
 | jue 10 dic 18:00 | NBA | Indiana Pacers en Washington Wizards | Total de puntos | Menos de 233.5 | 52% | Baja | casas | 54¢ |
 | jue 10 dic 18:00 | NBA | Indiana Pacers en Washington Wizards | Puntos (línea segura) | Más de 219.5 | 77% | Alta | casas | 77¢ |
+| jue 10 dic 18:30 | NBA | Cleveland Cavaliers en Miami Heat | Ganador | Miami Heat | 53% | Baja | Kalshi + modelo | 55¢ |
 | jue 10 dic 18:30 | NBA | New Orleans Pelicans en Brooklyn Nets | Ganador | Brooklyn Nets | 50% | Baja | Kalshi + casas + modelo | 50¢ |
 | jue 10 dic 18:30 | NBA | New Orleans Pelicans en Brooklyn Nets | Hándicap | Brooklyn Nets gana por más de 1.5 | 50% | Baja | casas | 47¢ |
 | jue 10 dic 18:30 | NBA | New Orleans Pelicans en Brooklyn Nets | Total de puntos | Menos de 232.5 | 52% | Baja | casas | 54¢ |
 | jue 10 dic 18:30 | NBA | New Orleans Pelicans en Brooklyn Nets | Puntos (línea segura) | Más de 218.5 | 77% | Alta | casas | 76¢ |
-| jue 10 dic 18:30 | NBA | Cleveland Cavaliers en Miami Heat | Ganador | Miami Heat | 53% | Baja | Kalshi + modelo | 55¢ |
 | jue 10 dic 19:00 | NBA | Portland Trail Blazers en Dallas Mavericks | Ganador | Portland Trail Blazers | 55% | Baja | Kalshi + modelo | 55¢ |
 | jue 10 dic 19:00 | NBA | Toronto Raptors en Milwaukee Bucks | Ganador | Toronto Raptors | 72% | Alta | Kalshi + casas + modelo | 71¢ |
 | jue 10 dic 19:00 | NBA | Toronto Raptors en Milwaukee Bucks | Hándicap | Toronto Raptors gana por más de 6.5 | 50% | Baja | casas | 52¢ |
