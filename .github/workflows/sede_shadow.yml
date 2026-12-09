@@ -1,0 +1,59 @@
+name: sede-shadow
+
+# Prueba EN SOMBRA de la sede (VIAJES_FUTBOL_RESEARCH.md y ALTITUD_RESEARCH.md): viaje en copas europeas y altitud en
+# Libertadores/Sudamericana. Una vez al día registra los partidos de las próximas 36 h con y sin la variable.
+# Solo escribe predictions/sede_shadow*.{csv,json}; no toca el registro ni las probabilidades publicadas.
+on:
+  schedule:
+    - cron: "41 10 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sede-shadow
+  cancel-in-progress: false
+
+jobs:
+  shadow:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Restore ESPN caches
+        uses: actions/cache/restore@v4
+        with:
+          path: |
+            data/intl
+            data/intl_venue
+          key: sede-shadow-v1-${{ github.run_id }}
+          restore-keys: |
+            sede-shadow-v1-
+            intl-espn-v2-
+      - name: Snapshot + evaluación en sombra
+        run: python -m kalshi_intl.sombra_sede
+      - name: Save caches
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: |
+            data/intl
+            data/intl_venue
+          key: sede-shadow-v1-${{ github.run_id }}
+      - name: Guardar (solo archivos de la prueba en sombra)
+        run: |
+          git config user.name  "sede-shadow-bot"
+          git config user.email "sede-shadow-bot@users.noreply.github.com"
+          git config merge.keep.driver true        # ver .gitattributes: sin conflictos entre bots
+          git add predictions/sede_shadow_scoreboard.json
+          [ -f predictions/sede_shadow.csv ] && git add predictions/sede_shadow.csv
+          git diff --cached --quiet && exit 0
+          git commit -m "sombra sede $(date -u +%FT%H:%MZ)"
+          for i in 1 2 3 4; do git pull --rebase -q && git push && exit 0; sleep $((i*15)); done
+          exit 1

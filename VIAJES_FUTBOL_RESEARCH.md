@@ -60,3 +60,16 @@ pesar más. Escrito antes de calcular ninguna variable ni ver resultados.
   confirmación), pero con solo 60 partidos en confirmación (la regla pide ≥ 100). Lo más probable es que el viaje esté
   captando la **altitud** (La Paz, Quito, Bogotá): se anota como idea nueva en `IDEAS.md`.
 
+
+## Sombra prospectiva de copas europeas — protocolo (09/12/2026, escrito antes de registrar ningún partido)
+- **Qué se registra:** una vez al día (`.github/workflows/sede_shadow.yml`, módulo `kalshi_intl/sombra_sede.py`, prueba `viaje`), para cada partido de Champions,
+  Europa League y Conference que empiece en las próximas 36 h y aún no esté en el registro:
+  - `p_base`: modelo de producción del grupo `clubes` entrenado con todos los partidos terminados;
+  - `p_viaje`: el mismo modelo + `viaje` + `husos`.
+  - Se guarda en `predictions/sede_shadow.csv` (una fila por partido, con la hora del registro). Solo vale un
+    registro hecho antes del inicio.
+- **Cómo se puntúa:** 1X2 a 90 minutos (prórroga y penales cuentan como empate), en
+  `predictions/sede_shadow_scoreboard.json`. Log loss, acierto e IC95 % de la mejora por bootstrap pareado por fecha.
+- **Regla:** se propone al dueño solo con ≥ 200 partidos, el IC95 % inferior de la mejora > 0 y el ECE sin empeorar
+  más de 0,005. Con ≥ 200 partidos y el IC superior < +0,002 se descarta (❌). Si no, se sigue registrando.
+- No cambia `intl_registry.csv`, las probabilidades publicadas ni la página.
