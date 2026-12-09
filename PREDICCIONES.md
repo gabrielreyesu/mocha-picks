@@ -1,4 +1,4 @@
-# Mocha Picks — predicciones actualizadas 9 dic 2026 12:51 (hora Chicago)
+# Mocha Picks — predicciones actualizadas 9 dic 2026 13:48 (hora Chicago)
 
 📱 **Versión para el teléfono:** https://gabrielreyesu.github.io/mocha-picks/ (tarjetas, filtros por deporte y día, buscador).
 
@@ -81,7 +81,6 @@
 ## Fútbol: ligas (Premier, La Liga, Serie A, Bundesliga, Ligue 1)
 | Fecha (hora Chicago) | Liga | Partido | Modelo: local / empate / visita | Kalshi: local / empate / visita | Goles: +1.5 / +2.5 / +3.5 | Ambos anotan | Gana por 2+: local / visita | Bajas: local / visita |
 |---|---|---|---|---|---|---|---|---|
-| mié 9 dic 13:00 | La Liga | Vallecano vs Ath Bilbao | 48% / 27% / 25% | 46% / 40% / 28% | 76% / 51% / 28% | 53% | 28% / 7% | Sin datos de bajas |
 | vie 11 dic 13:30 | Bundesliga | Hamburg vs Schalke 04 | 52% / 26% / 22% | 47% / 49% / 46% | 80% / 56% / 34% | 56% | 32% / 9% | Sin datos de bajas |
 | vie 11 dic 13:45 | Serie A | Udinese vs Frosinone | 35% / 29% / 36% | 50% / 50% / 48% | 74% / 49% / 26% | 54% | 17% / 14% | Sin datos de bajas |
 | vie 11 dic 13:45 | Ligue 1 | Auxerre vs Toulouse | 34% / 28% / 38% | 48% / 48% / 46% | 72% / 47% / 25% | 52% | 13% / 18% | Sin datos de bajas |
@@ -90,30 +89,30 @@
 | sáb 12 dic 08:00 | Serie A | Cagliari vs Venezia | 56% / 27% / 17% | 50% / 50% / 50% | 73% / 47% / 25% | 51% | 25% / 7% | Sin datos de bajas |
 | sáb 12 dic 08:30 | Bundesliga | FC Koln vs RB Leipzig | 22% / 24% / 54% | 50% / 50% / 50% | 84% / 63% / 41% | 62% | 15% / 24% | Sin datos de bajas |
 | sáb 12 dic 08:30 | Bundesliga | Dortmund vs Augsburg | 72% / 18% / 10% | 50% / 50% / 50% | 86% / 66% / 46% | 58% | 47% / 5% | Sin datos de bajas |
-| sáb 12 dic 08:30 | Bundesliga | Paderborn vs Elversberg | 30% / 27% / 43% | 50% / 50% / 50% | 83% / 61% / 39% | 61% | 15% / 25% | Sin datos de bajas |
 | sáb 12 dic 08:30 | Bundesliga | Stuttgart vs Union Berlin | 63% / 22% / 15% | 50% / 50% / 48% | 82% / 59% / 37% | 56% | 41% / 6% | Sin datos de bajas |
-| sáb 12 dic 09:00 | Premier League | Fulham vs Brentford | 39% / 27% / 34% | 50% / 50% / 50% | 78% / 54% / 31% | 54% | 25% / 12% | Sin datos de bajas |
-| sáb 12 dic 09:00 | Premier League | Liverpool vs Leeds | 52% / 26% / 21% | 50% / 49% / 50% | 77% / 52% / 30% | 53% | 25% / 11% | Sin datos de bajas |
+| sáb 12 dic 08:30 | Bundesliga | Paderborn vs Elversberg | 30% / 27% / 43% | 50% / 50% / 50% | 83% / 61% / 39% | 61% | 15% / 25% | Sin datos de bajas |
 | sáb 12 dic 09:00 | Premier League | Ipswich vs Newcastle | 27% / 24% / 49% | 50% / 50% / 50% | 78% / 54% / 32% | 53% | 9% / 32% | Sin datos de bajas |
+| sáb 12 dic 09:00 | Premier League | Liverpool vs Leeds | 52% / 26% / 21% | 50% / 49% / 50% | 77% / 52% / 30% | 53% | 25% / 11% | Sin datos de bajas |
+| sáb 12 dic 09:00 | Premier League | Fulham vs Brentford | 39% / 27% / 34% | 50% / 50% / 50% | 78% / 54% / 31% | 54% | 25% / 12% | Sin datos de bajas |
 | sáb 12 dic 09:15 | La Liga | Villarreal vs Vallecano | 61% / 22% / 17% | 61% / 42% / 43% | 79% / 55% / 32% | 52% | 40% / 4% | Sin datos de bajas |
 | sáb 12 dic 10:15 | Ligue 1 | Paris SG vs Paris FC | 62% / 24% / 14% | — / — / — | 75% / 50% / 28% | 50% | 32% / 6% | Sin datos de bajas |
 | sáb 12 dic 11:00 | Serie A | Lecce vs Sassuolo | 37% / 29% / 34% | 43% / 48% / 50% | 72% / 47% / 24% | 52% | 12% / 19% | Sin datos de bajas |
 | sáb 12 dic 11:30 | La Liga | Malaga vs Barcelona | 6% / 13% / 81% | 43% / 35% / 54% | 76% / 54% / 30% | 49% | 2% / 47% | Sin datos de bajas |
 | sáb 12 dic 11:30 | Premier League | Man City vs Chelsea | 63% / 22% / 15% | 50% / 49% / 46% | 81% / 57% / 35% | 54% | 36% / 7% | Sin datos de bajas |
 | sáb 12 dic 11:30 | Bundesliga | M'gladbach vs Ein Frankfurt | 30% / 26% / 43% | 50% / 51% / 51% | 86% / 67% / 46% | 64% | 22% / 18% | Sin datos de bajas |
-| sáb 12 dic 13:45 | Ligue 1 | Le Havre vs Le Mans | 28% / 27% / 45% | 51% / 48% / 50% | 74% / 49% / 27% | 53% | 14% / 19% | Sin datos de bajas |
-| sáb 12 dic 13:45 | Ligue 1 | Brest vs Troyes | 66% / 20% / 14% | 50% / 50% / 50% | 82% / 60% / 37% | 54% | 41% / 5% | Sin datos de bajas |
-| sáb 12 dic 13:45 | Ligue 1 | Angers vs Strasbourg | 30% / 27% / 43% | 48% / 50% / 48% | 77% / 54% / 31% | 56% | 15% / 19% | Sin datos de bajas |
 | sáb 12 dic 13:45 | Ligue 1 | Nice vs Lens | 32% / 26% / 42% | 50% / 50% / 50% | 79% / 57% / 34% | 56% | 9% / 29% | Sin datos de bajas |
+| sáb 12 dic 13:45 | Ligue 1 | Angers vs Strasbourg | 30% / 27% / 43% | 48% / 50% / 48% | 77% / 54% / 31% | 56% | 15% / 19% | Sin datos de bajas |
+| sáb 12 dic 13:45 | Ligue 1 | Brest vs Troyes | 66% / 20% / 14% | 50% / 50% / 50% | 82% / 60% / 37% | 54% | 41% / 5% | Sin datos de bajas |
+| sáb 12 dic 13:45 | Ligue 1 | Le Havre vs Le Mans | 28% / 27% / 45% | 51% / 48% / 50% | 74% / 49% / 27% | 53% | 14% / 19% | Sin datos de bajas |
 | sáb 12 dic 13:45 | Serie A | Como vs Bologna | 52% / 28% / 20% | 48% / 49% / 46% | 75% / 50% / 27% | 54% | 21% / 11% | Sin datos de bajas |
 | sáb 12 dic 14:00 | La Liga | Betis vs Santander | 69% / 18% / 12% | 55% / 43% / 50% | 83% / 62% / 39% | 54% | 46% / 3% | Sin datos de bajas |
 | dom 13 dic 05:30 | Serie A | Lazio vs Roma | 33% / 27% / 39% | 59% / 50% / 50% | 79% / 56% / 32% | 57% | 11% / 24% | Sin datos de bajas |
 | dom 13 dic 07:00 | La Liga | Ath Madrid vs Valencia | 65% / 23% / 11% | 45% / 48% / 47% | 74% / 48% / 26% | 51% | 28% / 7% | Sin datos de bajas |
-| dom 13 dic 08:00 | Premier League | Sunderland vs Nott'm Forest | 39% / 27% / 34% | 50% / 50% / 50% | 75% / 50% / 28% | 52% | 13% / 22% | Sin datos de bajas |
-| dom 13 dic 08:00 | Premier League | Brighton vs Everton | 53% / 26% / 21% | 50% / 57% / 50% | 75% / 49% / 27% | 49% | 31% / 7% | Sin datos de bajas |
-| dom 13 dic 08:00 | Premier League | Arsenal vs Bournemouth | 66% / 20% / 14% | 75% / 48% / 50% | 80% / 57% / 34% | 52% | 42% / 5% | Sin datos de bajas |
 | dom 13 dic 08:00 | Ligue 1 | Lorient vs Lille | 29% / 28% / 43% | 50% / 50% / 50% | 72% / 47% / 25% | 52% | 14% / 18% | Sin datos de bajas |
 | dom 13 dic 08:00 | Serie A | Inter vs Torino | 78% / 15% / 7% | 49% / 48% / 50% | 82% / 60% / 37% | 52% | 48% / 3% | Sin datos de bajas |
+| dom 13 dic 08:00 | Premier League | Arsenal vs Bournemouth | 66% / 20% / 14% | 75% / 48% / 50% | 80% / 57% / 34% | 52% | 42% / 5% | Sin datos de bajas |
+| dom 13 dic 08:00 | Premier League | Brighton vs Everton | 53% / 26% / 21% | 50% / 57% / 50% | 75% / 49% / 27% | 49% | 31% / 7% | Sin datos de bajas |
+| dom 13 dic 08:00 | Premier League | Sunderland vs Nott'm Forest | 39% / 27% / 34% | 50% / 50% / 50% | 75% / 50% / 28% | 52% | 13% / 22% | Sin datos de bajas |
 | dom 13 dic 08:30 | Bundesliga | Mainz vs Freiburg | 30% / 27% / 42% | 48% / 41% / 47% | 81% / 57% / 35% | 59% | 20% / 17% | Sin datos de bajas |
 | dom 13 dic 09:15 | La Liga | La Coruna vs Ath Bilbao | 38% / 29% / 33% | 49% / 59% / 49% | 75% / 51% / 28% | 55% | 18% / 13% | Sin datos de bajas |
 | dom 13 dic 10:15 | Ligue 1 | Rennes vs Monaco | 45% / 26% / 29% | 50% / 50% / 51% | 81% / 58% / 36% | 57% | 29% / 10% | Sin datos de bajas |
@@ -137,30 +136,30 @@
 | sáb 19 dic 07:00 | La Liga | Sevilla vs Santander | 46% / 28% / 26% | 42% / 43% / 44% | 76% / 52% / 29% | 55% | 24% / 10% | Sin datos de bajas |
 | sáb 19 dic 08:00 | Serie A | Sassuolo vs Parma | 41% / 29% / 30% | 50% / 50% / 52% | 74% / 49% / 26% | 54% | 18% / 13% | Sin datos de bajas |
 | sáb 19 dic 08:30 | Bundesliga | Augsburg vs Paderborn | 53% / 27% / 20% | 43% / 43% / 43% | 78% / 53% / 31% | 55% | 27% / 10% | Sin datos de bajas |
+| sáb 19 dic 08:30 | Bundesliga | Mainz vs FC Koln | 48% / 27% / 25% | 42% / 42% / 42% | 81% / 58% / 36% | 59% | 25% / 13% | Sin datos de bajas |
 | sáb 19 dic 08:30 | Bundesliga | Elversberg vs Hamburg | 53% / 23% / 24% | 46% / 45% / 43% | 86% / 66% / 45% | 60% | 41% / 7% | Sin datos de bajas |
 | sáb 19 dic 08:30 | Bundesliga | Leverkusen vs Ein Frankfurt | 62% / 21% / 17% | 41% / 40% / 38% | 87% / 69% / 49% | 61% | 44% / 6% | Sin datos de bajas |
-| sáb 19 dic 08:30 | Bundesliga | Mainz vs FC Koln | 48% / 27% / 25% | 42% / 42% / 42% | 81% / 58% / 36% | 59% | 25% / 13% | Sin datos de bajas |
 | sáb 19 dic 09:00 | Premier League | Bournemouth vs Coventry | 61% / 23% / 16% | 38% / 38% / 44% | 77% / 51% / 29% | 50% | 35% / 6% | Sin datos de bajas |
-| sáb 19 dic 09:00 | Premier League | Leeds vs Fulham | 49% / 28% / 23% | 43% / 44% / 44% | 74% / 48% / 26% | 49% | 26% / 9% | Sin datos de bajas |
 | sáb 19 dic 09:00 | Premier League | Man City vs Hull | 76% / 15% / 10% | 40% / 41% / 42% | 82% / 58% / 36% | 46% | 58% / 2% | Sin datos de bajas |
+| sáb 19 dic 09:00 | Premier League | Leeds vs Fulham | 49% / 28% / 23% | 43% / 44% / 44% | 74% / 48% / 26% | 49% | 26% / 9% | Sin datos de bajas |
 | sáb 19 dic 09:15 | La Liga | Valencia vs Espanol | 44% / 28% / 28% | 45% / 45% / 45% | 74% / 49% / 26% | 54% | 12% / 19% | Sin datos de bajas |
 | sáb 19 dic 11:00 | Serie A | Milan vs Como | 39% / 28% / 33% | 50% / 50% / 49% | 76% / 52% / 28% | 56% | 12% / 20% | Sin datos de bajas |
-| sáb 19 dic 11:30 | Premier League | Liverpool vs Tottenham | 60% / 24% / 16% | 50% / 50% / 44% | 76% / 50% / 28% | 50% | 30% / 8% | Sin datos de bajas |
 | sáb 19 dic 11:30 | La Liga | Osasuna vs Villarreal | 33% / 29% / 38% | 42% / 44% / 41% | 73% / 47% / 25% | 53% | 19% / 11% | Sin datos de bajas |
+| sáb 19 dic 11:30 | Premier League | Liverpool vs Tottenham | 60% / 24% / 16% | 50% / 50% / 44% | 76% / 50% / 28% | 50% | 30% / 8% | Sin datos de bajas |
 | sáb 19 dic 11:30 | Bundesliga | RB Leipzig vs Dortmund | 39% / 28% / 34% | 45% / 46% / 44% | 82% / 59% / 37% | 60% | 25% / 13% | Sin datos de bajas |
 | sáb 19 dic 13:45 | Serie A | Roma vs Juventus | 57% / 25% / 18% | 44% / 43% / 45% | 77% / 52% / 28% | 52% | 32% / 6% | Sin datos de bajas |
 | sáb 19 dic 14:00 | La Liga | Barcelona vs Sociedad | 83% / 12% / 5% | 66% / 34% / 35% | 86% / 67% / 45% | 54% | 52% / 2% | Sin datos de bajas |
 | dom 20 dic 05:30 | Serie A | Fiorentina vs Bologna | 27% / 27% / 46% | 34% / 60% / 36% | 73% / 48% / 25% | 53% | 10% / 22% | Sin datos de bajas |
 | dom 20 dic 07:00 | La Liga | Vallecano vs Malaga | 67% / 23% / 10% | 37% / 42% / 40% | 71% / 45% / 23% | 48% | 29% / 5% | Sin datos de bajas |
-| dom 20 dic 08:00 | Serie A | Torino vs Cagliari | 42% / 28% / 30% | 40% / 39% / 39% | 79% / 55% / 31% | 57% | 24% / 10% | Sin datos de bajas |
-| dom 20 dic 08:00 | Serie A | Venezia vs Monza | 45% / 29% / 26% | 43% / 43% / 43% | 75% / 49% / 26% | 53% | 24% / 9% | Sin datos de bajas |
 | dom 20 dic 08:00 | Premier League | Sunderland vs Crystal Palace | 47% / 28% / 25% | 43% / 25% / 29% | 75% / 49% / 27% | 51% | 22% / 12% | Sin datos de bajas |
+| dom 20 dic 08:00 | Serie A | Venezia vs Monza | 45% / 29% / 26% | 43% / 43% / 43% | 75% / 49% / 26% | 53% | 24% / 9% | Sin datos de bajas |
 | dom 20 dic 08:00 | Premier League | Nott'm Forest vs Everton | 38% / 29% / 32% | 30% / 30% / 39% | 71% / 45% / 23% | 48% | 18% / 13% | Sin datos de bajas |
+| dom 20 dic 08:00 | Serie A | Torino vs Cagliari | 42% / 28% / 30% | 40% / 39% / 39% | 79% / 55% / 31% | 57% | 24% / 10% | Sin datos de bajas |
 | dom 20 dic 08:00 | Premier League | Brighton vs Ipswich | 70% / 19% / 11% | 70% / 19% / 12% | 81% / 57% / 35% | 52% | 43% / 5% | Sin datos de bajas |
 | dom 20 dic 08:30 | Bundesliga | Freiburg vs Stuttgart | 46% / 27% / 27% | 35% / 60% / 34% | 87% / 69% / 48% | 64% | 24% / 16% | Sin datos de bajas |
 | dom 20 dic 09:15 | La Liga | Celta vs Ath Madrid | 25% / 27% / 49% | 32% / 46% / 32% | 76% / 52% / 29% | 56% | 14% / 17% | Sin datos de bajas |
-| dom 20 dic 10:30 | Bundesliga | Union Berlin vs Hoffenheim | 34% / 27% / 39% | 36% / 37% / 45% | 83% / 61% / 39% | 61% | 18% / 20% | Sin datos de bajas |
 | dom 20 dic 10:30 | Premier League | Arsenal vs Man United | 70% / 20% / 10% | 64% / 21% / 16% | 78% / 53% / 31% | 52% | 35% / 7% | Sin datos de bajas |
+| dom 20 dic 10:30 | Bundesliga | Union Berlin vs Hoffenheim | 34% / 27% / 39% | 36% / 37% / 45% | 83% / 61% / 39% | 61% | 18% / 20% | Sin datos de bajas |
 | dom 20 dic 11:00 | Serie A | Genoa vs Udinese | 45% / 28% / 27% | 38% / 40% / 42% | 78% / 55% / 31% | 57% | 15% / 17% | Sin datos de bajas |
 | dom 20 dic 11:30 | La Liga | Getafe vs Levante | 47% / 30% / 23% | 46% / 38% / 38% | 68% / 42% / 21% | 47% | 22% / 7% | Sin datos de bajas |
 | dom 20 dic 11:30 | La Liga | Alaves vs Elche | 52% / 27% / 21% | 38% / 38% / 36% | 76% / 51% / 28% | 55% | 21% / 11% | Sin datos de bajas |
@@ -173,12 +172,12 @@
 ## Fútbol: copas europeas (Champions, Europa League, Conference)
 | Fecha (hora Chicago) | Competición | Partido | Modelo: local / empate / visita | Kalshi | Casas | Goles: +1.5 / +2.5 / +3.5 | Ambos anotan | Gana por 2+: local / visita | Bajas: local / visita |
 |---|---|---|---|---|---|---|---|---|---|
-| mié 9 dic 14:00 | Champions League | LASK Linz vs Fenerbahce | 32% / 24% / 44% | 32% / 26% / 42% | 33% / 25% / 42% | 83% / 65% / 39% | 66% | 16% / 22% | Sin datos de bajas |
-| mié 9 dic 14:00 | Champions League | VfB Stuttgart vs Lille | 44% / 29% / 28% | 48% / 24% / 29% | 46% / 25% / 29% | 74% / 45% / 26% | 50% | 22% / 11% | Sin datos de bajas |
-| mié 9 dic 14:00 | Champions League | PSV Eindhoven vs Atlético Madrid | 33% / 26% / 41% | 22% / 24% / 54% | 24% / 24% / 53% | 81% / 56% / 36% | 60% | 18% / 18% | Sin datos de bajas |
-| mié 9 dic 14:00 | Champions League | Arsenal vs Real Madrid | 54% / 24% / 22% | 44% / 24% / 34% | 42% / 25% / 33% | 83% / 60% / 38% | 60% | 33% / 9% | Sin datos de bajas |
-| mié 9 dic 14:00 | Champions League | Borussia Dortmund vs Internazionale | 39% / 27% / 33% | 34% / 26% / 40% | 35% / 26% / 40% | 79% / 53% / 33% | 57% | 18% / 17% | Sin datos de bajas |
-| mié 9 dic 14:00 | Champions League | Liverpool vs FC Porto | 59% / 22% / 19% | 60% / 22% / 18% | 59% / 22% / 19% | 84% / 61% / 41% | 59% | 34% / 9% | Sin datos de bajas |
+| mié 9 dic 14:00 | Champions League | LASK Linz vs Fenerbahce | 32% / 24% / 44% | 30% / 26% / 44% | 31% / 25% / 44% | 83% / 65% / 39% | 66% | 16% / 22% | Sin datos de bajas |
+| mié 9 dic 14:00 | Champions League | VfB Stuttgart vs Lille | 44% / 29% / 28% | 48% / 24% / 28% | 48% / 25% / 27% | 74% / 45% / 26% | 50% | 22% / 11% | Sin datos de bajas |
+| mié 9 dic 14:00 | Champions League | PSV Eindhoven vs Atlético Madrid | 33% / 26% / 41% | 24% / 24% / 52% | 25% / 25% / 50% | 81% / 56% / 36% | 60% | 18% / 18% | Sin datos de bajas |
+| mié 9 dic 14:00 | Champions League | Arsenal vs Real Madrid | 54% / 24% / 22% | 44% / 24% / 32% | 42% / 25% / 33% | 83% / 60% / 38% | 60% | 33% / 9% | Sin datos de bajas |
+| mié 9 dic 14:00 | Champions League | Borussia Dortmund vs Internazionale | 39% / 27% / 33% | 32% / 26% / 42% | 32% / 25% / 42% | 79% / 53% / 33% | 57% | 18% / 17% | Sin datos de bajas |
+| mié 9 dic 14:00 | Champions League | Liverpool vs FC Porto | 59% / 22% / 19% | 57% / 24% / 18% | 57% / 24% / 20% | 84% / 61% / 41% | 59% | 34% / 9% | Sin datos de bajas |
 | mié 9 dic 14:00 | Champions League | Lens vs Bodo/Glimt | 29% / 26% / 45% | — / — / — | 40% / 25% / 35% | 82% / 56% / 37% | 59% | 12% / 27% | Sin datos de bajas |
 | jue 10 dic 09:30 | Conference League | Kairat Almaty vs Universitatea Craiova | 30% / 28% / 42% | — / — / — | 30% / 30% / 40% | 76% / 50% / 28% | 55% | 13% / 21% | Sin datos de bajas |
 | jue 10 dic 11:45 | Conference League | KuPS Kuopio vs CSKA Sofia | 40% / 29% / 30% | — / — / — | 24% / 25% / 52% | 71% / 44% / 23% | 50% | 19% / 13% | Sin datos de bajas |
@@ -187,11 +186,11 @@
 | jue 10 dic 11:45 | Conference League | F.C. København vs FC Lugano | 59% / 23% / 17% | — / — / — | 51% / 25% / 24% | 79% / 55% / 33% | 54% | 35% / 6% | Sin datos de bajas |
 | jue 10 dic 11:45 | Conference League | Lincoln Red Imps vs FC Midtjylland | 14% / 21% / 65% | 10% / 16% / 74% | — / — / — | 82% / 61% / 37% | 55% | 5% / 42% | Sin datos de bajas |
 | jue 10 dic 11:45 | Conference League | Iberia 1999 vs Red Star Belgrade | 32% / 29% / 39% | — / — / — | 16% / 21% / 63% | 71% / 44% / 23% | 50% | 13% / 18% | Sin datos de bajas |
-| jue 10 dic 11:45 | Conference League | Riga FC vs Atalanta | 23% / 25% / 52% | 17% / 22% / 61% | 18% / 22% / 60% | 79% / 54% / 33% | 56% | 8% / 31% | Sin datos de bajas |
-| jue 10 dic 11:45 | Conference League | SK Brann vs Braga | 29% / 27% / 44% | 23% / 24% / 52% | 24% / 25% / 52% | 79% / 53% / 33% | 57% | 13% / 24% | Sin datos de bajas |
-| jue 10 dic 11:45 | Conference League | SC Freiburg vs Panathinaikos | 54% / 24% / 22% | 54% / 26% / 22% | 53% / 24% / 23% | 80% / 58% / 34% | 58% | 28% / 10% | Sin datos de bajas |
+| jue 10 dic 11:45 | Conference League | Riga FC vs Atalanta | 23% / 25% / 52% | 17% / 22% / 61% | 18% / 22% / 60% | 80% / 54% / 33% | 56% | 8% / 31% | Sin datos de bajas |
+| jue 10 dic 11:45 | Conference League | SK Brann vs Braga | 29% / 27% / 44% | 22% / 24% / 52% | 24% / 25% / 52% | 79% / 53% / 33% | 57% | 13% / 24% | Sin datos de bajas |
+| jue 10 dic 11:45 | Conference League | SC Freiburg vs Panathinaikos | 54% / 24% / 22% | 54% / 24% / 22% | 53% / 24% / 23% | 80% / 58% / 34% | 58% | 28% / 10% | Sin datos de bajas |
 | jue 10 dic 11:45 | Europa League | Anderlecht vs TSG Hoffenheim | 39% / 27% / 33% | 36% / 26% / 38% | 37% / 25% / 38% | 77% / 52% / 30% | 56% | 21% / 13% | Sin datos de bajas |
-| jue 10 dic 11:45 | Europa League | Ararat-Armenia vs NEC Nijmegen | 32% / 26% / 42% | 14% / 16% / 68% | 15% / 18% / 67% | 80% / 57% / 34% | 60% | 14% / 22% | Sin datos de bajas |
+| jue 10 dic 11:45 | Europa League | Ararat-Armenia vs NEC Nijmegen | 32% / 26% / 42% | 14% / 18% / 68% | 15% / 18% / 67% | 80% / 57% / 34% | 60% | 14% / 22% | Sin datos de bajas |
 | jue 10 dic 11:45 | Europa League | Hapoel Be'er vs Juventus | 21% / 24% / 55% | — / — / — | 10% / 15% / 75% | 80% / 56% / 35% | 56% | 8% / 32% | Sin datos de bajas |
 | jue 10 dic 11:45 | Europa League | Omonia Nicosia vs Celtic | 50% / 24% / 26% | 30% / 24% / 44% | 31% / 26% / 44% | 85% / 61% / 42% | 62% | 30% / 11% | Sin datos de bajas |
 | jue 10 dic 11:45 | Europa League | Stade Rennais vs Dinamo Zagreb | 53% / 25% / 22% | 55% / 24% / 22% | 54% / 23% / 22% | 83% / 57% / 39% | 57% | 33% / 9% | Sin datos de bajas |
@@ -251,46 +250,6 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 
 | Hora (Chicago) | Competición | Partido | Mercado | Pick | Probabilidad | Confianza | Fuente | Kalshi |
 |---|---|---|---|---|---|---|---|---|
-| mié 9 dic 13:00 | La Liga | Vallecano vs Ath Bilbao | Ganador | Ath Bilbao | 40% | Baja | Kalshi + casas + modelo | 42¢ |
-| mié 9 dic 13:00 | La Liga | Vallecano vs Ath Bilbao | Doble oportunidad | Vallecano o Ath Bilbao (no empate) | 72% | Alta | Kalshi + casas + modelo | — |
-| mié 9 dic 13:00 | La Liga | Vallecano vs Ath Bilbao | Goles | Menos de 2.5 | 55% | Baja | casas + modelo | — |
-| mié 9 dic 13:00 | La Liga | Vallecano vs Ath Bilbao | Goles (línea segura) | Más de 1.5 | 76% | Alta | modelo | — |
-| mié 9 dic 13:00 | La Liga | Vallecano vs Ath Bilbao | Ambos anotan | Sí | 53% | Baja | modelo | — |
-| mié 9 dic 13:00 | Serie B | Catanzaro vs Virtus Entella | Ganador | Catanzaro | 49% | Baja | casas + modelo | — |
-| mié 9 dic 13:00 | Serie B | Catanzaro vs Virtus Entella | Doble oportunidad | Catanzaro o empate | 77% | Alta | casas + modelo | — |
-| mié 9 dic 13:00 | Serie B | Catanzaro vs Virtus Entella | Goles | Menos de 2.5 | 54% | Baja | casas + modelo | — |
-| mié 9 dic 13:00 | Serie B | Catanzaro vs Virtus Entella | Goles (línea segura) | Más de 1.5 | 75% | Alta | modelo | — |
-| mié 9 dic 13:00 | Serie B | Catanzaro vs Virtus Entella | Ambos anotan | Sí | 53% | Baja | modelo | — |
-| mié 9 dic 13:00 | Serie B | Empoli vs Sudtirol | Ganador | Empoli | 36% | Baja | casas + modelo | — |
-| mié 9 dic 13:00 | Serie B | Empoli vs Sudtirol | Doble oportunidad | Empoli o Sudtirol (no empate) | 69% | Media | casas + modelo | — |
-| mié 9 dic 13:00 | Serie B | Empoli vs Sudtirol | Goles | Menos de 2.5 | 57% | Media | casas + modelo | — |
-| mié 9 dic 13:00 | Serie B | Empoli vs Sudtirol | Goles (línea segura) | Más de 1.5 | 74% | Alta | modelo | — |
-| mié 9 dic 13:00 | Serie B | Empoli vs Sudtirol | Ambos anotan | Sí | 53% | Baja | modelo | — |
-| mié 9 dic 13:00 | Serie B | Palermo vs Cremonese | Ganador | Palermo | 58% | Media | casas + modelo | — |
-| mié 9 dic 13:00 | Serie B | Palermo vs Cremonese | Doble oportunidad | Palermo o empate | 81% | Alta | casas + modelo | — |
-| mié 9 dic 13:00 | Serie B | Palermo vs Cremonese | Goles | Más de 2.5 | 55% | Media | casas + modelo | — |
-| mié 9 dic 13:00 | Serie B | Palermo vs Cremonese | Goles (línea segura) | Más de 1.5 | 79% | Alta | modelo | — |
-| mié 9 dic 13:00 | Serie B | Palermo vs Cremonese | Ambos anotan | Sí | 56% | Media | modelo | — |
-| mié 9 dic 13:00 | Serie B | Arezzo vs Cesena | Ganador | Cesena | 41% | Baja | casas + modelo | — |
-| mié 9 dic 13:00 | Serie B | Arezzo vs Cesena | Doble oportunidad | Cesena o empate | 72% | Alta | casas + modelo | — |
-| mié 9 dic 13:00 | Serie B | Arezzo vs Cesena | Goles | Menos de 2.5 | 57% | Media | casas + modelo | — |
-| mié 9 dic 13:00 | Serie B | Arezzo vs Cesena | Goles (línea segura) | Más de 1.5 | 70% | Alta | modelo | — |
-| mié 9 dic 13:00 | Serie B | Arezzo vs Cesena | Ambos anotan | Sí | 52% | Baja | modelo | — |
-| mié 9 dic 13:45 | Championship | Lincoln City vs Stoke City | Ganador | Stoke City | 45% | Baja | casas + modelo | — |
-| mié 9 dic 13:45 | Championship | Lincoln City vs Stoke City | Doble oportunidad | Stoke City o empate | 73% | Alta | casas + modelo | — |
-| mié 9 dic 13:45 | Championship | Lincoln City vs Stoke City | Goles | Menos de 2.5 | 55% | Baja | casas + modelo | — |
-| mié 9 dic 13:45 | Championship | Lincoln City vs Stoke City | Goles (línea segura) | Más de 1.5 | 74% | Alta | modelo | — |
-| mié 9 dic 13:45 | Championship | Lincoln City vs Stoke City | Ambos anotan | Sí | 54% | Baja | modelo | — |
-| mié 9 dic 13:45 | Championship | Derby County vs Bristol City | Ganador | Bristol City | 36% | Baja | casas + modelo | — |
-| mié 9 dic 13:45 | Championship | Derby County vs Bristol City | Doble oportunidad | Derby County o Bristol City (no empate) | 70% | Media | casas + modelo | — |
-| mié 9 dic 13:45 | Championship | Derby County vs Bristol City | Goles | Menos de 2.5 | 58% | Media | casas + modelo | — |
-| mié 9 dic 13:45 | Championship | Derby County vs Bristol City | Goles (línea segura) | Más de 1.5 | 72% | Alta | modelo | — |
-| mié 9 dic 13:45 | Championship | Derby County vs Bristol City | Ambos anotan | Sí | 51% | Baja | modelo | — |
-| mié 9 dic 13:45 | Championship | Preston North End vs Portsmouth | Ganador | Portsmouth | 38% | Baja | casas + modelo | — |
-| mié 9 dic 13:45 | Championship | Preston North End vs Portsmouth | Doble oportunidad | Preston North End o Portsmouth (no empate) | 70% | Alta | casas + modelo | — |
-| mié 9 dic 13:45 | Championship | Preston North End vs Portsmouth | Goles | Menos de 2.5 | 57% | Media | casas + modelo | — |
-| mié 9 dic 13:45 | Championship | Preston North End vs Portsmouth | Goles (línea segura) | Más de 1.5 | 72% | Alta | modelo | — |
-| mié 9 dic 13:45 | Championship | Preston North End vs Portsmouth | Ambos anotan | Sí | 52% | Baja | modelo | — |
 | mié 9 dic 14:00 | Champions League | Arsenal vs Real Madrid | Ganador | Arsenal | 45% | Baja | Kalshi + casas + modelo | 44¢ |
 | mié 9 dic 14:00 | Champions League | Arsenal vs Real Madrid | Doble oportunidad | Arsenal o Real Madrid (no empate) | 77% | Alta | Kalshi + casas + modelo | — |
 | mié 9 dic 14:00 | Champions League | Arsenal vs Real Madrid | Goles | Más de 2.5 | 58% | Media | casas + modelo | — |
@@ -301,47 +260,47 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | mié 9 dic 14:00 | Champions League | Lens vs Bodo/Glimt | Goles | Más de 2.5 | 56% | Media | modelo | — |
 | mié 9 dic 14:00 | Champions League | Lens vs Bodo/Glimt | Goles (línea segura) | Más de 1.5 | 82% | Alta | modelo | — |
 | mié 9 dic 14:00 | Champions League | Lens vs Bodo/Glimt | Ambos anotan | Sí | 59% | Media | modelo | — |
-| mié 9 dic 14:00 | Champions League | Liverpool vs FC Porto | Ganador | Liverpool | 63% | Media | Kalshi + casas + modelo | 60¢ |
-| mié 9 dic 14:00 | Champions League | Liverpool vs FC Porto | Doble oportunidad | Liverpool o empate | 83% | Alta | Kalshi + casas + modelo | — |
-| mié 9 dic 14:00 | Champions League | Liverpool vs FC Porto | Goles | Más de 2.5 | 61% | Media | modelo | — |
+| mié 9 dic 14:00 | Champions League | Liverpool vs FC Porto | Ganador | Liverpool | 60% | Media | Kalshi + casas + modelo | 57¢ |
+| mié 9 dic 14:00 | Champions League | Liverpool vs FC Porto | Doble oportunidad | Liverpool o empate | 82% | Alta | Kalshi + casas + modelo | — |
+| mié 9 dic 14:00 | Champions League | Liverpool vs FC Porto | Goles | Más de 2.5 | 60% | Media | casas + modelo | — |
 | mié 9 dic 14:00 | Champions League | Liverpool vs FC Porto | Goles (línea segura) | Más de 1.5 | 84% | Alta | modelo | — |
 | mié 9 dic 14:00 | Champions League | Liverpool vs FC Porto | Ambos anotan | Sí | 59% | Media | modelo | — |
-| mié 9 dic 14:00 | LaLiga 2 | Castellón vs Eibar | Ganador | Castellón | 65% | Media | casas + modelo | — |
+| mié 9 dic 14:00 | LaLiga 2 | Castellón vs Eibar | Ganador | Castellón | 64% | Media | casas + modelo | — |
 | mié 9 dic 14:00 | LaLiga 2 | Castellón vs Eibar | Doble oportunidad | Castellón o empate | 85% | Alta | casas + modelo | — |
-| mié 9 dic 14:00 | LaLiga 2 | Castellón vs Eibar | Goles | Más de 2.5 | 57% | Media | casas + modelo | — |
+| mié 9 dic 14:00 | LaLiga 2 | Castellón vs Eibar | Goles | Más de 2.5 | 58% | Media | casas + modelo | — |
 | mié 9 dic 14:00 | LaLiga 2 | Castellón vs Eibar | Goles (línea segura) | Más de 1.5 | 76% | Alta | modelo | — |
 | mié 9 dic 14:00 | LaLiga 2 | Castellón vs Eibar | Ambos anotan | Sí | 55% | Baja | modelo | — |
-| mié 9 dic 14:00 | Champions League | PSV Eindhoven vs Atlético Madrid | Ganador | Atlético Madrid | 56% | Media | Kalshi + casas + modelo | 54¢ |
-| mié 9 dic 14:00 | Champions League | PSV Eindhoven vs Atlético Madrid | Doble oportunidad | Atlético Madrid o empate | 79% | Alta | Kalshi + casas + modelo | — |
+| mié 9 dic 14:00 | Champions League | PSV Eindhoven vs Atlético Madrid | Ganador | Atlético Madrid | 54% | Baja | Kalshi + casas + modelo | 52¢ |
+| mié 9 dic 14:00 | Champions League | PSV Eindhoven vs Atlético Madrid | Doble oportunidad | Atlético Madrid o empate | 77% | Alta | Kalshi + casas + modelo | — |
 | mié 9 dic 14:00 | Champions League | PSV Eindhoven vs Atlético Madrid | Goles | Más de 2.5 | 56% | Media | modelo | — |
 | mié 9 dic 14:00 | Champions League | PSV Eindhoven vs Atlético Madrid | Goles (línea segura) | Más de 1.5 | 81% | Alta | modelo | — |
 | mié 9 dic 14:00 | Champions League | PSV Eindhoven vs Atlético Madrid | Ambos anotan | Sí | 60% | Media | modelo | — |
-| mié 9 dic 14:00 | Champions League | VfB Stuttgart vs Lille | Ganador | VfB Stuttgart | 48% | Baja | Kalshi + casas + modelo | 48¢ |
+| mié 9 dic 14:00 | Champions League | VfB Stuttgart vs Lille | Ganador | VfB Stuttgart | 49% | Baja | Kalshi + casas + modelo | 48¢ |
 | mié 9 dic 14:00 | Champions League | VfB Stuttgart vs Lille | Doble oportunidad | VfB Stuttgart o Lille (no empate) | 76% | Alta | Kalshi + casas + modelo | — |
 | mié 9 dic 14:00 | Champions League | VfB Stuttgart vs Lille | Goles | Menos de 2.5 | 55% | Media | modelo | — |
 | mié 9 dic 14:00 | Champions League | VfB Stuttgart vs Lille | Goles (línea segura) | Más de 1.5 | 74% | Alta | modelo | — |
 | mié 9 dic 14:00 | Champions League | VfB Stuttgart vs Lille | Ambos anotan | Sí | 50% | Baja | modelo | — |
-| mié 9 dic 14:00 | Champions League | LASK Linz vs Fenerbahce | Ganador | Fenerbahce | 45% | Baja | Kalshi + casas + modelo | 42¢ |
+| mié 9 dic 14:00 | Champions League | LASK Linz vs Fenerbahce | Ganador | Fenerbahce | 48% | Baja | Kalshi + casas + modelo | 44¢ |
 | mié 9 dic 14:00 | Champions League | LASK Linz vs Fenerbahce | Doble oportunidad | LASK Linz o Fenerbahce (no empate) | 76% | Alta | Kalshi + casas + modelo | — |
 | mié 9 dic 14:00 | Champions League | LASK Linz vs Fenerbahce | Goles | Más de 2.5 | 65% | Media | modelo | — |
 | mié 9 dic 14:00 | Champions League | LASK Linz vs Fenerbahce | Goles (línea segura) | Más de 1.5 | 83% | Alta | modelo | — |
 | mié 9 dic 14:00 | Champions League | LASK Linz vs Fenerbahce | Ambos anotan | Sí | 66% | Media | modelo | — |
-| mié 9 dic 14:00 | LaLiga 2 | FC Andorra vs Mallorca | Ganador | Mallorca | 40% | Baja | casas + modelo | — |
+| mié 9 dic 14:00 | LaLiga 2 | FC Andorra vs Mallorca | Ganador | FC Andorra | 39% | Baja | casas + modelo | — |
 | mié 9 dic 14:00 | LaLiga 2 | FC Andorra vs Mallorca | Doble oportunidad | FC Andorra o Mallorca (no empate) | 71% | Alta | casas + modelo | — |
 | mié 9 dic 14:00 | LaLiga 2 | FC Andorra vs Mallorca | Goles | Menos de 2.5 | 55% | Media | casas + modelo | — |
 | mié 9 dic 14:00 | LaLiga 2 | FC Andorra vs Mallorca | Goles (línea segura) | Más de 1.5 | 73% | Alta | modelo | — |
 | mié 9 dic 14:00 | LaLiga 2 | FC Andorra vs Mallorca | Ambos anotan | Sí | 52% | Baja | modelo | — |
-| mié 9 dic 14:00 | Championship | Southampton vs Burnley | Ganador | Southampton | 64% | Media | casas + modelo | — |
-| mié 9 dic 14:00 | Championship | Southampton vs Burnley | Doble oportunidad | Southampton o empate | 84% | Alta | casas + modelo | — |
+| mié 9 dic 14:00 | Championship | Southampton vs Burnley | Ganador | Southampton | 61% | Media | casas + modelo | — |
+| mié 9 dic 14:00 | Championship | Southampton vs Burnley | Doble oportunidad | Southampton o empate | 82% | Alta | casas + modelo | — |
 | mié 9 dic 14:00 | Championship | Southampton vs Burnley | Goles | Más de 2.5 | 61% | Media | modelo | — |
 | mié 9 dic 14:00 | Championship | Southampton vs Burnley | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |
 | mié 9 dic 14:00 | Championship | Southampton vs Burnley | Ambos anotan | Sí | 51% | Baja | modelo | — |
-| mié 9 dic 14:00 | LaLiga 2 | Granada vs Tenerife | Ganador | Granada | 53% | Baja | casas + modelo | — |
-| mié 9 dic 14:00 | LaLiga 2 | Granada vs Tenerife | Doble oportunidad | Granada o empate | 80% | Alta | casas + modelo | — |
-| mié 9 dic 14:00 | LaLiga 2 | Granada vs Tenerife | Goles | Menos de 2.5 | 59% | Media | casas + modelo | — |
+| mié 9 dic 14:00 | LaLiga 2 | Granada vs Tenerife | Ganador | Granada | 48% | Baja | casas + modelo | — |
+| mié 9 dic 14:00 | LaLiga 2 | Granada vs Tenerife | Doble oportunidad | Granada o empate | 76% | Alta | casas + modelo | — |
+| mié 9 dic 14:00 | LaLiga 2 | Granada vs Tenerife | Goles | Menos de 2.5 | 61% | Media | casas + modelo | — |
 | mié 9 dic 14:00 | LaLiga 2 | Granada vs Tenerife | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
 | mié 9 dic 14:00 | LaLiga 2 | Granada vs Tenerife | Ambos anotan | Sí | 55% | Media | modelo | — |
-| mié 9 dic 14:00 | Champions League | Borussia Dortmund vs Internazionale | Ganador | Internazionale | 42% | Baja | Kalshi + casas + modelo | 40¢ |
+| mié 9 dic 14:00 | Champions League | Borussia Dortmund vs Internazionale | Ganador | Internazionale | 45% | Baja | Kalshi + casas + modelo | 42¢ |
 | mié 9 dic 14:00 | Champions League | Borussia Dortmund vs Internazionale | Doble oportunidad | Borussia Dortmund o Internazionale (no empate) | 76% | Alta | Kalshi + casas + modelo | — |
 | mié 9 dic 14:00 | Champions League | Borussia Dortmund vs Internazionale | Goles | Más de 2.5 | 53% | Baja | modelo | — |
 | mié 9 dic 14:00 | Champions League | Borussia Dortmund vs Internazionale | Goles (línea segura) | Más de 1.5 | 79% | Alta | modelo | — |
@@ -384,7 +343,7 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | jue 10 dic 11:45 | Europa League | Stade Rennais vs Dinamo Zagreb | Goles | Más de 2.5 | 59% | Media | casas + modelo | — |
 | jue 10 dic 11:45 | Europa League | Stade Rennais vs Dinamo Zagreb | Goles (línea segura) | Más de 1.5 | 83% | Alta | modelo | — |
 | jue 10 dic 11:45 | Europa League | Stade Rennais vs Dinamo Zagreb | Ambos anotan | Sí | 57% | Media | modelo | — |
-| jue 10 dic 11:45 | Europa League | Ararat-Armenia vs NEC Nijmegen | Ganador | NEC Nijmegen | 73% | Alta | Kalshi + casas + modelo | 68¢ |
+| jue 10 dic 11:45 | Europa League | Ararat-Armenia vs NEC Nijmegen | Ganador | NEC Nijmegen | 72% | Alta | Kalshi + casas + modelo | 68¢ |
 | jue 10 dic 11:45 | Europa League | Ararat-Armenia vs NEC Nijmegen | Doble oportunidad | NEC Nijmegen o empate | 88% | Alta | Kalshi + casas + modelo | — |
 | jue 10 dic 11:45 | Europa League | Ararat-Armenia vs NEC Nijmegen | Goles | Más de 2.5 | 57% | Media | modelo | — |
 | jue 10 dic 11:45 | Europa League | Ararat-Armenia vs NEC Nijmegen | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |
@@ -410,8 +369,8 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | jue 10 dic 11:45 | Conference League | KuPS Kuopio vs CSKA Sofia | Goles (línea segura) | Más de 1.5 | 71% | Alta | modelo | — |
 | jue 10 dic 11:45 | Conference League | KuPS Kuopio vs CSKA Sofia | Ambos anotan | Sí | 50% | Baja | modelo | — |
 | jue 10 dic 11:45 | Conference League | SK Brann vs Braga | Ganador | Braga | 57% | Media | Kalshi + casas + modelo | 52¢ |
-| jue 10 dic 11:45 | Conference League | SK Brann vs Braga | Doble oportunidad | Braga o empate | 79% | Alta | Kalshi + casas + modelo | — |
-| jue 10 dic 11:45 | Conference League | SK Brann vs Braga | Goles | Más de 2.5 | 56% | Media | casas + modelo | — |
+| jue 10 dic 11:45 | Conference League | SK Brann vs Braga | Doble oportunidad | Braga o empate | 80% | Alta | Kalshi + casas + modelo | — |
+| jue 10 dic 11:45 | Conference League | SK Brann vs Braga | Goles | Más de 2.5 | 59% | Media | casas + modelo | — |
 | jue 10 dic 11:45 | Conference League | SK Brann vs Braga | Goles (línea segura) | Más de 1.5 | 79% | Alta | modelo | — |
 | jue 10 dic 11:45 | Conference League | SK Brann vs Braga | Ambos anotan | Sí | 57% | Media | modelo | — |
 | jue 10 dic 11:45 | Conference League | Lincoln Red Imps vs FC Midtjylland | Ganador | FC Midtjylland | 77% | Alta | Kalshi + modelo | 74¢ |
@@ -429,7 +388,7 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | jue 10 dic 11:45 | Europa League | Anderlecht vs TSG Hoffenheim | Goles | Más de 2.5 | 52% | Baja | modelo | — |
 | jue 10 dic 11:45 | Europa League | Anderlecht vs TSG Hoffenheim | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
 | jue 10 dic 11:45 | Europa League | Anderlecht vs TSG Hoffenheim | Ambos anotan | Sí | 56% | Media | modelo | — |
-| jue 10 dic 11:45 | Conference League | SC Freiburg vs Panathinaikos | Ganador | SC Freiburg | 55% | Media | Kalshi + casas + modelo | 54¢ |
+| jue 10 dic 11:45 | Conference League | SC Freiburg vs Panathinaikos | Ganador | SC Freiburg | 56% | Media | Kalshi + casas + modelo | 54¢ |
 | jue 10 dic 11:45 | Conference League | SC Freiburg vs Panathinaikos | Doble oportunidad | SC Freiburg o empate | 79% | Alta | Kalshi + casas + modelo | — |
 | jue 10 dic 11:45 | Conference League | SC Freiburg vs Panathinaikos | Goles | Más de 2.5 | 53% | Baja | casas + modelo | — |
 | jue 10 dic 11:45 | Conference League | SC Freiburg vs Panathinaikos | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |

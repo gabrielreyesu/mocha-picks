@@ -4397,3 +4397,13 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-08,nba,401937080,Hándicap seguro,San Antonio Spurs gana por más de 1.5,0.7248,casas,1
 2026-12-08,nba,401937080,Total de puntos,Menos de 218.5,0.5223,casas,1
 2026-12-08,nba,401937080,Puntos (línea segura),Más de 204.5,0.7662,casas,0
+2026-12-09,club,401915282,Ganador,Shakhtar Donetsk,0.6442,Kalshi + casas + modelo,1
+2026-12-09,club,401915282,Doble oportunidad,Shakhtar Donetsk o empate,0.8613,Kalshi + casas + modelo,1
+2026-12-09,club,401915282,Goles,Más de 2.5,0.5288,casas + modelo,1
+2026-12-09,club,401915282,Goles (línea segura),Más de 1.5,0.7504,modelo,1
+2026-12-09,club,401915282,Ambos anotan,Sí,0.5313,modelo,0
+2026-12-09,club,401915283,Ganador,Como,0.417,Kalshi + casas + modelo,0
+2026-12-09,club,401915283,Doble oportunidad,Real Betis o Como (no empate),0.7569,Kalshi + casas + modelo,0
+2026-12-09,club,401915283,Goles,Más de 2.5,0.6204,casas + modelo,0
+2026-12-09,club,401915283,Goles (línea segura),Más de 1.5,0.8308,modelo,0
+2026-12-09,club,401915283,Ambos anotan,Sí,0.5918,modelo,0
