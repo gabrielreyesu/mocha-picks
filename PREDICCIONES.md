@@ -1,4 +1,4 @@
-# Mocha Picks — predicciones actualizadas 9 dic 2026 14:32 (hora Chicago)
+# Mocha Picks — predicciones actualizadas 9 dic 2026 14:35 (hora Chicago)
 
 📱 **Versión para el teléfono:** https://gabrielreyesu.github.io/mocha-picks/ (tarjetas, filtros por deporte y día, buscador).
 
