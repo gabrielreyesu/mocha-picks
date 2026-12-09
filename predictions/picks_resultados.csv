@@ -4407,3 +4407,8 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-09,club,401915283,Goles,Más de 2.5,0.6204,casas + modelo,0
 2026-12-09,club,401915283,Goles (línea segura),Más de 1.5,0.8308,modelo,0
 2026-12-09,club,401915283,Ambos anotan,Sí,0.5918,modelo,0
+2026-12-09,liga,401899503,Ganador,Hellas Verona,0.5584,casas + modelo,1
+2026-12-09,liga,401899503,Doble oportunidad,Hellas Verona o empate,0.802,casas + modelo,1
+2026-12-09,liga,401899503,Goles,Más de 2.5,0.5335,casas + modelo,0
+2026-12-09,liga,401899503,Goles (línea segura),Más de 1.5,0.7503,modelo,0
+2026-12-09,liga,401899503,Ambos anotan,Sí,0.5494,modelo,0
