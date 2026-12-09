@@ -2109,3 +2109,4 @@ snapshot_utc,event_id,kickoff_utc,home,away,p_base,p_lineup,lineup_gs,abs_gs,out
 2026-12-08T23:43:37.572031+00:00,401937079,2026-12-09T00:00Z,Atlanta Hawks,Boston Celtics,0.46099,0.51532,2.033,3.026,Luguentz Dort; CJ McCollum,,3,16.0
 2026-12-08T23:43:37.572031+00:00,401937080,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs,0.33728,0.25188,-5.79,-13.208,Ty Jerome; Cameron Boozer; Jerami Grant,Luke Kornet,5,166.0
 2026-12-09T00:42:49.764954+00:00,401937080,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs,0.33728,0.25199,-5.78,-13.198,Ty Jerome; Cameron Boozer; Jerami Grant,Luke Kornet,5,107.0
+2026-12-09T02:06:45.830468+00:00,401937080,2026-12-09T02:30Z,Memphis Grizzlies,San Antonio Spurs,0.33728,0.25199,-5.78,-13.198,Ty Jerome; Jerami Grant; Cameron Boozer,Luke Kornet,4,23.0
