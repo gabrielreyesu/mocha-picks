@@ -66,6 +66,9 @@ jobs:
           ODDS_BOOKS_REGIONS: ${{ vars.ODDS_BOOKS_REGIONS || 'us' }}          # más casas: us,us2,uk,eu,us_ex (1 crédito por región)
           ODDS_BOOKS_MAX_CREDITS: ${{ vars.ODDS_BOOKS_MAX_CREDITS || '2' }}   # tope por corrida (plan gratis: 500 créditos/mes)
         run: python -m kalshi_external.casas_libro
+      - name: NFL eficiencia por jugada (nflverse; descriptiva; si falla no detiene el resto)
+        continue-on-error: true
+        run: python -m kalshi_lineup.nfl_epa pagina
       - name: Guardar registro
         run: |
           git config user.name  "sports-bot"
