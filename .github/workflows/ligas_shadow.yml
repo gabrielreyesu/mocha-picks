@@ -1,0 +1,58 @@
+name: ligas-shadow
+
+# Sombras prospectivas de las 5 grandes (SOMBRA_LIGAS_RESEARCH.md): Elo por liga (LaLiga, Ligue 1, Serie A) y posesión
+# en la Bundesliga. Una vez al día, después de las predicciones diarias, registra los partidos de las próximas 36 h.
+# Solo escribe predictions/ligas_shadow*.{csv,json}; no toca el registro, los picks ni la página.
+on:
+  schedule:
+    - cron: "17 9 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ligas-shadow
+  cancel-in-progress: false
+
+jobs:
+  shadow:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Restore ESPN caches
+        uses: actions/cache/restore@v4
+        with:
+          path: |
+            data/raw
+            data/espn_stats
+          key: ligas-shadow-v1-${{ github.run_id }}
+          restore-keys: |
+            ligas-shadow-v1-
+      - name: Snapshot + evaluación en sombra
+        run: python -m kalshi_soccer.sombra_ligas
+      - name: Save caches
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: |
+            data/raw
+            data/espn_stats
+          key: ligas-shadow-v1-${{ github.run_id }}
+      - name: Guardar (solo archivos de la prueba en sombra)
+        run: |
+          git config user.name  "ligas-shadow-bot"
+          git config user.email "ligas-shadow-bot@users.noreply.github.com"
+          git config merge.keep.driver true        # ver .gitattributes: sin conflictos entre bots
+          git add predictions/ligas_shadow_scoreboard.json
+          [ -f predictions/ligas_shadow.csv ] && git add predictions/ligas_shadow.csv
+          git diff --cached --quiet && exit 0
+          git commit -m "sombra ligas $(date -u +%FT%H:%MZ)"
+          for i in 1 2 3 4; do git pull --rebase -q && git push && exit 0; sleep $((i*15)); done
+          exit 1
