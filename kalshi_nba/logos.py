@@ -60,7 +60,7 @@ def build(getter=None) -> dict:
         from kalshi_nba.data import _json as getter
     from kalshi_intl.data import GROUPS
     national = list(GROUPS["selecciones"]["target"]) + GROUPS["selecciones"]["feed"]
-    data = {"teams": {"nba": {}, "nfl": {}, "soccer": {}, "national": {}}, "comps": {}}
+    data = {"teams": {"nba": {}, "nfl": {}, "soccer": {}, "national": {}}, "comps": {}, "by_comp": {}}
     for lg, path in (("nba", "basketball/nba"), ("nfl", "football/nfl")):
         data["teams"][lg] = _teams(_get(path, "teams", getter))
         data["comps"][lg] = _league_logo(_get(path, "scoreboard", getter))
@@ -68,7 +68,10 @@ def build(getter=None) -> dict:
     clubs = list(dict.fromkeys(CLUB_CODES + list(L.get("target", {})) + L.get("feed", [])))
     for code in clubs + national:
         teams = _teams(_get(f"soccer/{code}", "teams", getter))
-        data["teams"]["national" if code in national else "soccer"].update(teams)
+        data["by_comp"][code] = teams                     # homónimos (Liverpool de Inglaterra y de Uruguay): manda la competición
+        pool = data["teams"]["national" if code in national else "soccer"]
+        for n, u in teams.items():                        # catálogo general: gana la primera liga (las grandes van primero)
+            pool.setdefault(n, u)
         data["comps"][code] = _league_logo(_get(f"soccer/{code}", "scoreboard", getter))
     data["comps"] = {k: v for k, v in data["comps"].items() if v}
     return data
@@ -87,9 +90,12 @@ class Logos:
         except (OSError, ValueError):
             return cls(None)
 
-    def team(self, sport: str, name: str) -> str | None:
+    def team(self, sport: str, name: str, code: str | None = None) -> str | None:
         pools = {"nba": ["nba"], "nfl": ["nfl"], "intl": ["national", "soccer"]}.get(sport, ["soccer", "national"])
         name = ALIASES.get(name, name)
+        comp = self.d.get("by_comp", {}).get(code or "", {})
+        if name in comp:                                  # el escudo del equipo de ESA competición
+            return comp[name]
         for p in pools:
             t = self.d.get("teams", {}).get(p, {})
             if name in t:
