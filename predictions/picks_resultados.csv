@@ -4412,3 +4412,23 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-09,liga,401899503,Goles,Más de 2.5,0.5335,casas + modelo,0
 2026-12-09,liga,401899503,Goles (línea segura),Más de 1.5,0.7503,modelo,0
 2026-12-09,liga,401899503,Ambos anotan,Sí,0.5494,modelo,0
+2026-12-09,liga,401899505,Ganador,Catanzaro,0.4853,casas + modelo,1
+2026-12-09,liga,401899505,Doble oportunidad,Catanzaro o empate,0.7704,casas + modelo,1
+2026-12-09,liga,401899505,Goles,Menos de 2.5,0.5422,casas + modelo,0
+2026-12-09,liga,401899505,Goles (línea segura),Más de 1.5,0.747,modelo,1
+2026-12-09,liga,401899505,Ambos anotan,Sí,0.5278,modelo,1
+2026-12-09,liga,401899504,Ganador,Empoli,0.3639,casas + modelo,0
+2026-12-09,liga,401899504,Doble oportunidad,Empoli o Sudtirol (no empate),0.6888,casas + modelo,1
+2026-12-09,liga,401899504,Goles,Menos de 2.5,0.5737,casas + modelo,1
+2026-12-09,liga,401899504,Goles (línea segura),Más de 1.5,0.7365,modelo,1
+2026-12-09,liga,401899504,Ambos anotan,Sí,0.53,modelo,0
+2026-12-09,liga,401899501,Ganador,Palermo,0.5802,casas + modelo,0
+2026-12-09,liga,401899501,Doble oportunidad,Palermo o empate,0.8114,casas + modelo,1
+2026-12-09,liga,401899501,Goles,Más de 2.5,0.553,casas + modelo,1
+2026-12-09,liga,401899501,Goles (línea segura),Más de 1.5,0.7856,modelo,1
+2026-12-09,liga,401899501,Ambos anotan,Sí,0.5647,modelo,1
+2026-12-09,liga,401899509,Ganador,Cesena,0.409,casas + modelo,0
+2026-12-09,liga,401899509,Doble oportunidad,Cesena o empate,0.72,casas + modelo,0
+2026-12-09,liga,401899509,Goles,Menos de 2.5,0.5686,casas + modelo,0
+2026-12-09,liga,401899509,Goles (línea segura),Más de 1.5,0.7007,modelo,1
+2026-12-09,liga,401899509,Ambos anotan,Sí,0.5246,modelo,1
