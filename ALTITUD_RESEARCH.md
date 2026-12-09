@@ -12,7 +12,9 @@ altitud directamente. Escrito antes de calcular ninguna variable ni ver resultad
 - Altitud de cada ciudad: tabla fija en `kalshi_intl/altitud.py` (metros sobre el nivel del mar, valores públicos
   redondeados; precisión ±50 m, de sobra para separar 0 m de 2.800 m). Ciudad que no está en la tabla: sin dato.
 - Ciudad de cada equipo: la ciudad donde **más veces jugó como local ANTES de ese partido** (moda acumulada, solo con
-  partidos anteriores). Sin partidos anteriores como local: sin dato.
+  partidos anteriores). Sin partidos anteriores como local: sin dato. Si la ciudad del equipo no está en la tabla se
+  toma 0 m (la tabla incluye todas las ciudades altas de las regiones estudiadas; aclaración escrita con el código,
+  antes de ejecutar).
 
 ## Variable (por partido, del local menos el visitante)
 - `altitud` = (subida del visitante − subida del local) / 1000, con subida = max(0, altitud de la sede − altitud de
