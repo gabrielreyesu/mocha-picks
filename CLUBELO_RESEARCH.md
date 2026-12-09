@@ -57,3 +57,7 @@ _Sin resultados todavía: la fuente no responde._
 Siguientes pasos: reintentar la API más adelante (puede ser una caída temporal o un bloqueo a servidores en la nube). Si
 sigue sin responder, valorar con el dueño otra fuente de Elo de clubes con histórico. No se usará la web en HTML sin
 su visto bueno.
+
+**Reintento 09/12/2026:** igual. `api.clubelo.com` sigue sin responder desde GitHub (tiempo de espera agotado), mientras
+la web `clubelo.com` responde al instante. Cinco días después ya no parece una caída temporal: lo más probable es que la
+API bloquee a los servidores en la nube. Queda en manos del dueño: usar la web pública o buscar otra fuente de Elo.
