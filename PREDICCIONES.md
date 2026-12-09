@@ -1,4 +1,4 @@
-# Mocha Picks — predicciones actualizadas 9 dic 2026 10:34 (hora Chicago)
+# Mocha Picks — predicciones actualizadas 9 dic 2026 10:52 (hora Chicago)
 
 📱 **Versión para el teléfono:** https://gabrielreyesu.github.io/mocha-picks/ (tarjetas, filtros por deporte y día, buscador).
 
@@ -173,15 +173,15 @@
 ## Fútbol: copas europeas (Champions, Europa League, Conference)
 | Fecha (hora Chicago) | Competición | Partido | Modelo: local / empate / visita | Kalshi | Casas | Goles: +1.5 / +2.5 / +3.5 | Ambos anotan | Gana por 2+: local / visita | Bajas: local / visita |
 |---|---|---|---|---|---|---|---|---|---|
-| mié 9 dic 11:45 | Champions League | Slovan Bratislava vs Shakhtar Donetsk | 25% / 27% / 47% | 18% / 23% / 58% | 19% / 24% / 57% | 75% / 49% / 27% | 53% | 10% / 25% | Sin datos de bajas |
-| mié 9 dic 11:45 | Champions League | Real Betis vs Como | 36% / 27% / 37% | 36% / 26% / 38% | 36% / 26% / 38% | 83% / 55% / 39% | 59% | 19% / 19% | Sin datos de bajas |
-| mié 9 dic 14:00 | Champions League | LASK Linz vs Fenerbahce | 32% / 24% / 44% | 32% / 24% / 42% | 33% / 25% / 42% | 83% / 65% / 39% | 66% | 16% / 22% | Sin datos de bajas |
-| mié 9 dic 14:00 | Champions League | VfB Stuttgart vs Lille | 44% / 29% / 28% | 48% / 24% / 26% | 49% / 24% / 27% | 74% / 45% / 26% | 50% | 22% / 11% | Sin datos de bajas |
-| mié 9 dic 14:00 | Champions League | PSV Eindhoven vs Atlético Madrid | 33% / 26% / 41% | 24% / 22% / 52% | 25% / 23% / 51% | 81% / 56% / 36% | 60% | 18% / 18% | Sin datos de bajas |
-| mié 9 dic 14:00 | Champions League | Arsenal vs Real Madrid | 54% / 24% / 22% | 42% / 24% / 34% | 41% / 26% / 33% | 83% / 60% / 38% | 60% | 33% / 9% | Sin datos de bajas |
-| mié 9 dic 14:00 | Champions League | Borussia Dortmund vs Internazionale | 39% / 27% / 33% | 36% / 26% / 40% | 35% / 25% / 40% | 79% / 53% / 33% | 57% | 18% / 17% | Sin datos de bajas |
-| mié 9 dic 14:00 | Champions League | Liverpool vs FC Porto | 59% / 22% / 19% | 66% / 20% / 15% | 64% / 21% / 16% | 84% / 61% / 41% | 59% | 34% / 9% | Sin datos de bajas |
-| mié 9 dic 14:00 | Champions League | Lens vs Bodo/Glimt | 29% / 26% / 45% | — / — / — | 38% / 25% / 37% | 82% / 56% / 37% | 59% | 12% / 27% | Sin datos de bajas |
+| mié 9 dic 11:45 | Champions League | Slovan Bratislava vs Shakhtar Donetsk | 25% / 27% / 47% | 16% / 24% / 58% | 17% / 24% / 60% | 75% / 49% / 27% | 53% | 10% / 25% | Sin datos de bajas |
+| mié 9 dic 11:45 | Champions League | Real Betis vs Como | 36% / 27% / 37% | 36% / 26% / 38% | 35% / 26% / 40% | 83% / 55% / 39% | 59% | 19% / 19% | Sin datos de bajas |
+| mié 9 dic 14:00 | Champions League | LASK Linz vs Fenerbahce | 32% / 24% / 44% | 34% / 26% / 42% | 33% / 25% / 42% | 83% / 65% / 39% | 66% | 16% / 22% | Sin datos de bajas |
+| mié 9 dic 14:00 | Champions League | VfB Stuttgart vs Lille | 44% / 29% / 28% | 46% / 26% / 28% | 46% / 25% / 28% | 74% / 45% / 26% | 50% | 22% / 11% | Sin datos de bajas |
+| mié 9 dic 14:00 | Champions League | PSV Eindhoven vs Atlético Madrid | 33% / 26% / 41% | 24% / 24% / 52% | 23% / 23% / 54% | 81% / 56% / 36% | 60% | 18% / 18% | Sin datos de bajas |
+| mié 9 dic 14:00 | Champions League | Arsenal vs Real Madrid | 54% / 24% / 22% | 44% / 24% / 34% | 42% / 25% / 33% | 83% / 60% / 38% | 60% | 33% / 9% | Sin datos de bajas |
+| mié 9 dic 14:00 | Champions League | Borussia Dortmund vs Internazionale | 39% / 27% / 33% | 34% / 26% / 40% | 35% / 26% / 40% | 79% / 53% / 33% | 57% | 18% / 17% | Sin datos de bajas |
+| mié 9 dic 14:00 | Champions League | Liverpool vs FC Porto | 59% / 22% / 19% | 64% / 20% / 16% | 62% / 21% / 17% | 84% / 61% / 41% | 59% | 34% / 9% | Sin datos de bajas |
+| mié 9 dic 14:00 | Champions League | Lens vs Bodo/Glimt | 29% / 26% / 45% | — / — / — | 39% / 25% / 36% | 82% / 56% / 37% | 59% | 12% / 27% | Sin datos de bajas |
 | jue 10 dic 09:30 | Conference League | Kairat Almaty vs Universitatea Craiova | 30% / 28% / 42% | — / — / — | 30% / 30% / 40% | 76% / 50% / 28% | 55% | 13% / 21% | Sin datos de bajas |
 | jue 10 dic 11:45 | Conference League | F.C. København vs FC Lugano | 59% / 23% / 17% | — / — / — | 51% / 25% / 24% | 79% / 55% / 33% | 54% | 35% / 6% | Sin datos de bajas |
 | jue 10 dic 11:45 | Conference League | Iberia 1999 vs Red Star Belgrade | 32% / 29% / 39% | — / — / — | 16% / 21% / 63% | 71% / 44% / 23% | 50% | 13% / 18% | Sin datos de bajas |
@@ -242,7 +242,7 @@ En selecciones, las columnas de goles son poco fiables: en el backtest el "más 
 
 | Fecha (hora Chicago) | Competición | Partido | Modelo: local / empate / visita | Kalshi | Casas | Goles: +1.5 / +2.5 / +3.5 | Ambos anotan | Gana por 2+: local / visita | Bajas: local / visita |
 |---|---|---|---|---|---|---|---|---|---|
-| mié 9 dic 17:00 | Amistoso | Peru vs Panama | 28% / 29% / 43% | 64% / 20% / 12% | — / — / — | 71% / 43% / 22% | 49% | 11% / 21% | Sin datos de bajas |
+| mié 9 dic 17:00 | Amistoso | Peru vs Panama | 28% / 29% / 43% | 74% / 18% / 8% | 72% / 18% / 10% | 71% / 43% / 22% | 49% | 11% / 21% | Sin datos de bajas |
 | dom 13 dic 14:30 | Amistoso | United States vs Jamaica | 66% / 22% / 13% | — / — / — | — / — / — | 78% / 53% / 31% | 48% | 42% / 4% | Sin datos de bajas |
 
 ## Resumen de picks de hoy y mañana
@@ -253,19 +253,19 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 
 | Hora (Chicago) | Competición | Partido | Mercado | Pick | Probabilidad | Confianza | Fuente | Kalshi |
 |---|---|---|---|---|---|---|---|---|
-| mié 9 dic 11:45 | Champions League | Slovan Bratislava vs Shakhtar Donetsk | Ganador | Shakhtar Donetsk | 63% | Media | Kalshi + casas + modelo | 58¢ |
-| mié 9 dic 11:45 | Champions League | Slovan Bratislava vs Shakhtar Donetsk | Doble oportunidad | Shakhtar Donetsk o empate | 84% | Alta | Kalshi + casas + modelo | — |
-| mié 9 dic 11:45 | Champions League | Slovan Bratislava vs Shakhtar Donetsk | Goles | Más de 2.5 | 57% | Media | casas + modelo | — |
+| mié 9 dic 11:45 | Champions League | Slovan Bratislava vs Shakhtar Donetsk | Ganador | Shakhtar Donetsk | 64% | Media | Kalshi + casas + modelo | 58¢ |
+| mié 9 dic 11:45 | Champions League | Slovan Bratislava vs Shakhtar Donetsk | Doble oportunidad | Shakhtar Donetsk o empate | 86% | Alta | Kalshi + casas + modelo | — |
+| mié 9 dic 11:45 | Champions League | Slovan Bratislava vs Shakhtar Donetsk | Goles | Más de 2.5 | 53% | Baja | casas + modelo | — |
 | mié 9 dic 11:45 | Champions League | Slovan Bratislava vs Shakhtar Donetsk | Goles (línea segura) | Más de 1.5 | 75% | Alta | modelo | — |
 | mié 9 dic 11:45 | Champions League | Slovan Bratislava vs Shakhtar Donetsk | Ambos anotan | Sí | 53% | Baja | modelo | — |
-| mié 9 dic 11:45 | Champions League | Real Betis vs Como | Ganador | Como | 40% | Baja | Kalshi + casas + modelo | 38¢ |
+| mié 9 dic 11:45 | Champions League | Real Betis vs Como | Ganador | Como | 42% | Baja | Kalshi + casas + modelo | 38¢ |
 | mié 9 dic 11:45 | Champions League | Real Betis vs Como | Doble oportunidad | Real Betis o Como (no empate) | 76% | Alta | Kalshi + casas + modelo | — |
-| mié 9 dic 11:45 | Champions League | Real Betis vs Como | Goles | Más de 2.5 | 55% | Baja | modelo | — |
+| mié 9 dic 11:45 | Champions League | Real Betis vs Como | Goles | Más de 2.5 | 62% | Media | casas + modelo | — |
 | mié 9 dic 11:45 | Champions League | Real Betis vs Como | Goles (línea segura) | Más de 1.5 | 83% | Alta | modelo | — |
 | mié 9 dic 11:45 | Champions League | Real Betis vs Como | Ambos anotan | Sí | 59% | Media | modelo | — |
-| mié 9 dic 12:00 | Serie B | Hellas Verona vs US Avellino | Ganador | Hellas Verona | 53% | Baja | casas + modelo | — |
-| mié 9 dic 12:00 | Serie B | Hellas Verona vs US Avellino | Doble oportunidad | Hellas Verona o empate | 79% | Alta | casas + modelo | — |
-| mié 9 dic 12:00 | Serie B | Hellas Verona vs US Avellino | Goles | Más de 2.5 | 52% | Baja | casas + modelo | — |
+| mié 9 dic 12:00 | Serie B | Hellas Verona vs US Avellino | Ganador | Hellas Verona | 56% | Media | casas + modelo | — |
+| mié 9 dic 12:00 | Serie B | Hellas Verona vs US Avellino | Doble oportunidad | Hellas Verona o empate | 80% | Alta | casas + modelo | — |
+| mié 9 dic 12:00 | Serie B | Hellas Verona vs US Avellino | Goles | Más de 2.5 | 53% | Baja | casas + modelo | — |
 | mié 9 dic 12:00 | Serie B | Hellas Verona vs US Avellino | Goles (línea segura) | Más de 1.5 | 75% | Alta | modelo | — |
 | mié 9 dic 12:00 | Serie B | Hellas Verona vs US Avellino | Ambos anotan | Sí | 55% | Baja | modelo | — |
 | mié 9 dic 13:00 | La Liga | Vallecano vs Ath Bilbao | Ganador | Ath Bilbao | 40% | Baja | Kalshi + casas + modelo | 42¢ |
@@ -273,78 +273,78 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | mié 9 dic 13:00 | La Liga | Vallecano vs Ath Bilbao | Goles | Menos de 2.5 | 55% | Baja | casas + modelo | — |
 | mié 9 dic 13:00 | La Liga | Vallecano vs Ath Bilbao | Goles (línea segura) | Más de 1.5 | 76% | Alta | modelo | — |
 | mié 9 dic 13:00 | La Liga | Vallecano vs Ath Bilbao | Ambos anotan | Sí | 53% | Baja | modelo | — |
-| mié 9 dic 13:00 | Serie B | Palermo vs Cremonese | Ganador | Palermo | 55% | Media | casas + modelo | — |
-| mié 9 dic 13:00 | Serie B | Palermo vs Cremonese | Doble oportunidad | Palermo o empate | 79% | Alta | casas + modelo | — |
+| mié 9 dic 13:00 | Serie B | Palermo vs Cremonese | Ganador | Palermo | 60% | Media | casas + modelo | — |
+| mié 9 dic 13:00 | Serie B | Palermo vs Cremonese | Doble oportunidad | Palermo o empate | 82% | Alta | casas + modelo | — |
 | mié 9 dic 13:00 | Serie B | Palermo vs Cremonese | Goles | Más de 2.5 | 55% | Media | casas + modelo | — |
 | mié 9 dic 13:00 | Serie B | Palermo vs Cremonese | Goles (línea segura) | Más de 1.5 | 79% | Alta | modelo | — |
 | mié 9 dic 13:00 | Serie B | Palermo vs Cremonese | Ambos anotan | Sí | 56% | Media | modelo | — |
-| mié 9 dic 13:00 | Serie B | Empoli vs Sudtirol | Ganador | Empoli | 38% | Baja | casas + modelo | — |
-| mié 9 dic 13:00 | Serie B | Empoli vs Sudtirol | Doble oportunidad | Empoli o Sudtirol (no empate) | 70% | Media | casas + modelo | — |
+| mié 9 dic 13:00 | Serie B | Empoli vs Sudtirol | Ganador | Empoli | 37% | Baja | casas + modelo | — |
+| mié 9 dic 13:00 | Serie B | Empoli vs Sudtirol | Doble oportunidad | Empoli o Sudtirol (no empate) | 69% | Media | casas + modelo | — |
 | mié 9 dic 13:00 | Serie B | Empoli vs Sudtirol | Goles | Menos de 2.5 | 56% | Media | casas + modelo | — |
 | mié 9 dic 13:00 | Serie B | Empoli vs Sudtirol | Goles (línea segura) | Más de 1.5 | 74% | Alta | modelo | — |
 | mié 9 dic 13:00 | Serie B | Empoli vs Sudtirol | Ambos anotan | Sí | 53% | Baja | modelo | — |
-| mié 9 dic 13:00 | Serie B | Catanzaro vs Virtus Entella | Ganador | Catanzaro | 48% | Baja | casas + modelo | — |
-| mié 9 dic 13:00 | Serie B | Catanzaro vs Virtus Entella | Doble oportunidad | Catanzaro o empate | 76% | Alta | casas + modelo | — |
+| mié 9 dic 13:00 | Serie B | Catanzaro vs Virtus Entella | Ganador | Catanzaro | 49% | Baja | casas + modelo | — |
+| mié 9 dic 13:00 | Serie B | Catanzaro vs Virtus Entella | Doble oportunidad | Catanzaro o empate | 77% | Alta | casas + modelo | — |
 | mié 9 dic 13:00 | Serie B | Catanzaro vs Virtus Entella | Goles | Menos de 2.5 | 54% | Baja | casas + modelo | — |
 | mié 9 dic 13:00 | Serie B | Catanzaro vs Virtus Entella | Goles (línea segura) | Más de 1.5 | 75% | Alta | modelo | — |
 | mié 9 dic 13:00 | Serie B | Catanzaro vs Virtus Entella | Ambos anotan | Sí | 53% | Baja | modelo | — |
 | mié 9 dic 13:00 | Serie B | Arezzo vs Cesena | Ganador | Cesena | 40% | Baja | casas + modelo | — |
 | mié 9 dic 13:00 | Serie B | Arezzo vs Cesena | Doble oportunidad | Cesena o empate | 70% | Alta | casas + modelo | — |
-| mié 9 dic 13:00 | Serie B | Arezzo vs Cesena | Goles | Menos de 2.5 | 56% | Media | casas + modelo | — |
+| mié 9 dic 13:00 | Serie B | Arezzo vs Cesena | Goles | Menos de 2.5 | 57% | Media | casas + modelo | — |
 | mié 9 dic 13:00 | Serie B | Arezzo vs Cesena | Goles (línea segura) | Más de 1.5 | 70% | Alta | modelo | — |
 | mié 9 dic 13:00 | Serie B | Arezzo vs Cesena | Ambos anotan | Sí | 52% | Baja | modelo | — |
-| mié 9 dic 13:45 | Championship | Lincoln City vs Stoke City | Ganador | Stoke City | 43% | Baja | casas + modelo | — |
+| mié 9 dic 13:45 | Championship | Lincoln City vs Stoke City | Ganador | Stoke City | 44% | Baja | casas + modelo | — |
 | mié 9 dic 13:45 | Championship | Lincoln City vs Stoke City | Doble oportunidad | Lincoln City o Stoke City (no empate) | 72% | Alta | casas + modelo | — |
-| mié 9 dic 13:45 | Championship | Lincoln City vs Stoke City | Goles | Menos de 2.5 | 54% | Baja | casas + modelo | — |
+| mié 9 dic 13:45 | Championship | Lincoln City vs Stoke City | Goles | Menos de 2.5 | 55% | Baja | casas + modelo | — |
 | mié 9 dic 13:45 | Championship | Lincoln City vs Stoke City | Goles (línea segura) | Más de 1.5 | 74% | Alta | modelo | — |
 | mié 9 dic 13:45 | Championship | Lincoln City vs Stoke City | Ambos anotan | Sí | 54% | Baja | modelo | — |
-| mié 9 dic 13:45 | Championship | Derby County vs Bristol City | Ganador | Derby County | 36% | Baja | casas + modelo | — |
-| mié 9 dic 13:45 | Championship | Derby County vs Bristol City | Doble oportunidad | Derby County o Bristol City (no empate) | 71% | Alta | casas + modelo | — |
-| mié 9 dic 13:45 | Championship | Derby County vs Bristol City | Goles | Menos de 2.5 | 52% | Baja | casas + modelo | — |
+| mié 9 dic 13:45 | Championship | Derby County vs Bristol City | Ganador | Bristol City | 36% | Baja | casas + modelo | — |
+| mié 9 dic 13:45 | Championship | Derby County vs Bristol City | Doble oportunidad | Derby County o Bristol City (no empate) | 70% | Media | casas + modelo | — |
+| mié 9 dic 13:45 | Championship | Derby County vs Bristol City | Goles | Menos de 2.5 | 58% | Media | casas + modelo | — |
 | mié 9 dic 13:45 | Championship | Derby County vs Bristol City | Goles (línea segura) | Más de 1.5 | 72% | Alta | modelo | — |
 | mié 9 dic 13:45 | Championship | Derby County vs Bristol City | Ambos anotan | Sí | 51% | Baja | modelo | — |
-| mié 9 dic 13:45 | Championship | Preston North End vs Portsmouth | Ganador | Portsmouth | 40% | Baja | casas + modelo | — |
-| mié 9 dic 13:45 | Championship | Preston North End vs Portsmouth | Doble oportunidad | Preston North End o Portsmouth (no empate) | 71% | Alta | casas + modelo | — |
-| mié 9 dic 13:45 | Championship | Preston North End vs Portsmouth | Goles | Menos de 2.5 | 55% | Media | casas + modelo | — |
+| mié 9 dic 13:45 | Championship | Preston North End vs Portsmouth | Ganador | Portsmouth | 38% | Baja | casas + modelo | — |
+| mié 9 dic 13:45 | Championship | Preston North End vs Portsmouth | Doble oportunidad | Preston North End o Portsmouth (no empate) | 70% | Alta | casas + modelo | — |
+| mié 9 dic 13:45 | Championship | Preston North End vs Portsmouth | Goles | Menos de 2.5 | 57% | Media | casas + modelo | — |
 | mié 9 dic 13:45 | Championship | Preston North End vs Portsmouth | Goles (línea segura) | Más de 1.5 | 72% | Alta | modelo | — |
 | mié 9 dic 13:45 | Championship | Preston North End vs Portsmouth | Ambos anotan | Sí | 52% | Baja | modelo | — |
-| mié 9 dic 14:00 | Champions League | VfB Stuttgart vs Lille | Ganador | VfB Stuttgart | 50% | Baja | Kalshi + casas + modelo | 48¢ |
-| mié 9 dic 14:00 | Champions League | VfB Stuttgart vs Lille | Doble oportunidad | VfB Stuttgart o Lille (no empate) | 76% | Alta | Kalshi + casas + modelo | — |
+| mié 9 dic 14:00 | Champions League | VfB Stuttgart vs Lille | Ganador | VfB Stuttgart | 47% | Baja | Kalshi + casas + modelo | 46¢ |
+| mié 9 dic 14:00 | Champions League | VfB Stuttgart vs Lille | Doble oportunidad | VfB Stuttgart o Lille (no empate) | 75% | Alta | Kalshi + casas + modelo | — |
 | mié 9 dic 14:00 | Champions League | VfB Stuttgart vs Lille | Goles | Menos de 2.5 | 55% | Media | modelo | — |
 | mié 9 dic 14:00 | Champions League | VfB Stuttgart vs Lille | Goles (línea segura) | Más de 1.5 | 74% | Alta | modelo | — |
 | mié 9 dic 14:00 | Champions League | VfB Stuttgart vs Lille | Ambos anotan | Sí | 50% | Baja | modelo | — |
-| mié 9 dic 14:00 | Champions League | LASK Linz vs Fenerbahce | Ganador | Fenerbahce | 46% | Baja | Kalshi + casas + modelo | 42¢ |
-| mié 9 dic 14:00 | Champions League | LASK Linz vs Fenerbahce | Doble oportunidad | LASK Linz o Fenerbahce (no empate) | 77% | Alta | Kalshi + casas + modelo | — |
+| mié 9 dic 14:00 | Champions League | LASK Linz vs Fenerbahce | Ganador | Fenerbahce | 45% | Baja | Kalshi + casas + modelo | 42¢ |
+| mié 9 dic 14:00 | Champions League | LASK Linz vs Fenerbahce | Doble oportunidad | LASK Linz o Fenerbahce (no empate) | 76% | Alta | Kalshi + casas + modelo | — |
 | mié 9 dic 14:00 | Champions League | LASK Linz vs Fenerbahce | Goles | Más de 2.5 | 65% | Media | modelo | — |
 | mié 9 dic 14:00 | Champions League | LASK Linz vs Fenerbahce | Goles (línea segura) | Más de 1.5 | 83% | Alta | modelo | — |
 | mié 9 dic 14:00 | Champions League | LASK Linz vs Fenerbahce | Ambos anotan | Sí | 66% | Media | modelo | — |
-| mié 9 dic 14:00 | Championship | Southampton vs Burnley | Ganador | Southampton | 65% | Media | casas + modelo | — |
-| mié 9 dic 14:00 | Championship | Southampton vs Burnley | Doble oportunidad | Southampton o empate | 84% | Alta | casas + modelo | — |
+| mié 9 dic 14:00 | Championship | Southampton vs Burnley | Ganador | Southampton | 63% | Media | casas + modelo | — |
+| mié 9 dic 14:00 | Championship | Southampton vs Burnley | Doble oportunidad | Southampton o empate | 83% | Alta | casas + modelo | — |
 | mié 9 dic 14:00 | Championship | Southampton vs Burnley | Goles | Más de 2.5 | 61% | Media | modelo | — |
 | mié 9 dic 14:00 | Championship | Southampton vs Burnley | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |
 | mié 9 dic 14:00 | Championship | Southampton vs Burnley | Ambos anotan | Sí | 51% | Baja | modelo | — |
-| mié 9 dic 14:00 | LaLiga 2 | Castellón vs Eibar | Ganador | Castellón | 66% | Media | casas + modelo | — |
-| mié 9 dic 14:00 | LaLiga 2 | Castellón vs Eibar | Doble oportunidad | Castellón o empate | 86% | Alta | casas + modelo | — |
-| mié 9 dic 14:00 | LaLiga 2 | Castellón vs Eibar | Goles | Más de 2.5 | 59% | Media | casas + modelo | — |
+| mié 9 dic 14:00 | LaLiga 2 | Castellón vs Eibar | Ganador | Castellón | 65% | Media | casas + modelo | — |
+| mié 9 dic 14:00 | LaLiga 2 | Castellón vs Eibar | Doble oportunidad | Castellón o empate | 85% | Alta | casas + modelo | — |
+| mié 9 dic 14:00 | LaLiga 2 | Castellón vs Eibar | Goles | Más de 2.5 | 57% | Media | casas + modelo | — |
 | mié 9 dic 14:00 | LaLiga 2 | Castellón vs Eibar | Goles (línea segura) | Más de 1.5 | 76% | Alta | modelo | — |
 | mié 9 dic 14:00 | LaLiga 2 | Castellón vs Eibar | Ambos anotan | Sí | 55% | Baja | modelo | — |
 | mié 9 dic 14:00 | LaLiga 2 | FC Andorra vs Mallorca | Ganador | Mallorca | 40% | Baja | casas + modelo | — |
 | mié 9 dic 14:00 | LaLiga 2 | FC Andorra vs Mallorca | Doble oportunidad | FC Andorra o Mallorca (no empate) | 71% | Alta | casas + modelo | — |
-| mié 9 dic 14:00 | LaLiga 2 | FC Andorra vs Mallorca | Goles | Menos de 2.5 | 55% | Baja | casas + modelo | — |
+| mié 9 dic 14:00 | LaLiga 2 | FC Andorra vs Mallorca | Goles | Menos de 2.5 | 55% | Media | casas + modelo | — |
 | mié 9 dic 14:00 | LaLiga 2 | FC Andorra vs Mallorca | Goles (línea segura) | Más de 1.5 | 73% | Alta | modelo | — |
 | mié 9 dic 14:00 | LaLiga 2 | FC Andorra vs Mallorca | Ambos anotan | Sí | 52% | Baja | modelo | — |
-| mié 9 dic 14:00 | LaLiga 2 | Granada vs Tenerife | Ganador | Granada | 51% | Baja | casas + modelo | — |
-| mié 9 dic 14:00 | LaLiga 2 | Granada vs Tenerife | Doble oportunidad | Granada o empate | 79% | Alta | casas + modelo | — |
+| mié 9 dic 14:00 | LaLiga 2 | Granada vs Tenerife | Ganador | Granada | 53% | Baja | casas + modelo | — |
+| mié 9 dic 14:00 | LaLiga 2 | Granada vs Tenerife | Doble oportunidad | Granada o empate | 80% | Alta | casas + modelo | — |
 | mié 9 dic 14:00 | LaLiga 2 | Granada vs Tenerife | Goles | Menos de 2.5 | 59% | Media | casas + modelo | — |
 | mié 9 dic 14:00 | LaLiga 2 | Granada vs Tenerife | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
 | mié 9 dic 14:00 | LaLiga 2 | Granada vs Tenerife | Ambos anotan | Sí | 55% | Media | modelo | — |
-| mié 9 dic 14:00 | Champions League | Lens vs Bodo/Glimt | Ganador | Bodo/Glimt | 42% | Baja | casas + modelo | — |
+| mié 9 dic 14:00 | Champions League | Lens vs Bodo/Glimt | Ganador | Bodo/Glimt | 41% | Baja | casas + modelo | — |
 | mié 9 dic 14:00 | Champions League | Lens vs Bodo/Glimt | Doble oportunidad | Lens o Bodo/Glimt (no empate) | 76% | Alta | casas + modelo | — |
 | mié 9 dic 14:00 | Champions League | Lens vs Bodo/Glimt | Goles | Más de 2.5 | 56% | Media | modelo | — |
 | mié 9 dic 14:00 | Champions League | Lens vs Bodo/Glimt | Goles (línea segura) | Más de 1.5 | 82% | Alta | modelo | — |
 | mié 9 dic 14:00 | Champions League | Lens vs Bodo/Glimt | Ambos anotan | Sí | 59% | Media | modelo | — |
-| mié 9 dic 14:00 | Champions League | Liverpool vs FC Porto | Ganador | Liverpool | 68% | Media | Kalshi + casas + modelo | 66¢ |
-| mié 9 dic 14:00 | Champions League | Liverpool vs FC Porto | Doble oportunidad | Liverpool o empate | 86% | Alta | Kalshi + casas + modelo | — |
+| mié 9 dic 14:00 | Champions League | Liverpool vs FC Porto | Ganador | Liverpool | 66% | Media | Kalshi + casas + modelo | 64¢ |
+| mié 9 dic 14:00 | Champions League | Liverpool vs FC Porto | Doble oportunidad | Liverpool o empate | 85% | Alta | Kalshi + casas + modelo | — |
 | mié 9 dic 14:00 | Champions League | Liverpool vs FC Porto | Goles | Más de 2.5 | 61% | Media | modelo | — |
 | mié 9 dic 14:00 | Champions League | Liverpool vs FC Porto | Goles (línea segura) | Más de 1.5 | 84% | Alta | modelo | — |
 | mié 9 dic 14:00 | Champions League | Liverpool vs FC Porto | Ambos anotan | Sí | 59% | Media | modelo | — |
@@ -353,26 +353,27 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | mié 9 dic 14:00 | Champions League | Borussia Dortmund vs Internazionale | Goles | Más de 2.5 | 53% | Baja | modelo | — |
 | mié 9 dic 14:00 | Champions League | Borussia Dortmund vs Internazionale | Goles (línea segura) | Más de 1.5 | 79% | Alta | modelo | — |
 | mié 9 dic 14:00 | Champions League | Borussia Dortmund vs Internazionale | Ambos anotan | Sí | 57% | Media | modelo | — |
-| mié 9 dic 14:00 | Champions League | PSV Eindhoven vs Atlético Madrid | Ganador | Atlético Madrid | 55% | Media | Kalshi + casas + modelo | 52¢ |
-| mié 9 dic 14:00 | Champions League | PSV Eindhoven vs Atlético Madrid | Doble oportunidad | PSV Eindhoven o Atlético Madrid (no empate) | 79% | Alta | Kalshi + casas + modelo | — |
+| mié 9 dic 14:00 | Champions League | PSV Eindhoven vs Atlético Madrid | Ganador | Atlético Madrid | 56% | Media | Kalshi + casas + modelo | 52¢ |
+| mié 9 dic 14:00 | Champions League | PSV Eindhoven vs Atlético Madrid | Doble oportunidad | Atlético Madrid o empate | 78% | Alta | Kalshi + casas + modelo | — |
 | mié 9 dic 14:00 | Champions League | PSV Eindhoven vs Atlético Madrid | Goles | Más de 2.5 | 56% | Media | modelo | — |
 | mié 9 dic 14:00 | Champions League | PSV Eindhoven vs Atlético Madrid | Goles (línea segura) | Más de 1.5 | 81% | Alta | modelo | — |
 | mié 9 dic 14:00 | Champions League | PSV Eindhoven vs Atlético Madrid | Ambos anotan | Sí | 60% | Media | modelo | — |
-| mié 9 dic 14:00 | Champions League | Arsenal vs Real Madrid | Ganador | Arsenal | 44% | Baja | Kalshi + casas + modelo | 42¢ |
-| mié 9 dic 14:00 | Champions League | Arsenal vs Real Madrid | Doble oportunidad | Arsenal o Real Madrid (no empate) | 76% | Alta | Kalshi + casas + modelo | — |
-| mié 9 dic 14:00 | Champions League | Arsenal vs Real Madrid | Goles | Más de 2.5 | 54% | Baja | casas + modelo | — |
+| mié 9 dic 14:00 | Champions League | Arsenal vs Real Madrid | Ganador | Arsenal | 45% | Baja | Kalshi + casas + modelo | 44¢ |
+| mié 9 dic 14:00 | Champions League | Arsenal vs Real Madrid | Doble oportunidad | Arsenal o Real Madrid (no empate) | 77% | Alta | Kalshi + casas + modelo | — |
+| mié 9 dic 14:00 | Champions League | Arsenal vs Real Madrid | Goles | Más de 2.5 | 58% | Media | casas + modelo | — |
 | mié 9 dic 14:00 | Champions League | Arsenal vs Real Madrid | Goles (línea segura) | Más de 1.5 | 83% | Alta | modelo | — |
 | mié 9 dic 14:00 | Champions League | Arsenal vs Real Madrid | Ambos anotan | Sí | 60% | Media | modelo | — |
-| mié 9 dic 17:00 | Amistoso | Peru vs Panama | Ganador | Peru | 67% | Media | Kalshi + modelo | 64¢ |
-| mié 9 dic 17:00 | Amistoso | Peru vs Panama | Doble oportunidad | Peru o empate | 88% | Alta | Kalshi + modelo | — |
-| jue 10 dic 06:30 | Liga Saudí | Abha vs Al Riyadh | Ganador | Abha | 40% | Baja | casas + modelo | — |
+| mié 9 dic 17:00 | Amistoso | Peru vs Panama | Ganador | Peru | 73% | Alta | Kalshi + casas + modelo | 74¢ |
+| mié 9 dic 17:00 | Amistoso | Peru vs Panama | Doble oportunidad | Peru o empate | 90% | Alta | Kalshi + casas + modelo | — |
+| mié 9 dic 17:00 | Amistoso | Peru vs Panama | Goles | Más de 2.5 | 56% | Media | casas + modelo | — |
+| jue 10 dic 06:30 | Liga Saudí | Abha vs Al Riyadh | Ganador | Abha | 41% | Baja | casas + modelo | — |
 | jue 10 dic 06:30 | Liga Saudí | Abha vs Al Riyadh | Doble oportunidad | Abha o Al Riyadh (no empate) | 74% | Alta | casas + modelo | — |
 | jue 10 dic 06:30 | Liga Saudí | Abha vs Al Riyadh | Goles | Más de 2.5 | 53% | Baja | casas + modelo | — |
 | jue 10 dic 06:30 | Liga Saudí | Abha vs Al Riyadh | Goles (línea segura) | Más de 1.5 | 72% | Alta | modelo | — |
 | jue 10 dic 06:30 | Liga Saudí | Abha vs Al Riyadh | Ambos anotan | Sí | 52% | Baja | modelo | — |
 | jue 10 dic 08:45 | Liga Saudí | Al Faisaly vs Al Khaleej | Ganador | Al Faisaly | 37% | Baja | casas + modelo | — |
-| jue 10 dic 08:45 | Liga Saudí | Al Faisaly vs Al Khaleej | Doble oportunidad | Al Faisaly o Al Khaleej (no empate) | 73% | Alta | casas + modelo | — |
-| jue 10 dic 08:45 | Liga Saudí | Al Faisaly vs Al Khaleej | Goles | Más de 2.5 | 54% | Baja | casas + modelo | — |
+| jue 10 dic 08:45 | Liga Saudí | Al Faisaly vs Al Khaleej | Doble oportunidad | Al Faisaly o Al Khaleej (no empate) | 74% | Alta | casas + modelo | — |
+| jue 10 dic 08:45 | Liga Saudí | Al Faisaly vs Al Khaleej | Goles | Más de 2.5 | 56% | Media | casas + modelo | — |
 | jue 10 dic 08:45 | Liga Saudí | Al Faisaly vs Al Khaleej | Goles (línea segura) | Más de 1.5 | 78% | Alta | modelo | — |
 | jue 10 dic 08:45 | Liga Saudí | Al Faisaly vs Al Khaleej | Ambos anotan | Sí | 54% | Baja | modelo | — |
 | jue 10 dic 09:30 | Conference League | Kairat Almaty vs Universitatea Craiova | Ganador | Universitatea Craiova | 44% | Baja | casas + modelo | — |
