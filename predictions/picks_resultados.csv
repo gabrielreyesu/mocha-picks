@@ -4520,3 +4520,183 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-10,club,401915737,Goles,Menos de 2.5,0.5506,casas + modelo,0
 2026-12-10,club,401915737,Goles (línea segura),Más de 1.5,0.756,modelo,1
 2026-12-10,club,401915737,Ambos anotan,Sí,0.5482,modelo,0
+2026-12-10,liga,401900856,Ganador,Al Diriyah,0.5266,casas + modelo,0
+2026-12-10,liga,401900856,Doble oportunidad,Al Diriyah o empate,0.774,casas + modelo,1
+2026-12-10,liga,401900856,Goles,Más de 2.5,0.5142,casas + modelo,0
+2026-12-10,liga,401900856,Goles (línea segura),Más de 1.5,0.7406,modelo,1
+2026-12-10,liga,401900856,Ambos anotan,Sí,0.5152,modelo,1
+2026-12-10,club,401915800,Ganador,F.C. København,0.5935,casas + modelo,0
+2026-12-10,club,401915800,Doble oportunidad,F.C. København o empate,0.8154,casas + modelo,1
+2026-12-10,club,401915800,Goles,Más de 2.5,0.5457,casas + modelo,0
+2026-12-10,club,401915800,Goles (línea segura),Más de 1.5,0.793,modelo,1
+2026-12-10,club,401915800,Ambos anotan,Sí,0.5366,modelo,1
+2026-12-10,club,401915496,Ganador,Crystal Palace,0.5753,Kalshi + casas + modelo,0
+2026-12-10,club,401915496,Doble oportunidad,Crystal Palace o empate,0.7973,Kalshi + casas + modelo,1
+2026-12-10,club,401915496,Goles,Más de 2.5,0.5935,casas + modelo,1
+2026-12-10,club,401915496,Goles (línea segura),Más de 1.5,0.7733,modelo,1
+2026-12-10,club,401915496,Ambos anotan,Sí,0.5419,modelo,1
+2026-12-10,club,401915494,Ganador,AZ Alkmaar,0.698,Kalshi + casas + modelo,1
+2026-12-10,club,401915494,Doble oportunidad,AZ Alkmaar o empate,0.8658,Kalshi + casas + modelo,1
+2026-12-10,club,401915494,Goles,Más de 2.5,0.588,modelo,0
+2026-12-10,club,401915494,Goles (línea segura),Más de 1.5,0.8289,modelo,0
+2026-12-10,club,401915494,Ambos anotan,Sí,0.5712,modelo,0
+2026-12-10,club,401915495,Ganador,Marseille,0.3948,Kalshi + casas + modelo,0
+2026-12-10,club,401915495,Doble oportunidad,Marseille o Celta Vigo (no empate),0.7279,Kalshi + casas + modelo,0
+2026-12-10,club,401915495,Goles,Menos de 2.5,0.5229,casas + modelo,1
+2026-12-10,club,401915495,Goles (línea segura),Más de 1.5,0.7538,modelo,1
+2026-12-10,club,401915495,Ambos anotan,Sí,0.5371,modelo,1
+2026-12-10,club,401915497,Ganador,Stade Rennais,0.5732,Kalshi + casas + modelo,1
+2026-12-10,club,401915497,Doble oportunidad,Stade Rennais o Dinamo Zagreb (no empate),0.7907,Kalshi + casas + modelo,1
+2026-12-10,club,401915497,Goles,Más de 2.5,0.5658,modelo,1
+2026-12-10,club,401915497,Goles (línea segura),Más de 1.5,0.831,modelo,1
+2026-12-10,club,401915497,Ambos anotan,Sí,0.5732,modelo,1
+2026-12-10,club,401915499,Ganador,Juventus,0.807,casas + modelo,1
+2026-12-10,club,401915499,Doble oportunidad,Juventus o empate,0.929,casas + modelo,1
+2026-12-10,club,401915499,Goles,Más de 2.5,0.5573,modelo,1
+2026-12-10,club,401915499,Goles (línea segura),Más de 1.5,0.8037,modelo,1
+2026-12-10,club,401915499,Ambos anotan,Sí,0.56,modelo,1
+2026-12-10,club,401915798,Ganador,FC Midtjylland,0.7849,Kalshi + modelo,1
+2026-12-10,club,401915798,Doble oportunidad,FC Midtjylland o empate,0.9271,Kalshi + modelo,1
+2026-12-10,club,401915798,Goles,Más de 2.5,0.609,modelo,1
+2026-12-10,club,401915798,Goles (línea segura),Más de 1.5,0.8204,modelo,1
+2026-12-10,club,401915798,Ambos anotan,Sí,0.5502,modelo,0
+2026-12-10,club,401915498,Ganador,Celtic,0.4349,Kalshi + casas + modelo,1
+2026-12-10,club,401915498,Doble oportunidad,Omonia Nicosia o Celtic (no empate),0.7602,Kalshi + casas + modelo,1
+2026-12-10,club,401915498,Goles,Más de 2.5,0.6091,casas + modelo,1
+2026-12-10,club,401915498,Goles (línea segura),Más de 1.5,0.8502,modelo,1
+2026-12-10,club,401915498,Ambos anotan,Sí,0.6172,modelo,1
+2026-12-10,club,401915733,Ganador,SC Freiburg,0.6162,Kalshi + casas + modelo,1
+2026-12-10,club,401915733,Doble oportunidad,SC Freiburg o empate,0.8274,Kalshi + casas + modelo,1
+2026-12-10,club,401915733,Goles,Más de 2.5,0.5738,casas + modelo,1
+2026-12-10,club,401915733,Goles (línea segura),Más de 1.5,0.7999,modelo,1
+2026-12-10,club,401915733,Ambos anotan,Sí,0.5791,modelo,1
+2026-12-10,club,401915734,Ganador,Atalanta,0.7161,Kalshi + casas + modelo,1
+2026-12-10,club,401915734,Doble oportunidad,Atalanta o empate,0.8895,Kalshi + casas + modelo,1
+2026-12-10,club,401915734,Goles,Más de 2.5,0.6156,casas + modelo,1
+2026-12-10,club,401915734,Goles (línea segura),Más de 1.5,0.7946,modelo,1
+2026-12-10,club,401915734,Ambos anotan,Sí,0.5599,modelo,1
+2026-12-10,club,401915735,Ganador,CSKA Sofia,0.5729,casas + modelo,1
+2026-12-10,club,401915735,Doble oportunidad,CSKA Sofia o empate,0.8064,casas + modelo,1
+2026-12-10,club,401915735,Goles,Más de 2.5,0.5685,casas + modelo,0
+2026-12-10,club,401915735,Goles (línea segura),Más de 1.5,0.7107,modelo,0
+2026-12-10,club,401915735,Ambos anotan,Sí,0.5036,modelo,0
+2026-12-10,club,401915736,Ganador,Getafe,0.8091,casas + modelo,1
+2026-12-10,club,401915736,Doble oportunidad,Getafe o empate,0.9366,casas + modelo,1
+2026-12-10,club,401915736,Goles,Más de 2.5,0.5974,casas + modelo,1
+2026-12-10,club,401915736,Goles (línea segura),Más de 1.5,0.7394,modelo,1
+2026-12-10,club,401915736,Ambos anotan,Sí,0.5163,modelo,1
+2026-12-10,club,401915796,Ganador,Trabzonspor,0.7359,Kalshi + casas + modelo,1
+2026-12-10,club,401915796,Doble oportunidad,Trabzonspor o empate,0.893,Kalshi + casas + modelo,1
+2026-12-10,club,401915796,Goles,Más de 2.5,0.5397,modelo,0
+2026-12-10,club,401915796,Goles (línea segura),Más de 1.5,0.7854,modelo,1
+2026-12-10,club,401915796,Ambos anotan,No,0.5023,modelo,1
+2026-12-10,club,401915797,Ganador,Braga,0.6146,Kalshi + casas + modelo,0
+2026-12-10,club,401915797,Doble oportunidad,Braga o empate,0.8192,Kalshi + casas + modelo,0
+2026-12-10,club,401915797,Goles,Más de 2.5,0.5251,modelo,0
+2026-12-10,club,401915797,Goles (línea segura),Más de 1.5,0.7938,modelo,0
+2026-12-10,club,401915797,Ambos anotan,Sí,0.5659,modelo,0
+2026-12-10,club,401915799,Ganador,Red Star Belgrade,0.7084,casas + modelo,1
+2026-12-10,club,401915799,Doble oportunidad,Red Star Belgrade o empate,0.8868,casas + modelo,1
+2026-12-10,club,401915799,Goles,Más de 2.5,0.6242,casas + modelo,0
+2026-12-10,club,401915799,Goles (línea segura),Más de 1.5,0.7086,modelo,0
+2026-12-10,club,401915799,Ambos anotan,Sí,0.5036,modelo,0
+2026-12-10,club,401915511,Ganador,TSG Hoffenheim,0.4291,Kalshi + casas + modelo,1
+2026-12-10,club,401915511,Doble oportunidad,Anderlecht o TSG Hoffenheim (no empate),0.7569,Kalshi + casas + modelo,1
+2026-12-10,club,401915511,Goles,Más de 2.5,0.5151,modelo,1
+2026-12-10,club,401915511,Goles (línea segura),Más de 1.5,0.7691,modelo,1
+2026-12-10,club,401915511,Ambos anotan,Sí,0.5641,modelo,1
+2026-12-10,club,401915500,Ganador,NEC Nijmegen,0.6958,Kalshi + casas + modelo,1
+2026-12-10,club,401915500,Doble oportunidad,NEC Nijmegen o empate,0.8631,Kalshi + casas + modelo,1
+2026-12-10,club,401915500,Goles,Más de 2.5,0.5658,modelo,1
+2026-12-10,club,401915500,Goles (línea segura),Más de 1.5,0.8003,modelo,1
+2026-12-10,club,401915500,Ambos anotan,Sí,0.6007,modelo,1
+2026-12-10,club,401915487,Ganador,Olympiacos,0.691,Kalshi + casas + modelo,0
+2026-12-10,club,401915487,Doble oportunidad,Olympiacos o empate,0.878,Kalshi + casas + modelo,1
+2026-12-10,club,401915487,Goles,Más de 2.5,0.5783,casas + modelo,0
+2026-12-10,club,401915487,Goles (línea segura),Más de 1.5,0.7811,modelo,1
+2026-12-10,club,401915487,Ambos anotan,Sí,0.5674,modelo,1
+2026-12-10,club,401915485,Ganador,Lyon,0.3809,casas + modelo,0
+2026-12-10,club,401915485,Doble oportunidad,Lyon o Union St.-Gilloise (no empate),0.7351,casas + modelo,0
+2026-12-10,club,401915485,Goles,Más de 2.5,0.5343,casas + modelo,1
+2026-12-10,club,401915485,Goles (línea segura),Más de 1.5,0.766,modelo,1
+2026-12-10,club,401915485,Ambos anotan,Sí,0.5711,modelo,1
+2026-12-10,club,401915629,Ganador,Egnatia,0.6043,Kalshi + casas + modelo,1
+2026-12-10,club,401915629,Doble oportunidad,Egnatia o empate,0.8271,Kalshi + casas + modelo,1
+2026-12-10,club,401915629,Goles,Más de 2.5,0.555,casas + modelo,1
+2026-12-10,club,401915629,Goles (línea segura),Más de 1.5,0.7445,modelo,1
+2026-12-10,club,401915629,Ambos anotan,Sí,0.5206,modelo,1
+2026-12-10,club,401915732,Ganador,Brighton & Hove Albion,0.6573,Kalshi + casas + modelo,0
+2026-12-10,club,401915732,Doble oportunidad,Brighton & Hove Albion o empate,0.8646,Kalshi + casas + modelo,1
+2026-12-10,club,401915732,Goles,Más de 2.5,0.5525,casas + modelo,1
+2026-12-10,club,401915732,Goles (línea segura),Más de 1.5,0.7606,modelo,1
+2026-12-10,club,401915732,Ambos anotan,Sí,0.5169,modelo,1
+2026-12-10,club,401915489,Ganador,RB Salzburg,0.514,Kalshi + casas + modelo,1
+2026-12-10,club,401915489,Doble oportunidad,RB Salzburg o Sparta Prague (no empate),0.7778,Kalshi + casas + modelo,1
+2026-12-10,club,401915489,Goles,Más de 2.5,0.5315,modelo,0
+2026-12-10,club,401915489,Goles (línea segura),Más de 1.5,0.798,modelo,0
+2026-12-10,club,401915489,Ambos anotan,Sí,0.553,modelo,0
+2026-12-10,club,401915490,Ganador,Real Sociedad,0.8647,Kalshi + casas + modelo,1
+2026-12-10,club,401915490,Doble oportunidad,Real Sociedad o empate,0.9545,Kalshi + casas + modelo,1
+2026-12-10,club,401915490,Goles,Más de 2.5,0.6488,modelo,1
+2026-12-10,club,401915490,Goles (línea segura),Más de 1.5,0.841,modelo,1
+2026-12-10,club,401915490,Ambos anotan,Sí,0.5777,modelo,1
+2026-12-10,club,401915491,Ganador,Benfica,0.922,Kalshi + casas + modelo,1
+2026-12-10,club,401915491,Doble oportunidad,Benfica o empate,0.9777,Kalshi + casas + modelo,1
+2026-12-10,club,401915491,Goles,Más de 2.5,0.7363,modelo,1
+2026-12-10,club,401915491,Goles (línea segura),Más de 1.5,0.8934,modelo,1
+2026-12-10,club,401915491,Ambos anotan,No,0.5384,modelo,0
+2026-12-10,club,401915486,Ganador,Ferencvaros,0.4246,Kalshi + casas + modelo,0
+2026-12-10,club,401915486,Doble oportunidad,Lech Poznan o Ferencvaros (no empate),0.7398,Kalshi + casas + modelo,1
+2026-12-10,club,401915486,Goles,Más de 2.5,0.5841,casas + modelo,1
+2026-12-10,club,401915486,Goles (línea segura),Más de 1.5,0.7613,modelo,1
+2026-12-10,club,401915486,Ambos anotan,Sí,0.5583,modelo,1
+2026-12-10,club,401915493,Ganador,AC Milan,0.5286,Kalshi + casas + modelo,1
+2026-12-10,club,401915493,Doble oportunidad,AC Milan o empate,0.7855,Kalshi + casas + modelo,1
+2026-12-10,club,401915493,Goles,Menos de 2.5,0.5278,casas + modelo,0
+2026-12-10,club,401915493,Goles (línea segura),Más de 1.5,0.7728,modelo,1
+2026-12-10,club,401915493,Ambos anotan,Sí,0.5554,modelo,0
+2026-12-10,club,401915510,Ganador,Levski Sofia,0.5666,casas + modelo,0
+2026-12-10,club,401915510,Doble oportunidad,Levski Sofia o empate,0.8081,casas + modelo,1
+2026-12-10,club,401915510,Goles,Menos de 2.5,0.5041,casas + modelo,0
+2026-12-10,club,401915510,Goles (línea segura),Más de 1.5,0.7394,modelo,1
+2026-12-10,club,401915510,Ambos anotan,Sí,0.5221,modelo,1
+2026-12-10,club,401915492,Ganador,Bayer Leverkusen,0.7311,Kalshi + casas + modelo,1
+2026-12-10,club,401915492,Doble oportunidad,Bayer Leverkusen o empate,0.8806,Kalshi + casas + modelo,1
+2026-12-10,club,401915492,Goles,Más de 2.5,0.6518,modelo,1
+2026-12-10,club,401915492,Goles (línea segura),Más de 1.5,0.8662,modelo,1
+2026-12-10,club,401915492,Ambos anotan,Sí,0.6028,modelo,0
+2026-12-10,club,401915630,Ganador,Ajax Amsterdam,0.4943,casas + modelo,0
+2026-12-10,club,401915630,Doble oportunidad,Sint-Truidense o Ajax Amsterdam (no empate),0.7699,casas + modelo,1
+2026-12-10,club,401915630,Goles,Más de 2.5,0.6146,modelo,0
+2026-12-10,club,401915630,Goles (línea segura),Más de 1.5,0.8269,modelo,1
+2026-12-10,club,401915630,Ambos anotan,Sí,0.6369,modelo,0
+2026-12-10,club,401915795,Ganador,FC Twente,0.4377,casas + modelo,0
+2026-12-10,club,401915795,Doble oportunidad,AGF o FC Twente (no empate),0.7394,casas + modelo,1
+2026-12-10,club,401915795,Goles,Más de 2.5,0.5469,casas + modelo,0
+2026-12-10,club,401915795,Goles (línea segura),Más de 1.5,0.7903,modelo,0
+2026-12-10,club,401915795,Ambos anotan,Sí,0.5898,modelo,0
+2026-12-10,club,401915792,Ganador,FC Nordsjælland,0.3746,casas + modelo,1
+2026-12-10,club,401915792,Doble oportunidad,Hajduk Split o FC Nordsjælland (no empate),0.7338,casas + modelo,1
+2026-12-10,club,401915792,Goles,Más de 2.5,0.5402,casas + modelo,1
+2026-12-10,club,401915792,Goles (línea segura),Más de 1.5,0.7587,modelo,1
+2026-12-10,club,401915792,Ambos anotan,Sí,0.5691,modelo,0
+2026-12-10,club,401915793,Ganador,Heart of Midlothian,0.639,Kalshi + casas + modelo,1
+2026-12-10,club,401915793,Doble oportunidad,Heart of Midlothian o empate,0.8403,Kalshi + casas + modelo,1
+2026-12-10,club,401915793,Goles,Más de 2.5,0.602,casas + modelo,0
+2026-12-10,club,401915793,Goles (línea segura),Más de 1.5,0.8159,modelo,0
+2026-12-10,club,401915793,Ambos anotan,Sí,0.5776,modelo,0
+2026-12-10,club,401915794,Ganador,KAA Gent,0.4837,Kalshi + casas + modelo,1
+2026-12-10,club,401915794,Doble oportunidad,FC Thun o KAA Gent (no empate),0.7649,Kalshi + casas + modelo,1
+2026-12-10,club,401915794,Goles,Más de 2.5,0.6337,casas + modelo,1
+2026-12-10,club,401915794,Goles (línea segura),Más de 1.5,0.7502,modelo,1
+2026-12-10,club,401915794,Ambos anotan,Sí,0.5425,modelo,1
+2026-12-10,club,401915488,Ganador,AFC Bournemouth,0.7931,Kalshi + casas + modelo,0
+2026-12-10,club,401915488,Doble oportunidad,AFC Bournemouth o empate,0.9262,Kalshi + casas + modelo,0
+2026-12-10,club,401915488,Goles,Más de 2.5,0.6121,modelo,1
+2026-12-10,club,401915488,Goles (línea segura),Más de 1.5,0.8042,modelo,1
+2026-12-10,club,401915488,Ambos anotan,No,0.5529,modelo,0
+2026-12-10,club,401915628,Ganador,Mjällby AIF,0.3959,Kalshi + casas + modelo,0
+2026-12-10,club,401915628,Doble oportunidad,Mjällby AIF o Pafos (no empate),0.7235,Kalshi + casas + modelo,1
+2026-12-10,club,401915628,Goles,Más de 2.5,0.5284,casas + modelo,0
+2026-12-10,club,401915628,Goles (línea segura),Más de 1.5,0.7058,modelo,0
+2026-12-10,club,401915628,Ambos anotan,Sí,0.5011,modelo,0
