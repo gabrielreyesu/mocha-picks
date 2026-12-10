@@ -2215,3 +2215,17 @@ snapshot_utc,event_id,kickoff_utc,home,away,p_base,p_lineup,lineup_gs,abs_gs,out
 2026-12-10T17:14:04.249926+00:00,401937116,2026-12-11T03:00Z,Sacramento Kings,Minnesota Timberwolves,0.15956,0.17897,0.777,-7.887,Zach LaVine,LaMelo Ball,4,586.0
 2026-12-10T17:14:04.249926+00:00,401937117,2026-12-11T03:30Z,LA Clippers,Houston Rockets,0.26661,0.25757,1.77,-10.435,Yanic Konan Niederhauser,,2,616.0
 2026-12-10T17:14:04.249926+00:00,401909456,2026-12-12T01:00Z,Boston Celtics,San Antonio Spurs,0.38668,0.32529,-3.475,-9.652,,Keldon Johnson,2,1906.0
+2026-12-10T18:57:42.073199+00:00,401937107,2026-12-11T00:00Z,Charlotte Hornets,New York Knicks,0.35039,0.33419,-0.96,-6.6,,Jordan Clarkson,1,302.0
+2026-12-10T18:57:42.073199+00:00,401937108,2026-12-11T00:00Z,Orlando Magic,Chicago Bulls,0.75023,0.7209,-1.197,0.856,,,5,302.0
+2026-12-10T18:57:42.073199+00:00,401938680,2026-12-11T00:00Z,Philadelphia 76ers,Detroit Pistons,0.48826,0.59222,4.883,7.163,Jaylen Brown; Dean Wade,Javonte Green; Cade Cunningham; Paul Reed,3,302.0
+2026-12-10T18:57:42.073199+00:00,401937109,2026-12-11T00:00Z,Washington Wizards,Indiana Pacers,0.40121,0.41259,-1.081,-1.496,,Quenton Jackson,6,302.0
+2026-12-10T18:57:42.073199+00:00,401937110,2026-12-11T00:30Z,Brooklyn Nets,New Orleans Pelicans,0.58091,0.53583,-0.414,-4.862,Nolan Traore; Moritz Wagner,,0,332.0
+2026-12-10T18:57:42.073199+00:00,401937111,2026-12-11T00:30Z,Miami Heat,Cleveland Cavaliers,0.64273,0.65843,1.102,3.215,,Norchad Omier; Craig Porter Jr.,2,332.0
+2026-12-10T18:57:42.073199+00:00,401938765,2026-12-11T01:00Z,Dallas Mavericks,Portland Trail Blazers,0.42254,0.47602,0.975,2.152,,Jrue Holiday; Damian Lillard,5,362.0
+2026-12-10T18:57:42.073199+00:00,401937112,2026-12-11T01:00Z,Milwaukee Bucks,Toronto Raptors,0.37197,0.38273,-0.996,-2.371,Myles Turner,RJ Barrett; Trayce Jackson-Davis,1,362.0
+2026-12-10T18:57:42.073199+00:00,401937113,2026-12-11T02:00Z,Phoenix Suns,Oklahoma City Thunder,0.48456,0.47293,0.052,-3.17,,Jaylin Williams,5,422.0
+2026-12-10T18:57:42.073199+00:00,401937114,2026-12-11T03:00Z,Golden State Warriors,Denver Nuggets,0.45975,0.4707,5.103,-5.203,,Spencer Jones,3,482.0
+2026-12-10T18:57:42.073199+00:00,401937115,2026-12-11T03:00Z,Los Angeles Lakers,Utah Jazz,0.81825,0.71518,-10.549,-3.074,Luka Doncic,Svi Mykhailiuk; Josh Green,2,482.0
+2026-12-10T18:57:42.073199+00:00,401937116,2026-12-11T03:00Z,Sacramento Kings,Minnesota Timberwolves,0.15956,0.17897,0.777,-7.887,Zach LaVine,LaMelo Ball,4,482.0
+2026-12-10T18:57:42.073199+00:00,401937117,2026-12-11T03:30Z,LA Clippers,Houston Rockets,0.26661,0.25757,1.77,-10.435,Yanic Konan Niederhauser,,2,512.0
+2026-12-10T18:57:42.073199+00:00,401909456,2026-12-12T01:00Z,Boston Celtics,San Antonio Spurs,0.38668,0.31701,-4.128,-10.305,,Keldon Johnson; Luke Kornet,2,1802.0
