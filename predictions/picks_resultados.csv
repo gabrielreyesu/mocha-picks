@@ -4510,3 +4510,8 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-10,liga,401900862,Goles,Menos de 2.5,0.5341,casas + modelo,1
 2026-12-10,liga,401900862,Goles (línea segura),Más de 1.5,0.7213,modelo,0
 2026-12-10,liga,401900862,Ambos anotan,Sí,0.5161,modelo,0
+2026-12-10,liga,401900439,Ganador,Al Faisaly,0.3932,casas + modelo,1
+2026-12-10,liga,401900439,Doble oportunidad,Al Faisaly o Al Khaleej (no empate),0.7485,casas + modelo,1
+2026-12-10,liga,401900439,Goles,Más de 2.5,0.574,casas + modelo,1
+2026-12-10,liga,401900439,Goles (línea segura),Más de 1.5,0.7784,modelo,1
+2026-12-10,liga,401900439,Ambos anotan,Sí,0.542,modelo,1
