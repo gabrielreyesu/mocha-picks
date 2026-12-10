@@ -4505,3 +4505,8 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-09,intl,401936213,Ganador,Peru,0.7081,Kalshi + casas + modelo,1
 2026-12-09,intl,401936213,Doble oportunidad,Peru o empate,0.8876,Kalshi + casas + modelo,1
 2026-12-09,intl,401936213,Goles,Más de 2.5,0.5459,casas + modelo,1
+2026-12-10,liga,401900862,Ganador,Abha,0.3847,casas + modelo,0
+2026-12-10,liga,401900862,Doble oportunidad,Abha o Al Riyadh (no empate),0.7186,casas + modelo,0
+2026-12-10,liga,401900862,Goles,Menos de 2.5,0.5341,casas + modelo,1
+2026-12-10,liga,401900862,Goles (línea segura),Más de 1.5,0.7213,modelo,0
+2026-12-10,liga,401900862,Ambos anotan,Sí,0.5161,modelo,0
