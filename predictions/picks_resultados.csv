@@ -4515,3 +4515,8 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-10,liga,401900439,Goles,Más de 2.5,0.574,casas + modelo,1
 2026-12-10,liga,401900439,Goles (línea segura),Más de 1.5,0.7784,modelo,1
 2026-12-10,liga,401900439,Ambos anotan,Sí,0.542,modelo,1
+2026-12-10,club,401915737,Ganador,Universitatea Craiova,0.4637,casas + modelo,1
+2026-12-10,club,401915737,Doble oportunidad,Universitatea Craiova o empate,0.744,casas + modelo,1
+2026-12-10,club,401915737,Goles,Menos de 2.5,0.5506,casas + modelo,0
+2026-12-10,club,401915737,Goles (línea segura),Más de 1.5,0.756,modelo,1
+2026-12-10,club,401915737,Ambos anotan,Sí,0.5482,modelo,0
