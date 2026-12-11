@@ -1,4 +1,4 @@
-# Mocha Picks — predicciones actualizadas 10 dic 2026 19:02 (hora Chicago)
+# Mocha Picks — predicciones actualizadas 10 dic 2026 20:23 (hora Chicago)
 
 📱 **Versión para el teléfono:** https://gabrielreyesu.github.io/mocha-picks/ (tarjetas, filtros por deporte y día, buscador).
 
@@ -17,9 +17,8 @@
 ## NBA
 | Fecha (hora Chicago) | Partido | Favorito del modelo | Modelo | Kalshi | Polymarket | Casas | Diferencia esperada | Total esperado | Bajas: local / visita |
 |---|---|---|---|---|---|---|---|---|---|
-| jue 10 dic 20:00 | Oklahoma City Thunder en Phoenix Suns | Oklahoma City Thunder | 52% | 60% | 60% | 60% | 0.4 pts | 226 pts | 1 / 5 |
 | jue 10 dic 21:00 | Denver Nuggets en Golden State Warriors | Denver Nuggets | 55% | 54% | 55% | 54% | 1.3 pts | 226 pts | 3 / 1 |
-| jue 10 dic 21:00 | Utah Jazz en Los Angeles Lakers | Los Angeles Lakers | 82% | 68% | 68% | 68% | 11.1 pts | 226 pts | 1 / 4 |
+| jue 10 dic 21:00 | Utah Jazz en Los Angeles Lakers | Los Angeles Lakers | 82% | 68% | 68% | 66% | 11.1 pts | 226 pts | 1 / 4 |
 | jue 10 dic 21:00 | Minnesota Timberwolves en Sacramento Kings | Minnesota Timberwolves | 84% | 80% | 80% | 78% | 12.2 pts | 223 pts | 2 / 5 |
 | jue 10 dic 21:30 | Houston Rockets en LA Clippers | Houston Rockets | 73% | 78% | 78% | 77% | 7.3 pts | 230 pts | 3 / 0 |
 | vie 11 dic 19:00 | San Antonio Spurs en Boston Celtics | San Antonio Spurs | 61% | 55% | 56% | 54% | 3.3 pts | 216 pts | 0 / 4 |
@@ -42,8 +41,8 @@
 | lun 14 dic 18:00 | Philadelphia 76ers en Orlando Magic | Orlando Magic | 55% | 44% | 44% | — | 1.5 pts | 224 pts | 4 / 3 |
 | lun 14 dic 18:30 | Washington Wizards en Boston Celtics | Boston Celtics | 87% | 76% | 78% | — | 14.4 pts | 222 pts | 0 / 4 |
 | lun 14 dic 19:00 | Golden State Warriors en Memphis Grizzlies | Memphis Grizzlies | 69% | 52% | 52% | — | 6.4 pts | 222 pts | 5 / 3 |
-| lun 14 dic 19:00 | Miami Heat en Chicago Bulls | Miami Heat | 64% | — | 68% | — | 4.0 pts | 238 pts | 1 / 0 |
 | lun 14 dic 19:00 | Milwaukee Bucks en Dallas Mavericks | Dallas Mavericks | 69% | 67% | 68% | — | 6.1 pts | 229 pts | 3 / 2 |
+| lun 14 dic 19:00 | Miami Heat en Chicago Bulls | Miami Heat | 64% | — | 68% | — | 4.0 pts | 238 pts | 1 / 0 |
 | lun 14 dic 19:30 | New York Knicks en Houston Rockets | Houston Rockets | 64% | — | 50% | — | 4.4 pts | 225 pts | 0 / 2 |
 | lun 14 dic 20:00 | Atlanta Hawks en Phoenix Suns | Atlanta Hawks | 56% | — | 50% | — | 1.6 pts | 226 pts | 1 / 5 |
 | lun 14 dic 20:00 | Minnesota Timberwolves en Utah Jazz | Minnesota Timberwolves | 74% | — | 73% | — | 7.5 pts | 224 pts | 4 / 5 |
@@ -69,7 +68,6 @@
 ## NFL
 | Fecha (hora Chicago) | Partido | Favorito del modelo | Modelo | Kalshi | Polymarket | Casas | Diferencia esperada | Total esperado | Bajas: local / visita |
 |---|---|---|---|---|---|---|---|---|---|
-| jue 10 dic 19:15 | Minnesota Vikings en New England Patriots | Minnesota Vikings | 51% | 68% | 68% | 69% | 0.2 pts | 45 pts | 6 / 6 |
 | dom 13 dic 12:00 | Tampa Bay Buccaneers en Baltimore Ravens | Tampa Bay Buccaneers | 52% | 44% | 44% | 44% | 0.7 pts | 44 pts | 3 / 1 |
 | dom 13 dic 12:00 | New Orleans Saints en Carolina Panthers | Carolina Panthers | 64% | 70% | 70% | 69% | 4.5 pts | 45 pts | 2 / 2 |
 | dom 13 dic 12:00 | Kansas City Chiefs en Cincinnati Bengals | Cincinnati Bengals | 60% | 42% | 42% | 43% | 2.8 pts | 47 pts | 0 / 2 |
@@ -213,35 +211,22 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 
 | Hora (Chicago) | Competición | Partido | Mercado | Pick | Probabilidad | Confianza | Fuente | Kalshi |
 |---|---|---|---|---|---|---|---|---|
-| jue 10 dic 19:15 | NFL | Minnesota Vikings en New England Patriots | Ganador | Minnesota Vikings | 69% | Media | Kalshi + casas + modelo | 68¢ |
-| jue 10 dic 19:15 | NFL | Minnesota Vikings en New England Patriots | Hándicap | Minnesota Vikings gana por más de 4.5 | 50% | Baja | casas | 52¢ |
-| jue 10 dic 19:15 | NFL | Minnesota Vikings en New England Patriots | Total de puntos | Más de 39.5 | 50% | Baja | casas | 50¢ |
-| jue 10 dic 19:15 | NFL | Minnesota Vikings en New England Patriots | Puntos (línea segura) | Más de 30.5 | 76% | Alta | casas | 78¢ |
-| jue 10 dic 20:00 | NBA | Oklahoma City Thunder en Phoenix Suns | Ganador | Oklahoma City Thunder | 61% | Media | Kalshi + casas + modelo | 60¢ |
-| jue 10 dic 20:00 | NBA | Oklahoma City Thunder en Phoenix Suns | Hándicap | Oklahoma City Thunder gana por más de 3.5 | 50% | Baja | casas | 52¢ |
-| jue 10 dic 20:00 | NBA | Oklahoma City Thunder en Phoenix Suns | Total de puntos | Más de 222.5 | 50% | Baja | casas | 50¢ |
-| jue 10 dic 20:00 | NBA | Oklahoma City Thunder en Phoenix Suns | Puntos (línea segura) | Más de 208.5 | 78% | Alta | casas | 80¢ |
-| jue 10 dic 20:00 | Liga MX | Cruz Azul vs Guadalajara | Ganador | Cruz Azul | 43% | Baja | casas + modelo | — |
-| jue 10 dic 20:00 | Liga MX | Cruz Azul vs Guadalajara | Doble oportunidad | Cruz Azul o Guadalajara (no empate) | 72% | Alta | casas + modelo | — |
-| jue 10 dic 20:00 | Liga MX | Cruz Azul vs Guadalajara | Goles | Menos de 2.5 | 60% | Media | casas + modelo | — |
-| jue 10 dic 20:00 | Liga MX | Cruz Azul vs Guadalajara | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |
-| jue 10 dic 20:00 | Liga MX | Cruz Azul vs Guadalajara | Ambos anotan | Sí | 58% | Media | modelo | — |
 | jue 10 dic 21:00 | NBA | Denver Nuggets en Golden State Warriors | Ganador | Denver Nuggets | 55% | Media | Kalshi + casas + modelo | 55¢ |
 | jue 10 dic 21:00 | NBA | Denver Nuggets en Golden State Warriors | Hándicap | Denver Nuggets gana por más de 2.5 | 50% | Baja | casas | 48¢ |
-| jue 10 dic 21:00 | NBA | Denver Nuggets en Golden State Warriors | Total de puntos | Más de 233.5 | 50% | Baja | casas | 50¢ |
+| jue 10 dic 21:00 | NBA | Denver Nuggets en Golden State Warriors | Total de puntos | Más de 233.5 | 50% | Baja | casas | 52¢ |
 | jue 10 dic 21:00 | NBA | Denver Nuggets en Golden State Warriors | Puntos (línea segura) | Más de 219.5 | 78% | Alta | casas | 80¢ |
-| jue 10 dic 21:00 | NBA | Utah Jazz en Los Angeles Lakers | Ganador | Los Angeles Lakers | 68% | Media | Kalshi + casas + modelo | 68¢ |
-| jue 10 dic 21:00 | NBA | Utah Jazz en Los Angeles Lakers | Hándicap | Los Angeles Lakers gana por más de 6.5 | 50% | Baja | casas | 49¢ |
-| jue 10 dic 21:00 | NBA | Utah Jazz en Los Angeles Lakers | Total de puntos | Más de 223.5 | 50% | Baja | casas | 50¢ |
-| jue 10 dic 21:00 | NBA | Utah Jazz en Los Angeles Lakers | Puntos (línea segura) | Más de 209.5 | 78% | Alta | casas | 78¢ |
+| jue 10 dic 21:00 | NBA | Utah Jazz en Los Angeles Lakers | Ganador | Los Angeles Lakers | 67% | Media | Kalshi + casas + modelo | 68¢ |
+| jue 10 dic 21:00 | NBA | Utah Jazz en Los Angeles Lakers | Hándicap | Los Angeles Lakers gana por más de 5.5 | 50% | Baja | casas | 54¢ |
+| jue 10 dic 21:00 | NBA | Utah Jazz en Los Angeles Lakers | Total de puntos | Menos de 225.5 | 52% | Baja | casas | 54¢ |
+| jue 10 dic 21:00 | NBA | Utah Jazz en Los Angeles Lakers | Puntos (línea segura) | Más de 211.5 | 77% | Alta | casas | 76¢ |
 | jue 10 dic 21:00 | NBA | Minnesota Timberwolves en Sacramento Kings | Ganador | Minnesota Timberwolves | 81% | Alta | Kalshi + casas + modelo | 80¢ |
 | jue 10 dic 21:00 | NBA | Minnesota Timberwolves en Sacramento Kings | Hándicap | Minnesota Timberwolves gana por más de 10.5 | 50% | Baja | casas | 50¢ |
 | jue 10 dic 21:00 | NBA | Minnesota Timberwolves en Sacramento Kings | Hándicap seguro | Minnesota Timberwolves gana por más de 1.5 | 75% | Alta | casas | 78¢ |
-| jue 10 dic 21:00 | NBA | Minnesota Timberwolves en Sacramento Kings | Total de puntos | Menos de 217.5 | 52% | Baja | casas | 52¢ |
-| jue 10 dic 21:00 | NBA | Minnesota Timberwolves en Sacramento Kings | Puntos (línea segura) | Más de 203.5 | 77% | Alta | casas | 80¢ |
+| jue 10 dic 21:00 | NBA | Minnesota Timberwolves en Sacramento Kings | Total de puntos | Menos de 217.5 | 52% | Baja | casas | 51¢ |
+| jue 10 dic 21:00 | NBA | Minnesota Timberwolves en Sacramento Kings | Puntos (línea segura) | Más de 203.5 | 77% | Alta | casas | 79¢ |
 | jue 10 dic 21:30 | NBA | Houston Rockets en LA Clippers | Ganador | Houston Rockets | 80% | Alta | Kalshi + casas + modelo | 78¢ |
-| jue 10 dic 21:30 | NBA | Houston Rockets en LA Clippers | Hándicap | Houston Rockets gana por más de 9.5 | 50% | Baja | casas | 48¢ |
-| jue 10 dic 21:30 | NBA | Houston Rockets en LA Clippers | Hándicap seguro | Houston Rockets gana por más de 1.5 | 72% | Alta | casas | 75¢ |
+| jue 10 dic 21:30 | NBA | Houston Rockets en LA Clippers | Hándicap | Houston Rockets gana por más de 9.5 | 50% | Baja | casas | 50¢ |
+| jue 10 dic 21:30 | NBA | Houston Rockets en LA Clippers | Hándicap seguro | Houston Rockets gana por más de 1.5 | 72% | Alta | casas | 76¢ |
 | jue 10 dic 21:30 | NBA | Houston Rockets en LA Clippers | Total de puntos | Más de 220.5 | 50% | Baja | casas | 50¢ |
 | jue 10 dic 21:30 | NBA | Houston Rockets en LA Clippers | Puntos (línea segura) | Más de 206.5 | 78% | Alta | casas | 80¢ |
 | vie 11 dic 05:40 | Liga Saudí | Al Qadsiah vs Al Fateh | Ganador | Al Qadsiah | 84% | Alta | casas + modelo | — |
@@ -405,4 +390,24 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | sáb 12 dic 07:00 | Ligue 2 | Red Star FC 93 vs Grenoble | Goles | Más de 2.5 | 51% | Baja | casas + modelo | — |
 | sáb 12 dic 07:00 | Ligue 2 | Red Star FC 93 vs Grenoble | Goles (línea segura) | Más de 1.5 | 76% | Alta | modelo | — |
 | sáb 12 dic 07:00 | Ligue 2 | Red Star FC 93 vs Grenoble | Ambos anotan | Sí | 52% | Baja | modelo | — |
+| sáb 12 dic 08:00 | Serie A | Cagliari vs Venezia | Ganador | Cagliari | 37% | Baja | Kalshi + casas + modelo | 35¢ |
+| sáb 12 dic 08:00 | Serie A | Cagliari vs Venezia | Doble oportunidad | Cagliari o Venezia (no empate) | 71% | Alta | Kalshi + casas + modelo | — |
+| sáb 12 dic 08:00 | Serie A | Cagliari vs Venezia | Goles | Menos de 2.5 | 52% | Baja | casas + modelo | — |
+| sáb 12 dic 08:00 | Serie A | Cagliari vs Venezia | Goles (línea segura) | Más de 1.5 | 73% | Alta | modelo | — |
+| sáb 12 dic 08:00 | Serie A | Cagliari vs Venezia | Ambos anotan | Sí | 51% | Baja | modelo | — |
+| sáb 12 dic 08:00 | Serie B | Pisa vs Ascoli | Ganador | Pisa | 50% | Baja | casas + modelo | — |
+| sáb 12 dic 08:00 | Serie B | Pisa vs Ascoli | Doble oportunidad | Pisa o empate | 75% | Alta | casas + modelo | — |
+| sáb 12 dic 08:00 | Serie B | Pisa vs Ascoli | Goles | Más de 2.5 | 55% | Baja | casas + modelo | — |
+| sáb 12 dic 08:00 | Serie B | Pisa vs Ascoli | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
+| sáb 12 dic 08:00 | Serie B | Pisa vs Ascoli | Ambos anotan | Sí | 57% | Media | modelo | — |
+| sáb 12 dic 08:00 | Serie B | Juve Stabia vs Padova | Ganador | Juve Stabia | 49% | Baja | casas + modelo | — |
+| sáb 12 dic 08:00 | Serie B | Juve Stabia vs Padova | Doble oportunidad | Juve Stabia o empate | 76% | Alta | casas + modelo | — |
+| sáb 12 dic 08:00 | Serie B | Juve Stabia vs Padova | Goles | Más de 2.5 | 50% | Baja | casas + modelo | — |
+| sáb 12 dic 08:00 | Serie B | Juve Stabia vs Padova | Goles (línea segura) | Más de 1.5 | 74% | Alta | modelo | — |
+| sáb 12 dic 08:00 | Serie B | Juve Stabia vs Padova | Ambos anotan | Sí | 50% | Baja | modelo | — |
+| sáb 12 dic 08:00 | Serie B | Mantova vs Benevento | Ganador | Mantova | 47% | Baja | casas + modelo | — |
+| sáb 12 dic 08:00 | Serie B | Mantova vs Benevento | Doble oportunidad | Mantova o Benevento (no empate) | 74% | Alta | casas + modelo | — |
+| sáb 12 dic 08:00 | Serie B | Mantova vs Benevento | Goles | Más de 2.5 | 54% | Baja | casas + modelo | — |
+| sáb 12 dic 08:00 | Serie B | Mantova vs Benevento | Goles (línea segura) | Más de 1.5 | 78% | Alta | modelo | — |
+| sáb 12 dic 08:00 | Serie B | Mantova vs Benevento | Ambos anotan | Sí | 54% | Baja | modelo | — |
 
