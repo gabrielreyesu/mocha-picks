@@ -2257,3 +2257,11 @@ snapshot_utc,event_id,kickoff_utc,home,away,p_base,p_lineup,lineup_gs,abs_gs,out
 2026-12-10T22:57:42.231220+00:00,401937116,2026-12-11T03:00Z,Sacramento Kings,Minnesota Timberwolves,0.15956,0.18423,1.387,-7.278,Zach LaVine,LaMelo Ball; Joan Beringer,4,242.0
 2026-12-10T22:57:42.231220+00:00,401937117,2026-12-11T03:30Z,LA Clippers,Houston Rockets,0.26661,0.25757,1.77,-10.435,Yanic Konan Niederhauser,,2,272.0
 2026-12-10T22:57:42.231220+00:00,401909456,2026-12-12T01:00Z,Boston Celtics,San Antonio Spurs,0.38668,0.31701,-4.128,-10.305,,Keldon Johnson; Luke Kornet,2,1562.0
+2026-12-11T00:48:58.657444+00:00,401938765,2026-12-11T01:00Z,Dallas Mavericks,Portland Trail Blazers,0.42254,0.47598,0.974,2.148,,Jrue Holiday; Damian Lillard,5,11.0
+2026-12-11T00:48:58.657444+00:00,401937112,2026-12-11T01:00Z,Milwaukee Bucks,Toronto Raptors,0.37197,0.37463,-1.59,-2.962,Myles Turner; Gary Trent Jr.,Trayce Jackson-Davis,1,11.0
+2026-12-11T00:48:58.657444+00:00,401937113,2026-12-11T02:00Z,Phoenix Suns,Oklahoma City Thunder,0.48456,0.48293,0.741,-2.479,Luke Kennard,Jaylin Williams,5,71.0
+2026-12-11T00:48:58.657444+00:00,401937114,2026-12-11T03:00Z,Golden State Warriors,Denver Nuggets,0.45975,0.47059,5.093,-5.208,,Spencer Jones,3,131.0
+2026-12-11T00:48:58.657444+00:00,401937115,2026-12-11T03:00Z,Los Angeles Lakers,Utah Jazz,0.81825,0.71532,-10.534,-3.064,Luka Doncic,Josh Green; Svi Mykhailiuk,2,131.0
+2026-12-11T00:48:58.657444+00:00,401937116,2026-12-11T03:00Z,Sacramento Kings,Minnesota Timberwolves,0.15956,0.18427,1.383,-7.266,Zach LaVine,Joan Beringer; LaMelo Ball,4,131.0
+2026-12-11T00:48:58.657444+00:00,401937117,2026-12-11T03:30Z,LA Clippers,Houston Rockets,0.26661,0.25762,1.769,-10.425,Yanic Konan Niederhauser,,2,161.0
+2026-12-11T00:48:58.657444+00:00,401909456,2026-12-12T01:00Z,Boston Celtics,San Antonio Spurs,0.38668,0.31708,-4.124,-10.298,,Keldon Johnson; Luke Kornet,2,1451.0
