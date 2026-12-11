@@ -4779,3 +4779,78 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-11,liga,401888364,Goles,Más de 2.5,0.5323,casas + modelo,1
 2026-12-11,liga,401888364,Goles (línea segura),Más de 1.5,0.8429,modelo,1
 2026-12-11,liga,401888364,Ambos anotan,Sí,0.658,modelo,0
+2026-12-11,liga,401900860,Ganador,Al Ahli,0.4675,casas + modelo,0
+2026-12-11,liga,401900860,Doble oportunidad,Al Ittihad o Al Ahli (no empate),0.7683,casas + modelo,0
+2026-12-11,liga,401900860,Goles,Más de 2.5,0.596,modelo,0
+2026-12-11,liga,401900860,Goles (línea segura),Más de 1.5,0.8343,modelo,1
+2026-12-11,liga,401900860,Ambos anotan,Sí,0.6258,modelo,1
+2026-12-11,liga,401885025,Ganador,Arminia Bielefeld,0.4867,casas + modelo,0
+2026-12-11,liga,401885025,Doble oportunidad,Arminia Bielefeld o empate,0.7525,casas + modelo,1
+2026-12-11,liga,401885025,Goles,Más de 2.5,0.5136,casas + modelo,1
+2026-12-11,liga,401885025,Goles (línea segura),Más de 1.5,0.7185,modelo,1
+2026-12-11,liga,401885025,Ambos anotan,Sí,0.5347,modelo,1
+2026-12-11,liga,401885024,Ganador,1. FC Magdeburg,0.5778,casas + modelo,0
+2026-12-11,liga,401885024,Doble oportunidad,1. FC Magdeburg o 1. FC Nürnberg (no empate),0.7908,casas + modelo,0
+2026-12-11,liga,401885024,Goles,Más de 2.5,0.6207,modelo,0
+2026-12-11,liga,401885024,Goles (línea segura),Más de 1.5,0.8374,modelo,1
+2026-12-11,liga,401885024,Ambos anotan,Sí,0.6294,modelo,1
+2026-12-11,liga,401876673,Ganador,Boulogne,0.4169,casas + modelo,1
+2026-12-11,liga,401876673,Doble oportunidad,Boulogne o Rodez Aveyron (no empate),0.724,casas + modelo,1
+2026-12-11,liga,401876673,Goles,Más de 2.5,0.5031,casas + modelo,1
+2026-12-11,liga,401876673,Goles (línea segura),Más de 1.5,0.7304,modelo,1
+2026-12-11,liga,401876673,Ambos anotan,Sí,0.5288,modelo,1
+2026-12-11,liga,401876672,Ganador,Guingamp,0.3921,casas + modelo,0
+2026-12-11,liga,401876672,Doble oportunidad,Guingamp o Dijon FCO (no empate),0.7329,casas + modelo,1
+2026-12-11,liga,401876672,Goles,Más de 2.5,0.5803,casas + modelo,0
+2026-12-11,liga,401876672,Goles (línea segura),Más de 1.5,0.7814,modelo,0
+2026-12-11,liga,401876672,Ambos anotan,Sí,0.5764,modelo,0
+2026-12-11,liga,401876669,Ganador,AS Nancy Lorraine,0.6795,casas + modelo,0
+2026-12-11,liga,401876669,Doble oportunidad,AS Nancy Lorraine o empate,0.8947,casas + modelo,1
+2026-12-11,liga,401876669,Goles,Menos de 2.5,0.5227,casas + modelo,1
+2026-12-11,liga,401876669,Goles (línea segura),Más de 1.5,0.7746,modelo,1
+2026-12-11,liga,401876669,Ambos anotan,Sí,0.5339,modelo,1
+2026-12-11,liga,401876671,Ganador,Stade Laval,0.3813,casas + modelo,0
+2026-12-11,liga,401876671,Doble oportunidad,Stade Laval o Dunkerque (no empate),0.7187,casas + modelo,1
+2026-12-11,liga,401876671,Goles,Más de 2.5,0.5027,casas + modelo,1
+2026-12-11,liga,401876671,Goles (línea segura),Más de 1.5,0.7646,modelo,1
+2026-12-11,liga,401876671,Ambos anotan,Sí,0.5295,modelo,1
+2026-12-11,liga,401876668,Ganador,Nantes,0.6089,casas + modelo,0
+2026-12-11,liga,401876668,Doble oportunidad,Nantes o empate,0.8344,casas + modelo,1
+2026-12-11,liga,401876668,Goles,Más de 2.5,0.5346,casas + modelo,1
+2026-12-11,liga,401876668,Goles (línea segura),Más de 1.5,0.7881,modelo,1
+2026-12-11,liga,401876668,Ambos anotan,Sí,0.5811,modelo,1
+2026-12-11,liga,565888,Ganador,Hamburg,0.4537,Kalshi + modelo,0
+2026-12-11,liga,565888,Doble oportunidad,Hamburg o Schalke 04 (no empate),0.7382,Kalshi + modelo,1
+2026-12-11,liga,565888,Goles,Más de 2.5,0.5572,modelo,1
+2026-12-11,liga,565888,Goles (línea segura),Más de 1.5,0.8043,modelo,1
+2026-12-11,liga,565888,Ambos anotan,Sí,0.5629,modelo,1
+2026-12-11,liga,401883094,Ganador,Almería,0.537,casas + modelo,0
+2026-12-11,liga,401883094,Doble oportunidad,Almería o empate,0.7792,casas + modelo,1
+2026-12-11,liga,401883094,Goles,Más de 2.5,0.5318,casas + modelo,1
+2026-12-11,liga,401883094,Goles (línea segura),Más de 1.5,0.7808,modelo,1
+2026-12-11,liga,401883094,Ambos anotan,Sí,0.5264,modelo,1
+2026-12-11,liga,558491,Ganador,Frosinone,0.4278,Kalshi + casas + modelo,1
+2026-12-11,liga,558491,Doble oportunidad,Udinese o Frosinone (no empate),0.7399,Kalshi + casas + modelo,1
+2026-12-11,liga,558491,Goles,Más de 2.5,0.6261,casas + modelo,1
+2026-12-11,liga,558491,Goles (línea segura),Más de 1.5,0.7416,modelo,1
+2026-12-11,liga,558491,Ambos anotan,Sí,0.5387,modelo,1
+2026-12-11,liga,559602,Ganador,Toulouse,0.5517,Kalshi + casas + modelo,0
+2026-12-11,liga,559602,Doble oportunidad,Toulouse o empate,0.797,Kalshi + casas + modelo,1
+2026-12-11,liga,559602,Goles,Más de 2.5,0.5453,casas + modelo,0
+2026-12-11,liga,559602,Goles (línea segura),Más de 1.5,0.7228,modelo,1
+2026-12-11,liga,559602,Ambos anotan,Sí,0.5193,modelo,1
+2026-12-11,liga,401878924,Ganador,Racing Genk,0.649,casas + modelo,0
+2026-12-11,liga,401878924,Doble oportunidad,Racing Genk o empate,0.849,casas + modelo,0
+2026-12-11,liga,401878924,Goles,Más de 2.5,0.6074,casas + modelo,0
+2026-12-11,liga,401878924,Goles (línea segura),Más de 1.5,0.796,modelo,1
+2026-12-11,liga,401878924,Ambos anotan,Sí,0.5167,modelo,0
+2026-12-11,liga,564783,Ganador,Sevilla,0.52,Kalshi + casas + modelo,0
+2026-12-11,liga,564783,Doble oportunidad,Sevilla o empate,0.7796,Kalshi + casas + modelo,1
+2026-12-11,liga,564783,Goles,Menos de 2.5,0.5141,casas + modelo,1
+2026-12-11,liga,564783,Goles (línea segura),Más de 1.5,0.7824,modelo,0
+2026-12-11,liga,564783,Ambos anotan,Sí,0.5713,modelo,0
+2026-12-11,liga,401880099,Ganador,Wrexham,0.3617,casas + modelo,0
+2026-12-11,liga,401880099,Doble oportunidad,Bolton Wanderers o Wrexham (no empate),0.7034,casas + modelo,1
+2026-12-11,liga,401880099,Goles,Menos de 2.5,0.5898,casas + modelo,1
+2026-12-11,liga,401880099,Goles (línea segura),Más de 1.5,0.7566,modelo,0
+2026-12-11,liga,401880099,Ambos anotan,Sí,0.568,modelo,0
