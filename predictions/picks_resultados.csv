@@ -4746,3 +4746,21 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-10,liga,401938871,Goles,Menos de 2.5,0.5951,casas + modelo,0
 2026-12-10,liga,401938871,Goles (línea segura),Más de 1.5,0.7986,modelo,1
 2026-12-10,liga,401938871,Ambos anotan,Sí,0.576,modelo,1
+2026-12-10,nba,401937114,Ganador,Denver Nuggets,0.5543,Kalshi + casas + modelo,0
+2026-12-10,nba,401937114,Hándicap,Denver Nuggets gana por más de 2.5,0.5,casas,0
+2026-12-10,nba,401937114,Total de puntos,Más de 233.5,0.5,casas,1
+2026-12-10,nba,401937114,Puntos (línea segura),Más de 219.5,0.7829,casas,1
+2026-12-10,nba,401937115,Ganador,Los Angeles Lakers,0.6666,Kalshi + casas + modelo,0
+2026-12-10,nba,401937115,Hándicap,Los Angeles Lakers gana por más de 5.5,0.5,casas,0
+2026-12-10,nba,401937115,Total de puntos,Menos de 225.5,0.5223,casas,0
+2026-12-10,nba,401937115,Puntos (línea segura),Más de 211.5,0.7662,casas,1
+2026-12-10,nba,401937116,Ganador,Minnesota Timberwolves,0.8099,Kalshi + casas + modelo,0
+2026-12-10,nba,401937116,Hándicap,Minnesota Timberwolves gana por más de 10.5,0.5,casas,0
+2026-12-10,nba,401937116,Hándicap seguro,Minnesota Timberwolves gana por más de 1.5,0.7491,casas,0
+2026-12-10,nba,401937116,Total de puntos,Menos de 217.5,0.5223,casas,1
+2026-12-10,nba,401937116,Puntos (línea segura),Más de 203.5,0.7662,casas,1
+2026-12-10,nba,401937117,Ganador,Houston Rockets,0.7972,Kalshi + casas + modelo,1
+2026-12-10,nba,401937117,Hándicap,Houston Rockets gana por más de 9.5,0.5,casas,1
+2026-12-10,nba,401937117,Hándicap seguro,Houston Rockets gana por más de 1.5,0.7248,casas,1
+2026-12-10,nba,401937117,Total de puntos,Más de 220.5,0.5,casas,1
+2026-12-10,nba,401937117,Puntos (línea segura),Más de 206.5,0.7829,casas,1
