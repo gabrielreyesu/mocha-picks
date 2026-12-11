@@ -4774,3 +4774,8 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-11,liga,401900859,Goles,Más de 2.5,0.7054,modelo,1
 2026-12-11,liga,401900859,Goles (línea segura),Más de 1.5,0.8802,modelo,1
 2026-12-11,liga,401900859,Ambos anotan,Sí,0.5662,modelo,1
+2026-12-11,liga,401888364,Ganador,Amed SFK,0.3752,casas + modelo,1
+2026-12-11,liga,401888364,Doble oportunidad,Çorum FK o Amed SFK (no empate),0.7394,casas + modelo,1
+2026-12-11,liga,401888364,Goles,Más de 2.5,0.5323,casas + modelo,1
+2026-12-11,liga,401888364,Goles (línea segura),Más de 1.5,0.8429,modelo,1
+2026-12-11,liga,401888364,Ambos anotan,Sí,0.658,modelo,0
