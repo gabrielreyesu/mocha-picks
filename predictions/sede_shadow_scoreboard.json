@@ -1,12 +1,18 @@
 {
   "status": "SHADOW_ONLY_PRODUCTION_UNCHANGED",
-  "updated_utc": "2026-12-10T12:12:50.165897+00:00",
+  "updated_utc": "2026-12-11T12:00:47.151609+00:00",
   "regla": "Proponer al dueño solo con n >= 200, IC95% inferior de la mejora > 0 y ECE sin empeorar más de 0,005; descartar con n >= 200 e IC95% superior < +0,002; si no, seguir registrando.",
   "pruebas": {
     "viaje": {
       "nuevas_filas": 0,
       "resultado": {
-        "n": 0
+        "n": 36,
+        "logloss_base": 0.94449,
+        "logloss_variante": 0.95086,
+        "acierto_base": 0.6389,
+        "acierto_variante": 0.5833,
+        "ece_base": 0.214,
+        "ece_variante": 0.2128
       }
     },
     "altitud": {
