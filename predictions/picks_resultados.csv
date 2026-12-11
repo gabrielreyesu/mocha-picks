@@ -4704,3 +4704,45 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-10,nba,401938680,Hándicap,Philadelphia 76ers gana por más de 4.5,0.5,casas,0
 2026-12-10,nba,401938680,Total de puntos,Menos de 214.5,0.5223,casas,1
 2026-12-10,nba,401938680,Puntos (línea segura),Más de 200.5,0.7662,casas,1
+2026-12-10,nba,401937107,Ganador,New York Knicks,0.6341,Kalshi + casas + modelo,1
+2026-12-10,nba,401937107,Hándicap,New York Knicks gana por más de 4.5,0.5,casas,1
+2026-12-10,nba,401937107,Total de puntos,Menos de 208.5,0.5223,casas,0
+2026-12-10,nba,401937107,Puntos (línea segura),Más de 194.5,0.7662,casas,1
+2026-12-10,nba,401937109,Ganador,Indiana Pacers,0.6669,Kalshi + casas + modelo,0
+2026-12-10,nba,401937109,Hándicap,Indiana Pacers gana por más de 5.5,0.5,casas,0
+2026-12-10,nba,401937109,Total de puntos,Más de 233.5,0.5,casas,0
+2026-12-10,nba,401937109,Puntos (línea segura),Más de 219.5,0.7829,casas,0
+2026-12-10,nba,401937108,Ganador,Orlando Magic,0.7471,Kalshi + casas + modelo,0
+2026-12-10,nba,401937108,Hándicap,Orlando Magic gana por más de 9.5,0.5,casas,0
+2026-12-10,nba,401937108,Hándicap seguro,Orlando Magic gana por más de 1.5,0.7248,casas,0
+2026-12-10,nba,401937108,Total de puntos,Más de 221.5,0.5,casas,0
+2026-12-10,nba,401937108,Puntos (línea segura),Más de 207.5,0.7829,casas,0
+2026-12-10,nba,401937111,Ganador,Miami Heat,0.5449,Kalshi + casas + modelo,1
+2026-12-10,nba,401937111,Hándicap,Miami Heat gana por más de 2.5,0.5,casas,1
+2026-12-10,nba,401937111,Total de puntos,Menos de 235.5,0.5223,casas,1
+2026-12-10,nba,401937111,Puntos (línea segura),Más de 221.5,0.7662,casas,1
+2026-12-10,nba,401937110,Ganador,New Orleans Pelicans,0.5381,Kalshi + casas + modelo,0
+2026-12-10,nba,401937110,Hándicap,New Orleans Pelicans gana por más de 1.5,0.5,casas,0
+2026-12-10,nba,401937110,Total de puntos,Menos de 228.5,0.5223,casas,0
+2026-12-10,nba,401937110,Puntos (línea segura),Más de 214.5,0.7662,casas,1
+2026-12-10,nba,401937112,Ganador,Toronto Raptors,0.7384,Kalshi + casas + modelo,1
+2026-12-10,nba,401937112,Hándicap,Toronto Raptors gana por más de 7.5,0.5,casas,1
+2026-12-10,nba,401937112,Total de puntos,Más de 228.5,0.5,casas,1
+2026-12-10,nba,401937112,Puntos (línea segura),Más de 214.5,0.7829,casas,1
+2026-12-10,nba,401938765,Ganador,Dallas Mavericks,0.5277,Kalshi + casas + modelo,1
+2026-12-10,nba,401938765,Hándicap,Dallas Mavericks gana por más de 1.5,0.5,casas,1
+2026-12-10,nba,401938765,Total de puntos,Más de 226.5,0.5,casas,0
+2026-12-10,nba,401938765,Puntos (línea segura),Más de 212.5,0.7829,casas,1
+2026-12-10,nfl,401873109,Ganador,Minnesota Vikings,0.6888,Kalshi + casas + modelo,1
+2026-12-10,nfl,401873109,Hándicap,Minnesota Vikings gana por más de 4.5,0.5,casas,0
+2026-12-10,nfl,401873109,Total de puntos,Más de 39.5,0.5,casas,0
+2026-12-10,nfl,401873109,Puntos (línea segura),Más de 30.5,0.7556,casas,0
+2026-12-10,nba,401937113,Ganador,Oklahoma City Thunder,0.6136,Kalshi + casas + modelo,1
+2026-12-10,nba,401937113,Hándicap,Oklahoma City Thunder gana por más de 3.5,0.5,casas,1
+2026-12-10,nba,401937113,Total de puntos,Más de 222.5,0.5,casas,1
+2026-12-10,nba,401937113,Puntos (línea segura),Más de 208.5,0.7829,casas,1
+2026-12-10,liga,401938871,Ganador,Cruz Azul,0.4253,casas + modelo,1
+2026-12-10,liga,401938871,Doble oportunidad,Cruz Azul o Guadalajara (no empate),0.7207,casas + modelo,1
+2026-12-10,liga,401938871,Goles,Menos de 2.5,0.5951,casas + modelo,0
+2026-12-10,liga,401938871,Goles (línea segura),Más de 1.5,0.7986,modelo,1
+2026-12-10,liga,401938871,Ambos anotan,Sí,0.576,modelo,1
