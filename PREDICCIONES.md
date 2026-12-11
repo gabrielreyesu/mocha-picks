@@ -1,4 +1,4 @@
-# Mocha Picks — predicciones actualizadas 11 dic 2026 13:02 (hora Chicago)
+# Mocha Picks — predicciones actualizadas 11 dic 2026 15:58 (hora Chicago)
 
 📱 **Versión para el teléfono:** https://gabrielreyesu.github.io/mocha-picks/ (tarjetas, filtros por deporte y día, buscador).
 
@@ -17,49 +17,49 @@
 ## NBA
 | Fecha (hora Chicago) | Partido | Favorito del modelo | Modelo | Kalshi | Polymarket | Casas | Diferencia esperada | Total esperado | Bajas: local / visita |
 |---|---|---|---|---|---|---|---|---|---|
-| vie 11 dic 19:00 | San Antonio Spurs en Boston Celtics | San Antonio Spurs | 61% | 55% | 56% | 55% | 3.3 pts | 216 pts | 0 / 4 |
-| sáb 12 dic 16:00 | Milwaukee Bucks en Memphis Grizzlies | Memphis Grizzlies | 73% | 77% | 78% | 74% | 7.7 pts | 227 pts | 5 / 2 |
-| sáb 12 dic 18:00 | Charlotte Hornets en Washington Wizards | Charlotte Hornets | 59% | 48% | 48% | — | 2.4 pts | 224 pts | 4 / 1 |
-| sáb 12 dic 18:30 | Orlando Magic en Philadelphia 76ers | Philadelphia 76ers | 60% | 60% | 60% | — | 2.9 pts | 224 pts | 3 / 4 |
-| sáb 12 dic 19:00 | Golden State Warriors en Cleveland Cavaliers | Cleveland Cavaliers | 65% | 53% | 54% | — | 4.6 pts | 229 pts | 4 / 3 |
-| sáb 12 dic 19:30 | New York Knicks en Miami Heat | Miami Heat | 53% | 55% | 56% | 55% | 1.1 pts | 229 pts | 0 / 2 |
-| sáb 12 dic 20:00 | Minnesota Timberwolves en Phoenix Suns | Minnesota Timberwolves | 61% | 56% | 56% | — | 3.3 pts | 223 pts | 1 / 5 |
-| sáb 12 dic 20:30 | Denver Nuggets en Utah Jazz | Denver Nuggets | 63% | 64% | 66% | — | 3.9 pts | 228 pts | 4 / 1 |
-| sáb 12 dic 21:00 | Atlanta Hawks en Portland Trail Blazers | Portland Trail Blazers | 58% | 55% | 55% | — | 2.3 pts | 226 pts | 4 / 5 |
+| vie 11 dic 19:00 | San Antonio Spurs en Boston Celtics | San Antonio Spurs | 61% | 54% | 55% | 54% | 3.3 pts | 216 pts | 0 / 4 |
+| sáb 12 dic 16:00 | Milwaukee Bucks en Memphis Grizzlies | Memphis Grizzlies | 73% | 76% | 76% | 76% | 7.7 pts | 227 pts | 5 / 2 |
+| sáb 12 dic 18:00 | Charlotte Hornets en Washington Wizards | Charlotte Hornets | 59% | 50% | 50% | 50% | 2.4 pts | 224 pts | 4 / 1 |
+| sáb 12 dic 18:30 | Orlando Magic en Philadelphia 76ers | Philadelphia 76ers | 60% | 60% | 60% | 58% | 2.9 pts | 224 pts | 3 / 4 |
+| sáb 12 dic 19:00 | Golden State Warriors en Cleveland Cavaliers | Cleveland Cavaliers | 65% | 50% | 50% | — | 4.6 pts | 229 pts | 4 / 3 |
+| sáb 12 dic 19:30 | New York Knicks en Miami Heat | Miami Heat | 53% | 56% | 56% | 55% | 1.1 pts | 229 pts | 0 / 2 |
+| sáb 12 dic 20:00 | Minnesota Timberwolves en Phoenix Suns | Minnesota Timberwolves | 61% | 57% | 56% | 56% | 3.3 pts | 223 pts | 1 / 5 |
+| sáb 12 dic 20:30 | Denver Nuggets en Utah Jazz | Denver Nuggets | 63% | 66% | 66% | 65% | 3.9 pts | 228 pts | 4 / 1 |
+| sáb 12 dic 21:00 | Atlanta Hawks en Portland Trail Blazers | Portland Trail Blazers | 58% | 55% | 55% | 54% | 2.3 pts | 226 pts | 4 / 5 |
 | dom 13 dic 14:00 | Boston Celtics en Brooklyn Nets | Boston Celtics | 81% | 74% | 74% | — | 10.7 pts | 223 pts | 2 / 0 |
 | dom 13 dic 14:30 | Toronto Raptors en Oklahoma City Thunder | Oklahoma City Thunder | 66% | 62% | 62% | — | 4.8 pts | 227 pts | 5 / 2 |
-| dom 13 dic 16:00 | Detroit Pistons en Indiana Pacers | Detroit Pistons | 70% | 48% | 48% | — | 5.9 pts | 225 pts | 3 / 5 |
-| dom 13 dic 17:00 | Houston Rockets en Chicago Bulls | Houston Rockets | 69% | 78% | 79% | — | 5.8 pts | 235 pts | 1 / 0 |
+| dom 13 dic 16:00 | Detroit Pistons en Indiana Pacers | Detroit Pistons | 70% | 46% | 46% | — | 5.9 pts | 225 pts | 3 / 5 |
+| dom 13 dic 17:00 | Houston Rockets en Chicago Bulls | Houston Rockets | 69% | 78% | 78% | — | 5.8 pts | 235 pts | 1 / 0 |
 | dom 13 dic 18:00 | LA Clippers en San Antonio Spurs | San Antonio Spurs | 86% | 83% | 82% | — | 13.2 pts | 228 pts | 4 / 3 |
-| dom 13 dic 20:00 | New Orleans Pelicans en Sacramento Kings | New Orleans Pelicans | 55% | 57% | 60% | — | 1.4 pts | 228 pts | 2 / 2 |
-| lun 14 dic 18:00 | Toronto Raptors en Charlotte Hornets | Toronto Raptors | 51% | 50% | 54% | — | 0.5 pts | 219 pts | 1 / 2 |
+| dom 13 dic 20:00 | New Orleans Pelicans en Sacramento Kings | New Orleans Pelicans | 55% | 62% | 60% | — | 1.4 pts | 228 pts | 2 / 2 |
+| lun 14 dic 18:00 | Toronto Raptors en Charlotte Hornets | Toronto Raptors | 51% | 50% | 55% | — | 0.5 pts | 219 pts | 1 / 2 |
 | lun 14 dic 18:00 | Brooklyn Nets en Detroit Pistons | Detroit Pistons | 86% | 70% | 68% | — | 13.0 pts | 227 pts | 5 / 2 |
-| lun 14 dic 18:00 | Philadelphia 76ers en Orlando Magic | Orlando Magic | 55% | 40% | 38% | — | 1.5 pts | 224 pts | 4 / 3 |
-| lun 14 dic 18:30 | Washington Wizards en Boston Celtics | Boston Celtics | 87% | 66% | 66% | — | 14.4 pts | 222 pts | 0 / 4 |
-| lun 14 dic 19:00 | Miami Heat en Chicago Bulls | Miami Heat | 64% | 70% | 69% | — | 4.0 pts | 238 pts | 1 / 0 |
-| lun 14 dic 19:00 | Milwaukee Bucks en Dallas Mavericks | Dallas Mavericks | 69% | 74% | 75% | — | 6.1 pts | 229 pts | 3 / 2 |
+| lun 14 dic 18:00 | Philadelphia 76ers en Orlando Magic | Orlando Magic | 55% | 40% | 37% | — | 1.5 pts | 224 pts | 4 / 3 |
+| lun 14 dic 18:30 | Washington Wizards en Boston Celtics | Boston Celtics | 87% | 64% | 63% | — | 14.4 pts | 222 pts | 0 / 4 |
+| lun 14 dic 19:00 | Miami Heat en Chicago Bulls | Miami Heat | 64% | 70% | 70% | — | 4.0 pts | 238 pts | 1 / 0 |
+| lun 14 dic 19:00 | Milwaukee Bucks en Dallas Mavericks | Dallas Mavericks | 69% | 74% | 76% | — | 6.1 pts | 229 pts | 3 / 2 |
 | lun 14 dic 19:00 | Golden State Warriors en Memphis Grizzlies | Memphis Grizzlies | 69% | 51% | 52% | — | 6.4 pts | 222 pts | 5 / 3 |
-| lun 14 dic 19:30 | New York Knicks en Houston Rockets | Houston Rockets | 64% | 64% | 65% | — | 4.4 pts | 225 pts | 0 / 2 |
-| lun 14 dic 20:00 | Minnesota Timberwolves en Utah Jazz | Minnesota Timberwolves | 74% | 68% | 66% | — | 7.5 pts | 224 pts | 4 / 5 |
-| lun 14 dic 20:00 | Atlanta Hawks en Phoenix Suns | Atlanta Hawks | 56% | 53% | 54% | — | 1.6 pts | 226 pts | 1 / 5 |
-| lun 14 dic 21:00 | New Orleans Pelicans en Los Angeles Lakers | Los Angeles Lakers | 84% | 74% | 72% | — | 12.3 pts | 231 pts | 1 / 2 |
-| mar 15 dic 19:00 | San Antonio Spurs en Cleveland Cavaliers | San Antonio Spurs | 70% | 66% | 66% | — | 6.3 pts | 232 pts | 4 / 4 |
-| mar 15 dic 22:00 | Denver Nuggets en Portland Trail Blazers | Portland Trail Blazers | 63% | 56% | 56% | — | 4.0 pts | 226 pts | 4 / 1 |
+| lun 14 dic 19:30 | New York Knicks en Houston Rockets | Houston Rockets | 64% | 64% | 66% | — | 4.4 pts | 225 pts | 0 / 2 |
+| lun 14 dic 20:00 | Minnesota Timberwolves en Utah Jazz | Minnesota Timberwolves | 74% | 67% | 66% | — | 7.5 pts | 224 pts | 4 / 5 |
+| lun 14 dic 20:00 | Atlanta Hawks en Phoenix Suns | Atlanta Hawks | 56% | 54% | 54% | — | 1.6 pts | 226 pts | 1 / 5 |
+| lun 14 dic 21:00 | New Orleans Pelicans en Los Angeles Lakers | Los Angeles Lakers | 84% | 76% | 75% | — | 12.3 pts | 231 pts | 1 / 2 |
+| mar 15 dic 19:00 | San Antonio Spurs en Cleveland Cavaliers | San Antonio Spurs | 70% | 62% | 64% | — | 6.3 pts | 232 pts | 4 / 4 |
+| mar 15 dic 22:00 | Denver Nuggets en Portland Trail Blazers | Portland Trail Blazers | 63% | 58% | 56% | — | 4.0 pts | 226 pts | 4 / 1 |
 | mié 16 dic 18:00 | Washington Wizards en Boston Celtics | Boston Celtics | 88% | — | 75% | — | 15.0 pts | 222 pts | 0 / 4 |
 | mié 16 dic 18:00 | LA Clippers en Charlotte Hornets | Charlotte Hornets | 58% | — | 53% | — | 2.3 pts | 223 pts | 1 / 3 |
-| mié 16 dic 18:00 | Phoenix Suns en Detroit Pistons | Detroit Pistons | 71% | — | 64% | — | 6.4 pts | 223 pts | 5 / 1 |
+| mié 16 dic 18:00 | Phoenix Suns en Detroit Pistons | Detroit Pistons | 71% | — | 62% | — | 6.4 pts | 223 pts | 5 / 1 |
 | mié 16 dic 18:00 | Golden State Warriors en Indiana Pacers | Indiana Pacers | 56% | — | 52% | — | 2.1 pts | 226 pts | 3 / 3 |
 | mié 16 dic 18:00 | Cleveland Cavaliers en Orlando Magic | Orlando Magic | 63% | — | 60% | — | 4.1 pts | 226 pts | 4 / 4 |
-| mié 16 dic 18:30 | San Antonio Spurs en Toronto Raptors | San Antonio Spurs | 71% | — | 67% | — | 6.8 pts | 225 pts | 2 / 4 |
-| mié 16 dic 18:30 | Dallas Mavericks en Brooklyn Nets | Dallas Mavericks | 55% | — | 64% | — | 1.4 pts | 231 pts | 2 / 3 |
+| mié 16 dic 18:30 | San Antonio Spurs en Toronto Raptors | San Antonio Spurs | 71% | — | 68% | — | 6.8 pts | 225 pts | 2 / 4 |
+| mié 16 dic 18:30 | Dallas Mavericks en Brooklyn Nets | Dallas Mavericks | 55% | — | 65% | — | 1.4 pts | 231 pts | 2 / 3 |
 | mié 16 dic 19:00 | Utah Jazz en Chicago Bulls | Chicago Bulls | 58% | — | 54% | — | 2.3 pts | 231 pts | 1 / 4 |
-| mié 16 dic 19:00 | Miami Heat en Memphis Grizzlies | Memphis Grizzlies | 52% | — | 54% | — | 0.8 pts | 230 pts | 5 / 0 |
+| mié 16 dic 19:00 | Miami Heat en Memphis Grizzlies | Memphis Grizzlies | 52% | — | 56% | — | 0.8 pts | 230 pts | 5 / 0 |
 | mié 16 dic 19:00 | New York Knicks en New Orleans Pelicans | New York Knicks | 73% | — | 66% | — | 7.2 pts | 227 pts | 2 / 2 |
-| mié 16 dic 19:00 | Sacramento Kings en Oklahoma City Thunder | Oklahoma City Thunder | 85% | — | 80% | — | 13.1 pts | 225 pts | 5 / 2 |
+| mié 16 dic 19:00 | Sacramento Kings en Oklahoma City Thunder | Oklahoma City Thunder | 85% | 76% | 75% | — | 13.1 pts | 225 pts | 5 / 2 |
 | mié 16 dic 19:30 | Milwaukee Bucks en Houston Rockets | Houston Rockets | 86% | — | 87% | — | 13.6 pts | 231 pts | 0 / 2 |
-| mié 16 dic 20:30 | Los Angeles Lakers en Minnesota Timberwolves | Minnesota Timberwolves | 59% | — | 58% | — | 2.8 pts | 224 pts | 5 / 1 |
+| mié 16 dic 20:30 | Los Angeles Lakers en Minnesota Timberwolves | Minnesota Timberwolves | 59% | — | 54% | — | 2.8 pts | 224 pts | 5 / 1 |
 | jue 17 dic 18:00 | Portland Trail Blazers en Indiana Pacers | Portland Trail Blazers | 61% | — | 64% | — | 3.2 pts | 226 pts | 3 / 4 |
-| jue 17 dic 18:00 | Dallas Mavericks en Philadelphia 76ers | Philadelphia 76ers | 69% | — | 62% | — | 5.8 pts | 230 pts | 3 / 3 |
+| jue 17 dic 18:00 | Dallas Mavericks en Philadelphia 76ers | Philadelphia 76ers | 69% | — | 64% | — | 5.8 pts | 230 pts | 3 / 3 |
 | jue 17 dic 20:00 | Atlanta Hawks en Denver Nuggets | Atlanta Hawks | 50% | — | 45% | — | 0.0 pts | 229 pts | 1 / 5 |
 
 ## NFL
@@ -68,26 +68,22 @@
 | dom 13 dic 12:00 | Tampa Bay Buccaneers en Baltimore Ravens | Tampa Bay Buccaneers | 52% | 44% | 43% | 44% | 0.7 pts | 44 pts | 3 / 1 |
 | dom 13 dic 12:00 | New Orleans Saints en Carolina Panthers | Carolina Panthers | 64% | 70% | 70% | 68% | 4.5 pts | 45 pts | 2 / 2 |
 | dom 13 dic 12:00 | Kansas City Chiefs en Cincinnati Bengals | Cincinnati Bengals | 60% | 42% | 43% | 44% | 2.8 pts | 47 pts | 0 / 2 |
-| dom 13 dic 12:00 | Atlanta Falcons en Cleveland Browns | Cleveland Browns | 62% | 62% | 60% | 60% | 4.0 pts | 43 pts | 1 / 3 |
-| dom 13 dic 12:00 | Tennessee Titans en Detroit Lions | Detroit Lions | 88% | 82% | 82% | 82% | 14.8 pts | 50 pts | 4 / 2 |
-| dom 13 dic 12:00 | Chicago Bears en Miami Dolphins | Chicago Bears | 82% | 92% | 92% | 89% | 10.5 pts | 43 pts | 6 / 3 |
-| dom 13 dic 12:00 | Denver Broncos en New York Jets | Denver Broncos | 73% | 60% | 60% | 58% | 6.9 pts | 44 pts | 1 / 2 |
+| dom 13 dic 12:00 | Atlanta Falcons en Cleveland Browns | Cleveland Browns | 62% | 62% | 62% | 61% | 4.0 pts | 43 pts | 1 / 3 |
+| dom 13 dic 12:00 | Tennessee Titans en Detroit Lions | Detroit Lions | 88% | 80% | 82% | 82% | 14.8 pts | 50 pts | 4 / 2 |
+| dom 13 dic 12:00 | Chicago Bears en Miami Dolphins | Chicago Bears | 82% | 92% | 92% | 90% | 10.5 pts | 43 pts | 6 / 3 |
+| dom 13 dic 12:00 | Denver Broncos en New York Jets | Denver Broncos | 73% | 60% | 60% | 59% | 6.9 pts | 44 pts | 1 / 2 |
 | dom 13 dic 12:00 | Indianapolis Colts en Philadelphia Eagles | Philadelphia Eagles | 62% | 60% | 59% | 58% | 4.0 pts | 43 pts | 2 / 3 |
 | dom 13 dic 12:00 | Houston Texans en Washington Commanders | Houston Texans | 54% | 60% | 60% | 59% | 1.0 pts | 46 pts | 2 / 4 |
 | dom 13 dic 15:05 | Los Angeles Chargers en Las Vegas Raiders | Las Vegas Raiders | 70% | 60% | 60% | 61% | 6.0 pts | 46 pts | 2 / 2 |
 | dom 13 dic 15:25 | Los Angeles Rams en San Francisco 49ers | San Francisco 49ers | 63% | — | 70% | — | 3.7 pts | 49 pts | 3 / 2 |
-| dom 13 dic 15:25 | New York Giants en Seattle Seahawks | Seattle Seahawks | 76% | 78% | 78% | 79% | 7.9 pts | 46 pts | 3 / 2 |
-| dom 13 dic 19:20 | Buffalo Bills en Green Bay Packers | Buffalo Bills | 67% | 56% | 57% | 57% | 4.9 pts | 47 pts | 2 / 1 |
+| dom 13 dic 15:25 | New York Giants en Seattle Seahawks | Seattle Seahawks | 76% | 80% | 78% | 79% | 7.9 pts | 46 pts | 3 / 2 |
+| dom 13 dic 19:20 | Buffalo Bills en Green Bay Packers | Buffalo Bills | 67% | 56% | 56% | 57% | 4.9 pts | 47 pts | 2 / 1 |
 | lun 14 dic 19:15 | Pittsburgh Steelers en Jacksonville Jaguars | Jacksonville Jaguars | 61% | 72% | 72% | 72% | 3.6 pts | 47 pts | 1 / 2 |
 | jue 17 dic 19:15 | San Francisco 49ers en Los Angeles Chargers | San Francisco 49ers | 86% | 88% | 89% | 88% | 12.6 pts | 45 pts | 2 / 3 |
 
 ## Fútbol: ligas (Premier, La Liga, Serie A, Bundesliga, Ligue 1)
 | Fecha (hora Chicago) | Liga | Partido | Modelo: local / empate / visita | Kalshi: local / empate / visita | Goles: +1.5 / +2.5 / +3.5 | Ambos anotan | Gana por 2+: local / visita | Bajas: local / visita |
 |---|---|---|---|---|---|---|---|---|
-| vie 11 dic 13:30 | Bundesliga | Hamburg vs Schalke 04 | 52% / 26% / 22% | 47% / 49% / 46% | 80% / 56% / 34% | 56% | 32% / 9% | Sin datos de bajas |
-| vie 11 dic 13:45 | Serie A | Udinese vs Frosinone | 35% / 29% / 36% | 50% / 50% / 48% | 74% / 49% / 26% | 54% | 17% / 14% | Sin datos de bajas |
-| vie 11 dic 13:45 | Ligue 1 | Auxerre vs Toulouse | 34% / 28% / 38% | 48% / 48% / 46% | 72% / 47% / 25% | 52% | 13% / 18% | Sin datos de bajas |
-| vie 11 dic 14:00 | La Liga | Elche vs Sevilla | 40% / 28% / 31% | 52% / 50% / 31% | 78% / 55% / 32% | 57% | 20% / 12% | Sin datos de bajas |
 | sáb 12 dic 07:00 | La Liga | Levante vs Alaves | 47% / 27% / 26% | 37% / 60% / 37% | 78% / 54% / 31% | 55% | 27% / 8% | Sin datos de bajas |
 | sáb 12 dic 08:00 | Serie A | Cagliari vs Venezia | 56% / 27% / 17% | 50% / 50% / 50% | 73% / 47% / 25% | 51% | 25% / 7% | Sin datos de bajas |
 | sáb 12 dic 08:30 | Bundesliga | FC Koln vs RB Leipzig | 22% / 24% / 54% | 50% / 50% / 50% | 84% / 63% / 41% | 62% | 15% / 24% | Sin datos de bajas |
@@ -95,27 +91,27 @@
 | sáb 12 dic 08:30 | Bundesliga | Stuttgart vs Union Berlin | 63% / 22% / 15% | 50% / 50% / 48% | 82% / 59% / 37% | 56% | 41% / 6% | Sin datos de bajas |
 | sáb 12 dic 08:30 | Bundesliga | Paderborn vs Elversberg | 30% / 27% / 43% | 50% / 50% / 50% | 83% / 61% / 39% | 61% | 15% / 25% | Sin datos de bajas |
 | sáb 12 dic 09:00 | Premier League | Ipswich vs Newcastle | 27% / 24% / 49% | 50% / 50% / 50% | 78% / 54% / 32% | 53% | 9% / 32% | Sin datos de bajas |
-| sáb 12 dic 09:00 | Premier League | Liverpool vs Leeds | 52% / 26% / 21% | 50% / 49% / 50% | 77% / 52% / 30% | 53% | 25% / 11% | Sin datos de bajas |
 | sáb 12 dic 09:00 | Premier League | Fulham vs Brentford | 39% / 27% / 34% | 50% / 50% / 50% | 78% / 54% / 31% | 54% | 25% / 12% | Sin datos de bajas |
+| sáb 12 dic 09:00 | Premier League | Liverpool vs Leeds | 52% / 26% / 21% | 50% / 49% / 50% | 77% / 52% / 30% | 53% | 25% / 11% | Sin datos de bajas |
 | sáb 12 dic 09:15 | La Liga | Villarreal vs Vallecano | 61% / 22% / 17% | 61% / 42% / 43% | 79% / 55% / 32% | 52% | 40% / 4% | Sin datos de bajas |
 | sáb 12 dic 10:15 | Ligue 1 | Paris SG vs Paris FC | 62% / 24% / 14% | — / — / — | 75% / 50% / 28% | 50% | 32% / 6% | Sin datos de bajas |
 | sáb 12 dic 11:00 | Serie A | Lecce vs Sassuolo | 37% / 29% / 34% | 43% / 48% / 50% | 72% / 47% / 24% | 52% | 12% / 19% | Sin datos de bajas |
-| sáb 12 dic 11:30 | La Liga | Malaga vs Barcelona | 6% / 13% / 81% | 43% / 35% / 54% | 76% / 54% / 30% | 49% | 2% / 47% | Sin datos de bajas |
-| sáb 12 dic 11:30 | Premier League | Man City vs Chelsea | 63% / 22% / 15% | 50% / 49% / 46% | 81% / 57% / 35% | 54% | 36% / 7% | Sin datos de bajas |
 | sáb 12 dic 11:30 | Bundesliga | M'gladbach vs Ein Frankfurt | 30% / 26% / 43% | 50% / 51% / 51% | 86% / 67% / 46% | 64% | 22% / 18% | Sin datos de bajas |
-| sáb 12 dic 13:45 | Ligue 1 | Nice vs Lens | 32% / 26% / 42% | 50% / 50% / 50% | 79% / 57% / 34% | 56% | 9% / 29% | Sin datos de bajas |
-| sáb 12 dic 13:45 | Ligue 1 | Angers vs Strasbourg | 30% / 27% / 43% | 48% / 50% / 48% | 77% / 54% / 31% | 56% | 15% / 19% | Sin datos de bajas |
+| sáb 12 dic 11:30 | Premier League | Man City vs Chelsea | 63% / 22% / 15% | 50% / 49% / 46% | 81% / 57% / 35% | 54% | 36% / 7% | Sin datos de bajas |
+| sáb 12 dic 11:30 | La Liga | Malaga vs Barcelona | 6% / 13% / 81% | 43% / 35% / 54% | 76% / 54% / 30% | 49% | 2% / 47% | Sin datos de bajas |
 | sáb 12 dic 13:45 | Ligue 1 | Brest vs Troyes | 66% / 20% / 14% | 50% / 50% / 50% | 82% / 60% / 37% | 54% | 41% / 5% | Sin datos de bajas |
+| sáb 12 dic 13:45 | Ligue 1 | Angers vs Strasbourg | 30% / 27% / 43% | 48% / 50% / 48% | 77% / 54% / 31% | 56% | 15% / 19% | Sin datos de bajas |
 | sáb 12 dic 13:45 | Ligue 1 | Le Havre vs Le Mans | 28% / 27% / 45% | 51% / 48% / 50% | 74% / 49% / 27% | 53% | 14% / 19% | Sin datos de bajas |
 | sáb 12 dic 13:45 | Serie A | Como vs Bologna | 52% / 28% / 20% | 48% / 49% / 46% | 75% / 50% / 27% | 54% | 21% / 11% | Sin datos de bajas |
+| sáb 12 dic 13:45 | Ligue 1 | Nice vs Lens | 32% / 26% / 42% | 50% / 50% / 50% | 79% / 57% / 34% | 56% | 9% / 29% | Sin datos de bajas |
 | sáb 12 dic 14:00 | La Liga | Betis vs Santander | 69% / 18% / 12% | 55% / 43% / 50% | 83% / 62% / 39% | 54% | 46% / 3% | Sin datos de bajas |
 | dom 13 dic 05:30 | Serie A | Lazio vs Roma | 33% / 27% / 39% | 59% / 50% / 50% | 79% / 56% / 32% | 57% | 11% / 24% | Sin datos de bajas |
 | dom 13 dic 07:00 | La Liga | Ath Madrid vs Valencia | 65% / 23% / 11% | 45% / 48% / 47% | 74% / 48% / 26% | 51% | 28% / 7% | Sin datos de bajas |
-| dom 13 dic 08:00 | Ligue 1 | Lorient vs Lille | 29% / 28% / 43% | 50% / 50% / 50% | 72% / 47% / 25% | 52% | 14% / 18% | Sin datos de bajas |
-| dom 13 dic 08:00 | Serie A | Inter vs Torino | 78% / 15% / 7% | 49% / 48% / 50% | 82% / 60% / 37% | 52% | 48% / 3% | Sin datos de bajas |
-| dom 13 dic 08:00 | Premier League | Arsenal vs Bournemouth | 66% / 20% / 14% | 75% / 48% / 50% | 80% / 57% / 34% | 52% | 42% / 5% | Sin datos de bajas |
-| dom 13 dic 08:00 | Premier League | Brighton vs Everton | 53% / 26% / 21% | 50% / 57% / 50% | 75% / 49% / 27% | 49% | 31% / 7% | Sin datos de bajas |
 | dom 13 dic 08:00 | Premier League | Sunderland vs Nott'm Forest | 39% / 27% / 34% | 50% / 50% / 50% | 75% / 50% / 28% | 52% | 13% / 22% | Sin datos de bajas |
+| dom 13 dic 08:00 | Premier League | Brighton vs Everton | 53% / 26% / 21% | 50% / 57% / 50% | 75% / 49% / 27% | 49% | 31% / 7% | Sin datos de bajas |
+| dom 13 dic 08:00 | Premier League | Arsenal vs Bournemouth | 66% / 20% / 14% | 75% / 48% / 50% | 80% / 57% / 34% | 52% | 42% / 5% | Sin datos de bajas |
+| dom 13 dic 08:00 | Serie A | Inter vs Torino | 78% / 15% / 7% | 49% / 48% / 50% | 82% / 60% / 37% | 52% | 48% / 3% | Sin datos de bajas |
+| dom 13 dic 08:00 | Ligue 1 | Lorient vs Lille | 29% / 28% / 43% | 50% / 50% / 50% | 72% / 47% / 25% | 52% | 14% / 18% | Sin datos de bajas |
 | dom 13 dic 08:30 | Bundesliga | Mainz vs Freiburg | 30% / 27% / 42% | 48% / 41% / 47% | 81% / 57% / 35% | 59% | 20% / 17% | Sin datos de bajas |
 | dom 13 dic 09:15 | La Liga | La Coruna vs Ath Bilbao | 38% / 29% / 33% | 49% / 59% / 49% | 75% / 51% / 28% | 55% | 18% / 13% | Sin datos de bajas |
 | dom 13 dic 10:15 | Ligue 1 | Rennes vs Monaco | 45% / 26% / 29% | 50% / 50% / 51% | 81% / 58% / 36% | 57% | 29% / 10% | Sin datos de bajas |
@@ -125,23 +121,23 @@
 | dom 13 dic 11:30 | La Liga | Sociedad vs Getafe | 55% / 27% / 18% | 50% / 48% / 50% | 73% / 47% / 25% | 50% | 29% / 6% | Sin datos de bajas |
 | dom 13 dic 12:30 | Bundesliga | Werder Bremen vs Leverkusen | 30% / 27% / 44% | 58% / 50% / 50% | 83% / 62% / 40% | 62% | 16% / 23% | Sin datos de bajas |
 | dom 13 dic 13:00 | Premier League | Crystal Palace vs Man United | 28% / 25% / 47% | 50% / 50% / 50% | 76% / 52% / 29% | 53% | 10% / 27% | Sin datos de bajas |
-| dom 13 dic 13:45 | Ligue 1 | Lyon vs Marseille | 48% / 27% / 25% | 50% / 50% / 50% | 78% / 55% / 32% | 56% | 24% / 11% | Sin datos de bajas |
 | dom 13 dic 13:45 | Serie A | Napoli vs Milan | 35% / 29% / 36% | 50% / 59% / 50% | 73% / 48% / 25% | 53% | 14% / 17% | Sin datos de bajas |
+| dom 13 dic 13:45 | Ligue 1 | Lyon vs Marseille | 48% / 27% / 25% | 50% / 50% / 50% | 78% / 55% / 32% | 56% | 24% / 11% | Sin datos de bajas |
 | dom 13 dic 14:00 | La Liga | Real Madrid vs Osasuna | 83% / 12% / 5% | 80% / 47% / 19% | 82% / 60% / 37% | 50% | 53% / 2% | Sin datos de bajas |
 | lun 14 dic 11:30 | Serie A | Atalanta vs Genoa | 48% / 29% / 23% | 54% / 24% / 21% | 74% / 49% / 26% | 53% | 21% / 10% | Sin datos de bajas |
 | lun 14 dic 13:45 | Serie A | Juventus vs Monza | 79% / 14% / 7% | 72% / 19% / 10% | 82% / 59% / 36% | 50% | 52% / 2% | Sin datos de bajas |
-| lun 14 dic 14:00 | Premier League | Hull vs Tottenham | 43% / 27% / 30% | 20% / 24% / 57% | 78% / 54% / 31% | 54% | 23% / 13% | Sin datos de bajas |
 | lun 14 dic 14:00 | La Liga | Espanol vs Celta | 36% / 31% / 33% | 34% / 29% / 36% | 64% / 40% / 19% | 46% | 9% / 17% | Sin datos de bajas |
+| lun 14 dic 14:00 | Premier League | Hull vs Tottenham | 43% / 27% / 30% | 20% / 24% / 57% | 78% / 54% / 31% | 54% | 23% / 13% | Sin datos de bajas |
 | vie 18 dic 11:30 | Serie A | Frosinone vs Lazio | 21% / 25% / 54% | 45% / 47% / 45% | 74% / 50% / 26% | 54% | 10% / 23% | Sin datos de bajas |
 | vie 18 dic 13:30 | Bundesliga | Bayern Munich vs Werder Bremen | 80% / 12% / 8% | 50% / 39% / 40% | 89% / 73% / 54% | 56% | 62% / 2% | Sin datos de bajas |
 | vie 18 dic 13:45 | Serie A | Lecce vs Inter | 9% / 16% / 75% | 44% / 49% / 49% | 76% / 53% / 29% | 50% | 3% / 43% | Sin datos de bajas |
 | sáb 19 dic 06:30 | Premier League | Brentford vs Newcastle | 51% / 26% / 24% | 50% / 48% / 48% | 77% / 52% / 30% | 52% | 31% / 8% | Sin datos de bajas |
 | sáb 19 dic 07:00 | La Liga | Sevilla vs Santander | 46% / 28% / 26% | 42% / 43% / 44% | 76% / 52% / 29% | 55% | 24% / 10% | Sin datos de bajas |
 | sáb 19 dic 08:00 | Serie A | Sassuolo vs Parma | 41% / 29% / 30% | 50% / 50% / 52% | 74% / 49% / 26% | 54% | 18% / 13% | Sin datos de bajas |
-| sáb 19 dic 08:30 | Bundesliga | Augsburg vs Paderborn | 53% / 27% / 20% | 43% / 43% / 43% | 78% / 53% / 31% | 55% | 27% / 10% | Sin datos de bajas |
 | sáb 19 dic 08:30 | Bundesliga | Mainz vs FC Koln | 48% / 27% / 25% | 42% / 42% / 42% | 81% / 58% / 36% | 59% | 25% / 13% | Sin datos de bajas |
-| sáb 19 dic 08:30 | Bundesliga | Elversberg vs Hamburg | 53% / 23% / 24% | 46% / 45% / 43% | 86% / 66% / 45% | 60% | 41% / 7% | Sin datos de bajas |
 | sáb 19 dic 08:30 | Bundesliga | Leverkusen vs Ein Frankfurt | 62% / 21% / 17% | 41% / 40% / 38% | 87% / 69% / 49% | 61% | 44% / 6% | Sin datos de bajas |
+| sáb 19 dic 08:30 | Bundesliga | Elversberg vs Hamburg | 53% / 23% / 24% | 46% / 45% / 43% | 86% / 66% / 45% | 60% | 41% / 7% | Sin datos de bajas |
+| sáb 19 dic 08:30 | Bundesliga | Augsburg vs Paderborn | 53% / 27% / 20% | 43% / 43% / 43% | 78% / 53% / 31% | 55% | 27% / 10% | Sin datos de bajas |
 | sáb 19 dic 09:00 | Premier League | Bournemouth vs Coventry | 61% / 23% / 16% | 38% / 38% / 44% | 77% / 51% / 29% | 50% | 35% / 6% | Sin datos de bajas |
 | sáb 19 dic 09:00 | Premier League | Man City vs Hull | 76% / 15% / 10% | 40% / 41% / 42% | 82% / 58% / 36% | 46% | 58% / 2% | Sin datos de bajas |
 | sáb 19 dic 09:00 | Premier League | Leeds vs Fulham | 49% / 28% / 23% | 43% / 44% / 44% | 74% / 48% / 26% | 49% | 26% / 9% | Sin datos de bajas |
@@ -209,48 +205,8 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 
 | Hora (Chicago) | Competición | Partido | Mercado | Pick | Probabilidad | Confianza | Fuente | Kalshi |
 |---|---|---|---|---|---|---|---|---|
-| vie 11 dic 13:30 | Bundesliga | Hamburg vs Schalke 04 | Ganador | Hamburg | 45% | Baja | Kalshi + modelo | 44¢ |
-| vie 11 dic 13:30 | Bundesliga | Hamburg vs Schalke 04 | Doble oportunidad | Hamburg o Schalke 04 (no empate) | 74% | Alta | Kalshi + modelo | — |
-| vie 11 dic 13:30 | Bundesliga | Hamburg vs Schalke 04 | Goles | Más de 2.5 | 56% | Media | modelo | — |
-| vie 11 dic 13:30 | Bundesliga | Hamburg vs Schalke 04 | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |
-| vie 11 dic 13:30 | Bundesliga | Hamburg vs Schalke 04 | Ambos anotan | Sí | 56% | Media | modelo | — |
-| vie 11 dic 13:30 | LaLiga 2 | Almería vs Albacete | Ganador | Almería | 54% | Baja | casas + modelo | — |
-| vie 11 dic 13:30 | LaLiga 2 | Almería vs Albacete | Doble oportunidad | Almería o empate | 78% | Alta | casas + modelo | — |
-| vie 11 dic 13:30 | LaLiga 2 | Almería vs Albacete | Goles | Más de 2.5 | 53% | Baja | casas + modelo | — |
-| vie 11 dic 13:30 | LaLiga 2 | Almería vs Albacete | Goles (línea segura) | Más de 1.5 | 78% | Alta | modelo | — |
-| vie 11 dic 13:30 | LaLiga 2 | Almería vs Albacete | Ambos anotan | Sí | 53% | Baja | modelo | — |
-| vie 11 dic 13:45 | Serie A | Udinese vs Frosinone | Ganador | Frosinone | 43% | Baja | Kalshi + casas + modelo | 42¢ |
-| vie 11 dic 13:45 | Serie A | Udinese vs Frosinone | Doble oportunidad | Udinese o Frosinone (no empate) | 74% | Alta | Kalshi + casas + modelo | — |
-| vie 11 dic 13:45 | Serie A | Udinese vs Frosinone | Goles | Más de 2.5 | 63% | Media | casas + modelo | — |
-| vie 11 dic 13:45 | Serie A | Udinese vs Frosinone | Goles (línea segura) | Más de 1.5 | 74% | Alta | modelo | — |
-| vie 11 dic 13:45 | Serie A | Udinese vs Frosinone | Ambos anotan | Sí | 54% | Baja | modelo | — |
-| vie 11 dic 13:45 | Ligue 1 | Auxerre vs Toulouse | Ganador | Toulouse | 55% | Media | Kalshi + casas + modelo | 52¢ |
-| vie 11 dic 13:45 | Ligue 1 | Auxerre vs Toulouse | Doble oportunidad | Toulouse o empate | 80% | Alta | Kalshi + casas + modelo | — |
-| vie 11 dic 13:45 | Ligue 1 | Auxerre vs Toulouse | Goles | Más de 2.5 | 55% | Baja | casas + modelo | — |
-| vie 11 dic 13:45 | Ligue 1 | Auxerre vs Toulouse | Goles (línea segura) | Más de 1.5 | 72% | Alta | modelo | — |
-| vie 11 dic 13:45 | Ligue 1 | Auxerre vs Toulouse | Ambos anotan | Sí | 52% | Baja | modelo | — |
-| vie 11 dic 13:45 | Liga de Bélgica | Racing Genk vs OH Leuven | Ganador | Racing Genk | 65% | Media | casas + modelo | — |
-| vie 11 dic 13:45 | Liga de Bélgica | Racing Genk vs OH Leuven | Doble oportunidad | Racing Genk o empate | 85% | Alta | casas + modelo | — |
-| vie 11 dic 13:45 | Liga de Bélgica | Racing Genk vs OH Leuven | Goles | Más de 2.5 | 61% | Media | casas + modelo | — |
-| vie 11 dic 13:45 | Liga de Bélgica | Racing Genk vs OH Leuven | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |
-| vie 11 dic 13:45 | Liga de Bélgica | Racing Genk vs OH Leuven | Ambos anotan | Sí | 52% | Baja | modelo | — |
-| vie 11 dic 14:00 | La Liga | Elche vs Sevilla | Ganador | Sevilla | 52% | Baja | Kalshi + casas + modelo | 50¢ |
-| vie 11 dic 14:00 | La Liga | Elche vs Sevilla | Doble oportunidad | Sevilla o empate | 78% | Alta | Kalshi + casas + modelo | — |
-| vie 11 dic 14:00 | La Liga | Elche vs Sevilla | Goles | Menos de 2.5 | 51% | Baja | casas + modelo | — |
-| vie 11 dic 14:00 | La Liga | Elche vs Sevilla | Goles (línea segura) | Más de 1.5 | 78% | Alta | modelo | — |
-| vie 11 dic 14:00 | La Liga | Elche vs Sevilla | Ambos anotan | Sí | 57% | Media | modelo | — |
-| vie 11 dic 14:00 | Championship | Bolton Wanderers vs Wrexham | Ganador | Wrexham | 36% | Baja | casas + modelo | — |
-| vie 11 dic 14:00 | Championship | Bolton Wanderers vs Wrexham | Doble oportunidad | Bolton Wanderers o Wrexham (no empate) | 70% | Alta | casas + modelo | — |
-| vie 11 dic 14:00 | Championship | Bolton Wanderers vs Wrexham | Goles | Menos de 2.5 | 59% | Media | casas + modelo | — |
-| vie 11 dic 14:00 | Championship | Bolton Wanderers vs Wrexham | Goles (línea segura) | Más de 1.5 | 76% | Alta | modelo | — |
-| vie 11 dic 14:00 | Championship | Bolton Wanderers vs Wrexham | Ambos anotan | Sí | 57% | Media | modelo | — |
-| vie 11 dic 14:15 | Liga Portugal | Académico de Viseu vs Arouca | Ganador | Arouca | 38% | Baja | casas + modelo | — |
-| vie 11 dic 14:15 | Liga Portugal | Académico de Viseu vs Arouca | Doble oportunidad | Académico de Viseu o Arouca (no empate) | 70% | Alta | casas + modelo | — |
-| vie 11 dic 14:15 | Liga Portugal | Académico de Viseu vs Arouca | Goles | Menos de 2.5 | 51% | Baja | casas + modelo | — |
-| vie 11 dic 14:15 | Liga Portugal | Académico de Viseu vs Arouca | Goles (línea segura) | Más de 1.5 | 71% | Alta | modelo | — |
-| vie 11 dic 14:15 | Liga Portugal | Académico de Viseu vs Arouca | Ambos anotan | Sí | 51% | Baja | modelo | — |
-| vie 11 dic 19:00 | NBA | San Antonio Spurs en Boston Celtics | Ganador | San Antonio Spurs | 56% | Media | Kalshi + casas + modelo | 56¢ |
-| vie 11 dic 19:00 | NBA | San Antonio Spurs en Boston Celtics | Hándicap | San Antonio Spurs gana por más de 2.5 | 50% | Baja | casas | 50¢ |
+| vie 11 dic 19:00 | NBA | San Antonio Spurs en Boston Celtics | Ganador | San Antonio Spurs | 55% | Baja | Kalshi + casas + modelo | 54¢ |
+| vie 11 dic 19:00 | NBA | San Antonio Spurs en Boston Celtics | Hándicap | San Antonio Spurs gana por más de 2.5 | 50% | Baja | casas | 48¢ |
 | vie 11 dic 19:00 | NBA | San Antonio Spurs en Boston Celtics | Total de puntos | Más de 213.5 | 50% | Baja | casas | 50¢ |
 | vie 11 dic 19:00 | NBA | San Antonio Spurs en Boston Celtics | Puntos (línea segura) | Más de 199.5 | 78% | Alta | casas | 80¢ |
 | sáb 12 dic 04:30 | Superliga de Turquía | Erzurum BB vs Kasimpasa | Ganador | Kasimpasa | 37% | Baja | casas + modelo | — |
@@ -258,36 +214,36 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | sáb 12 dic 04:30 | Superliga de Turquía | Erzurum BB vs Kasimpasa | Goles | Menos de 2.5 | 52% | Baja | casas + modelo | — |
 | sáb 12 dic 04:30 | Superliga de Turquía | Erzurum BB vs Kasimpasa | Goles (línea segura) | Más de 1.5 | 74% | Alta | modelo | — |
 | sáb 12 dic 04:30 | Superliga de Turquía | Erzurum BB vs Kasimpasa | Ambos anotan | Sí | 52% | Baja | modelo | — |
-| sáb 12 dic 06:00 | 2. Bundesliga | TSV Eintracht Braunschweig vs Karlsruher SC | Ganador | TSV Eintracht Braunschweig | 48% | Baja | casas + modelo | — |
-| sáb 12 dic 06:00 | 2. Bundesliga | TSV Eintracht Braunschweig vs Karlsruher SC | Doble oportunidad | TSV Eintracht Braunschweig o Karlsruher SC (no empate) | 75% | Alta | casas + modelo | — |
-| sáb 12 dic 06:00 | 2. Bundesliga | TSV Eintracht Braunschweig vs Karlsruher SC | Goles | Más de 2.5 | 60% | Media | casas + modelo | — |
-| sáb 12 dic 06:00 | 2. Bundesliga | TSV Eintracht Braunschweig vs Karlsruher SC | Goles (línea segura) | Más de 1.5 | 75% | Alta | modelo | — |
-| sáb 12 dic 06:00 | 2. Bundesliga | TSV Eintracht Braunschweig vs Karlsruher SC | Ambos anotan | Sí | 57% | Media | modelo | — |
-| sáb 12 dic 06:00 | 2. Bundesliga | Hertha Berlin vs SV Darmstadt 98 | Ganador | Hertha Berlin | 76% | Alta | casas + modelo | — |
-| sáb 12 dic 06:00 | 2. Bundesliga | Hertha Berlin vs SV Darmstadt 98 | Doble oportunidad | Hertha Berlin o empate | 90% | Alta | casas + modelo | — |
-| sáb 12 dic 06:00 | 2. Bundesliga | Hertha Berlin vs SV Darmstadt 98 | Goles | Más de 2.5 | 60% | Media | modelo | — |
-| sáb 12 dic 06:00 | 2. Bundesliga | Hertha Berlin vs SV Darmstadt 98 | Goles (línea segura) | Más de 1.5 | 82% | Alta | modelo | — |
-| sáb 12 dic 06:00 | 2. Bundesliga | Hertha Berlin vs SV Darmstadt 98 | Ambos anotan | Sí | 53% | Baja | modelo | — |
 | sáb 12 dic 06:00 | 2. Bundesliga | Holstein Kiel vs Hannover 96 | Ganador | Holstein Kiel | 38% | Baja | casas + modelo | — |
 | sáb 12 dic 06:00 | 2. Bundesliga | Holstein Kiel vs Hannover 96 | Doble oportunidad | Holstein Kiel o Hannover 96 (no empate) | 74% | Alta | casas + modelo | — |
 | sáb 12 dic 06:00 | 2. Bundesliga | Holstein Kiel vs Hannover 96 | Goles | Más de 2.5 | 59% | Media | casas + modelo | — |
 | sáb 12 dic 06:00 | 2. Bundesliga | Holstein Kiel vs Hannover 96 | Goles (línea segura) | Más de 1.5 | 74% | Alta | modelo | — |
 | sáb 12 dic 06:00 | 2. Bundesliga | Holstein Kiel vs Hannover 96 | Ambos anotan | No | 50% | Baja | modelo | — |
-| sáb 12 dic 06:30 | Championship | Stoke City vs West Bromwich Albion | Ganador | West Bromwich Albion | 40% | Baja | casas + modelo | — |
-| sáb 12 dic 06:30 | Championship | Stoke City vs West Bromwich Albion | Doble oportunidad | Stoke City o West Bromwich Albion (no empate) | 70% | Alta | casas + modelo | — |
-| sáb 12 dic 06:30 | Championship | Stoke City vs West Bromwich Albion | Goles | Menos de 2.5 | 56% | Media | casas + modelo | — |
-| sáb 12 dic 06:30 | Championship | Stoke City vs West Bromwich Albion | Goles (línea segura) | Más de 1.5 | 72% | Alta | modelo | — |
-| sáb 12 dic 06:30 | Championship | Stoke City vs West Bromwich Albion | Ambos anotan | Sí | 53% | Baja | modelo | — |
-| sáb 12 dic 06:30 | Championship | Queens Park Rangers vs Watford | Ganador | Queens Park Rangers | 66% | Media | casas + modelo | — |
-| sáb 12 dic 06:30 | Championship | Queens Park Rangers vs Watford | Doble oportunidad | Queens Park Rangers o empate | 86% | Alta | casas + modelo | — |
-| sáb 12 dic 06:30 | Championship | Queens Park Rangers vs Watford | Goles | Más de 2.5 | 59% | Media | casas + modelo | — |
-| sáb 12 dic 06:30 | Championship | Queens Park Rangers vs Watford | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
-| sáb 12 dic 06:30 | Championship | Queens Park Rangers vs Watford | Ambos anotan | Sí | 50% | Baja | modelo | — |
+| sáb 12 dic 06:00 | 2. Bundesliga | Hertha Berlin vs SV Darmstadt 98 | Ganador | Hertha Berlin | 76% | Alta | casas + modelo | — |
+| sáb 12 dic 06:00 | 2. Bundesliga | Hertha Berlin vs SV Darmstadt 98 | Doble oportunidad | Hertha Berlin o empate | 90% | Alta | casas + modelo | — |
+| sáb 12 dic 06:00 | 2. Bundesliga | Hertha Berlin vs SV Darmstadt 98 | Goles | Más de 2.5 | 60% | Media | modelo | — |
+| sáb 12 dic 06:00 | 2. Bundesliga | Hertha Berlin vs SV Darmstadt 98 | Goles (línea segura) | Más de 1.5 | 82% | Alta | modelo | — |
+| sáb 12 dic 06:00 | 2. Bundesliga | Hertha Berlin vs SV Darmstadt 98 | Ambos anotan | Sí | 53% | Baja | modelo | — |
+| sáb 12 dic 06:00 | 2. Bundesliga | TSV Eintracht Braunschweig vs Karlsruher SC | Ganador | TSV Eintracht Braunschweig | 48% | Baja | casas + modelo | — |
+| sáb 12 dic 06:00 | 2. Bundesliga | TSV Eintracht Braunschweig vs Karlsruher SC | Doble oportunidad | TSV Eintracht Braunschweig o Karlsruher SC (no empate) | 75% | Alta | casas + modelo | — |
+| sáb 12 dic 06:00 | 2. Bundesliga | TSV Eintracht Braunschweig vs Karlsruher SC | Goles | Más de 2.5 | 60% | Media | casas + modelo | — |
+| sáb 12 dic 06:00 | 2. Bundesliga | TSV Eintracht Braunschweig vs Karlsruher SC | Goles (línea segura) | Más de 1.5 | 75% | Alta | modelo | — |
+| sáb 12 dic 06:00 | 2. Bundesliga | TSV Eintracht Braunschweig vs Karlsruher SC | Ambos anotan | Sí | 57% | Media | modelo | — |
 | sáb 12 dic 06:30 | Championship | Preston North End vs Middlesbrough | Ganador | Middlesbrough | 69% | Media | casas + modelo | — |
 | sáb 12 dic 06:30 | Championship | Preston North End vs Middlesbrough | Doble oportunidad | Middlesbrough o empate | 88% | Alta | casas + modelo | — |
 | sáb 12 dic 06:30 | Championship | Preston North End vs Middlesbrough | Goles | Más de 2.5 | 62% | Media | casas + modelo | — |
 | sáb 12 dic 06:30 | Championship | Preston North End vs Middlesbrough | Goles (línea segura) | Más de 1.5 | 75% | Alta | modelo | — |
 | sáb 12 dic 06:30 | Championship | Preston North End vs Middlesbrough | Ambos anotan | Sí | 54% | Baja | modelo | — |
+| sáb 12 dic 06:30 | Championship | Queens Park Rangers vs Watford | Ganador | Queens Park Rangers | 66% | Media | casas + modelo | — |
+| sáb 12 dic 06:30 | Championship | Queens Park Rangers vs Watford | Doble oportunidad | Queens Park Rangers o empate | 86% | Alta | casas + modelo | — |
+| sáb 12 dic 06:30 | Championship | Queens Park Rangers vs Watford | Goles | Más de 2.5 | 59% | Media | casas + modelo | — |
+| sáb 12 dic 06:30 | Championship | Queens Park Rangers vs Watford | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
+| sáb 12 dic 06:30 | Championship | Queens Park Rangers vs Watford | Ambos anotan | Sí | 50% | Baja | modelo | — |
+| sáb 12 dic 06:30 | Championship | Stoke City vs West Bromwich Albion | Ganador | West Bromwich Albion | 40% | Baja | casas + modelo | — |
+| sáb 12 dic 06:30 | Championship | Stoke City vs West Bromwich Albion | Doble oportunidad | Stoke City o West Bromwich Albion (no empate) | 70% | Alta | casas + modelo | — |
+| sáb 12 dic 06:30 | Championship | Stoke City vs West Bromwich Albion | Goles | Menos de 2.5 | 56% | Media | casas + modelo | — |
+| sáb 12 dic 06:30 | Championship | Stoke City vs West Bromwich Albion | Goles (línea segura) | Más de 1.5 | 72% | Alta | modelo | — |
+| sáb 12 dic 06:30 | Championship | Stoke City vs West Bromwich Albion | Ambos anotan | Sí | 53% | Baja | modelo | — |
 | sáb 12 dic 06:40 | Liga Saudí | Neom SC vs Al Taawoun | Ganador | Neom SC | 54% | Baja | casas + modelo | — |
 | sáb 12 dic 06:40 | Liga Saudí | Neom SC vs Al Taawoun | Doble oportunidad | Neom SC o empate | 79% | Alta | casas + modelo | — |
 | sáb 12 dic 06:40 | Liga Saudí | Neom SC vs Al Taawoun | Goles | Más de 2.5 | 52% | Baja | casas + modelo | — |
@@ -295,19 +251,19 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | sáb 12 dic 06:40 | Liga Saudí | Neom SC vs Al Taawoun | Ambos anotan | No | 52% | Baja | modelo | — |
 | sáb 12 dic 07:00 | La Liga | Levante vs Alaves | Ganador | Alaves | 37% | Baja | Kalshi + casas + modelo | 38¢ |
 | sáb 12 dic 07:00 | La Liga | Levante vs Alaves | Doble oportunidad | Levante o Alaves (no empate) | 72% | Alta | Kalshi + casas + modelo | — |
-| sáb 12 dic 07:00 | La Liga | Levante vs Alaves | Goles | Menos de 2.5 | 51% | Baja | casas + modelo | — |
+| sáb 12 dic 07:00 | La Liga | Levante vs Alaves | Goles | Más de 2.5 | 50% | Baja | casas + modelo | — |
 | sáb 12 dic 07:00 | La Liga | Levante vs Alaves | Goles (línea segura) | Más de 1.5 | 78% | Alta | modelo | — |
 | sáb 12 dic 07:00 | La Liga | Levante vs Alaves | Ambos anotan | Sí | 55% | Media | modelo | — |
-| sáb 12 dic 07:00 | Ligue 2 | Red Star FC 93 vs Grenoble | Ganador | Red Star FC 93 | 61% | Media | casas + modelo | — |
-| sáb 12 dic 07:00 | Ligue 2 | Red Star FC 93 vs Grenoble | Doble oportunidad | Red Star FC 93 o empate | 84% | Alta | casas + modelo | — |
-| sáb 12 dic 07:00 | Ligue 2 | Red Star FC 93 vs Grenoble | Goles | Más de 2.5 | 50% | Baja | casas + modelo | — |
-| sáb 12 dic 07:00 | Ligue 2 | Red Star FC 93 vs Grenoble | Goles (línea segura) | Más de 1.5 | 76% | Alta | modelo | — |
-| sáb 12 dic 07:00 | Ligue 2 | Red Star FC 93 vs Grenoble | Ambos anotan | Sí | 52% | Baja | modelo | — |
 | sáb 12 dic 07:00 | Ligue 2 | Pau vs Saint-Étienne | Ganador | Saint-Étienne | 56% | Media | casas + modelo | — |
 | sáb 12 dic 07:00 | Ligue 2 | Pau vs Saint-Étienne | Doble oportunidad | Saint-Étienne o empate | 80% | Alta | casas + modelo | — |
 | sáb 12 dic 07:00 | Ligue 2 | Pau vs Saint-Étienne | Goles | Más de 2.5 | 52% | Baja | casas + modelo | — |
 | sáb 12 dic 07:00 | Ligue 2 | Pau vs Saint-Étienne | Goles (línea segura) | Más de 1.5 | 76% | Alta | modelo | — |
 | sáb 12 dic 07:00 | Ligue 2 | Pau vs Saint-Étienne | Ambos anotan | Sí | 56% | Media | modelo | — |
+| sáb 12 dic 07:00 | Ligue 2 | Red Star FC 93 vs Grenoble | Ganador | Red Star FC 93 | 61% | Media | casas + modelo | — |
+| sáb 12 dic 07:00 | Ligue 2 | Red Star FC 93 vs Grenoble | Doble oportunidad | Red Star FC 93 o empate | 84% | Alta | casas + modelo | — |
+| sáb 12 dic 07:00 | Ligue 2 | Red Star FC 93 vs Grenoble | Goles | Más de 2.5 | 50% | Baja | casas + modelo | — |
+| sáb 12 dic 07:00 | Ligue 2 | Red Star FC 93 vs Grenoble | Goles (línea segura) | Más de 1.5 | 76% | Alta | modelo | — |
+| sáb 12 dic 07:00 | Ligue 2 | Red Star FC 93 vs Grenoble | Ambos anotan | Sí | 52% | Baja | modelo | — |
 | sáb 12 dic 07:00 | LaLiga 2 | Leganés vs Ceuta | Ganador | Leganés | 53% | Baja | casas + modelo | — |
 | sáb 12 dic 07:00 | LaLiga 2 | Leganés vs Ceuta | Doble oportunidad | Leganés o empate | 77% | Alta | casas + modelo | — |
 | sáb 12 dic 07:00 | LaLiga 2 | Leganés vs Ceuta | Goles | Más de 2.5 | 53% | Baja | casas + modelo | — |
@@ -323,16 +279,16 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | sáb 12 dic 08:00 | Serie A | Cagliari vs Venezia | Goles | Menos de 2.5 | 53% | Baja | casas + modelo | — |
 | sáb 12 dic 08:00 | Serie A | Cagliari vs Venezia | Goles (línea segura) | Más de 1.5 | 73% | Alta | modelo | — |
 | sáb 12 dic 08:00 | Serie A | Cagliari vs Venezia | Ambos anotan | Sí | 51% | Baja | modelo | — |
-| sáb 12 dic 08:00 | Serie B | Juve Stabia vs Padova | Ganador | Juve Stabia | 50% | Baja | casas + modelo | — |
-| sáb 12 dic 08:00 | Serie B | Juve Stabia vs Padova | Doble oportunidad | Juve Stabia o empate | 77% | Alta | casas + modelo | — |
-| sáb 12 dic 08:00 | Serie B | Juve Stabia vs Padova | Goles | Menos de 2.5 | 50% | Baja | casas + modelo | — |
-| sáb 12 dic 08:00 | Serie B | Juve Stabia vs Padova | Goles (línea segura) | Más de 1.5 | 74% | Alta | modelo | — |
-| sáb 12 dic 08:00 | Serie B | Juve Stabia vs Padova | Ambos anotan | Sí | 50% | Baja | modelo | — |
 | sáb 12 dic 08:00 | Serie B | Mantova vs Benevento | Ganador | Mantova | 47% | Baja | casas + modelo | — |
 | sáb 12 dic 08:00 | Serie B | Mantova vs Benevento | Doble oportunidad | Mantova o Benevento (no empate) | 73% | Alta | casas + modelo | — |
 | sáb 12 dic 08:00 | Serie B | Mantova vs Benevento | Goles | Más de 2.5 | 53% | Baja | casas + modelo | — |
 | sáb 12 dic 08:00 | Serie B | Mantova vs Benevento | Goles (línea segura) | Más de 1.5 | 78% | Alta | modelo | — |
 | sáb 12 dic 08:00 | Serie B | Mantova vs Benevento | Ambos anotan | Sí | 54% | Baja | modelo | — |
+| sáb 12 dic 08:00 | Serie B | Juve Stabia vs Padova | Ganador | Juve Stabia | 50% | Baja | casas + modelo | — |
+| sáb 12 dic 08:00 | Serie B | Juve Stabia vs Padova | Doble oportunidad | Juve Stabia o empate | 77% | Alta | casas + modelo | — |
+| sáb 12 dic 08:00 | Serie B | Juve Stabia vs Padova | Goles | Menos de 2.5 | 50% | Baja | casas + modelo | — |
+| sáb 12 dic 08:00 | Serie B | Juve Stabia vs Padova | Goles (línea segura) | Más de 1.5 | 74% | Alta | modelo | — |
+| sáb 12 dic 08:00 | Serie B | Juve Stabia vs Padova | Ambos anotan | Sí | 50% | Baja | modelo | — |
 | sáb 12 dic 08:00 | Serie B | Pisa vs Ascoli | Ganador | Pisa | 50% | Baja | casas + modelo | — |
 | sáb 12 dic 08:00 | Serie B | Pisa vs Ascoli | Doble oportunidad | Pisa o empate | 76% | Alta | casas + modelo | — |
 | sáb 12 dic 08:00 | Serie B | Pisa vs Ascoli | Goles | Más de 2.5 | 55% | Baja | casas + modelo | — |
@@ -353,7 +309,7 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | sáb 12 dic 08:30 | Bundesliga | Dortmund vs Augsburg | Goles | Más de 2.5 | 66% | Media | modelo | — |
 | sáb 12 dic 08:30 | Bundesliga | Dortmund vs Augsburg | Goles (línea segura) | Más de 1.5 | 86% | Alta | modelo | — |
 | sáb 12 dic 08:30 | Bundesliga | Dortmund vs Augsburg | Ambos anotan | Sí | 58% | Media | modelo | — |
-| sáb 12 dic 08:30 | Bundesliga | Paderborn vs Elversberg | Ganador | Paderborn | 38% | Baja | Kalshi + casas + modelo | 40¢ |
+| sáb 12 dic 08:30 | Bundesliga | Paderborn vs Elversberg | Ganador | Elversberg | 38% | Baja | Kalshi + casas + modelo | 34¢ |
 | sáb 12 dic 08:30 | Bundesliga | Paderborn vs Elversberg | Doble oportunidad | Paderborn o Elversberg (no empate) | 75% | Alta | Kalshi + casas + modelo | — |
 | sáb 12 dic 08:30 | Bundesliga | Paderborn vs Elversberg | Goles | Más de 2.5 | 61% | Media | modelo | — |
 | sáb 12 dic 08:30 | Bundesliga | Paderborn vs Elversberg | Goles (línea segura) | Más de 1.5 | 83% | Alta | modelo | — |
@@ -364,8 +320,8 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | sáb 12 dic 08:30 | Bundesliga | Stuttgart vs Union Berlin | Goles (línea segura) | Más de 1.5 | 82% | Alta | modelo | — |
 | sáb 12 dic 08:30 | Bundesliga | Stuttgart vs Union Berlin | Ambos anotan | Sí | 56% | Media | modelo | — |
 | sáb 12 dic 09:00 | Premier League | Fulham vs Brentford | Ganador | Brentford | 45% | Baja | Kalshi + casas + modelo | 42¢ |
-| sáb 12 dic 09:00 | Premier League | Fulham vs Brentford | Doble oportunidad | Fulham o Brentford (no empate) | 74% | Alta | Kalshi + casas + modelo | — |
-| sáb 12 dic 09:00 | Premier League | Fulham vs Brentford | Goles | Más de 2.5 | 55% | Baja | casas + modelo | — |
+| sáb 12 dic 09:00 | Premier League | Fulham vs Brentford | Doble oportunidad | Fulham o Brentford (no empate) | 73% | Alta | Kalshi + casas + modelo | — |
+| sáb 12 dic 09:00 | Premier League | Fulham vs Brentford | Goles | Más de 2.5 | 53% | Baja | casas + modelo | — |
 | sáb 12 dic 09:00 | Premier League | Fulham vs Brentford | Goles (línea segura) | Más de 1.5 | 78% | Alta | modelo | — |
 | sáb 12 dic 09:00 | Premier League | Fulham vs Brentford | Ambos anotan | Sí | 54% | Baja | modelo | — |
 | sáb 12 dic 09:00 | Premier League | Liverpool vs Leeds | Ganador | Liverpool | 51% | Baja | Kalshi + casas + modelo | 48¢ |
@@ -378,11 +334,41 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | sáb 12 dic 09:00 | Premier League | Ipswich vs Newcastle | Goles | Más de 2.5 | 55% | Media | casas + modelo | — |
 | sáb 12 dic 09:00 | Premier League | Ipswich vs Newcastle | Goles (línea segura) | Más de 1.5 | 78% | Alta | modelo | — |
 | sáb 12 dic 09:00 | Premier League | Ipswich vs Newcastle | Ambos anotan | Sí | 53% | Baja | modelo | — |
+| sáb 12 dic 09:00 | Championship | Blackburn Rovers vs Derby County | Ganador | Blackburn Rovers | 44% | Baja | casas + modelo | — |
+| sáb 12 dic 09:00 | Championship | Blackburn Rovers vs Derby County | Doble oportunidad | Blackburn Rovers o Derby County (no empate) | 73% | Alta | casas + modelo | — |
+| sáb 12 dic 09:00 | Championship | Blackburn Rovers vs Derby County | Goles | Menos de 2.5 | 53% | Baja | casas + modelo | — |
+| sáb 12 dic 09:00 | Championship | Blackburn Rovers vs Derby County | Goles (línea segura) | Más de 1.5 | 76% | Alta | modelo | — |
+| sáb 12 dic 09:00 | Championship | Blackburn Rovers vs Derby County | Ambos anotan | Sí | 53% | Baja | modelo | — |
+| sáb 12 dic 09:00 | Championship | Cardiff City vs Southampton | Ganador | Southampton | 47% | Baja | casas + modelo | — |
+| sáb 12 dic 09:00 | Championship | Cardiff City vs Southampton | Doble oportunidad | Cardiff City o Southampton (no empate) | 77% | Alta | casas + modelo | — |
+| sáb 12 dic 09:00 | Championship | Cardiff City vs Southampton | Goles | Más de 2.5 | 55% | Media | modelo | — |
+| sáb 12 dic 09:00 | Championship | Cardiff City vs Southampton | Goles (línea segura) | Más de 1.5 | 79% | Alta | modelo | — |
+| sáb 12 dic 09:00 | Championship | Cardiff City vs Southampton | Ambos anotan | Sí | 58% | Media | modelo | — |
+| sáb 12 dic 09:00 | Premiership de Escocia | Kilmarnock vs Dundee | Ganador | Kilmarnock | 49% | Baja | casas + modelo | — |
+| sáb 12 dic 09:00 | Premiership de Escocia | Kilmarnock vs Dundee | Doble oportunidad | Kilmarnock o Dundee (no empate) | 75% | Alta | casas + modelo | — |
+| sáb 12 dic 09:00 | Premiership de Escocia | Kilmarnock vs Dundee | Goles | Más de 2.5 | 59% | Media | casas + modelo | — |
+| sáb 12 dic 09:00 | Premiership de Escocia | Kilmarnock vs Dundee | Goles (línea segura) | Más de 1.5 | 79% | Alta | modelo | — |
+| sáb 12 dic 09:00 | Premiership de Escocia | Kilmarnock vs Dundee | Ambos anotan | Sí | 57% | Media | modelo | — |
 | sáb 12 dic 09:00 | Championship | West Ham United vs Bristol City | Ganador | West Ham United | 71% | Alta | casas + modelo | — |
 | sáb 12 dic 09:00 | Championship | West Ham United vs Bristol City | Doble oportunidad | West Ham United o empate | 88% | Alta | casas + modelo | — |
 | sáb 12 dic 09:00 | Championship | West Ham United vs Bristol City | Goles | Más de 2.5 | 62% | Media | casas + modelo | — |
 | sáb 12 dic 09:00 | Championship | West Ham United vs Bristol City | Goles (línea segura) | Más de 1.5 | 78% | Alta | modelo | — |
 | sáb 12 dic 09:00 | Championship | West Ham United vs Bristol City | Ambos anotan | Sí | 51% | Baja | modelo | — |
+| sáb 12 dic 09:00 | Championship | Sheffield United vs Burnley | Ganador | Sheffield United | 55% | Baja | casas + modelo | — |
+| sáb 12 dic 09:00 | Championship | Sheffield United vs Burnley | Doble oportunidad | Sheffield United o empate | 79% | Alta | casas + modelo | — |
+| sáb 12 dic 09:00 | Championship | Sheffield United vs Burnley | Goles | Más de 2.5 | 54% | Baja | casas + modelo | — |
+| sáb 12 dic 09:00 | Championship | Sheffield United vs Burnley | Goles (línea segura) | Más de 1.5 | 79% | Alta | modelo | — |
+| sáb 12 dic 09:00 | Championship | Sheffield United vs Burnley | Ambos anotan | Sí | 55% | Baja | modelo | — |
+| sáb 12 dic 09:00 | Championship | Charlton Athletic vs Swansea City | Ganador | Swansea City | 46% | Baja | casas + modelo | — |
+| sáb 12 dic 09:00 | Championship | Charlton Athletic vs Swansea City | Doble oportunidad | Charlton Athletic o Swansea City (no empate) | 74% | Alta | casas + modelo | — |
+| sáb 12 dic 09:00 | Championship | Charlton Athletic vs Swansea City | Goles | Más de 2.5 | 50% | Baja | casas + modelo | — |
+| sáb 12 dic 09:00 | Championship | Charlton Athletic vs Swansea City | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
+| sáb 12 dic 09:00 | Championship | Charlton Athletic vs Swansea City | Ambos anotan | Sí | 55% | Media | modelo | — |
+| sáb 12 dic 09:00 | Championship | Wolverhampton Wanderers vs Millwall | Ganador | Wolverhampton Wanderers | 68% | Media | casas + modelo | — |
+| sáb 12 dic 09:00 | Championship | Wolverhampton Wanderers vs Millwall | Doble oportunidad | Wolverhampton Wanderers o empate | 87% | Alta | casas + modelo | — |
+| sáb 12 dic 09:00 | Championship | Wolverhampton Wanderers vs Millwall | Goles | Más de 2.5 | 60% | Media | casas + modelo | — |
+| sáb 12 dic 09:00 | Championship | Wolverhampton Wanderers vs Millwall | Goles (línea segura) | Más de 1.5 | 76% | Alta | modelo | — |
+| sáb 12 dic 09:00 | Championship | Wolverhampton Wanderers vs Millwall | Ambos anotan | Sí | 50% | Baja | modelo | — |
 | sáb 12 dic 09:00 | Premiership de Escocia | Dundee United vs St Mirren | Ganador | Dundee United | 62% | Media | casas + modelo | — |
 | sáb 12 dic 09:00 | Premiership de Escocia | Dundee United vs St Mirren | Doble oportunidad | Dundee United o empate | 82% | Alta | casas + modelo | — |
 | sáb 12 dic 09:00 | Premiership de Escocia | Dundee United vs St Mirren | Goles | Más de 2.5 | 57% | Media | modelo | — |
@@ -398,41 +384,11 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | sáb 12 dic 09:00 | Liga de Bélgica | KV Kortrijk vs Lommel SK | Goles | Más de 2.5 | 62% | Media | casas + modelo | — |
 | sáb 12 dic 09:00 | Liga de Bélgica | KV Kortrijk vs Lommel SK | Goles (línea segura) | Más de 1.5 | 71% | Alta | modelo | — |
 | sáb 12 dic 09:00 | Liga de Bélgica | KV Kortrijk vs Lommel SK | Ambos anotan | No | 50% | Baja | modelo | — |
-| sáb 12 dic 09:00 | Premiership de Escocia | Kilmarnock vs Dundee | Ganador | Kilmarnock | 49% | Baja | casas + modelo | — |
-| sáb 12 dic 09:00 | Premiership de Escocia | Kilmarnock vs Dundee | Doble oportunidad | Kilmarnock o Dundee (no empate) | 75% | Alta | casas + modelo | — |
-| sáb 12 dic 09:00 | Premiership de Escocia | Kilmarnock vs Dundee | Goles | Más de 2.5 | 59% | Media | casas + modelo | — |
-| sáb 12 dic 09:00 | Premiership de Escocia | Kilmarnock vs Dundee | Goles (línea segura) | Más de 1.5 | 79% | Alta | modelo | — |
-| sáb 12 dic 09:00 | Premiership de Escocia | Kilmarnock vs Dundee | Ambos anotan | Sí | 57% | Media | modelo | — |
-| sáb 12 dic 09:00 | Championship | Sheffield United vs Burnley | Ganador | Sheffield United | 55% | Baja | casas + modelo | — |
-| sáb 12 dic 09:00 | Championship | Sheffield United vs Burnley | Doble oportunidad | Sheffield United o empate | 79% | Alta | casas + modelo | — |
-| sáb 12 dic 09:00 | Championship | Sheffield United vs Burnley | Goles | Más de 2.5 | 54% | Baja | casas + modelo | — |
-| sáb 12 dic 09:00 | Championship | Sheffield United vs Burnley | Goles (línea segura) | Más de 1.5 | 79% | Alta | modelo | — |
-| sáb 12 dic 09:00 | Championship | Sheffield United vs Burnley | Ambos anotan | Sí | 55% | Baja | modelo | — |
-| sáb 12 dic 09:00 | Championship | Wolverhampton Wanderers vs Millwall | Ganador | Wolverhampton Wanderers | 68% | Media | casas + modelo | — |
-| sáb 12 dic 09:00 | Championship | Wolverhampton Wanderers vs Millwall | Doble oportunidad | Wolverhampton Wanderers o empate | 87% | Alta | casas + modelo | — |
-| sáb 12 dic 09:00 | Championship | Wolverhampton Wanderers vs Millwall | Goles | Más de 2.5 | 60% | Media | casas + modelo | — |
-| sáb 12 dic 09:00 | Championship | Wolverhampton Wanderers vs Millwall | Goles (línea segura) | Más de 1.5 | 76% | Alta | modelo | — |
-| sáb 12 dic 09:00 | Championship | Wolverhampton Wanderers vs Millwall | Ambos anotan | Sí | 50% | Baja | modelo | — |
 | sáb 12 dic 09:00 | Championship | Portsmouth vs Birmingham City | Ganador | Birmingham City | 41% | Baja | casas + modelo | — |
 | sáb 12 dic 09:00 | Championship | Portsmouth vs Birmingham City | Doble oportunidad | Portsmouth o Birmingham City (no empate) | 72% | Alta | casas + modelo | — |
 | sáb 12 dic 09:00 | Championship | Portsmouth vs Birmingham City | Goles | Menos de 2.5 | 55% | Baja | casas + modelo | — |
 | sáb 12 dic 09:00 | Championship | Portsmouth vs Birmingham City | Goles (línea segura) | Más de 1.5 | 74% | Alta | modelo | — |
 | sáb 12 dic 09:00 | Championship | Portsmouth vs Birmingham City | Ambos anotan | Sí | 54% | Baja | modelo | — |
-| sáb 12 dic 09:00 | Championship | Charlton Athletic vs Swansea City | Ganador | Swansea City | 46% | Baja | casas + modelo | — |
-| sáb 12 dic 09:00 | Championship | Charlton Athletic vs Swansea City | Doble oportunidad | Charlton Athletic o Swansea City (no empate) | 74% | Alta | casas + modelo | — |
-| sáb 12 dic 09:00 | Championship | Charlton Athletic vs Swansea City | Goles | Más de 2.5 | 50% | Baja | casas + modelo | — |
-| sáb 12 dic 09:00 | Championship | Charlton Athletic vs Swansea City | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
-| sáb 12 dic 09:00 | Championship | Charlton Athletic vs Swansea City | Ambos anotan | Sí | 55% | Media | modelo | — |
-| sáb 12 dic 09:00 | Championship | Blackburn Rovers vs Derby County | Ganador | Blackburn Rovers | 44% | Baja | casas + modelo | — |
-| sáb 12 dic 09:00 | Championship | Blackburn Rovers vs Derby County | Doble oportunidad | Blackburn Rovers o Derby County (no empate) | 73% | Alta | casas + modelo | — |
-| sáb 12 dic 09:00 | Championship | Blackburn Rovers vs Derby County | Goles | Menos de 2.5 | 53% | Baja | casas + modelo | — |
-| sáb 12 dic 09:00 | Championship | Blackburn Rovers vs Derby County | Goles (línea segura) | Más de 1.5 | 76% | Alta | modelo | — |
-| sáb 12 dic 09:00 | Championship | Blackburn Rovers vs Derby County | Ambos anotan | Sí | 53% | Baja | modelo | — |
-| sáb 12 dic 09:00 | Championship | Cardiff City vs Southampton | Ganador | Southampton | 47% | Baja | casas + modelo | — |
-| sáb 12 dic 09:00 | Championship | Cardiff City vs Southampton | Doble oportunidad | Cardiff City o Southampton (no empate) | 77% | Alta | casas + modelo | — |
-| sáb 12 dic 09:00 | Championship | Cardiff City vs Southampton | Goles | Más de 2.5 | 55% | Media | modelo | — |
-| sáb 12 dic 09:00 | Championship | Cardiff City vs Southampton | Goles (línea segura) | Más de 1.5 | 79% | Alta | modelo | — |
-| sáb 12 dic 09:00 | Championship | Cardiff City vs Southampton | Ambos anotan | Sí | 58% | Media | modelo | — |
 | sáb 12 dic 09:15 | La Liga | Villarreal vs Vallecano | Ganador | Villarreal | 62% | Media | Kalshi + casas + modelo | 58¢ |
 | sáb 12 dic 09:15 | La Liga | Villarreal vs Vallecano | Doble oportunidad | Villarreal o empate | 83% | Alta | Kalshi + casas + modelo | — |
 | sáb 12 dic 09:15 | La Liga | Villarreal vs Vallecano | Goles | Más de 2.5 | 55% | Baja | modelo | — |
@@ -443,16 +399,16 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | sáb 12 dic 09:15 | LaLiga 2 | Cádiz vs CD Sabadell | Goles | Menos de 2.5 | 57% | Media | casas + modelo | — |
 | sáb 12 dic 09:15 | LaLiga 2 | Cádiz vs CD Sabadell | Goles (línea segura) | Más de 1.5 | 72% | Alta | modelo | — |
 | sáb 12 dic 09:15 | LaLiga 2 | Cádiz vs CD Sabadell | Ambos anotan | Sí | 50% | Baja | modelo | — |
-| sáb 12 dic 09:30 | Eredivisie | FC Utrecht vs Fortuna Sittard | Ganador | FC Utrecht | 57% | Media | casas + modelo | — |
-| sáb 12 dic 09:30 | Eredivisie | FC Utrecht vs Fortuna Sittard | Doble oportunidad | FC Utrecht o empate | 79% | Alta | casas + modelo | — |
-| sáb 12 dic 09:30 | Eredivisie | FC Utrecht vs Fortuna Sittard | Goles | Más de 2.5 | 63% | Media | modelo | — |
-| sáb 12 dic 09:30 | Eredivisie | FC Utrecht vs Fortuna Sittard | Goles (línea segura) | Más de 1.5 | 84% | Alta | modelo | — |
-| sáb 12 dic 09:30 | Eredivisie | FC Utrecht vs Fortuna Sittard | Ambos anotan | Sí | 65% | Media | modelo | — |
 | sáb 12 dic 09:30 | Liga Portugal | Estoril vs Santa Clara | Ganador | Santa Clara | 43% | Baja | casas + modelo | — |
 | sáb 12 dic 09:30 | Liga Portugal | Estoril vs Santa Clara | Doble oportunidad | Santa Clara o empate | 71% | Alta | casas + modelo | — |
 | sáb 12 dic 09:30 | Liga Portugal | Estoril vs Santa Clara | Goles | Menos de 2.5 | 52% | Baja | casas + modelo | — |
 | sáb 12 dic 09:30 | Liga Portugal | Estoril vs Santa Clara | Goles (línea segura) | Más de 1.5 | 71% | Alta | modelo | — |
 | sáb 12 dic 09:30 | Liga Portugal | Estoril vs Santa Clara | Ambos anotan | No | 51% | Baja | modelo | — |
+| sáb 12 dic 09:30 | Eredivisie | FC Utrecht vs Fortuna Sittard | Ganador | FC Utrecht | 57% | Media | casas + modelo | — |
+| sáb 12 dic 09:30 | Eredivisie | FC Utrecht vs Fortuna Sittard | Doble oportunidad | FC Utrecht o empate | 79% | Alta | casas + modelo | — |
+| sáb 12 dic 09:30 | Eredivisie | FC Utrecht vs Fortuna Sittard | Goles | Más de 2.5 | 63% | Media | modelo | — |
+| sáb 12 dic 09:30 | Eredivisie | FC Utrecht vs Fortuna Sittard | Goles (línea segura) | Más de 1.5 | 84% | Alta | modelo | — |
+| sáb 12 dic 09:30 | Eredivisie | FC Utrecht vs Fortuna Sittard | Ambos anotan | Sí | 65% | Media | modelo | — |
 | sáb 12 dic 10:00 | Superliga de Turquía | Eyupspor vs Galatasaray | Ganador | Galatasaray | 91% | Alta | casas + modelo | — |
 | sáb 12 dic 10:00 | Superliga de Turquía | Eyupspor vs Galatasaray | Doble oportunidad | Galatasaray o empate | 97% | Alta | casas + modelo | — |
 | sáb 12 dic 10:00 | Superliga de Turquía | Eyupspor vs Galatasaray | Goles | Más de 2.5 | 69% | Media | modelo | — |
@@ -553,18 +509,18 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | sáb 12 dic 13:45 | Serie A | Como vs Bologna | Goles | Más de 2.5 | 54% | Baja | casas + modelo | — |
 | sáb 12 dic 13:45 | Serie A | Como vs Bologna | Goles (línea segura) | Más de 1.5 | 75% | Alta | modelo | — |
 | sáb 12 dic 13:45 | Serie A | Como vs Bologna | Ambos anotan | Sí | 54% | Baja | modelo | — |
-| sáb 12 dic 13:45 | Liga de Bélgica | Zulte-Waregem vs Standard Liege | Ganador | Standard Liege | 39% | Baja | casas + modelo | — |
-| sáb 12 dic 13:45 | Liga de Bélgica | Zulte-Waregem vs Standard Liege | Doble oportunidad | Zulte-Waregem o Standard Liege (no empate) | 73% | Alta | casas + modelo | — |
-| sáb 12 dic 13:45 | Liga de Bélgica | Zulte-Waregem vs Standard Liege | Goles | Más de 2.5 | 57% | Media | casas + modelo | — |
-| sáb 12 dic 13:45 | Liga de Bélgica | Zulte-Waregem vs Standard Liege | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
-| sáb 12 dic 13:45 | Liga de Bélgica | Zulte-Waregem vs Standard Liege | Ambos anotan | Sí | 56% | Media | modelo | — |
 | sáb 12 dic 13:45 | Liga de Bélgica | Waasland-Beveren vs Cercle Brugge KSV | Ganador | Waasland-Beveren | 37% | Baja | casas + modelo | — |
 | sáb 12 dic 13:45 | Liga de Bélgica | Waasland-Beveren vs Cercle Brugge KSV | Doble oportunidad | Waasland-Beveren o Cercle Brugge KSV (no empate) | 73% | Alta | casas + modelo | — |
 | sáb 12 dic 13:45 | Liga de Bélgica | Waasland-Beveren vs Cercle Brugge KSV | Goles | Más de 2.5 | 58% | Media | casas + modelo | — |
 | sáb 12 dic 13:45 | Liga de Bélgica | Waasland-Beveren vs Cercle Brugge KSV | Goles (línea segura) | Más de 1.5 | 76% | Alta | modelo | — |
 | sáb 12 dic 13:45 | Liga de Bélgica | Waasland-Beveren vs Cercle Brugge KSV | Ambos anotan | Sí | 55% | Media | modelo | — |
-| sáb 12 dic 14:00 | La Liga | Betis vs Santander | Ganador | Betis | 71% | Alta | Kalshi + casas + modelo | 66¢ |
-| sáb 12 dic 14:00 | La Liga | Betis vs Santander | Doble oportunidad | Betis o empate | 87% | Alta | Kalshi + casas + modelo | — |
+| sáb 12 dic 13:45 | Liga de Bélgica | Zulte-Waregem vs Standard Liege | Ganador | Standard Liege | 39% | Baja | casas + modelo | — |
+| sáb 12 dic 13:45 | Liga de Bélgica | Zulte-Waregem vs Standard Liege | Doble oportunidad | Zulte-Waregem o Standard Liege (no empate) | 73% | Alta | casas + modelo | — |
+| sáb 12 dic 13:45 | Liga de Bélgica | Zulte-Waregem vs Standard Liege | Goles | Más de 2.5 | 57% | Media | casas + modelo | — |
+| sáb 12 dic 13:45 | Liga de Bélgica | Zulte-Waregem vs Standard Liege | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
+| sáb 12 dic 13:45 | Liga de Bélgica | Zulte-Waregem vs Standard Liege | Ambos anotan | Sí | 56% | Media | modelo | — |
+| sáb 12 dic 14:00 | La Liga | Betis vs Santander | Ganador | Betis | 70% | Alta | Kalshi + casas + modelo | 66¢ |
+| sáb 12 dic 14:00 | La Liga | Betis vs Santander | Doble oportunidad | Betis o empate | 86% | Alta | Kalshi + casas + modelo | — |
 | sáb 12 dic 14:00 | La Liga | Betis vs Santander | Goles | Más de 2.5 | 62% | Media | modelo | — |
 | sáb 12 dic 14:00 | La Liga | Betis vs Santander | Goles (línea segura) | Más de 1.5 | 83% | Alta | modelo | — |
 | sáb 12 dic 14:00 | La Liga | Betis vs Santander | Ambos anotan | Sí | 54% | Baja | modelo | — |
@@ -583,10 +539,10 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | sáb 12 dic 14:30 | Liga Portugal | Gil Vicente vs Sporting CP | Goles | Más de 2.5 | 55% | Media | casas + modelo | — |
 | sáb 12 dic 14:30 | Liga Portugal | Gil Vicente vs Sporting CP | Goles (línea segura) | Más de 1.5 | 74% | Alta | modelo | — |
 | sáb 12 dic 14:30 | Liga Portugal | Gil Vicente vs Sporting CP | Ambos anotan | No | 53% | Baja | modelo | — |
-| sáb 12 dic 16:00 | NBA | Milwaukee Bucks en Memphis Grizzlies | Ganador | Memphis Grizzlies | 76% | Alta | Kalshi + casas + modelo | 77¢ |
-| sáb 12 dic 16:00 | NBA | Milwaukee Bucks en Memphis Grizzlies | Hándicap | Memphis Grizzlies gana por más de 8.5 | 50% | Baja | casas | 51¢ |
-| sáb 12 dic 16:00 | NBA | Milwaukee Bucks en Memphis Grizzlies | Total de puntos | Menos de 227.5 | 52% | Baja | casas | 52¢ |
-| sáb 12 dic 16:00 | NBA | Milwaukee Bucks en Memphis Grizzlies | Puntos (línea segura) | Más de 213.5 | 77% | Alta | casas | 75¢ |
+| sáb 12 dic 16:00 | NBA | Milwaukee Bucks en Memphis Grizzlies | Ganador | Memphis Grizzlies | 76% | Alta | Kalshi + casas + modelo | 76¢ |
+| sáb 12 dic 16:00 | NBA | Milwaukee Bucks en Memphis Grizzlies | Hándicap | Memphis Grizzlies gana por más de 8.5 | 50% | Baja | casas | 50¢ |
+| sáb 12 dic 16:00 | NBA | Milwaukee Bucks en Memphis Grizzlies | Total de puntos | Menos de 227.5 | 52% | Baja | casas | 54¢ |
+| sáb 12 dic 16:00 | NBA | Milwaukee Bucks en Memphis Grizzlies | Puntos (línea segura) | Más de 213.5 | 77% | Alta | casas | 74¢ |
 | sáb 12 dic 16:00 | Liga Profesional Argentina | Rosario Central vs River Plate | Ganador | River Plate | 48% | Baja | casas + modelo | — |
 | sáb 12 dic 16:00 | Liga Profesional Argentina | Rosario Central vs River Plate | Doble oportunidad | River Plate o empate | 77% | Alta | casas + modelo | — |
 | sáb 12 dic 16:00 | Liga Profesional Argentina | Rosario Central vs River Plate | Goles | Menos de 2.5 | 60% | Media | casas + modelo | — |
@@ -597,22 +553,34 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | sáb 12 dic 17:30 | MLS | New England Revolution vs Charlotte FC | Goles | Más de 2.5 | 54% | Baja | casas + modelo | — |
 | sáb 12 dic 17:30 | MLS | New England Revolution vs Charlotte FC | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |
 | sáb 12 dic 17:30 | MLS | New England Revolution vs Charlotte FC | Ambos anotan | Sí | 60% | Media | modelo | — |
-| sáb 12 dic 18:00 | NBA | Charlotte Hornets en Washington Wizards | Ganador | Washington Wizards | 51% | Baja | Kalshi + modelo | 52¢ |
-| sáb 12 dic 18:00 | NBA | Charlotte Hornets en Washington Wizards | Hándicap | Washington Wizards +1.5 (gana o pierde por menos de 1.5) | 52% | Baja | modelo | 55¢ |
-| sáb 12 dic 18:00 | NBA | Charlotte Hornets en Washington Wizards | Total de puntos | Más de 221.5 | 51% | Baja | modelo | 38¢ |
-| sáb 12 dic 18:00 | NBA | Charlotte Hornets en Washington Wizards | Puntos (línea segura) | Menos de 235.5 | 77% | Alta | modelo | 83¢ |
-| sáb 12 dic 18:30 | NBA | Orlando Magic en Philadelphia 76ers | Ganador | Philadelphia 76ers | 59% | Media | Kalshi + modelo | 60¢ |
-| sáb 12 dic 19:00 | NBA | Golden State Warriors en Cleveland Cavaliers | Ganador | Cleveland Cavaliers | 52% | Baja | Kalshi + modelo | 53¢ |
-| sáb 12 dic 19:30 | NBA | New York Knicks en Miami Heat | Ganador | Miami Heat | 54% | Baja | Kalshi + casas + modelo | 55¢ |
-| sáb 12 dic 19:30 | NBA | New York Knicks en Miami Heat | Hándicap | Miami Heat gana por más de 2.5 | 50% | Baja | casas | 50¢ |
-| sáb 12 dic 19:30 | NBA | New York Knicks en Miami Heat | Total de puntos | Más de 225.5 | 50% | Baja | casas | 49¢ |
-| sáb 12 dic 19:30 | NBA | New York Knicks en Miami Heat | Puntos (línea segura) | Más de 211.5 | 78% | Alta | casas | 74¢ |
-| sáb 12 dic 20:00 | NBA | Minnesota Timberwolves en Phoenix Suns | Ganador | Minnesota Timberwolves | 57% | Media | Kalshi + modelo | 56¢ |
+| sáb 12 dic 18:00 | NBA | Charlotte Hornets en Washington Wizards | Ganador | Charlotte Hornets | 50% | Baja | Kalshi + casas + modelo | 50¢ |
+| sáb 12 dic 18:00 | NBA | Charlotte Hornets en Washington Wizards | Hándicap | Washington Wizards gana por más de 1.5 | 50% | Baja | casas | 48¢ |
+| sáb 12 dic 18:00 | NBA | Charlotte Hornets en Washington Wizards | Total de puntos | Menos de 217.5 | 52% | Baja | casas | 50¢ |
+| sáb 12 dic 18:00 | NBA | Charlotte Hornets en Washington Wizards | Puntos (línea segura) | Más de 203.5 | 77% | Alta | casas | 76¢ |
+| sáb 12 dic 18:30 | NBA | Orlando Magic en Philadelphia 76ers | Ganador | Philadelphia 76ers | 59% | Media | Kalshi + casas + modelo | 60¢ |
+| sáb 12 dic 18:30 | NBA | Orlando Magic en Philadelphia 76ers | Hándicap | Philadelphia 76ers gana por más de 3.5 | 50% | Baja | casas | 52¢ |
+| sáb 12 dic 18:30 | NBA | Orlando Magic en Philadelphia 76ers | Total de puntos | Más de 216.5 | 50% | Baja | casas | 48¢ |
+| sáb 12 dic 18:30 | NBA | Orlando Magic en Philadelphia 76ers | Puntos (línea segura) | Más de 202.5 | 78% | Alta | casas | 77¢ |
+| sáb 12 dic 19:00 | NBA | Golden State Warriors en Cleveland Cavaliers | Ganador | Golden State Warriors | 52% | Baja | Kalshi + modelo | 50¢ |
+| sáb 12 dic 19:30 | NBA | New York Knicks en Miami Heat | Ganador | Miami Heat | 55% | Media | Kalshi + casas + modelo | 56¢ |
+| sáb 12 dic 19:30 | NBA | New York Knicks en Miami Heat | Hándicap | Miami Heat gana por más de 2.5 | 50% | Baja | casas | 49¢ |
+| sáb 12 dic 19:30 | NBA | New York Knicks en Miami Heat | Total de puntos | Más de 225.5 | 50% | Baja | casas | 47¢ |
+| sáb 12 dic 19:30 | NBA | New York Knicks en Miami Heat | Puntos (línea segura) | Más de 211.5 | 78% | Alta | casas | 76¢ |
+| sáb 12 dic 20:00 | NBA | Minnesota Timberwolves en Phoenix Suns | Ganador | Minnesota Timberwolves | 57% | Media | Kalshi + casas + modelo | 57¢ |
+| sáb 12 dic 20:00 | NBA | Minnesota Timberwolves en Phoenix Suns | Hándicap | Minnesota Timberwolves gana por más de 2.5 | 50% | Baja | casas | 52¢ |
+| sáb 12 dic 20:00 | NBA | Minnesota Timberwolves en Phoenix Suns | Total de puntos | Más de 220.5 | 50% | Baja | casas | 50¢ |
+| sáb 12 dic 20:00 | NBA | Minnesota Timberwolves en Phoenix Suns | Puntos (línea segura) | Más de 206.5 | 78% | Alta | casas | 80¢ |
 | sáb 12 dic 20:00 | MLS | Vancouver Whitecaps vs St. Louis CITY SC | Ganador | Vancouver Whitecaps | 64% | Media | casas + modelo | — |
 | sáb 12 dic 20:00 | MLS | Vancouver Whitecaps vs St. Louis CITY SC | Doble oportunidad | Vancouver Whitecaps o empate | 83% | Alta | casas + modelo | — |
 | sáb 12 dic 20:00 | MLS | Vancouver Whitecaps vs St. Louis CITY SC | Goles | Más de 2.5 | 60% | Media | casas + modelo | — |
 | sáb 12 dic 20:00 | MLS | Vancouver Whitecaps vs St. Louis CITY SC | Goles (línea segura) | Más de 1.5 | 81% | Alta | modelo | — |
 | sáb 12 dic 20:00 | MLS | Vancouver Whitecaps vs St. Louis CITY SC | Ambos anotan | Sí | 58% | Media | modelo | — |
-| sáb 12 dic 20:30 | NBA | Denver Nuggets en Utah Jazz | Ganador | Denver Nuggets | 66% | Media | Kalshi + modelo | 66¢ |
-| sáb 12 dic 21:00 | NBA | Atlanta Hawks en Portland Trail Blazers | Ganador | Portland Trail Blazers | 54% | Baja | Kalshi + modelo | 55¢ |
+| sáb 12 dic 20:30 | NBA | Denver Nuggets en Utah Jazz | Ganador | Denver Nuggets | 67% | Media | Kalshi + casas + modelo | 66¢ |
+| sáb 12 dic 20:30 | NBA | Denver Nuggets en Utah Jazz | Hándicap | Denver Nuggets gana por más de 6.5 | 50% | Baja | casas | 47¢ |
+| sáb 12 dic 20:30 | NBA | Denver Nuggets en Utah Jazz | Total de puntos | Más de 231.5 | 50% | Baja | casas | 51¢ |
+| sáb 12 dic 20:30 | NBA | Denver Nuggets en Utah Jazz | Puntos (línea segura) | Más de 217.5 | 78% | Alta | casas | 78¢ |
+| sáb 12 dic 21:00 | NBA | Atlanta Hawks en Portland Trail Blazers | Ganador | Portland Trail Blazers | 54% | Baja | Kalshi + casas + modelo | 55¢ |
+| sáb 12 dic 21:00 | NBA | Atlanta Hawks en Portland Trail Blazers | Hándicap | Portland Trail Blazers gana por más de 1.5 | 50% | Baja | casas | 52¢ |
+| sáb 12 dic 21:00 | NBA | Atlanta Hawks en Portland Trail Blazers | Total de puntos | Menos de 226.5 | 52% | Baja | casas | 52¢ |
+| sáb 12 dic 21:00 | NBA | Atlanta Hawks en Portland Trail Blazers | Puntos (línea segura) | Más de 212.5 | 77% | Alta | casas | 78¢ |
 
