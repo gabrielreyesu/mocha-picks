@@ -2270,3 +2270,4 @@ snapshot_utc,event_id,kickoff_utc,home,away,p_base,p_lineup,lineup_gs,abs_gs,out
 2026-12-11T02:32:53.348041+00:00,401937116,2026-12-11T03:00Z,Sacramento Kings,Minnesota Timberwolves,0.15962,0.18431,1.383,-7.267,Zach LaVine,Joan Beringer; LaMelo Ball,4,27.0
 2026-12-11T02:32:53.348041+00:00,401937117,2026-12-11T03:30Z,LA Clippers,Houston Rockets,0.2666,0.25757,1.769,-10.425,Yanic Konan Niederhauser,,2,57.0
 2026-12-11T02:32:53.348041+00:00,401909456,2026-12-12T01:00Z,Boston Celtics,San Antonio Spurs,0.38664,0.31715,-4.125,-10.299,,Luke Kornet; Keldon Johnson,2,1347.0
+2026-12-11T04:20:49.525340+00:00,401909456,2026-12-12T01:00Z,Boston Celtics,San Antonio Spurs,0.38686,0.31731,-4.125,-10.3,,Luke Kornet; Keldon Johnson,2,1239.0
