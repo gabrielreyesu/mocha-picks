@@ -4854,3 +4854,8 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-11,liga,401880099,Goles,Menos de 2.5,0.5898,casas + modelo,1
 2026-12-11,liga,401880099,Goles (línea segura),Más de 1.5,0.7566,modelo,0
 2026-12-11,liga,401880099,Ambos anotan,Sí,0.568,modelo,0
+2026-12-11,liga,401885375,Ganador,Arouca,0.3751,casas + modelo,0
+2026-12-11,liga,401885375,Doble oportunidad,Académico de Viseu o Arouca (no empate),0.7023,casas + modelo,0
+2026-12-11,liga,401885375,Goles,Menos de 2.5,0.5094,casas + modelo,1
+2026-12-11,liga,401885375,Goles (línea segura),Más de 1.5,0.7114,modelo,1
+2026-12-11,liga,401885375,Ambos anotan,Sí,0.5067,modelo,1
