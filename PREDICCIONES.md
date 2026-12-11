@@ -1,4 +1,4 @@
-# Mocha Picks — predicciones actualizadas 11 dic 2026 15:58 (hora Chicago)
+# Mocha Picks — predicciones actualizadas 11 dic 2026 17:14 (hora Chicago)
 
 📱 **Versión para el teléfono:** https://gabrielreyesu.github.io/mocha-picks/ (tarjetas, filtros por deporte y día, buscador).
 
@@ -205,10 +205,10 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 
 | Hora (Chicago) | Competición | Partido | Mercado | Pick | Probabilidad | Confianza | Fuente | Kalshi |
 |---|---|---|---|---|---|---|---|---|
-| vie 11 dic 19:00 | NBA | San Antonio Spurs en Boston Celtics | Ganador | San Antonio Spurs | 55% | Baja | Kalshi + casas + modelo | 54¢ |
+| vie 11 dic 19:00 | NBA | San Antonio Spurs en Boston Celtics | Ganador | San Antonio Spurs | 55% | Media | Kalshi + casas + modelo | 55¢ |
 | vie 11 dic 19:00 | NBA | San Antonio Spurs en Boston Celtics | Hándicap | San Antonio Spurs gana por más de 2.5 | 50% | Baja | casas | 48¢ |
 | vie 11 dic 19:00 | NBA | San Antonio Spurs en Boston Celtics | Total de puntos | Más de 213.5 | 50% | Baja | casas | 50¢ |
-| vie 11 dic 19:00 | NBA | San Antonio Spurs en Boston Celtics | Puntos (línea segura) | Más de 199.5 | 78% | Alta | casas | 80¢ |
+| vie 11 dic 19:00 | NBA | San Antonio Spurs en Boston Celtics | Puntos (línea segura) | Más de 199.5 | 78% | Alta | casas | 82¢ |
 | sáb 12 dic 04:30 | Superliga de Turquía | Erzurum BB vs Kasimpasa | Ganador | Kasimpasa | 37% | Baja | casas + modelo | — |
 | sáb 12 dic 04:30 | Superliga de Turquía | Erzurum BB vs Kasimpasa | Doble oportunidad | Erzurum BB o Kasimpasa (no empate) | 72% | Alta | casas + modelo | — |
 | sáb 12 dic 04:30 | Superliga de Turquía | Erzurum BB vs Kasimpasa | Goles | Menos de 2.5 | 52% | Baja | casas + modelo | — |
@@ -439,7 +439,7 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | sáb 12 dic 11:30 | La Liga | Malaga vs Barcelona | Goles | Más de 2.5 | 54% | Baja | modelo | — |
 | sáb 12 dic 11:30 | La Liga | Malaga vs Barcelona | Goles (línea segura) | Más de 1.5 | 76% | Alta | modelo | — |
 | sáb 12 dic 11:30 | La Liga | Malaga vs Barcelona | Ambos anotan | No | 51% | Baja | modelo | — |
-| sáb 12 dic 11:30 | Premier League | Man City vs Chelsea | Ganador | Man City | 64% | Media | Kalshi + casas + modelo | 60¢ |
+| sáb 12 dic 11:30 | Premier League | Man City vs Chelsea | Ganador | Man City | 63% | Media | Kalshi + casas + modelo | 60¢ |
 | sáb 12 dic 11:30 | Premier League | Man City vs Chelsea | Doble oportunidad | Man City o empate | 83% | Alta | Kalshi + casas + modelo | — |
 | sáb 12 dic 11:30 | Premier League | Man City vs Chelsea | Goles | Más de 2.5 | 57% | Media | modelo | — |
 | sáb 12 dic 11:30 | Premier League | Man City vs Chelsea | Goles (línea segura) | Más de 1.5 | 81% | Alta | modelo | — |
@@ -539,10 +539,10 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | sáb 12 dic 14:30 | Liga Portugal | Gil Vicente vs Sporting CP | Goles | Más de 2.5 | 55% | Media | casas + modelo | — |
 | sáb 12 dic 14:30 | Liga Portugal | Gil Vicente vs Sporting CP | Goles (línea segura) | Más de 1.5 | 74% | Alta | modelo | — |
 | sáb 12 dic 14:30 | Liga Portugal | Gil Vicente vs Sporting CP | Ambos anotan | No | 53% | Baja | modelo | — |
-| sáb 12 dic 16:00 | NBA | Milwaukee Bucks en Memphis Grizzlies | Ganador | Memphis Grizzlies | 76% | Alta | Kalshi + casas + modelo | 76¢ |
+| sáb 12 dic 16:00 | NBA | Milwaukee Bucks en Memphis Grizzlies | Ganador | Memphis Grizzlies | 77% | Alta | Kalshi + casas + modelo | 76¢ |
 | sáb 12 dic 16:00 | NBA | Milwaukee Bucks en Memphis Grizzlies | Hándicap | Memphis Grizzlies gana por más de 8.5 | 50% | Baja | casas | 50¢ |
 | sáb 12 dic 16:00 | NBA | Milwaukee Bucks en Memphis Grizzlies | Total de puntos | Menos de 227.5 | 52% | Baja | casas | 54¢ |
-| sáb 12 dic 16:00 | NBA | Milwaukee Bucks en Memphis Grizzlies | Puntos (línea segura) | Más de 213.5 | 77% | Alta | casas | 74¢ |
+| sáb 12 dic 16:00 | NBA | Milwaukee Bucks en Memphis Grizzlies | Puntos (línea segura) | Más de 213.5 | 77% | Alta | casas | 76¢ |
 | sáb 12 dic 16:00 | Liga Profesional Argentina | Rosario Central vs River Plate | Ganador | River Plate | 48% | Baja | casas + modelo | — |
 | sáb 12 dic 16:00 | Liga Profesional Argentina | Rosario Central vs River Plate | Doble oportunidad | River Plate o empate | 77% | Alta | casas + modelo | — |
 | sáb 12 dic 16:00 | Liga Profesional Argentina | Rosario Central vs River Plate | Goles | Menos de 2.5 | 60% | Media | casas + modelo | — |
@@ -583,4 +583,9 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | sáb 12 dic 21:00 | NBA | Atlanta Hawks en Portland Trail Blazers | Hándicap | Portland Trail Blazers gana por más de 1.5 | 50% | Baja | casas | 52¢ |
 | sáb 12 dic 21:00 | NBA | Atlanta Hawks en Portland Trail Blazers | Total de puntos | Menos de 226.5 | 52% | Baja | casas | 52¢ |
 | sáb 12 dic 21:00 | NBA | Atlanta Hawks en Portland Trail Blazers | Puntos (línea segura) | Más de 212.5 | 77% | Alta | casas | 78¢ |
+| dom 13 dic 04:30 | Superliga de Turquía | Kocaelispor vs Genclerbirligi | Ganador | Kocaelispor | 56% | Media | casas + modelo | — |
+| dom 13 dic 04:30 | Superliga de Turquía | Kocaelispor vs Genclerbirligi | Doble oportunidad | Kocaelispor o empate | 81% | Alta | casas + modelo | — |
+| dom 13 dic 04:30 | Superliga de Turquía | Kocaelispor vs Genclerbirligi | Goles | Más de 2.5 | 51% | Baja | casas + modelo | — |
+| dom 13 dic 04:30 | Superliga de Turquía | Kocaelispor vs Genclerbirligi | Goles (línea segura) | Más de 1.5 | 75% | Alta | modelo | — |
+| dom 13 dic 04:30 | Superliga de Turquía | Kocaelispor vs Genclerbirligi | Ambos anotan | No | 50% | Baja | modelo | — |
 
