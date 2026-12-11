@@ -4764,3 +4764,8 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-10,nba,401937117,Hándicap seguro,Houston Rockets gana por más de 1.5,0.7248,casas,1
 2026-12-10,nba,401937117,Total de puntos,Más de 220.5,0.5,casas,1
 2026-12-10,nba,401937117,Puntos (línea segura),Más de 206.5,0.7829,casas,1
+2026-12-11,liga,401900857,Ganador,Al Qadsiah,0.8314,casas + modelo,1
+2026-12-11,liga,401900857,Doble oportunidad,Al Qadsiah o empate,0.9317,casas + modelo,1
+2026-12-11,liga,401900857,Goles,Más de 2.5,0.7016,modelo,1
+2026-12-11,liga,401900857,Goles (línea segura),Más de 1.5,0.8892,modelo,1
+2026-12-11,liga,401900857,Ambos anotan,No,0.5155,modelo,0
