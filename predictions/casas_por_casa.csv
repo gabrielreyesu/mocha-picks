@@ -4856,3 +4856,256 @@ snapshot_utc,sport,api_event,commence_utc,home,away,book,book_key,p_H,p_D,p_A,od
 2026-12-10T19:05:11.548237+00:00,uefa.europa.conf,487f146cdc481d4c4c0c0673d4d419a1,2026-12-10T20:00:00Z,Mjällby AIF,Pafos FC,Bovada,bovada,0.4059,0.2829,0.31119,2.3,3.3,3.0
 2026-12-10T19:05:11.548237+00:00,uefa.europa.conf,487f146cdc481d4c4c0c0673d4d419a1,2026-12-10T20:00:00Z,Mjällby AIF,Pafos FC,BetOnline.ag,betonlineag,0.43342,0.2686,0.29798,2.2,3.55,3.2
 2026-12-10T19:05:11.548237+00:00,uefa.europa.conf,487f146cdc481d4c4c0c0673d4d419a1,2026-12-10T20:00:00Z,Mjällby AIF,Pafos FC,LowVig.ag,lowvig,0.43342,0.2686,0.29798,2.2,3.55,3.2
+2026-12-11T01:01:16.697573+00:00,nba,947a00c94af0d88d060932f54c5feddc,2026-12-11T01:10:00Z,Dallas Mavericks,Portland Trail Blazers,FanDuel,fanduel,0.54264,,0.45736,1.77,,2.1
+2026-12-11T01:01:16.697573+00:00,nba,947a00c94af0d88d060932f54c5feddc,2026-12-11T01:10:00Z,Dallas Mavericks,Portland Trail Blazers,BetRivers,betrivers,0.53906,,0.46094,1.77,,2.07
+2026-12-11T01:01:16.697573+00:00,nba,947a00c94af0d88d060932f54c5feddc,2026-12-11T01:10:00Z,Dallas Mavericks,Portland Trail Blazers,DraftKings,draftkings,0.53368,,0.46632,1.8,,2.06
+2026-12-11T01:01:16.697573+00:00,nba,947a00c94af0d88d060932f54c5feddc,2026-12-11T01:10:00Z,Dallas Mavericks,Portland Trail Blazers,Bovada,bovada,0.53247,,0.46753,1.8,,2.05
+2026-12-11T01:01:16.697573+00:00,nba,947a00c94af0d88d060932f54c5feddc,2026-12-11T01:10:00Z,Dallas Mavericks,Portland Trail Blazers,LowVig.ag,lowvig,0.52196,,0.47804,1.85,,2.02
+2026-12-11T01:01:16.697573+00:00,nba,947a00c94af0d88d060932f54c5feddc,2026-12-11T01:10:00Z,Dallas Mavericks,Portland Trail Blazers,BetOnline.ag,betonlineag,0.52219,,0.47781,1.83,,2.0
+2026-12-11T01:01:16.697573+00:00,nba,947a00c94af0d88d060932f54c5feddc,2026-12-11T01:10:00Z,Dallas Mavericks,Portland Trail Blazers,MyBookie.ag,mybookieag,0.5323,,0.4677,1.81,,2.06
+2026-12-11T01:01:16.697573+00:00,nba,947a00c94af0d88d060932f54c5feddc,2026-12-11T01:10:00Z,Dallas Mavericks,Portland Trail Blazers,BetUS,betus,0.52219,,0.47781,1.83,,2.0
+2026-12-11T01:01:16.697573+00:00,nba,947a00c94af0d88d060932f54c5feddc,2026-12-11T01:10:00Z,Dallas Mavericks,Portland Trail Blazers,BetMGM,betmgm,0.53247,,0.46753,1.8,,2.05
+2026-12-11T01:01:16.697573+00:00,nba,90fc937b955e4c01e41b871f73b867df,2026-12-11T01:10:00Z,Milwaukee Bucks,Toronto Raptors,FanDuel,fanduel,0.28571,,0.71429,3.35,,1.34
+2026-12-11T01:01:16.697573+00:00,nba,90fc937b955e4c01e41b871f73b867df,2026-12-11T01:10:00Z,Milwaukee Bucks,Toronto Raptors,DraftKings,draftkings,0.28908,,0.71092,3.32,,1.35
+2026-12-11T01:01:16.697573+00:00,nba,90fc937b955e4c01e41b871f73b867df,2026-12-11T01:10:00Z,Milwaukee Bucks,Toronto Raptors,LowVig.ag,lowvig,0.27975,,0.72025,3.45,,1.34
+2026-12-11T01:01:16.697573+00:00,nba,90fc937b955e4c01e41b871f73b867df,2026-12-11T01:10:00Z,Milwaukee Bucks,Toronto Raptors,BetOnline.ag,betonlineag,0.28211,,0.71789,3.41,,1.34
+2026-12-11T01:01:16.697573+00:00,nba,90fc937b955e4c01e41b871f73b867df,2026-12-11T01:10:00Z,Milwaukee Bucks,Toronto Raptors,BetMGM,betmgm,0.2668,,0.7332,3.6,,1.31
+2026-12-11T01:01:16.697573+00:00,nba,90fc937b955e4c01e41b871f73b867df,2026-12-11T01:10:00Z,Milwaukee Bucks,Toronto Raptors,Bovada,bovada,0.27536,,0.72464,3.5,,1.33
+2026-12-11T01:01:16.697573+00:00,nba,90fc937b955e4c01e41b871f73b867df,2026-12-11T01:10:00Z,Milwaukee Bucks,Toronto Raptors,BetRivers,betrivers,0.27673,,0.72327,3.45,,1.32
+2026-12-11T01:01:16.697573+00:00,nba,90fc937b955e4c01e41b871f73b867df,2026-12-11T01:10:00Z,Milwaukee Bucks,Toronto Raptors,MyBookie.ag,mybookieag,0.29565,,0.70435,3.24,,1.36
+2026-12-11T01:01:16.697573+00:00,nba,90fc937b955e4c01e41b871f73b867df,2026-12-11T01:10:00Z,Milwaukee Bucks,Toronto Raptors,BetUS,betus,0.29654,,0.70346,3.25,,1.37
+2026-12-11T01:01:16.697573+00:00,nba,88c22bc043ecfdd25c812ef826078964,2026-12-11T02:10:00Z,Phoenix Suns,Oklahoma City Thunder,FanDuel,fanduel,0.40351,,0.59649,2.38,,1.61
+2026-12-11T01:01:16.697573+00:00,nba,88c22bc043ecfdd25c812ef826078964,2026-12-11T02:10:00Z,Phoenix Suns,Oklahoma City Thunder,MyBookie.ag,mybookieag,0.39206,,0.60794,2.45,,1.58
+2026-12-11T01:01:16.697573+00:00,nba,88c22bc043ecfdd25c812ef826078964,2026-12-11T02:10:00Z,Phoenix Suns,Oklahoma City Thunder,BetRivers,betrivers,0.38614,,0.61386,2.48,,1.56
+2026-12-11T01:01:16.697573+00:00,nba,88c22bc043ecfdd25c812ef826078964,2026-12-11T02:10:00Z,Phoenix Suns,Oklahoma City Thunder,DraftKings,draftkings,0.4,,0.6,2.4,,1.6
+2026-12-11T01:01:16.697573+00:00,nba,88c22bc043ecfdd25c812ef826078964,2026-12-11T02:10:00Z,Phoenix Suns,Oklahoma City Thunder,Bovada,bovada,0.40806,,0.59194,2.35,,1.62
+2026-12-11T01:01:16.697573+00:00,nba,88c22bc043ecfdd25c812ef826078964,2026-12-11T02:10:00Z,Phoenix Suns,Oklahoma City Thunder,BetMGM,betmgm,0.40351,,0.59649,2.38,,1.61
+2026-12-11T01:01:16.697573+00:00,nba,88c22bc043ecfdd25c812ef826078964,2026-12-11T02:10:00Z,Phoenix Suns,Oklahoma City Thunder,LowVig.ag,lowvig,0.40898,,0.59102,2.37,,1.64
+2026-12-11T01:01:16.697573+00:00,nba,88c22bc043ecfdd25c812ef826078964,2026-12-11T02:10:00Z,Phoenix Suns,Oklahoma City Thunder,BetOnline.ag,betonlineag,0.41,,0.59,2.36,,1.64
+2026-12-11T01:01:16.697573+00:00,nba,88c22bc043ecfdd25c812ef826078964,2026-12-11T02:10:00Z,Phoenix Suns,Oklahoma City Thunder,BetUS,betus,0.41103,,0.58897,2.35,,1.64
+2026-12-11T01:01:16.697573+00:00,nba,082229b34046755cce9df8b6652744d5,2026-12-11T03:10:00Z,Golden State Warriors,Denver Nuggets,FanDuel,fanduel,0.45736,,0.54264,2.1,,1.77
+2026-12-11T01:01:16.697573+00:00,nba,082229b34046755cce9df8b6652744d5,2026-12-11T03:10:00Z,Golden State Warriors,Denver Nuggets,DraftKings,draftkings,0.45736,,0.54264,2.1,,1.77
+2026-12-11T01:01:16.697573+00:00,nba,082229b34046755cce9df8b6652744d5,2026-12-11T03:10:00Z,Golden State Warriors,Denver Nuggets,BetRivers,betrivers,0.47644,,0.52356,2.0,,1.82
+2026-12-11T01:01:16.697573+00:00,nba,082229b34046755cce9df8b6652744d5,2026-12-11T03:10:00Z,Golden State Warriors,Denver Nuggets,LowVig.ag,lowvig,0.45641,,0.54359,2.12,,1.78
+2026-12-11T01:01:16.697573+00:00,nba,082229b34046755cce9df8b6652744d5,2026-12-11T03:10:00Z,Golden State Warriors,Denver Nuggets,BetOnline.ag,betonlineag,0.45736,,0.54264,2.1,,1.77
+2026-12-11T01:01:16.697573+00:00,nba,082229b34046755cce9df8b6652744d5,2026-12-11T03:10:00Z,Golden State Warriors,Denver Nuggets,BetMGM,betmgm,0.45736,,0.54264,2.1,,1.77
+2026-12-11T01:01:16.697573+00:00,nba,082229b34046755cce9df8b6652744d5,2026-12-11T03:10:00Z,Golden State Warriors,Denver Nuggets,MyBookie.ag,mybookieag,0.46253,,0.53747,2.08,,1.79
+2026-12-11T01:01:16.697573+00:00,nba,082229b34046755cce9df8b6652744d5,2026-12-11T03:10:00Z,Golden State Warriors,Denver Nuggets,BetUS,betus,0.47781,,0.52219,2.0,,1.83
+2026-12-11T01:01:16.697573+00:00,nba,082229b34046755cce9df8b6652744d5,2026-12-11T03:10:00Z,Golden State Warriors,Denver Nuggets,Bovada,bovada,0.45736,,0.54264,2.1,,1.77
+2026-12-11T01:01:16.697573+00:00,nba,478c873076947541deaa246014de6935,2026-12-11T03:10:00Z,Los Angeles Lakers,Utah Jazz,FanDuel,fanduel,0.67277,,0.32723,1.43,,2.94
+2026-12-11T01:01:16.697573+00:00,nba,478c873076947541deaa246014de6935,2026-12-11T03:10:00Z,Los Angeles Lakers,Utah Jazz,BetRivers,betrivers,0.67506,,0.32494,1.42,,2.95
+2026-12-11T01:01:16.697573+00:00,nba,478c873076947541deaa246014de6935,2026-12-11T03:10:00Z,Los Angeles Lakers,Utah Jazz,DraftKings,draftkings,0.67654,,0.32346,1.42,,2.97
+2026-12-11T01:01:16.697573+00:00,nba,478c873076947541deaa246014de6935,2026-12-11T03:10:00Z,Los Angeles Lakers,Utah Jazz,LowVig.ag,lowvig,0.68456,,0.31544,1.41,,3.06
+2026-12-11T01:01:16.697573+00:00,nba,478c873076947541deaa246014de6935,2026-12-11T03:10:00Z,Los Angeles Lakers,Utah Jazz,BetOnline.ag,betonlineag,0.68243,,0.31757,1.41,,3.03
+2026-12-11T01:01:16.697573+00:00,nba,478c873076947541deaa246014de6935,2026-12-11T03:10:00Z,Los Angeles Lakers,Utah Jazz,BetMGM,betmgm,0.67352,,0.32648,1.43,,2.95
+2026-12-11T01:01:16.697573+00:00,nba,478c873076947541deaa246014de6935,2026-12-11T03:10:00Z,Los Angeles Lakers,Utah Jazz,MyBookie.ag,mybookieag,0.67202,,0.32798,1.43,,2.93
+2026-12-11T01:01:16.697573+00:00,nba,478c873076947541deaa246014de6935,2026-12-11T03:10:00Z,Los Angeles Lakers,Utah Jazz,BetUS,betus,0.68386,,0.31614,1.41,,3.05
+2026-12-11T01:01:16.697573+00:00,nba,478c873076947541deaa246014de6935,2026-12-11T03:10:00Z,Los Angeles Lakers,Utah Jazz,Bovada,bovada,0.67352,,0.32648,1.43,,2.95
+2026-12-11T01:01:16.697573+00:00,nba,ab300cf206757206cdec046fb0c4c002,2026-12-11T03:10:00Z,Sacramento Kings,Minnesota Timberwolves,FanDuel,fanduel,0.21329,,0.78671,4.5,,1.22
+2026-12-11T01:01:16.697573+00:00,nba,ab300cf206757206cdec046fb0c4c002,2026-12-11T03:10:00Z,Sacramento Kings,Minnesota Timberwolves,DraftKings,draftkings,0.21731,,0.78269,4.43,,1.23
+2026-12-11T01:01:16.697573+00:00,nba,ab300cf206757206cdec046fb0c4c002,2026-12-11T03:10:00Z,Sacramento Kings,Minnesota Timberwolves,BetRivers,betrivers,0.22445,,0.77555,4.25,,1.23
+2026-12-11T01:01:16.697573+00:00,nba,ab300cf206757206cdec046fb0c4c002,2026-12-11T03:10:00Z,Sacramento Kings,Minnesota Timberwolves,LowVig.ag,lowvig,0.21244,,0.78756,4.56,,1.23
+2026-12-11T01:01:16.697573+00:00,nba,ab300cf206757206cdec046fb0c4c002,2026-12-11T03:10:00Z,Sacramento Kings,Minnesota Timberwolves,BetOnline.ag,betonlineag,0.21329,,0.78671,4.5,,1.22
+2026-12-11T01:01:16.697573+00:00,nba,ab300cf206757206cdec046fb0c4c002,2026-12-11T03:10:00Z,Sacramento Kings,Minnesota Timberwolves,BetMGM,betmgm,0.21708,,0.78292,4.4,,1.22
+2026-12-11T01:01:16.697573+00:00,nba,ab300cf206757206cdec046fb0c4c002,2026-12-11T03:10:00Z,Sacramento Kings,Minnesota Timberwolves,MyBookie.ag,mybookieag,0.22242,,0.77758,4.3,,1.23
+2026-12-11T01:01:16.697573+00:00,nba,ab300cf206757206cdec046fb0c4c002,2026-12-11T03:10:00Z,Sacramento Kings,Minnesota Timberwolves,BetUS,betus,0.21144,,0.78856,4.55,,1.22
+2026-12-11T01:01:16.697573+00:00,nba,ab300cf206757206cdec046fb0c4c002,2026-12-11T03:10:00Z,Sacramento Kings,Minnesota Timberwolves,Bovada,bovada,0.21191,,0.78809,4.5,,1.21
+2026-12-11T01:01:16.697573+00:00,nba,34ff61dda661c447d568b9cfa765c26d,2026-12-11T03:40:00Z,Los Angeles Clippers,Houston Rockets,FanDuel,fanduel,0.23148,,0.76852,4.15,,1.25
+2026-12-11T01:01:16.697573+00:00,nba,34ff61dda661c447d568b9cfa765c26d,2026-12-11T03:40:00Z,Los Angeles Clippers,Houston Rockets,BetRivers,betrivers,0.24805,,0.75195,3.85,,1.27
+2026-12-11T01:01:16.697573+00:00,nba,34ff61dda661c447d568b9cfa765c26d,2026-12-11T03:40:00Z,Los Angeles Clippers,Houston Rockets,DraftKings,draftkings,0.22978,,0.77022,4.19,,1.25
+2026-12-11T01:01:16.697573+00:00,nba,34ff61dda661c447d568b9cfa765c26d,2026-12-11T03:40:00Z,Los Angeles Clippers,Houston Rockets,Bovada,bovada,0.2344,,0.7656,4.05,,1.24
+2026-12-11T01:01:16.697573+00:00,nba,34ff61dda661c447d568b9cfa765c26d,2026-12-11T03:40:00Z,Los Angeles Clippers,Houston Rockets,BetMGM,betmgm,0.22794,,0.77206,4.2,,1.24
+2026-12-11T01:01:16.697573+00:00,nba,34ff61dda661c447d568b9cfa765c26d,2026-12-11T03:40:00Z,Los Angeles Clippers,Houston Rockets,LowVig.ag,lowvig,0.22727,,0.77273,4.25,,1.25
+2026-12-11T01:01:16.697573+00:00,nba,34ff61dda661c447d568b9cfa765c26d,2026-12-11T03:40:00Z,Los Angeles Clippers,Houston Rockets,BetOnline.ag,betonlineag,0.22936,,0.77064,4.2,,1.25
+2026-12-11T01:01:16.697573+00:00,nba,34ff61dda661c447d568b9cfa765c26d,2026-12-11T03:40:00Z,Los Angeles Clippers,Houston Rockets,MyBookie.ag,mybookieag,0.22936,,0.77064,4.2,,1.25
+2026-12-11T01:01:16.697573+00:00,nba,34ff61dda661c447d568b9cfa765c26d,2026-12-11T03:40:00Z,Los Angeles Clippers,Houston Rockets,BetUS,betus,0.22727,,0.77273,4.25,,1.25
+2026-12-11T01:01:16.697573+00:00,nba,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,FanDuel,fanduel,0.44615,,0.55385,2.16,,1.74
+2026-12-11T01:01:16.697573+00:00,nba,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,DraftKings,draftkings,0.45736,,0.54264,2.1,,1.77
+2026-12-11T01:01:16.697573+00:00,nba,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,BetRivers,betrivers,0.43299,,0.56701,2.2,,1.68
+2026-12-11T01:01:16.697573+00:00,nba,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,Bovada,bovada,0.4473,,0.5527,2.15,,1.74
+2026-12-11T01:01:16.697573+00:00,nba,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,LowVig.ag,lowvig,0.44643,,0.55357,2.17,,1.75
+2026-12-11T01:01:16.697573+00:00,nba,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,BetOnline.ag,betonlineag,0.4473,,0.5527,2.15,,1.74
+2026-12-11T01:01:16.697573+00:00,nba,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,BetMGM,betmgm,0.45312,,0.54687,2.1,,1.74
+2026-12-11T01:01:16.697573+00:00,nba,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,BetUS,betus,0.4473,,0.5527,2.15,,1.74
+2026-12-11T01:01:16.756469+00:00,nfl,01548e41e7ba5318bb25c9bc2a32f73d,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,DraftKings,draftkings,0.32648,,0.67352,2.95,,1.43
+2026-12-11T01:01:16.756469+00:00,nfl,01548e41e7ba5318bb25c9bc2a32f73d,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,BetUS,betus,0.3228,,0.6772,3.0,,1.43
+2026-12-11T01:01:16.756469+00:00,nfl,01548e41e7ba5318bb25c9bc2a32f73d,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,FanDuel,fanduel,0.31461,,0.68539,3.05,,1.4
+2026-12-11T01:01:16.756469+00:00,nfl,01548e41e7ba5318bb25c9bc2a32f73d,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,BetOnline.ag,betonlineag,0.31757,,0.68243,3.03,,1.41
+2026-12-11T01:01:16.756469+00:00,nfl,01548e41e7ba5318bb25c9bc2a32f73d,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,LowVig.ag,lowvig,0.31757,,0.68243,3.03,,1.41
+2026-12-11T01:01:16.756469+00:00,nfl,01548e41e7ba5318bb25c9bc2a32f73d,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,BetRivers,betrivers,0.33025,,0.66975,2.9,,1.43
+2026-12-11T01:01:16.756469+00:00,nfl,01548e41e7ba5318bb25c9bc2a32f73d,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,BetMGM,betmgm,0.32648,,0.67352,2.95,,1.43
+2026-12-11T01:01:16.756469+00:00,nfl,01548e41e7ba5318bb25c9bc2a32f73d,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,Bovada,bovada,0.31614,,0.68386,3.05,,1.41
+2026-12-11T01:01:16.756469+00:00,nfl,01548e41e7ba5318bb25c9bc2a32f73d,2026-12-11T01:15:00Z,New England Patriots,Minnesota Vikings,MyBookie.ag,mybookieag,0.31828,,0.68172,3.02,,1.41
+2026-12-11T01:01:16.756469+00:00,nfl,f7fba6b1804e02292ee0ce4738484258,2026-12-13T18:00:00Z,Cleveland Browns,Atlanta Falcons,DraftKings,draftkings,0.60891,,0.39109,1.58,,2.46
+2026-12-11T01:01:16.756469+00:00,nfl,f7fba6b1804e02292ee0ce4738484258,2026-12-13T18:00:00Z,Cleveland Browns,Atlanta Falcons,FanDuel,fanduel,0.62954,,0.37046,1.53,,2.6
+2026-12-11T01:01:16.756469+00:00,nfl,f7fba6b1804e02292ee0ce4738484258,2026-12-13T18:00:00Z,Cleveland Browns,Atlanta Falcons,BetUS,betus,0.60494,,0.39506,1.6,,2.45
+2026-12-11T01:01:16.756469+00:00,nfl,f7fba6b1804e02292ee0ce4738484258,2026-12-13T18:00:00Z,Cleveland Browns,Atlanta Falcons,LowVig.ag,lowvig,0.60784,,0.39216,1.6,,2.48
+2026-12-11T01:01:16.756469+00:00,nfl,f7fba6b1804e02292ee0ce4738484258,2026-12-13T18:00:00Z,Cleveland Browns,Atlanta Falcons,BetOnline.ag,betonlineag,0.60784,,0.39216,1.6,,2.48
+2026-12-11T01:01:16.756469+00:00,nfl,f7fba6b1804e02292ee0ce4738484258,2026-12-13T18:00:00Z,Cleveland Browns,Atlanta Falcons,BetRivers,betrivers,0.59288,,0.40712,1.6,,2.33
+2026-12-11T01:01:16.756469+00:00,nfl,f7fba6b1804e02292ee0ce4738484258,2026-12-13T18:00:00Z,Cleveland Browns,Atlanta Falcons,BetMGM,betmgm,0.60945,,0.39055,1.57,,2.45
+2026-12-11T01:01:16.756469+00:00,nfl,f7fba6b1804e02292ee0ce4738484258,2026-12-13T18:00:00Z,Cleveland Browns,Atlanta Falcons,Bovada,bovada,0.60298,,0.39702,1.6,,2.43
+2026-12-11T01:01:16.756469+00:00,nfl,f7fba6b1804e02292ee0ce4738484258,2026-12-13T18:00:00Z,Cleveland Browns,Atlanta Falcons,MyBookie.ag,mybookieag,0.61097,,0.38903,1.56,,2.45
+2026-12-11T01:01:16.756469+00:00,nfl,bec99e2f2b4c80e345731d69ee38d831,2026-12-13T18:00:00Z,Baltimore Ravens,Tampa Bay Buccaneers,DraftKings,draftkings,0.5567,,0.4433,1.72,,2.16
+2026-12-11T01:01:16.756469+00:00,nfl,bec99e2f2b4c80e345731d69ee38d831,2026-12-13T18:00:00Z,Baltimore Ravens,Tampa Bay Buccaneers,BetUS,betus,0.5527,,0.4473,1.74,,2.15
+2026-12-11T01:01:16.756469+00:00,nfl,bec99e2f2b4c80e345731d69ee38d831,2026-12-13T18:00:00Z,Baltimore Ravens,Tampa Bay Buccaneers,FanDuel,fanduel,0.55013,,0.44987,1.75,,2.14
+2026-12-11T01:01:16.756469+00:00,nfl,bec99e2f2b4c80e345731d69ee38d831,2026-12-13T18:00:00Z,Baltimore Ravens,Tampa Bay Buccaneers,LowVig.ag,lowvig,0.55641,,0.44359,1.73,,2.17
+2026-12-11T01:01:16.756469+00:00,nfl,bec99e2f2b4c80e345731d69ee38d831,2026-12-13T18:00:00Z,Baltimore Ravens,Tampa Bay Buccaneers,BetOnline.ag,betonlineag,0.55641,,0.44359,1.73,,2.17
+2026-12-11T01:01:16.756469+00:00,nfl,bec99e2f2b4c80e345731d69ee38d831,2026-12-13T18:00:00Z,Baltimore Ravens,Tampa Bay Buccaneers,BetRivers,betrivers,0.54308,,0.45692,1.75,,2.08
+2026-12-11T01:01:16.756469+00:00,nfl,bec99e2f2b4c80e345731d69ee38d831,2026-12-13T18:00:00Z,Baltimore Ravens,Tampa Bay Buccaneers,BetMGM,betmgm,0.5527,,0.4473,1.74,,2.15
+2026-12-11T01:01:16.756469+00:00,nfl,bec99e2f2b4c80e345731d69ee38d831,2026-12-13T18:00:00Z,Baltimore Ravens,Tampa Bay Buccaneers,Bovada,bovada,0.56633,,0.43367,1.7,,2.22
+2026-12-11T01:01:16.756469+00:00,nfl,bec99e2f2b4c80e345731d69ee38d831,2026-12-13T18:00:00Z,Baltimore Ravens,Tampa Bay Buccaneers,MyBookie.ag,mybookieag,0.55584,,0.44416,1.71,,2.14
+2026-12-11T01:01:16.756469+00:00,nfl,dcc7b377d3b3ec990304612bbef47d3d,2026-12-13T18:00:00Z,Carolina Panthers,New Orleans Saints,DraftKings,draftkings,0.69042,,0.30958,1.39,,3.1
+2026-12-11T01:01:16.756469+00:00,nfl,dcc7b377d3b3ec990304612bbef47d3d,2026-12-13T18:00:00Z,Carolina Panthers,New Orleans Saints,BetUS,betus,0.68889,,0.31111,1.4,,3.1
+2026-12-11T01:01:16.756469+00:00,nfl,dcc7b377d3b3ec990304612bbef47d3d,2026-12-13T18:00:00Z,Carolina Panthers,New Orleans Saints,FanDuel,fanduel,0.68027,,0.31973,1.41,,3.0
+2026-12-11T01:01:16.756469+00:00,nfl,dcc7b377d3b3ec990304612bbef47d3d,2026-12-13T18:00:00Z,Carolina Panthers,New Orleans Saints,LowVig.ag,lowvig,0.6868,,0.3132,1.4,,3.07
+2026-12-11T01:01:16.756469+00:00,nfl,dcc7b377d3b3ec990304612bbef47d3d,2026-12-13T18:00:00Z,Carolina Panthers,New Orleans Saints,BetOnline.ag,betonlineag,0.6868,,0.3132,1.4,,3.07
+2026-12-11T01:01:16.756469+00:00,nfl,dcc7b377d3b3ec990304612bbef47d3d,2026-12-13T18:00:00Z,Carolina Panthers,New Orleans Saints,BetRivers,betrivers,0.67816,,0.32184,1.4,,2.95
+2026-12-11T01:01:16.756469+00:00,nfl,dcc7b377d3b3ec990304612bbef47d3d,2026-12-13T18:00:00Z,Carolina Panthers,New Orleans Saints,BetMGM,betmgm,0.6772,,0.3228,1.43,,3.0
+2026-12-11T01:01:16.756469+00:00,nfl,dcc7b377d3b3ec990304612bbef47d3d,2026-12-13T18:00:00Z,Carolina Panthers,New Orleans Saints,MyBookie.ag,mybookieag,0.67661,,0.32339,1.41,,2.95
+2026-12-11T01:01:16.756469+00:00,nfl,dcc7b377d3b3ec990304612bbef47d3d,2026-12-13T18:00:00Z,Carolina Panthers,New Orleans Saints,Bovada,bovada,0.68889,,0.31111,1.4,,3.1
+2026-12-11T01:01:16.756469+00:00,nfl,2c6added7199a59f1e9dae8492c29da4,2026-12-13T18:00:00Z,Miami Dolphins,Chicago Bears,DraftKings,draftkings,0.10931,,0.89069,8.8,,1.08
+2026-12-11T01:01:16.756469+00:00,nfl,2c6added7199a59f1e9dae8492c29da4,2026-12-13T18:00:00Z,Miami Dolphins,Chicago Bears,FanDuel,fanduel,0.08434,,0.91566,11.4,,1.05
+2026-12-11T01:01:16.756469+00:00,nfl,2c6added7199a59f1e9dae8492c29da4,2026-12-13T18:00:00Z,Miami Dolphins,Chicago Bears,BetUS,betus,0.0917,,0.9083,10.5,,1.06
+2026-12-11T01:01:16.756469+00:00,nfl,2c6added7199a59f1e9dae8492c29da4,2026-12-13T18:00:00Z,Miami Dolphins,Chicago Bears,LowVig.ag,lowvig,0.09209,,0.90791,10.45,,1.06
+2026-12-11T01:01:16.756469+00:00,nfl,2c6added7199a59f1e9dae8492c29da4,2026-12-13T18:00:00Z,Miami Dolphins,Chicago Bears,BetOnline.ag,betonlineag,0.09209,,0.90791,10.45,,1.06
+2026-12-11T01:01:16.756469+00:00,nfl,2c6added7199a59f1e9dae8492c29da4,2026-12-13T18:00:00Z,Miami Dolphins,Chicago Bears,BetRivers,betrivers,0.09584,,0.90416,10.0,,1.06
+2026-12-11T01:01:16.756469+00:00,nfl,2c6added7199a59f1e9dae8492c29da4,2026-12-13T18:00:00Z,Miami Dolphins,Chicago Bears,BetMGM,betmgm,0.08789,,0.91211,11.0,,1.06
+2026-12-11T01:01:16.756469+00:00,nfl,2c6added7199a59f1e9dae8492c29da4,2026-12-13T18:00:00Z,Miami Dolphins,Chicago Bears,Bovada,bovada,0.09584,,0.90416,10.0,,1.06
+2026-12-11T01:01:16.756469+00:00,nfl,2c6added7199a59f1e9dae8492c29da4,2026-12-13T18:00:00Z,Miami Dolphins,Chicago Bears,MyBookie.ag,mybookieag,0.10423,,0.89577,9.11,,1.06
+2026-12-11T01:01:16.756469+00:00,nfl,180b5fa7ea6bd0d2d9ddb9ba5ee38cc0,2026-12-13T18:00:00Z,Cincinnati Bengals,Kansas City Chiefs,DraftKings,draftkings,0.43223,,0.56777,2.22,,1.69
+2026-12-11T01:01:16.756469+00:00,nfl,180b5fa7ea6bd0d2d9ddb9ba5ee38cc0,2026-12-13T18:00:00Z,Cincinnati Bengals,Kansas City Chiefs,BetUS,betus,0.42172,,0.57828,2.29,,1.67
+2026-12-11T01:01:16.756469+00:00,nfl,180b5fa7ea6bd0d2d9ddb9ba5ee38cc0,2026-12-13T18:00:00Z,Cincinnati Bengals,Kansas City Chiefs,FanDuel,fanduel,0.4264,,0.5736,2.26,,1.68
+2026-12-11T01:01:16.756469+00:00,nfl,180b5fa7ea6bd0d2d9ddb9ba5ee38cc0,2026-12-13T18:00:00Z,Cincinnati Bengals,Kansas City Chiefs,LowVig.ag,lowvig,0.42065,,0.57935,2.3,,1.67
+2026-12-11T01:01:16.756469+00:00,nfl,180b5fa7ea6bd0d2d9ddb9ba5ee38cc0,2026-12-13T18:00:00Z,Cincinnati Bengals,Kansas City Chiefs,BetOnline.ag,betonlineag,0.42065,,0.57935,2.3,,1.67
+2026-12-11T01:01:16.756469+00:00,nfl,180b5fa7ea6bd0d2d9ddb9ba5ee38cc0,2026-12-13T18:00:00Z,Cincinnati Bengals,Kansas City Chiefs,BetRivers,betrivers,0.43299,,0.56701,2.2,,1.68
+2026-12-11T01:01:16.756469+00:00,nfl,180b5fa7ea6bd0d2d9ddb9ba5ee38cc0,2026-12-13T18:00:00Z,Cincinnati Bengals,Kansas City Chiefs,BetMGM,betmgm,0.42602,,0.57398,2.25,,1.67
+2026-12-11T01:01:16.756469+00:00,nfl,180b5fa7ea6bd0d2d9ddb9ba5ee38cc0,2026-12-13T18:00:00Z,Cincinnati Bengals,Kansas City Chiefs,MyBookie.ag,mybookieag,0.42931,,0.57069,2.22,,1.67
+2026-12-11T01:01:16.756469+00:00,nfl,180b5fa7ea6bd0d2d9ddb9ba5ee38cc0,2026-12-13T18:00:00Z,Cincinnati Bengals,Kansas City Chiefs,Bovada,bovada,0.42532,,0.57468,2.27,,1.68
+2026-12-11T01:01:16.756469+00:00,nfl,5185ace33aebc87d39074147940f2fa5,2026-12-13T18:00:00Z,New York Jets,Denver Broncos,DraftKings,draftkings,0.41519,,0.58481,2.31,,1.64
+2026-12-11T01:01:16.756469+00:00,nfl,5185ace33aebc87d39074147940f2fa5,2026-12-13T18:00:00Z,New York Jets,Denver Broncos,FanDuel,fanduel,0.41058,,0.58942,2.34,,1.63
+2026-12-11T01:01:16.756469+00:00,nfl,5185ace33aebc87d39074147940f2fa5,2026-12-13T18:00:00Z,New York Jets,Denver Broncos,BetUS,betus,0.41457,,0.58543,2.33,,1.65
+2026-12-11T01:01:16.756469+00:00,nfl,5185ace33aebc87d39074147940f2fa5,2026-12-13T18:00:00Z,New York Jets,Denver Broncos,LowVig.ag,lowvig,0.40299,,0.59701,2.4,,1.62
+2026-12-11T01:01:16.756469+00:00,nfl,5185ace33aebc87d39074147940f2fa5,2026-12-13T18:00:00Z,New York Jets,Denver Broncos,BetOnline.ag,betonlineag,0.40299,,0.59701,2.4,,1.62
+2026-12-11T01:01:16.756469+00:00,nfl,5185ace33aebc87d39074147940f2fa5,2026-12-13T18:00:00Z,New York Jets,Denver Broncos,BetRivers,betrivers,0.42674,,0.57326,2.23,,1.66
+2026-12-11T01:01:16.756469+00:00,nfl,5185ace33aebc87d39074147940f2fa5,2026-12-13T18:00:00Z,New York Jets,Denver Broncos,BetMGM,betmgm,0.41772,,0.58228,2.3,,1.65
+2026-12-11T01:01:16.756469+00:00,nfl,5185ace33aebc87d39074147940f2fa5,2026-12-13T18:00:00Z,New York Jets,Denver Broncos,Bovada,bovada,0.40806,,0.59194,2.35,,1.62
+2026-12-11T01:01:16.756469+00:00,nfl,5185ace33aebc87d39074147940f2fa5,2026-12-13T18:00:00Z,New York Jets,Denver Broncos,MyBookie.ag,mybookieag,0.41582,,0.58418,2.29,,1.63
+2026-12-11T01:01:16.756469+00:00,nfl,a31f461ccd92e1072f23ccfae281ae9a,2026-12-13T18:00:00Z,Detroit Lions,Tennessee Titans,DraftKings,draftkings,0.81944,,0.18056,1.17,,5.31
+2026-12-11T01:01:16.756469+00:00,nfl,a31f461ccd92e1072f23ccfae281ae9a,2026-12-13T18:00:00Z,Detroit Lions,Tennessee Titans,FanDuel,fanduel,0.81505,,0.18495,1.18,,5.2
+2026-12-11T01:01:16.756469+00:00,nfl,a31f461ccd92e1072f23ccfae281ae9a,2026-12-13T18:00:00Z,Detroit Lions,Tennessee Titans,BetUS,betus,0.79216,,0.20784,1.22,,4.65
+2026-12-11T01:01:16.756469+00:00,nfl,a31f461ccd92e1072f23ccfae281ae9a,2026-12-13T18:00:00Z,Detroit Lions,Tennessee Titans,LowVig.ag,lowvig,0.79074,,0.20926,1.22,,4.61
+2026-12-11T01:01:16.756469+00:00,nfl,a31f461ccd92e1072f23ccfae281ae9a,2026-12-13T18:00:00Z,Detroit Lions,Tennessee Titans,BetOnline.ag,betonlineag,0.79074,,0.20926,1.22,,4.61
+2026-12-11T01:01:16.756469+00:00,nfl,a31f461ccd92e1072f23ccfae281ae9a,2026-12-13T18:00:00Z,Detroit Lions,Tennessee Titans,BetRivers,betrivers,0.79966,,0.20034,1.19,,4.75
+2026-12-11T01:01:16.756469+00:00,nfl,a31f461ccd92e1072f23ccfae281ae9a,2026-12-13T18:00:00Z,Detroit Lions,Tennessee Titans,BetMGM,betmgm,0.8,,0.2,1.2,,4.8
+2026-12-11T01:01:16.756469+00:00,nfl,a31f461ccd92e1072f23ccfae281ae9a,2026-12-13T18:00:00Z,Detroit Lions,Tennessee Titans,Bovada,bovada,0.78856,,0.21144,1.22,,4.55
+2026-12-11T01:01:16.756469+00:00,nfl,a31f461ccd92e1072f23ccfae281ae9a,2026-12-13T18:00:00Z,Detroit Lions,Tennessee Titans,MyBookie.ag,mybookieag,0.79557,,0.20443,1.2,,4.67
+2026-12-11T01:01:16.756469+00:00,nfl,5dc9cb8fba610d682dc670ae4e7d59f3,2026-12-13T18:00:00Z,Washington Commanders,Houston Texans,DraftKings,draftkings,0.41162,,0.58838,2.33,,1.63
+2026-12-11T01:01:16.756469+00:00,nfl,5dc9cb8fba610d682dc670ae4e7d59f3,2026-12-13T18:00:00Z,Washington Commanders,Houston Texans,FanDuel,fanduel,0.40351,,0.59649,2.38,,1.61
+2026-12-11T01:01:16.756469+00:00,nfl,5dc9cb8fba610d682dc670ae4e7d59f3,2026-12-13T18:00:00Z,Washington Commanders,Houston Texans,BetOnline.ag,betonlineag,0.39655,,0.60345,2.45,,1.61
+2026-12-11T01:01:16.756469+00:00,nfl,5dc9cb8fba610d682dc670ae4e7d59f3,2026-12-13T18:00:00Z,Washington Commanders,Houston Texans,LowVig.ag,lowvig,0.39655,,0.60345,2.45,,1.61
+2026-12-11T01:01:16.756469+00:00,nfl,5dc9cb8fba610d682dc670ae4e7d59f3,2026-12-13T18:00:00Z,Washington Commanders,Houston Texans,BetRivers,betrivers,0.40051,,0.59949,2.35,,1.57
+2026-12-11T01:01:16.756469+00:00,nfl,5dc9cb8fba610d682dc670ae4e7d59f3,2026-12-13T18:00:00Z,Washington Commanders,Houston Texans,BetMGM,betmgm,0.4015,,0.5985,2.4,,1.61
+2026-12-11T01:01:16.756469+00:00,nfl,5dc9cb8fba610d682dc670ae4e7d59f3,2026-12-13T18:00:00Z,Washington Commanders,Houston Texans,MyBookie.ag,mybookieag,0.40404,,0.59596,2.36,,1.6
+2026-12-11T01:01:16.756469+00:00,nfl,5dc9cb8fba610d682dc670ae4e7d59f3,2026-12-13T18:00:00Z,Washington Commanders,Houston Texans,Bovada,bovada,0.39702,,0.60298,2.43,,1.6
+2026-12-11T01:01:16.756469+00:00,nfl,45203f985f8d1567ad19b0617dd267f8,2026-12-13T18:00:00Z,Philadelphia Eagles,Indianapolis Colts,DraftKings,draftkings,0.58942,,0.41058,1.63,,2.34
+2026-12-11T01:01:16.756469+00:00,nfl,45203f985f8d1567ad19b0617dd267f8,2026-12-13T18:00:00Z,Philadelphia Eagles,Indianapolis Colts,BetUS,betus,0.58647,,0.41353,1.65,,2.34
+2026-12-11T01:01:16.756469+00:00,nfl,45203f985f8d1567ad19b0617dd267f8,2026-12-13T18:00:00Z,Philadelphia Eagles,Indianapolis Colts,FanDuel,fanduel,0.58586,,0.41414,1.64,,2.32
+2026-12-11T01:01:16.756469+00:00,nfl,45203f985f8d1567ad19b0617dd267f8,2026-12-13T18:00:00Z,Philadelphia Eagles,Indianapolis Colts,BetOnline.ag,betonlineag,0.5875,,0.4125,1.65,,2.35
+2026-12-11T01:01:16.756469+00:00,nfl,45203f985f8d1567ad19b0617dd267f8,2026-12-13T18:00:00Z,Philadelphia Eagles,Indianapolis Colts,LowVig.ag,lowvig,0.5875,,0.4125,1.65,,2.35
+2026-12-11T01:01:16.756469+00:00,nfl,45203f985f8d1567ad19b0617dd267f8,2026-12-13T18:00:00Z,Philadelphia Eagles,Indianapolis Colts,BetRivers,betrivers,0.58673,,0.41327,1.62,,2.3
+2026-12-11T01:01:16.756469+00:00,nfl,45203f985f8d1567ad19b0617dd267f8,2026-12-13T18:00:00Z,Philadelphia Eagles,Indianapolis Colts,BetMGM,betmgm,0.58228,,0.41772,1.65,,2.3
+2026-12-11T01:01:16.756469+00:00,nfl,45203f985f8d1567ad19b0617dd267f8,2026-12-13T18:00:00Z,Philadelphia Eagles,Indianapolis Colts,MyBookie.ag,mybookieag,0.57069,,0.42931,1.67,,2.22
+2026-12-11T01:01:16.756469+00:00,nfl,45203f985f8d1567ad19b0617dd267f8,2026-12-13T18:00:00Z,Philadelphia Eagles,Indianapolis Colts,Bovada,bovada,0.59649,,0.40351,1.61,,2.38
+2026-12-11T01:01:16.756469+00:00,nfl,484c491dc1dee090d740ba077b7d9709,2026-12-13T21:05:00Z,Las Vegas Raiders,Los Angeles Chargers,DraftKings,draftkings,0.60794,,0.39206,1.58,,2.45
+2026-12-11T01:01:16.756469+00:00,nfl,484c491dc1dee090d740ba077b7d9709,2026-12-13T21:05:00Z,Las Vegas Raiders,Los Angeles Chargers,BetUS,betus,0.60298,,0.39702,1.6,,2.43
+2026-12-11T01:01:16.756469+00:00,nfl,484c491dc1dee090d740ba077b7d9709,2026-12-13T21:05:00Z,Las Vegas Raiders,Los Angeles Chargers,FanDuel,fanduel,0.59649,,0.40351,1.61,,2.38
+2026-12-11T01:01:16.756469+00:00,nfl,484c491dc1dee090d740ba077b7d9709,2026-12-13T21:05:00Z,Las Vegas Raiders,Los Angeles Chargers,LowVig.ag,lowvig,0.59801,,0.40199,1.62,,2.41
+2026-12-11T01:01:16.756469+00:00,nfl,484c491dc1dee090d740ba077b7d9709,2026-12-13T21:05:00Z,Las Vegas Raiders,Los Angeles Chargers,BetOnline.ag,betonlineag,0.59801,,0.40199,1.62,,2.41
+2026-12-11T01:01:16.756469+00:00,nfl,484c491dc1dee090d740ba077b7d9709,2026-12-13T21:05:00Z,Las Vegas Raiders,Los Angeles Chargers,BetRivers,betrivers,0.62808,,0.37192,1.51,,2.55
+2026-12-11T01:01:16.756469+00:00,nfl,484c491dc1dee090d740ba077b7d9709,2026-12-13T21:05:00Z,Las Vegas Raiders,Los Angeles Chargers,BetMGM,betmgm,0.5985,,0.4015,1.61,,2.4
+2026-12-11T01:01:16.756469+00:00,nfl,484c491dc1dee090d740ba077b7d9709,2026-12-13T21:05:00Z,Las Vegas Raiders,Los Angeles Chargers,Bovada,bovada,0.60644,,0.39356,1.59,,2.45
+2026-12-11T01:01:16.756469+00:00,nfl,484c491dc1dee090d740ba077b7d9709,2026-12-13T21:05:00Z,Las Vegas Raiders,Los Angeles Chargers,MyBookie.ag,mybookieag,0.59596,,0.40404,1.6,,2.36
+2026-12-11T01:01:16.756469+00:00,nfl,6174916c7e2df8d1b80a88cfbd259d44,2026-12-13T21:25:00Z,San Francisco 49ers,Los Angeles Rams,DraftKings,draftkings,0.69803,,0.30197,1.38,,3.19
+2026-12-11T01:01:16.756469+00:00,nfl,6174916c7e2df8d1b80a88cfbd259d44,2026-12-13T21:25:00Z,San Francisco 49ers,Los Angeles Rams,FanDuel,fanduel,0.70499,,0.29501,1.36,,3.25
+2026-12-11T01:01:16.756469+00:00,nfl,6174916c7e2df8d1b80a88cfbd259d44,2026-12-13T21:25:00Z,San Francisco 49ers,Los Angeles Rams,BetUS,betus,0.68889,,0.31111,1.4,,3.1
+2026-12-11T01:01:16.756469+00:00,nfl,6174916c7e2df8d1b80a88cfbd259d44,2026-12-13T21:25:00Z,San Francisco 49ers,Los Angeles Rams,LowVig.ag,lowvig,0.6868,,0.3132,1.4,,3.07
+2026-12-11T01:01:16.756469+00:00,nfl,6174916c7e2df8d1b80a88cfbd259d44,2026-12-13T21:25:00Z,San Francisco 49ers,Los Angeles Rams,BetOnline.ag,betonlineag,0.6868,,0.3132,1.4,,3.07
+2026-12-11T01:01:16.756469+00:00,nfl,6174916c7e2df8d1b80a88cfbd259d44,2026-12-13T21:25:00Z,San Francisco 49ers,Los Angeles Rams,BetRivers,betrivers,0.71121,,0.28879,1.34,,3.3
+2026-12-11T01:01:16.756469+00:00,nfl,6174916c7e2df8d1b80a88cfbd259d44,2026-12-13T21:25:00Z,San Francisco 49ers,Los Angeles Rams,BetMGM,betmgm,0.68889,,0.31111,1.4,,3.1
+2026-12-11T01:01:16.756469+00:00,nfl,6174916c7e2df8d1b80a88cfbd259d44,2026-12-13T21:25:00Z,San Francisco 49ers,Los Angeles Rams,Bovada,bovada,0.68889,,0.31111,1.4,,3.1
+2026-12-11T01:01:16.756469+00:00,nfl,6174916c7e2df8d1b80a88cfbd259d44,2026-12-13T21:25:00Z,San Francisco 49ers,Los Angeles Rams,MyBookie.ag,mybookieag,0.69058,,0.30942,1.38,,3.08
+2026-12-11T01:01:16.756469+00:00,nfl,f5ab9d8455daf9e2a6c4c443fe0cd19f,2026-12-13T21:25:00Z,Seattle Seahawks,New York Giants,DraftKings,draftkings,0.76493,,0.23507,1.26,,4.1
+2026-12-11T01:01:16.756469+00:00,nfl,f5ab9d8455daf9e2a6c4c443fe0cd19f,2026-12-13T21:25:00Z,Seattle Seahawks,New York Giants,FanDuel,fanduel,0.78671,,0.21329,1.22,,4.5
+2026-12-11T01:01:16.756469+00:00,nfl,f5ab9d8455daf9e2a6c4c443fe0cd19f,2026-12-13T21:25:00Z,Seattle Seahawks,New York Giants,BetUS,betus,0.7529,,0.2471,1.28,,3.9
+2026-12-11T01:01:16.756469+00:00,nfl,f5ab9d8455daf9e2a6c4c443fe0cd19f,2026-12-13T21:25:00Z,Seattle Seahawks,New York Giants,LowVig.ag,lowvig,0.75242,,0.24758,1.28,,3.89
+2026-12-11T01:01:16.756469+00:00,nfl,f5ab9d8455daf9e2a6c4c443fe0cd19f,2026-12-13T21:25:00Z,Seattle Seahawks,New York Giants,BetOnline.ag,betonlineag,0.75242,,0.24758,1.28,,3.89
+2026-12-11T01:01:16.756469+00:00,nfl,f5ab9d8455daf9e2a6c4c443fe0cd19f,2026-12-13T21:25:00Z,Seattle Seahawks,New York Giants,BetRivers,betrivers,0.75581,,0.24419,1.26,,3.9
+2026-12-11T01:01:16.756469+00:00,nfl,f5ab9d8455daf9e2a6c4c443fe0cd19f,2026-12-13T21:25:00Z,Seattle Seahawks,New York Giants,BetMGM,betmgm,0.77064,,0.22936,1.25,,4.2
+2026-12-11T01:01:16.756469+00:00,nfl,f5ab9d8455daf9e2a6c4c443fe0cd19f,2026-12-13T21:25:00Z,Seattle Seahawks,New York Giants,MyBookie.ag,mybookieag,0.77899,,0.22101,1.22,,4.3
+2026-12-11T01:01:16.756469+00:00,nfl,f5ab9d8455daf9e2a6c4c443fe0cd19f,2026-12-13T21:25:00Z,Seattle Seahawks,New York Giants,Bovada,bovada,0.76046,,0.23954,1.26,,4.0
+2026-12-11T01:01:16.756469+00:00,nfl,c4877c048defcb80e0ab37c0688f37f6,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,DraftKings,draftkings,0.43223,,0.56777,2.22,,1.69
+2026-12-11T01:01:16.756469+00:00,nfl,c4877c048defcb80e0ab37c0688f37f6,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,FanDuel,fanduel,0.4264,,0.5736,2.26,,1.68
+2026-12-11T01:01:16.756469+00:00,nfl,c4877c048defcb80e0ab37c0688f37f6,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,BetUS,betus,0.42893,,0.57107,2.25,,1.69
+2026-12-11T01:01:16.756469+00:00,nfl,c4877c048defcb80e0ab37c0688f37f6,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,LowVig.ag,lowvig,0.42893,,0.57107,2.25,,1.69
+2026-12-11T01:01:16.756469+00:00,nfl,c4877c048defcb80e0ab37c0688f37f6,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,BetOnline.ag,betonlineag,0.42893,,0.57107,2.25,,1.69
+2026-12-11T01:01:16.756469+00:00,nfl,c4877c048defcb80e0ab37c0688f37f6,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,BetRivers,betrivers,0.41837,,0.58163,2.28,,1.64
+2026-12-11T01:01:16.756469+00:00,nfl,c4877c048defcb80e0ab37c0688f37f6,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,BetMGM,betmgm,0.43445,,0.56555,2.2,,1.69
+2026-12-11T01:01:16.756469+00:00,nfl,c4877c048defcb80e0ab37c0688f37f6,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,Bovada,bovada,0.43367,,0.56633,2.22,,1.7
+2026-12-11T01:01:16.756469+00:00,nfl,c4877c048defcb80e0ab37c0688f37f6,2026-12-14T01:20:00Z,Green Bay Packers,Buffalo Bills,MyBookie.ag,mybookieag,0.43188,,0.56812,2.21,,1.68
+2026-12-11T01:01:16.756469+00:00,nfl,690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,DraftKings,draftkings,0.72349,,0.27651,1.33,,3.48
+2026-12-11T01:01:16.756469+00:00,nfl,690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,BetUS,betus,0.72464,,0.27536,1.33,,3.5
+2026-12-11T01:01:16.756469+00:00,nfl,690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,FanDuel,fanduel,0.72614,,0.27386,1.32,,3.5
+2026-12-11T01:01:16.756469+00:00,nfl,690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,LowVig.ag,lowvig,0.72176,,0.27824,1.33,,3.45
+2026-12-11T01:01:16.756469+00:00,nfl,690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,BetOnline.ag,betonlineag,0.72176,,0.27824,1.33,,3.45
+2026-12-11T01:01:16.756469+00:00,nfl,690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,BetRivers,betrivers,0.68849,,0.31151,1.38,,3.05
+2026-12-11T01:01:16.756469+00:00,nfl,690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,BetMGM,betmgm,0.71882,,0.28118,1.33,,3.4
+2026-12-11T01:01:16.756469+00:00,nfl,690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,Bovada,bovada,0.7173,,0.2827,1.34,,3.4
+2026-12-11T01:01:16.756469+00:00,nfl,690e2ee2ed5f0875f7cbaecdc51373f5,2026-12-15T01:15:00Z,Jacksonville Jaguars,Pittsburgh Steelers,MyBookie.ag,mybookieag,0.72034,,0.27966,1.32,,3.4
+2026-12-11T01:01:16.756469+00:00,nfl,790af233087803c297861901ffa271d7,2026-12-18T01:15:00Z,Los Angeles Chargers,San Francisco 49ers,DraftKings,draftkings,0.12261,,0.87739,7.8,,1.09
+2026-12-11T01:01:16.756469+00:00,nfl,790af233087803c297861901ffa271d7,2026-12-18T01:15:00Z,Los Angeles Chargers,San Francisco 49ers,FanDuel,fanduel,0.11608,,0.88392,8.3,,1.09
+2026-12-11T01:01:16.756469+00:00,nfl,790af233087803c297861901ffa271d7,2026-12-18T01:15:00Z,Los Angeles Chargers,San Francisco 49ers,BetRivers,betrivers,0.11273,,0.88727,8.5,,1.08
+2026-12-11T01:01:16.756469+00:00,nfl,171aba127aaad3dcbe32a02fc194eb32,2026-12-19T22:00:00Z,Philadelphia Eagles,Seattle Seahawks,DraftKings,draftkings,0.21809,,0.78191,4.41,,1.23
+2026-12-11T01:01:16.756469+00:00,nfl,171aba127aaad3dcbe32a02fc194eb32,2026-12-19T22:00:00Z,Philadelphia Eagles,Seattle Seahawks,FanDuel,fanduel,0.2433,,0.7567,3.95,,1.27
+2026-12-11T01:01:16.756469+00:00,nfl,171aba127aaad3dcbe32a02fc194eb32,2026-12-19T22:00:00Z,Philadelphia Eagles,Seattle Seahawks,BetRivers,betrivers,0.21708,,0.78292,4.4,,1.22
+2026-12-11T01:01:16.756469+00:00,nfl,784568b1df055bf7eb8780c110d5e910,2026-12-20T01:20:00Z,Buffalo Bills,Chicago Bears,DraftKings,draftkings,0.52987,,0.47013,1.81,,2.04
+2026-12-11T01:01:16.756469+00:00,nfl,784568b1df055bf7eb8780c110d5e910,2026-12-20T01:20:00Z,Buffalo Bills,Chicago Bears,FanDuel,fanduel,0.5285,,0.4715,1.82,,2.04
+2026-12-11T01:01:16.756469+00:00,nfl,784568b1df055bf7eb8780c110d5e910,2026-12-20T01:20:00Z,Buffalo Bills,Chicago Bears,BetRivers,betrivers,0.53906,,0.46094,1.77,,2.07
+2026-12-11T01:01:16.756469+00:00,nfl,5931eee49f5f2656a5344e1388a68816,2026-12-20T18:00:00Z,Washington Commanders,Atlanta Falcons,DraftKings,draftkings,0.67654,,0.32346,1.42,,2.97
+2026-12-11T01:01:16.756469+00:00,nfl,5931eee49f5f2656a5344e1388a68816,2026-12-20T18:00:00Z,Washington Commanders,Atlanta Falcons,FanDuel,fanduel,0.67277,,0.32723,1.43,,2.94
+2026-12-11T01:01:16.756469+00:00,nfl,5931eee49f5f2656a5344e1388a68816,2026-12-20T18:00:00Z,Washington Commanders,Atlanta Falcons,BetRivers,betrivers,0.68182,,0.31818,1.4,,3.0
+2026-12-11T01:01:16.756469+00:00,nfl,2f4b1899c1c278947920e0254b682d90,2026-12-20T18:00:00Z,Pittsburgh Steelers,Baltimore Ravens,DraftKings,draftkings,0.56667,,0.43333,1.69,,2.21
+2026-12-11T01:01:16.756469+00:00,nfl,2f4b1899c1c278947920e0254b682d90,2026-12-20T18:00:00Z,Pittsburgh Steelers,Baltimore Ravens,FanDuel,fanduel,0.57868,,0.42132,1.66,,2.28
+2026-12-11T01:01:16.756469+00:00,nfl,2f4b1899c1c278947920e0254b682d90,2026-12-20T18:00:00Z,Pittsburgh Steelers,Baltimore Ravens,BetRivers,betrivers,0.58376,,0.41624,1.64,,2.3
+2026-12-11T01:01:16.756469+00:00,nfl,000fc688beb4fc004ecdad115d9adb1c,2026-12-20T18:00:00Z,Carolina Panthers,Cincinnati Bengals,DraftKings,draftkings,0.36893,,0.63107,2.6,,1.52
+2026-12-11T01:01:16.756469+00:00,nfl,000fc688beb4fc004ecdad115d9adb1c,2026-12-20T18:00:00Z,Carolina Panthers,Cincinnati Bengals,FanDuel,fanduel,0.38235,,0.61765,2.52,,1.56
+2026-12-11T01:01:16.756469+00:00,nfl,000fc688beb4fc004ecdad115d9adb1c,2026-12-20T18:00:00Z,Carolina Panthers,Cincinnati Bengals,BetRivers,betrivers,0.37192,,0.62808,2.55,,1.51
+2026-12-11T01:01:16.756469+00:00,nfl,1cb23c83ae4af84cffcdae6b31d06e83,2026-12-20T18:00:00Z,New York Giants,Cleveland Browns,DraftKings,draftkings,0.57252,,0.42748,1.68,,2.25
+2026-12-11T01:01:16.756469+00:00,nfl,1cb23c83ae4af84cffcdae6b31d06e83,2026-12-20T18:00:00Z,New York Giants,Cleveland Browns,FanDuel,fanduel,0.56777,,0.43223,1.69,,2.22
+2026-12-11T01:01:16.756469+00:00,nfl,1cb23c83ae4af84cffcdae6b31d06e83,2026-12-20T18:00:00Z,New York Giants,Cleveland Browns,BetRivers,betrivers,0.56701,,0.43299,1.68,,2.2
+2026-12-11T01:01:16.756469+00:00,nfl,99719df35bc2efdcc72096f865ed8841,2026-12-20T18:00:00Z,Green Bay Packers,Miami Dolphins,DraftKings,draftkings,0.89069,,0.10931,1.08,,8.8
+2026-12-11T01:01:16.756469+00:00,nfl,99719df35bc2efdcc72096f865ed8841,2026-12-20T18:00:00Z,Green Bay Packers,Miami Dolphins,FanDuel,fanduel,0.88392,,0.11608,1.09,,8.3
+2026-12-11T01:01:16.756469+00:00,nfl,99719df35bc2efdcc72096f865ed8841,2026-12-20T18:00:00Z,Green Bay Packers,Miami Dolphins,BetRivers,betrivers,0.87311,,0.12689,1.09,,7.5
+2026-12-11T01:01:16.756469+00:00,nfl,29211b6e78461220a2833184233f70e5,2026-12-20T18:00:00Z,Houston Texans,Jacksonville Jaguars,DraftKings,draftkings,0.48438,,0.51562,1.98,,1.86
+2026-12-11T01:01:16.756469+00:00,nfl,29211b6e78461220a2833184233f70e5,2026-12-20T18:00:00Z,Houston Texans,Jacksonville Jaguars,FanDuel,fanduel,0.48438,,0.51562,1.98,,1.86
+2026-12-11T01:01:16.756469+00:00,nfl,29211b6e78461220a2833184233f70e5,2026-12-20T18:00:00Z,Houston Texans,Jacksonville Jaguars,BetRivers,betrivers,0.47781,,0.52219,2.0,,1.83
+2026-12-11T01:01:16.756469+00:00,nfl,3b696c07ff6a1ef461d023a73db17584,2026-12-20T18:00:00Z,Tennessee Titans,Indianapolis Colts,DraftKings,draftkings,0.55897,,0.44103,1.72,,2.18
+2026-12-11T01:01:16.756469+00:00,nfl,3b696c07ff6a1ef461d023a73db17584,2026-12-20T18:00:00Z,Tennessee Titans,Indianapolis Colts,FanDuel,fanduel,0.54639,,0.45361,1.76,,2.12
+2026-12-11T01:01:16.756469+00:00,nfl,3b696c07ff6a1ef461d023a73db17584,2026-12-20T18:00:00Z,Tennessee Titans,Indianapolis Colts,BetRivers,betrivers,0.55065,,0.44935,1.73,,2.12
+2026-12-11T01:01:16.756469+00:00,nfl,e15a91cebf3480ff0b93b4fbacb09797,2026-12-20T18:00:00Z,Tampa Bay Buccaneers,New Orleans Saints,DraftKings,draftkings,0.6918,,0.3082,1.39,,3.12
+2026-12-11T01:01:16.756469+00:00,nfl,e15a91cebf3480ff0b93b4fbacb09797,2026-12-20T18:00:00Z,Tampa Bay Buccaneers,New Orleans Saints,FanDuel,fanduel,0.68539,,0.31461,1.4,,3.05
+2026-12-11T01:01:16.756469+00:00,nfl,e15a91cebf3480ff0b93b4fbacb09797,2026-12-20T18:00:00Z,Tampa Bay Buccaneers,New Orleans Saints,BetRivers,betrivers,0.68182,,0.31818,1.4,,3.0
+2026-12-11T01:01:16.756469+00:00,nfl,d8cd12e7684fa2aa39f5b188ef6e62e0,2026-12-20T21:05:00Z,Arizona Cardinals,New York Jets,DraftKings,draftkings,0.38519,,0.61481,2.49,,1.56
+2026-12-11T01:01:16.756469+00:00,nfl,d8cd12e7684fa2aa39f5b188ef6e62e0,2026-12-20T21:05:00Z,Arizona Cardinals,New York Jets,FanDuel,fanduel,0.395,,0.605,2.42,,1.58
+2026-12-11T01:01:16.756469+00:00,nfl,d8cd12e7684fa2aa39f5b188ef6e62e0,2026-12-20T21:05:00Z,Arizona Cardinals,New York Jets,BetRivers,betrivers,0.41266,,0.58734,2.32,,1.63
+2026-12-11T01:01:16.756469+00:00,nfl,77396e9d565860fbfd05779028223a8a,2026-12-20T21:25:00Z,Los Angeles Rams,Dallas Cowboys,DraftKings,draftkings,0.69536,,0.30464,1.38,,3.15
+2026-12-11T01:01:16.756469+00:00,nfl,77396e9d565860fbfd05779028223a8a,2026-12-20T21:25:00Z,Los Angeles Rams,Dallas Cowboys,FanDuel,fanduel,0.7173,,0.2827,1.34,,3.4
+2026-12-11T01:01:16.756469+00:00,nfl,77396e9d565860fbfd05779028223a8a,2026-12-20T21:25:00Z,Los Angeles Rams,Dallas Cowboys,BetRivers,betrivers,0.71429,,0.28571,1.34,,3.35
+2026-12-11T01:01:16.756469+00:00,nfl,9f507007b9c0a7082c1471a5fa841336,2026-12-20T21:25:00Z,Las Vegas Raiders,Denver Broncos,DraftKings,draftkings,0.34507,,0.65493,2.79,,1.47
+2026-12-11T01:01:16.756469+00:00,nfl,9f507007b9c0a7082c1471a5fa841336,2026-12-20T21:25:00Z,Las Vegas Raiders,Denver Broncos,FanDuel,fanduel,0.35392,,0.64608,2.72,,1.49
+2026-12-11T01:01:16.756469+00:00,nfl,9f507007b9c0a7082c1471a5fa841336,2026-12-20T21:25:00Z,Las Vegas Raiders,Denver Broncos,BetRivers,betrivers,0.33411,,0.66589,2.85,,1.43
+2026-12-11T01:01:16.756469+00:00,nfl,b34897a0368d570291d44e176c0c2331,2026-12-21T01:20:00Z,Minnesota Vikings,Detroit Lions,DraftKings,draftkings,0.5641,,0.4359,1.7,,2.2
+2026-12-11T01:01:16.756469+00:00,nfl,b34897a0368d570291d44e176c0c2331,2026-12-21T01:20:00Z,Minnesota Vikings,Detroit Lions,FanDuel,fanduel,0.55013,,0.44987,1.75,,2.14
+2026-12-11T01:01:16.756469+00:00,nfl,b34897a0368d570291d44e176c0c2331,2026-12-21T01:20:00Z,Minnesota Vikings,Detroit Lions,BetRivers,betrivers,0.56186,,0.43814,1.7,,2.18
+2026-12-11T01:01:16.756469+00:00,nfl,b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,DraftKings,draftkings,0.81388,,0.18612,1.18,,5.16
+2026-12-11T01:01:16.756469+00:00,nfl,b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,FanDuel,fanduel,0.8121,,0.1879,1.18,,5.1
+2026-12-11T01:01:16.756469+00:00,nfl,b2759105c27a25289ea1938f290c50fd,2026-12-22T01:15:00Z,Kansas City Chiefs,New England Patriots,BetRivers,betrivers,0.81633,,0.18367,1.17,,5.2
