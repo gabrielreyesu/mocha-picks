@@ -1,4 +1,4 @@
-# Mocha Picks — predicciones actualizadas 11 dic 2026 02:59 (hora Chicago)
+# Mocha Picks — predicciones actualizadas 11 dic 2026 04:20 (hora Chicago)
 
 📱 **Versión para el teléfono:** https://gabrielreyesu.github.io/mocha-picks/ (tarjetas, filtros por deporte y día, buscador).
 
@@ -219,7 +219,7 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | vie 11 dic 08:50 | Liga Saudí | Al Kholood vs Al Hilal | Goles | Más de 2.5 | 71% | Alta | modelo | — |
 | vie 11 dic 08:50 | Liga Saudí | Al Kholood vs Al Hilal | Goles (línea segura) | Más de 1.5 | 88% | Alta | modelo | — |
 | vie 11 dic 08:50 | Liga Saudí | Al Kholood vs Al Hilal | Ambos anotan | Sí | 57% | Media | modelo | — |
-| vie 11 dic 11:00 | Superliga de Turquía | Çorum FK vs Amed SFK | Ganador | Amed SFK | 38% | Baja | casas + modelo | — |
+| vie 11 dic 11:00 | Superliga de Turquía | Çorum FK vs Amed SFK | Ganador | Çorum FK | 37% | Baja | casas + modelo | — |
 | vie 11 dic 11:00 | Superliga de Turquía | Çorum FK vs Amed SFK | Doble oportunidad | Çorum FK o Amed SFK (no empate) | 73% | Alta | casas + modelo | — |
 | vie 11 dic 11:00 | Superliga de Turquía | Çorum FK vs Amed SFK | Goles | Más de 2.5 | 50% | Baja | casas + modelo | — |
 | vie 11 dic 11:00 | Superliga de Turquía | Çorum FK vs Amed SFK | Goles (línea segura) | Más de 1.5 | 84% | Alta | modelo | — |
@@ -234,13 +234,13 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | vie 11 dic 11:30 | 2. Bundesliga | Arminia Bielefeld vs Kaiserslautern | Goles | Más de 2.5 | 51% | Baja | casas + modelo | — |
 | vie 11 dic 11:30 | 2. Bundesliga | Arminia Bielefeld vs Kaiserslautern | Goles (línea segura) | Más de 1.5 | 72% | Alta | modelo | — |
 | vie 11 dic 11:30 | 2. Bundesliga | Arminia Bielefeld vs Kaiserslautern | Ambos anotan | Sí | 53% | Baja | modelo | — |
-| vie 11 dic 11:30 | Liga Saudí | Al Ittihad vs Al Ahli | Ganador | Al Ahli | 44% | Baja | casas + modelo | — |
+| vie 11 dic 11:30 | Liga Saudí | Al Ittihad vs Al Ahli | Ganador | Al Ahli | 45% | Baja | casas + modelo | — |
 | vie 11 dic 11:30 | Liga Saudí | Al Ittihad vs Al Ahli | Doble oportunidad | Al Ittihad o Al Ahli (no empate) | 76% | Alta | casas + modelo | — |
 | vie 11 dic 11:30 | Liga Saudí | Al Ittihad vs Al Ahli | Goles | Más de 2.5 | 60% | Media | modelo | — |
 | vie 11 dic 11:30 | Liga Saudí | Al Ittihad vs Al Ahli | Goles (línea segura) | Más de 1.5 | 83% | Alta | modelo | — |
 | vie 11 dic 11:30 | Liga Saudí | Al Ittihad vs Al Ahli | Ambos anotan | Sí | 63% | Media | modelo | — |
 | vie 11 dic 13:00 | Ligue 2 | Stade Laval vs Dunkerque | Ganador | Stade Laval | 41% | Baja | casas + modelo | — |
-| vie 11 dic 13:00 | Ligue 2 | Stade Laval vs Dunkerque | Doble oportunidad | Stade Laval o Dunkerque (no empate) | 74% | Alta | casas + modelo | — |
+| vie 11 dic 13:00 | Ligue 2 | Stade Laval vs Dunkerque | Doble oportunidad | Stade Laval o Dunkerque (no empate) | 73% | Alta | casas + modelo | — |
 | vie 11 dic 13:00 | Ligue 2 | Stade Laval vs Dunkerque | Goles | Más de 2.5 | 54% | Baja | casas + modelo | — |
 | vie 11 dic 13:00 | Ligue 2 | Stade Laval vs Dunkerque | Goles (línea segura) | Más de 1.5 | 76% | Alta | modelo | — |
 | vie 11 dic 13:00 | Ligue 2 | Stade Laval vs Dunkerque | Ambos anotan | Sí | 53% | Baja | modelo | — |
@@ -254,8 +254,8 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | vie 11 dic 13:00 | Ligue 2 | Boulogne vs Rodez Aveyron | Goles | Más de 2.5 | 51% | Baja | casas + modelo | — |
 | vie 11 dic 13:00 | Ligue 2 | Boulogne vs Rodez Aveyron | Goles (línea segura) | Más de 1.5 | 73% | Alta | modelo | — |
 | vie 11 dic 13:00 | Ligue 2 | Boulogne vs Rodez Aveyron | Ambos anotan | Sí | 53% | Baja | modelo | — |
-| vie 11 dic 13:00 | Ligue 2 | Nantes vs Annecy | Ganador | Nantes | 61% | Media | casas + modelo | — |
-| vie 11 dic 13:00 | Ligue 2 | Nantes vs Annecy | Doble oportunidad | Nantes o empate | 83% | Alta | casas + modelo | — |
+| vie 11 dic 13:00 | Ligue 2 | Nantes vs Annecy | Ganador | Nantes | 62% | Media | casas + modelo | — |
+| vie 11 dic 13:00 | Ligue 2 | Nantes vs Annecy | Doble oportunidad | Nantes o empate | 84% | Alta | casas + modelo | — |
 | vie 11 dic 13:00 | Ligue 2 | Nantes vs Annecy | Goles | Más de 2.5 | 53% | Baja | casas + modelo | — |
 | vie 11 dic 13:00 | Ligue 2 | Nantes vs Annecy | Goles (línea segura) | Más de 1.5 | 79% | Alta | modelo | — |
 | vie 11 dic 13:00 | Ligue 2 | Nantes vs Annecy | Ambos anotan | Sí | 58% | Media | modelo | — |
@@ -269,8 +269,8 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | vie 11 dic 13:30 | Bundesliga | Hamburg vs Schalke 04 | Goles | Más de 2.5 | 56% | Media | modelo | — |
 | vie 11 dic 13:30 | Bundesliga | Hamburg vs Schalke 04 | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |
 | vie 11 dic 13:30 | Bundesliga | Hamburg vs Schalke 04 | Ambos anotan | Sí | 56% | Media | modelo | — |
-| vie 11 dic 13:30 | LaLiga 2 | Almería vs Albacete | Ganador | Almería | 55% | Baja | casas + modelo | — |
-| vie 11 dic 13:30 | LaLiga 2 | Almería vs Albacete | Doble oportunidad | Almería o empate | 78% | Alta | casas + modelo | — |
+| vie 11 dic 13:30 | LaLiga 2 | Almería vs Albacete | Ganador | Almería | 53% | Baja | casas + modelo | — |
+| vie 11 dic 13:30 | LaLiga 2 | Almería vs Albacete | Doble oportunidad | Almería o empate | 77% | Alta | casas + modelo | — |
 | vie 11 dic 13:30 | LaLiga 2 | Almería vs Albacete | Goles | Más de 2.5 | 57% | Media | casas + modelo | — |
 | vie 11 dic 13:30 | LaLiga 2 | Almería vs Albacete | Goles (línea segura) | Más de 1.5 | 78% | Alta | modelo | — |
 | vie 11 dic 13:30 | LaLiga 2 | Almería vs Albacete | Ambos anotan | Sí | 53% | Baja | modelo | — |
@@ -296,7 +296,7 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | vie 11 dic 14:00 | La Liga | Elche vs Sevilla | Ambos anotan | Sí | 57% | Media | modelo | — |
 | vie 11 dic 14:00 | Championship | Bolton Wanderers vs Wrexham | Ganador | Wrexham | 37% | Baja | casas + modelo | — |
 | vie 11 dic 14:00 | Championship | Bolton Wanderers vs Wrexham | Doble oportunidad | Bolton Wanderers o Wrexham (no empate) | 71% | Alta | casas + modelo | — |
-| vie 11 dic 14:00 | Championship | Bolton Wanderers vs Wrexham | Goles | Menos de 2.5 | 54% | Baja | casas + modelo | — |
+| vie 11 dic 14:00 | Championship | Bolton Wanderers vs Wrexham | Goles | Menos de 2.5 | 55% | Media | casas + modelo | — |
 | vie 11 dic 14:00 | Championship | Bolton Wanderers vs Wrexham | Goles (línea segura) | Más de 1.5 | 76% | Alta | modelo | — |
 | vie 11 dic 14:00 | Championship | Bolton Wanderers vs Wrexham | Ambos anotan | Sí | 57% | Media | modelo | — |
 | vie 11 dic 14:15 | Liga Portugal | Académico de Viseu vs Arouca | Ganador | Arouca | 37% | Baja | casas + modelo | — |
@@ -372,7 +372,7 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | sáb 12 dic 07:00 | Ligue 2 | Red Star FC 93 vs Grenoble | Ambos anotan | Sí | 52% | Baja | modelo | — |
 | sáb 12 dic 08:00 | Serie A | Cagliari vs Venezia | Ganador | Cagliari | 37% | Baja | Kalshi + casas + modelo | 36¢ |
 | sáb 12 dic 08:00 | Serie A | Cagliari vs Venezia | Doble oportunidad | Cagliari o Venezia (no empate) | 70% | Alta | Kalshi + casas + modelo | — |
-| sáb 12 dic 08:00 | Serie A | Cagliari vs Venezia | Goles | Menos de 2.5 | 52% | Baja | casas + modelo | — |
+| sáb 12 dic 08:00 | Serie A | Cagliari vs Venezia | Goles | Menos de 2.5 | 53% | Baja | casas + modelo | — |
 | sáb 12 dic 08:00 | Serie A | Cagliari vs Venezia | Goles (línea segura) | Más de 1.5 | 73% | Alta | modelo | — |
 | sáb 12 dic 08:00 | Serie A | Cagliari vs Venezia | Ambos anotan | Sí | 51% | Baja | modelo | — |
 | sáb 12 dic 08:00 | Serie B | Pisa vs Ascoli | Ganador | Pisa | 50% | Baja | casas + modelo | — |
@@ -427,7 +427,7 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | sáb 12 dic 09:00 | Premier League | Liverpool vs Leeds | Ambos anotan | Sí | 53% | Baja | modelo | — |
 | sáb 12 dic 09:00 | Premier League | Ipswich vs Newcastle | Ganador | Newcastle | 52% | Baja | Kalshi + casas + modelo | 48¢ |
 | sáb 12 dic 09:00 | Premier League | Ipswich vs Newcastle | Doble oportunidad | Newcastle o empate | 77% | Alta | Kalshi + casas + modelo | — |
-| sáb 12 dic 09:00 | Premier League | Ipswich vs Newcastle | Goles | Más de 2.5 | 58% | Media | casas + modelo | — |
+| sáb 12 dic 09:00 | Premier League | Ipswich vs Newcastle | Goles | Más de 2.5 | 57% | Media | casas + modelo | — |
 | sáb 12 dic 09:00 | Premier League | Ipswich vs Newcastle | Goles (línea segura) | Más de 1.5 | 78% | Alta | modelo | — |
 | sáb 12 dic 09:00 | Premier League | Ipswich vs Newcastle | Ambos anotan | Sí | 53% | Baja | modelo | — |
 | sáb 12 dic 09:00 | Premiership de Escocia | Falkirk vs Aberdeen | Ganador | Falkirk | 44% | Baja | casas + modelo | — |
@@ -635,4 +635,10 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | sáb 12 dic 14:30 | Liga Portugal | Gil Vicente vs Sporting CP | Goles | Más de 2.5 | 55% | Media | casas + modelo | — |
 | sáb 12 dic 14:30 | Liga Portugal | Gil Vicente vs Sporting CP | Goles (línea segura) | Más de 1.5 | 74% | Alta | modelo | — |
 | sáb 12 dic 14:30 | Liga Portugal | Gil Vicente vs Sporting CP | Ambos anotan | No | 53% | Baja | modelo | — |
+| sáb 12 dic 16:00 | NBA | Milwaukee Bucks en Memphis Grizzlies | Ganador | Memphis Grizzlies | 79% | Alta | Kalshi + modelo | 79¢ |
+| sáb 12 dic 16:00 | Liga Profesional Argentina | Rosario Central vs River Plate | Ganador | River Plate | 48% | Baja | casas + modelo | — |
+| sáb 12 dic 16:00 | Liga Profesional Argentina | Rosario Central vs River Plate | Doble oportunidad | River Plate o empate | 77% | Alta | casas + modelo | — |
+| sáb 12 dic 16:00 | Liga Profesional Argentina | Rosario Central vs River Plate | Goles | Menos de 2.5 | 60% | Media | casas + modelo | — |
+| sáb 12 dic 16:00 | Liga Profesional Argentina | Rosario Central vs River Plate | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
+| sáb 12 dic 16:00 | Liga Profesional Argentina | Rosario Central vs River Plate | Ambos anotan | Sí | 55% | Media | modelo | — |
 
