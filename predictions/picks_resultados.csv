@@ -4859,3 +4859,7 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-11,liga,401885375,Goles,Menos de 2.5,0.5094,casas + modelo,1
 2026-12-11,liga,401885375,Goles (línea segura),Más de 1.5,0.7114,modelo,1
 2026-12-11,liga,401885375,Ambos anotan,Sí,0.5067,modelo,1
+2026-12-11,nba,401909456,Ganador,San Antonio Spurs,0.5846,Kalshi + casas + modelo,0
+2026-12-11,nba,401909456,Hándicap,San Antonio Spurs gana por más de 2.5,0.5,casas,0
+2026-12-11,nba,401909456,Total de puntos,Más de 213.5,0.5,casas,0
+2026-12-11,nba,401909456,Puntos (línea segura),Más de 199.5,0.7829,casas,0
