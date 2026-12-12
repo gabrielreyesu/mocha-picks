@@ -4933,3 +4933,18 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-12,liga,558494,Goles,Menos de 2.5,0.534,casas + modelo,1
 2026-12-12,liga,558494,Goles (línea segura),Más de 1.5,0.7308,modelo,0
 2026-12-12,liga,558494,Ambos anotan,Sí,0.5072,modelo,0
+2026-12-12,liga,401899495,Ganador,Mantova,0.4534,casas + modelo,0
+2026-12-12,liga,401899495,Doble oportunidad,Mantova o Benevento (no empate),0.7321,casas + modelo,0
+2026-12-12,liga,401899495,Goles,Más de 2.5,0.5313,casas + modelo,0
+2026-12-12,liga,401899495,Goles (línea segura),Más de 1.5,0.777,modelo,1
+2026-12-12,liga,401899495,Ambos anotan,Sí,0.544,modelo,1
+2026-12-12,liga,401899496,Ganador,Juve Stabia,0.5406,casas + modelo,1
+2026-12-12,liga,401899496,Doble oportunidad,Juve Stabia o empate,0.7913,casas + modelo,1
+2026-12-12,liga,401899496,Goles,Más de 2.5,0.5555,casas + modelo,1
+2026-12-12,liga,401899496,Goles (línea segura),Más de 1.5,0.7451,modelo,1
+2026-12-12,liga,401899496,Ambos anotan,Sí,0.5041,modelo,1
+2026-12-12,liga,401899493,Ganador,Pisa,0.4843,casas + modelo,0
+2026-12-12,liga,401899493,Doble oportunidad,Pisa o empate,0.7453,casas + modelo,1
+2026-12-12,liga,401899493,Goles,Más de 2.5,0.546,casas + modelo,0
+2026-12-12,liga,401899493,Goles (línea segura),Más de 1.5,0.7748,modelo,1
+2026-12-12,liga,401899493,Ambos anotan,Sí,0.5659,modelo,1
