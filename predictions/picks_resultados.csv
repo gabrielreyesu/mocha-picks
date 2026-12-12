@@ -4903,3 +4903,33 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-12,liga,401900855,Goles,Más de 2.5,0.5289,casas + modelo,0
 2026-12-12,liga,401900855,Goles (línea segura),Más de 1.5,0.7154,modelo,0
 2026-12-12,liga,401900855,Ambos anotan,No,0.5197,modelo,1
+2026-12-12,liga,564782,Ganador,Alaves,0.3763,Kalshi + casas + modelo,0
+2026-12-12,liga,564782,Doble oportunidad,Levante o Alaves (no empate),0.7289,Kalshi + casas + modelo,0
+2026-12-12,liga,564782,Goles,Más de 2.5,0.5315,casas + modelo,1
+2026-12-12,liga,564782,Goles (línea segura),Más de 1.5,0.7793,modelo,1
+2026-12-12,liga,564782,Ambos anotan,Sí,0.5537,modelo,1
+2026-12-12,liga,401876667,Ganador,Saint-Étienne,0.5414,casas + modelo,0
+2026-12-12,liga,401876667,Doble oportunidad,Saint-Étienne o empate,0.797,casas + modelo,1
+2026-12-12,liga,401876667,Goles,Menos de 2.5,0.5341,casas + modelo,0
+2026-12-12,liga,401876667,Goles (línea segura),Más de 1.5,0.7564,modelo,1
+2026-12-12,liga,401876667,Ambos anotan,Sí,0.5558,modelo,1
+2026-12-12,liga,401876666,Ganador,Red Star FC 93,0.6071,casas + modelo,1
+2026-12-12,liga,401876666,Doble oportunidad,Red Star FC 93 o empate,0.8395,casas + modelo,1
+2026-12-12,liga,401876666,Goles,Más de 2.5,0.5032,casas + modelo,0
+2026-12-12,liga,401876666,Goles (línea segura),Más de 1.5,0.7555,modelo,0
+2026-12-12,liga,401876666,Ambos anotan,Sí,0.5153,modelo,0
+2026-12-12,liga,401883089,Ganador,Leganés,0.5634,casas + modelo,0
+2026-12-12,liga,401883089,Doble oportunidad,Leganés o empate,0.8048,casas + modelo,1
+2026-12-12,liga,401883089,Goles,Más de 2.5,0.526,casas + modelo,1
+2026-12-12,liga,401883089,Goles (línea segura),Más de 1.5,0.7795,modelo,1
+2026-12-12,liga,401883089,Ambos anotan,Sí,0.5548,modelo,1
+2026-12-12,liga,401888226,Ganador,Alanyaspor,0.3941,casas + modelo,0
+2026-12-12,liga,401888226,Doble oportunidad,Alanyaspor o Samsunspor (no empate),0.7292,casas + modelo,1
+2026-12-12,liga,401888226,Goles,Menos de 2.5,0.5184,modelo,0
+2026-12-12,liga,401888226,Goles (línea segura),Más de 1.5,0.7658,modelo,1
+2026-12-12,liga,401888226,Ambos anotan,Sí,0.5387,modelo,1
+2026-12-12,liga,558494,Ganador,Venezia,0.3501,Kalshi + casas + modelo,0
+2026-12-12,liga,558494,Doble oportunidad,Cagliari o Venezia (no empate),0.6929,Kalshi + casas + modelo,0
+2026-12-12,liga,558494,Goles,Menos de 2.5,0.534,casas + modelo,1
+2026-12-12,liga,558494,Goles (línea segura),Más de 1.5,0.7308,modelo,0
+2026-12-12,liga,558494,Ambos anotan,Sí,0.5072,modelo,0
