@@ -4868,3 +4868,38 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-12,liga,401888221,Goles,Más de 2.5,0.5157,casas + modelo,0
 2026-12-12,liga,401888221,Goles (línea segura),Más de 1.5,0.7355,modelo,0
 2026-12-12,liga,401888221,Ambos anotan,Sí,0.5232,modelo,0
+2026-12-12,liga,401885026,Ganador,Holstein Kiel,0.4214,casas + modelo,1
+2026-12-12,liga,401885026,Doble oportunidad,Holstein Kiel o Hannover 96 (no empate),0.7386,casas + modelo,1
+2026-12-12,liga,401885026,Goles,Más de 2.5,0.6101,casas + modelo,1
+2026-12-12,liga,401885026,Goles (línea segura),Más de 1.5,0.735,modelo,1
+2026-12-12,liga,401885026,Ambos anotan,No,0.5012,modelo,1
+2026-12-12,liga,401885029,Ganador,Hertha Berlin,0.7592,casas + modelo,0
+2026-12-12,liga,401885029,Doble oportunidad,Hertha Berlin o empate,0.9039,casas + modelo,1
+2026-12-12,liga,401885029,Goles,Más de 2.5,0.5998,modelo,0
+2026-12-12,liga,401885029,Goles (línea segura),Más de 1.5,0.8151,modelo,1
+2026-12-12,liga,401885029,Ambos anotan,Sí,0.5252,modelo,1
+2026-12-12,liga,401885023,Ganador,TSV Eintracht Braunschweig,0.4868,casas + modelo,1
+2026-12-12,liga,401885023,Doble oportunidad,TSV Eintracht Braunschweig o Karlsruher SC (no empate),0.7563,casas + modelo,1
+2026-12-12,liga,401885023,Goles,Más de 2.5,0.6119,casas + modelo,1
+2026-12-12,liga,401885023,Goles (línea segura),Más de 1.5,0.7459,modelo,1
+2026-12-12,liga,401885023,Ambos anotan,Sí,0.5741,modelo,1
+2026-12-12,liga,401880094,Ganador,Middlesbrough,0.7011,casas + modelo,1
+2026-12-12,liga,401880094,Doble oportunidad,Middlesbrough o empate,0.8843,casas + modelo,1
+2026-12-12,liga,401880094,Goles,Más de 2.5,0.6208,casas + modelo,1
+2026-12-12,liga,401880094,Goles (línea segura),Más de 1.5,0.7508,modelo,1
+2026-12-12,liga,401880094,Ambos anotan,Sí,0.5431,modelo,1
+2026-12-12,liga,401880093,Ganador,Queens Park Rangers,0.6794,casas + modelo,1
+2026-12-12,liga,401880093,Doble oportunidad,Queens Park Rangers o empate,0.8749,casas + modelo,1
+2026-12-12,liga,401880093,Goles,Más de 2.5,0.5851,casas + modelo,1
+2026-12-12,liga,401880093,Goles (línea segura),Más de 1.5,0.7665,modelo,1
+2026-12-12,liga,401880093,Ambos anotan,Sí,0.5021,modelo,1
+2026-12-12,liga,401880091,Ganador,West Bromwich Albion,0.3678,casas + modelo,0
+2026-12-12,liga,401880091,Doble oportunidad,Stoke City o West Bromwich Albion (no empate),0.6903,casas + modelo,1
+2026-12-12,liga,401880091,Goles,Menos de 2.5,0.6191,casas + modelo,1
+2026-12-12,liga,401880091,Goles (línea segura),Más de 1.5,0.7236,modelo,0
+2026-12-12,liga,401880091,Ambos anotan,Sí,0.528,modelo,0
+2026-12-12,liga,401900855,Ganador,Neom SC,0.5575,casas + modelo,0
+2026-12-12,liga,401900855,Doble oportunidad,Neom SC o empate,0.8004,casas + modelo,1
+2026-12-12,liga,401900855,Goles,Más de 2.5,0.5289,casas + modelo,0
+2026-12-12,liga,401900855,Goles (línea segura),Más de 1.5,0.7154,modelo,0
+2026-12-12,liga,401900855,Ambos anotan,No,0.5197,modelo,1
