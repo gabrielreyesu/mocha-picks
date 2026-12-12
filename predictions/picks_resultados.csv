@@ -4948,3 +4948,113 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-12,liga,401899493,Goles,Más de 2.5,0.546,casas + modelo,0
 2026-12-12,liga,401899493,Goles (línea segura),Más de 1.5,0.7748,modelo,1
 2026-12-12,liga,401899493,Ambos anotan,Sí,0.5659,modelo,1
+2026-12-12,liga,401900861,Ganador,Al Ettifaq,0.4635,casas + modelo,1
+2026-12-12,liga,401900861,Doble oportunidad,Al Ettifaq o Al Hazem (no empate),0.7555,casas + modelo,1
+2026-12-12,liga,401900861,Goles,Más de 2.5,0.5442,casas + modelo,1
+2026-12-12,liga,401900861,Goles (línea segura),Más de 1.5,0.7761,modelo,1
+2026-12-12,liga,401900861,Ambos anotan,Sí,0.5175,modelo,1
+2026-12-12,liga,565887,Ganador,Dortmund,0.6557,Kalshi + casas + modelo,1
+2026-12-12,liga,565887,Doble oportunidad,Dortmund o empate,0.8399,Kalshi + casas + modelo,1
+2026-12-12,liga,565887,Goles,Más de 2.5,0.6648,modelo,1
+2026-12-12,liga,565887,Goles (línea segura),Más de 1.5,0.8638,modelo,1
+2026-12-12,liga,565887,Ambos anotan,Sí,0.5847,modelo,1
+2026-12-12,liga,565886,Ganador,Stuttgart,0.7012,Kalshi + casas + modelo,1
+2026-12-12,liga,565886,Doble oportunidad,Stuttgart o empate,0.8687,Kalshi + casas + modelo,1
+2026-12-12,liga,565886,Goles,Más de 2.5,0.5864,modelo,1
+2026-12-12,liga,565886,Goles (línea segura),Más de 1.5,0.8236,modelo,1
+2026-12-12,liga,565886,Ambos anotan,Sí,0.558,modelo,1
+2026-12-12,liga,565884,Ganador,Paderborn,0.3815,Kalshi + casas + modelo,0
+2026-12-12,liga,565884,Doble oportunidad,Paderborn o Elversberg (no empate),0.7549,Kalshi + casas + modelo,1
+2026-12-12,liga,565884,Goles,Más de 2.5,0.6098,modelo,1
+2026-12-12,liga,565884,Goles (línea segura),Más de 1.5,0.8272,modelo,1
+2026-12-12,liga,565884,Ambos anotan,Sí,0.6109,modelo,1
+2026-12-12,liga,560691,Ganador,Brentford,0.4306,Kalshi + casas + modelo,1
+2026-12-12,liga,560691,Doble oportunidad,Fulham o Brentford (no empate),0.7276,Kalshi + casas + modelo,1
+2026-12-12,liga,560691,Goles,Más de 2.5,0.5439,casas + modelo,0
+2026-12-12,liga,560691,Goles (línea segura),Más de 1.5,0.7816,modelo,1
+2026-12-12,liga,560691,Ambos anotan,Sí,0.5422,modelo,0
+2026-12-12,liga,560690,Ganador,Liverpool,0.5048,Kalshi + casas + modelo,0
+2026-12-12,liga,560690,Doble oportunidad,Liverpool o empate,0.7525,Kalshi + casas + modelo,1
+2026-12-12,liga,560690,Goles,Más de 2.5,0.5955,casas + modelo,0
+2026-12-12,liga,560690,Goles (línea segura),Más de 1.5,0.7684,modelo,0
+2026-12-12,liga,560690,Ambos anotan,Sí,0.5291,modelo,0
+2026-12-12,liga,560686,Ganador,Newcastle,0.5235,Kalshi + casas + modelo,1
+2026-12-12,liga,560686,Doble oportunidad,Newcastle o empate,0.7731,Kalshi + casas + modelo,1
+2026-12-12,liga,560686,Goles,Más de 2.5,0.543,casas + modelo,1
+2026-12-12,liga,560686,Goles (línea segura),Más de 1.5,0.7755,modelo,1
+2026-12-12,liga,560686,Ambos anotan,Sí,0.5328,modelo,0
+2026-12-12,liga,401880100,Ganador,Blackburn Rovers,0.4456,casas + modelo,0
+2026-12-12,liga,401880100,Doble oportunidad,Blackburn Rovers o Derby County (no empate),0.7345,casas + modelo,1
+2026-12-12,liga,401880100,Goles,Más de 2.5,0.5359,casas + modelo,0
+2026-12-12,liga,401880100,Goles (línea segura),Más de 1.5,0.7601,modelo,0
+2026-12-12,liga,401880100,Ambos anotan,Sí,0.5276,modelo,0
+2026-12-12,liga,401880098,Ganador,Southampton,0.4773,casas + modelo,0
+2026-12-12,liga,401880098,Doble oportunidad,Cardiff City o Southampton (no empate),0.7694,casas + modelo,1
+2026-12-12,liga,401880098,Goles,Más de 2.5,0.5519,modelo,1
+2026-12-12,liga,401880098,Goles (línea segura),Más de 1.5,0.7945,modelo,1
+2026-12-12,liga,401880098,Ambos anotan,Sí,0.5818,modelo,1
+2026-12-12,liga,401878310,Ganador,Kilmarnock,0.5091,casas + modelo,1
+2026-12-12,liga,401878310,Doble oportunidad,Kilmarnock o Dundee (no empate),0.7587,casas + modelo,1
+2026-12-12,liga,401878310,Goles,Más de 2.5,0.59,casas + modelo,1
+2026-12-12,liga,401878310,Goles (línea segura),Más de 1.5,0.7924,modelo,1
+2026-12-12,liga,401878310,Ambos anotan,Sí,0.5749,modelo,1
+2026-12-12,liga,401880090,Ganador,West Ham United,0.6838,casas + modelo,1
+2026-12-12,liga,401880090,Doble oportunidad,West Ham United o empate,0.8776,casas + modelo,1
+2026-12-12,liga,401880090,Goles,Más de 2.5,0.5746,casas + modelo,0
+2026-12-12,liga,401880090,Goles (línea segura),Más de 1.5,0.7763,modelo,1
+2026-12-12,liga,401880090,Ambos anotan,Sí,0.507,modelo,0
+2026-12-12,liga,401880092,Ganador,Sheffield United,0.5404,casas + modelo,1
+2026-12-12,liga,401880092,Doble oportunidad,Sheffield United o empate,0.7815,casas + modelo,1
+2026-12-12,liga,401880092,Goles,Más de 2.5,0.5461,casas + modelo,1
+2026-12-12,liga,401880092,Goles (línea segura),Más de 1.5,0.7943,modelo,1
+2026-12-12,liga,401880092,Ambos anotan,Sí,0.5476,modelo,0
+2026-12-12,liga,401880097,Ganador,Swansea City,0.4415,casas + modelo,0
+2026-12-12,liga,401880097,Doble oportunidad,Charlton Athletic o Swansea City (no empate),0.7335,casas + modelo,0
+2026-12-12,liga,401880097,Goles,Más de 2.5,0.5328,casas + modelo,0
+2026-12-12,liga,401880097,Goles (línea segura),Más de 1.5,0.7659,modelo,1
+2026-12-12,liga,401880097,Ambos anotan,Sí,0.5512,modelo,1
+2026-12-12,liga,401880089,Ganador,Wolverhampton Wanderers,0.6958,casas + modelo,0
+2026-12-12,liga,401880089,Doble oportunidad,Wolverhampton Wanderers o empate,0.8808,casas + modelo,1
+2026-12-12,liga,401880089,Goles,Más de 2.5,0.5943,casas + modelo,0
+2026-12-12,liga,401880089,Goles (línea segura),Más de 1.5,0.758,modelo,1
+2026-12-12,liga,401880089,Ambos anotan,Sí,0.5019,modelo,1
+2026-12-12,liga,401878313,Ganador,Dundee United,0.6211,casas + modelo,0
+2026-12-12,liga,401878313,Doble oportunidad,Dundee United o empate,0.8186,casas + modelo,0
+2026-12-12,liga,401878313,Goles,Más de 2.5,0.5686,modelo,0
+2026-12-12,liga,401878313,Goles (línea segura),Más de 1.5,0.8159,modelo,1
+2026-12-12,liga,401878313,Ambos anotan,Sí,0.5495,modelo,0
+2026-12-12,liga,401878312,Ganador,Falkirk,0.4235,casas + modelo,0
+2026-12-12,liga,401878312,Doble oportunidad,Falkirk o Aberdeen (no empate),0.7437,casas + modelo,0
+2026-12-12,liga,401878312,Goles,Más de 2.5,0.5703,casas + modelo,0
+2026-12-12,liga,401878312,Goles (línea segura),Más de 1.5,0.8085,modelo,0
+2026-12-12,liga,401878312,Ambos anotan,Sí,0.5495,modelo,0
+2026-12-12,liga,401878923,Ganador,KV Kortrijk,0.428,casas + modelo,0
+2026-12-12,liga,401878923,Doble oportunidad,KV Kortrijk o Lommel SK (no empate),0.7395,casas + modelo,0
+2026-12-12,liga,401878923,Goles,Más de 2.5,0.5972,casas + modelo,0
+2026-12-12,liga,401878923,Goles (línea segura),Más de 1.5,0.7144,modelo,1
+2026-12-12,liga,401878923,Ambos anotan,No,0.5009,modelo,0
+2026-12-12,liga,401880095,Ganador,Birmingham City,0.3917,casas + modelo,1
+2026-12-12,liga,401880095,Doble oportunidad,Portsmouth o Birmingham City (no empate),0.7098,casas + modelo,1
+2026-12-12,liga,401880095,Goles,Menos de 2.5,0.5462,casas + modelo,1
+2026-12-12,liga,401880095,Goles (línea segura),Más de 1.5,0.7377,modelo,0
+2026-12-12,liga,401880095,Ambos anotan,Sí,0.5358,modelo,0
+2026-12-12,liga,564784,Ganador,Villarreal,0.6169,Kalshi + casas + modelo,1
+2026-12-12,liga,564784,Doble oportunidad,Villarreal o empate,0.8201,Kalshi + casas + modelo,1
+2026-12-12,liga,564784,Goles,Más de 2.5,0.5493,modelo,0
+2026-12-12,liga,564784,Goles (línea segura),Más de 1.5,0.7898,modelo,1
+2026-12-12,liga,564784,Ambos anotan,Sí,0.5228,modelo,0
+2026-12-12,liga,401883093,Ganador,CD Sabadell,0.3517,casas + modelo,0
+2026-12-12,liga,401883093,Doble oportunidad,Cádiz o CD Sabadell (no empate),0.6864,casas + modelo,0
+2026-12-12,liga,401883093,Goles,Menos de 2.5,0.5888,casas + modelo,0
+2026-12-12,liga,401883093,Goles (línea segura),Más de 1.5,0.7248,modelo,1
+2026-12-12,liga,401883093,Ambos anotan,Sí,0.5006,modelo,1
+2026-12-12,liga,401885373,Ganador,Santa Clara,0.4251,casas + modelo,0
+2026-12-12,liga,401885373,Doble oportunidad,Estoril o Santa Clara (no empate),0.7137,casas + modelo,1
+2026-12-12,liga,401885373,Goles,Menos de 2.5,0.5152,casas + modelo,1
+2026-12-12,liga,401885373,Goles (línea segura),Más de 1.5,0.7077,modelo,1
+2026-12-12,liga,401885373,Ambos anotan,No,0.5055,modelo,1
+2026-12-12,liga,401875516,Ganador,FC Utrecht,0.5467,casas + modelo,1
+2026-12-12,liga,401875516,Doble oportunidad,FC Utrecht o empate,0.775,casas + modelo,1
+2026-12-12,liga,401875516,Goles,Más de 2.5,0.5891,casas + modelo,0
+2026-12-12,liga,401875516,Goles (línea segura),Más de 1.5,0.8352,modelo,0
+2026-12-12,liga,401875516,Ambos anotan,Sí,0.652,modelo,0
