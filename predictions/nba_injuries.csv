@@ -2986,3 +2986,94 @@ team_id,team,player,position,status,type,reported,day
 27,Washington Wizards,Felix Okpara,F,Suspension,Suspension,2026-11-29T22:24Z,2026-12-11
 27,Washington Wizards,Justin Champagnie,F,Out,Foot,2026-10-28T18:38Z,2026-12-11
 27,Washington Wizards,Jamir Watkins,G,Out,Knee,2026-07-30T20:11Z,2026-12-11
+1,Atlanta Hawks,Mouhamed Gueye,F,Out,Foot,2026-12-11T20:12Z,2026-12-12
+1,Atlanta Hawks,Luguentz Dort,G,Out,Shoulder,2026-12-07T16:08Z,2026-12-12
+1,Atlanta Hawks,Asa Newell,F,Out,Toe,2026-11-17T21:16Z,2026-12-12
+1,Atlanta Hawks,CJ McCollum,G,Out,Calf,2026-11-17T21:08Z,2026-12-12
+1,Atlanta Hawks,Henri Veesaar,C,Out,Knee,2026-09-21T19:50Z,2026-12-12
+17,Brooklyn Nets,Grant Nelson,F,Day-To-Day,Ankle,2026-12-11T02:40Z,2026-12-12
+17,Brooklyn Nets,Moritz Wagner,C,Out,Knee,2026-12-09T21:34Z,2026-12-12
+17,Brooklyn Nets,Nolan Traore,G,Out,Hamstring,2026-11-23T15:22Z,2026-12-12
+30,Charlotte Hornets,Kon Knueppel,G,Out,Hamstring,2026-12-10T22:44Z,2026-12-12
+4,Chicago Bulls,Caleb Wilson,F,Out,Hand,2026-12-10T16:41Z,2026-12-12
+5,Cleveland Cavaliers,Craig Porter Jr.,G,Day-To-Day,Illness,2026-12-11T19:49Z,2026-12-12
+5,Cleveland Cavaliers,Meleek Thomas,G,Day-To-Day,Illness,2026-12-11T19:47Z,2026-12-12
+5,Cleveland Cavaliers,Norchad Omier,C,Out,Foot,2026-12-01T19:07Z,2026-12-12
+5,Cleveland Cavaliers,Nae'Qwan Tomlin,F,Out,Back,2026-11-30T18:16Z,2026-12-12
+6,Dallas Mavericks,Dereck Lively II,C,Out,Foot,2026-12-07T15:11Z,2026-12-12
+6,Dallas Mavericks,Tarik Biberovic,F,Out,Heel,2026-12-01T23:22Z,2026-12-12
+6,Dallas Mavericks,Sergio de Larrea,F,Out,Knee,2026-11-26T23:59Z,2026-12-12
+7,Denver Nuggets,Spencer Jones,F,Out,Thumb,2026-12-02T22:45Z,2026-12-12
+8,Detroit Pistons,Jalen Duren,C,Out,Ankle,2026-12-11T20:19Z,2026-12-12
+8,Detroit Pistons,Paul Reed,F,Day-To-Day,Ankle,2026-12-11T03:25Z,2026-12-12
+8,Detroit Pistons,Javonte Green,G,Day-To-Day,Groin,2026-12-11T03:25Z,2026-12-12
+8,Detroit Pistons,Cade Cunningham,G,Out,Knee,2026-12-10T20:24Z,2026-12-12
+8,Detroit Pistons,Taurean Prince,F,Out,Knee,2026-11-24T18:33Z,2026-12-12
+9,Golden State Warriors,De'Anthony Melton,G,Day-To-Day,Back,2026-12-11T18:39Z,2026-12-12
+9,Golden State Warriors,Charles Bassey,C,Day-To-Day,Quadriceps,2026-12-11T18:36Z,2026-12-12
+9,Golden State Warriors,Draymond Green,F,Day-To-Day,Neck,2026-12-11T18:33Z,2026-12-12
+9,Golden State Warriors,Moses Moody,G,Out,Knee,2026-12-11T01:09Z,2026-12-12
+9,Golden State Warriors,Jimmy Butler III,F,Out,Knee,2026-12-11T01:02Z,2026-12-12
+9,Golden State Warriors,Kristaps Porzingis,C,Out,Illness,2026-11-06T21:26Z,2026-12-12
+11,Indiana Pacers,Quenton Jackson,G,Out,Foot,2026-12-04T18:42Z,2026-12-12
+11,Indiana Pacers,Ben Sheppard,G,Out,Knee,2026-10-28T21:41Z,2026-12-12
+12,LA Clippers,Yanic Konan Niederhauser,C,Out,Toe,2026-12-11T01:50Z,2026-12-12
+12,LA Clippers,Bradley Beal,G,Out,Knee,2026-10-15T01:03Z,2026-12-12
+12,LA Clippers,Jordan Miller,G,Out,Shoulder,2026-08-26T20:04Z,2026-12-12
+13,Los Angeles Lakers,Luka Doncic,G,Day-To-Day,Calf,2026-12-11T05:55Z,2026-12-12
+29,Memphis Grizzlies,Ty Jerome,G,Out,Hamstring,2026-12-10T19:22Z,2026-12-12
+29,Memphis Grizzlies,Cameron Boozer,F,Out,Ankle,2026-11-23T23:07Z,2026-12-12
+29,Memphis Grizzlies,GG Jackson,F,Out,Foot,2026-11-17T23:18Z,2026-12-12
+29,Memphis Grizzlies,Richie Saunders,G,Out,Knee,2026-11-07T17:24Z,2026-12-12
+14,Miami Heat,Pelle Larsson,G,Day-To-Day,Ankle,2026-12-11T21:52Z,2026-12-12
+15,Milwaukee Bucks,Gary Trent Jr.,G,Day-To-Day,Groin,2026-12-11T21:38Z,2026-12-12
+15,Milwaukee Bucks,Kyle Kuzma,F,Out,Groin,2026-12-11T21:36Z,2026-12-12
+15,Milwaukee Bucks,Myles Turner,C,Out,Knee,2026-11-30T19:18Z,2026-12-12
+16,Minnesota Timberwolves,Joan Beringer,F,Day-To-Day,Knee,2026-12-12T00:11Z,2026-12-12
+16,Minnesota Timberwolves,Jaylen Clark,G,Out,Hamstring,2026-12-11T23:45Z,2026-12-12
+16,Minnesota Timberwolves,LaMelo Ball,G,Out,Ankle,2026-12-11T23:40Z,2026-12-12
+16,Minnesota Timberwolves,Donte DiVincenzo,G,Out,Achilles,2026-12-07T20:00Z,2026-12-12
+16,Minnesota Timberwolves,Anthony Edwards,G,Out,Knee,2026-10-29T18:33Z,2026-12-12
+3,New Orleans Pelicans,Karlo Matkovic,F,Out,Achilles,2026-12-10T23:35Z,2026-12-12
+3,New Orleans Pelicans,Bennedict Mathurin,G,Out,Foot,2026-12-10T23:34Z,2026-12-12
+3,New Orleans Pelicans,Julian Reese,F,Day-To-Day,Knee,2026-11-25T16:11Z,2026-12-12
+18,New York Knicks,Miles McBride,G,Out,Groin,2026-12-11T21:58Z,2026-12-12
+18,New York Knicks,Jordan Clarkson,G,Out,Foot,2026-12-11T21:56Z,2026-12-12
+18,New York Knicks,OG Anunoby,F,Day-To-Day,Hamstring,2026-12-11T21:49Z,2026-12-12
+25,Oklahoma City Thunder,Jaylin Williams,F,Out,Back,2026-12-10T00:07Z,2026-12-12
+25,Oklahoma City Thunder,Jalen Williams,G,Out,Leg,2026-11-23T18:43Z,2026-12-12
+25,Oklahoma City Thunder,Thomas Sorber,C,Out,Knee,2026-11-18T00:01Z,2026-12-12
+25,Oklahoma City Thunder,Cason Wallace,G,Out,Shoulder,2026-10-31T01:16Z,2026-12-12
+25,Oklahoma City Thunder,Chet Holmgren,C,Out,Knee,2026-10-31T01:02Z,2026-12-12
+19,Orlando Magic,Alex Morales,G,Day-To-Day,Thumb,2026-12-11T22:36Z,2026-12-12
+19,Orlando Magic,Izaiyah Nelson,F,Out,Ankle,2026-12-11T04:48Z,2026-12-12
+19,Orlando Magic,Noah Penda,F,Out,Hamstring,2026-12-05T17:15Z,2026-12-12
+19,Orlando Magic,Jonathan Isaac,F,Out,Knee,2026-12-05T17:14Z,2026-12-12
+19,Orlando Magic,Paolo Banchero,F,Out,Ankle,2026-12-04T17:10Z,2026-12-12
+20,Philadelphia 76ers,Dean Wade,F,Out,Hamstring,2026-12-11T22:13Z,2026-12-12
+20,Philadelphia 76ers,Jaylen Brown,G,Out,Hamstring,2026-12-11T22:06Z,2026-12-12
+20,Philadelphia 76ers,Ariel Hukporti,C,Out,Achilles,2026-10-06T19:17Z,2026-12-12
+21,Phoenix Suns,Luke Kennard,G,Day-To-Day,Back,2026-12-12T00:25Z,2026-12-12
+21,Phoenix Suns,Mark Williams,C,Out,Shoulder,2026-09-11T16:03Z,2026-12-12
+22,Portland Trail Blazers,Jrue Holiday,G,Day-To-Day,Shoulder,2026-12-11T04:17Z,2026-12-12
+22,Portland Trail Blazers,Damian Lillard,G,Out,Calf,2026-12-09T22:58Z,2026-12-12
+22,Portland Trail Blazers,Vit Krejci,G,Out,Ankle,2026-11-11T19:56Z,2026-12-12
+22,Portland Trail Blazers,Shaedon Sharpe,G,Out,Knee,2026-08-24T20:23Z,2026-12-12
+23,Sacramento Kings,Zach LaVine,G,Out,Knee,2026-12-02T22:46Z,2026-12-12
+23,Sacramento Kings,Ben Simmons,G,Out,Achilles,2026-10-21T04:22Z,2026-12-12
+24,San Antonio Spurs,Dylan Harper,G,Day-To-Day,Ankle,2026-12-11T19:09Z,2026-12-12
+24,San Antonio Spurs,Victor Wembanyama,F,Day-To-Day,Knee,2026-12-11T19:05Z,2026-12-12
+24,San Antonio Spurs,Luke Kornet,C,Out,Personal,2026-12-10T17:35Z,2026-12-12
+24,San Antonio Spurs,Tobias Harris,F,Out,Calf,2026-12-10T17:28Z,2026-12-12
+24,San Antonio Spurs,Keldon Johnson,F,Out,Hamstring,2026-12-10T16:22Z,2026-12-12
+24,San Antonio Spurs,Jayden Quaintance,F,Out,Knee,2026-12-03T23:20Z,2026-12-12
+28,Toronto Raptors,Kawhi Leonard,F,Out,Knee,2026-12-11T04:28Z,2026-12-12
+28,Toronto Raptors,Trayce Jackson-Davis,F,Out,Ankle,2026-12-07T15:38Z,2026-12-12
+26,Utah Jazz,Svi Mykhailiuk,G,Out,Calf,2026-12-12T00:14Z,2026-12-12
+26,Utah Jazz,Jusuf Nurkic,C,Day-To-Day,Illness,2026-12-12T00:10Z,2026-12-12
+26,Utah Jazz,Jaren Jackson Jr.,F,Out,Knee,2026-12-08T19:08Z,2026-12-12
+26,Utah Jazz,Josh Green,G,Out,Ankle,2026-12-05T21:34Z,2026-12-12
+27,Washington Wizards,Tristan Vukcevic,F,Out,Hip,2026-12-02T20:48Z,2026-12-12
+27,Washington Wizards,Felix Okpara,F,Suspension,Suspension,2026-11-29T22:24Z,2026-12-12
+27,Washington Wizards,Justin Champagnie,F,Out,Foot,2026-10-28T18:38Z,2026-12-12
+27,Washington Wizards,Jamir Watkins,G,Out,Knee,2026-07-30T20:11Z,2026-12-12
