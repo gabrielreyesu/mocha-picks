@@ -1,6 +1,6 @@
 {
   "status": "SHADOW_ONLY_PRODUCTION_UNCHANGED",
-  "updated_utc": "2026-12-11T12:00:47.151609+00:00",
+  "updated_utc": "2026-12-12T11:43:24.167208+00:00",
   "regla": "Proponer al dueño solo con n >= 200, IC95% inferior de la mejora > 0 y ECE sin empeorar más de 0,005; descartar con n >= 200 e IC95% superior < +0,002; si no, seguir registrando.",
   "pruebas": {
     "viaje": {
