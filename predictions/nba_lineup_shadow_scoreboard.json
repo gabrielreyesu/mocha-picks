@@ -1,19 +1,19 @@
 {
   "status": "SHADOW_ONLY_PRODUCTION_UNCHANGED",
-  "updated_utc": "2026-12-12T16:44:47.592792+00:00",
+  "updated_utc": "2026-12-13T07:05:06.109829+00:00",
   "regla": "Activar solo con n >= 200, IC95% de mejora_logloss > 0 y autorización explícita.",
-  "nuevas_filas": 14,
+  "nuevas_filas": 6,
   "resultado": {
-    "n": 182,
-    "acierto_base": 0.6099,
-    "acierto_lineup": 0.5989,
-    "logloss_base": 0.69404,
-    "logloss_lineup": 0.66822,
-    "minutos_antes_mediana": 36.0,
+    "n": 190,
+    "acierto_base": 0.6105,
+    "acierto_lineup": 0.6,
+    "logloss_base": 0.69091,
+    "logloss_lineup": 0.6673,
+    "minutos_antes_mediana": 38.0,
     "mejora_logloss": {
-      "mejora": 0.02582,
-      "ic95_inf": 0.01073,
-      "ic95_sup": 0.03925,
+      "mejora": 0.02361,
+      "ic95_inf": 0.00813,
+      "ic95_sup": 0.03625,
       "excluye_0": true
     }
   }

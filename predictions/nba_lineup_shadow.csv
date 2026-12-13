@@ -2355,3 +2355,9 @@ snapshot_utc,event_id,kickoff_utc,home,away,p_base,p_lineup,lineup_gs,abs_gs,out
 2026-12-12T16:44:47.592792+00:00,401910101,2026-12-13T23:00Z,Chicago Bulls,Houston Rockets,0.2673,0.26742,1.532,-8.468,,,1,1815.0
 2026-12-12T16:44:47.592792+00:00,401910102,2026-12-14T00:00Z,San Antonio Spurs,LA Clippers,0.86115,0.88844,3.128,14.24,Keldon Johnson; Luke Kornet,Yanic Konan Niederhauser,4,1875.0
 2026-12-12T16:44:47.592792+00:00,401910103,2026-12-14T02:00Z,Sacramento Kings,New Orleans Pelicans,0.48176,0.44205,0.962,-7.598,Zach LaVine,Karlo Matkovic; Bennedict Mathurin,1,1995.0
+2026-12-13T07:05:06.109829+00:00,401910098,2026-12-13T20:00Z,Brooklyn Nets,Boston Celtics,0.20661,0.22621,-1.41,-4.673,Grant Nelson; Nolan Traore; Moritz Wagner,,0,775.0
+2026-12-13T07:05:06.109829+00:00,401910099,2026-12-13T20:30Z,Oklahoma City Thunder,Toronto Raptors,0.63904,0.62334,-3.053,1.819,,Trayce Jackson-Davis,5,805.0
+2026-12-13T07:05:06.109829+00:00,401910100,2026-12-13T22:00Z,Indiana Pacers,Detroit Pistons,0.30402,0.4261,4.335,6.787,Quenton Jackson,Paul Reed; Javonte Green; Cade Cunningham,3,895.0
+2026-12-13T07:05:06.109829+00:00,401910101,2026-12-13T23:00Z,Chicago Bulls,Houston Rockets,0.26699,0.25159,0.136,-9.854,Norman Powell,,1,955.0
+2026-12-13T07:05:06.109829+00:00,401910102,2026-12-14T00:00Z,San Antonio Spurs,LA Clippers,0.86099,0.88747,2.991,14.097,De'Aaron Fox; Keldon Johnson,Yanic Konan Niederhauser,4,1015.0
+2026-12-13T07:05:06.109829+00:00,401910103,2026-12-14T02:00Z,Sacramento Kings,New Orleans Pelicans,0.4815,0.46428,2.501,-6.045,,Bennedict Mathurin; Karlo Matkovic,1,1135.0
