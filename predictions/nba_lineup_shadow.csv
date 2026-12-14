@@ -2361,3 +2361,14 @@ snapshot_utc,event_id,kickoff_utc,home,away,p_base,p_lineup,lineup_gs,abs_gs,out
 2026-12-13T07:05:06.109829+00:00,401910101,2026-12-13T23:00Z,Chicago Bulls,Houston Rockets,0.26699,0.25159,0.136,-9.854,Norman Powell,,1,955.0
 2026-12-13T07:05:06.109829+00:00,401910102,2026-12-14T00:00Z,San Antonio Spurs,LA Clippers,0.86099,0.88747,2.991,14.097,De'Aaron Fox; Keldon Johnson,Yanic Konan Niederhauser,4,1015.0
 2026-12-13T07:05:06.109829+00:00,401910103,2026-12-14T02:00Z,Sacramento Kings,New Orleans Pelicans,0.4815,0.46428,2.501,-6.045,,Bennedict Mathurin; Karlo Matkovic,1,1135.0
+2026-12-14T05:55:26.194028+00:00,401910104,2026-12-15T00:00Z,Charlotte Hornets,Toronto Raptors,0.53371,0.4742,-2.734,-6.754,,Trayce Jackson-Davis; Collin Murray-Boyles,1,1085.0
+2026-12-14T05:55:26.194028+00:00,401910105,2026-12-15T00:00Z,Detroit Pistons,Brooklyn Nets,0.83566,0.79625,-1.279,0.221,Cade Cunningham; Paul Reed; Javonte Green,Moritz Wagner; Grant Nelson; Nolan Traore,2,1085.0
+2026-12-14T05:55:26.194028+00:00,401910106,2026-12-15T00:00Z,Orlando Magic,Philadelphia 76ers,0.61646,0.52287,-4.508,-6.718,Franz Wagner,Jaylen Brown; Dean Wade,5,1085.0
+2026-12-14T05:55:26.194028+00:00,401910107,2026-12-15T00:30Z,Boston Celtics,Washington Wizards,0.86015,0.7851,-3.634,-3.393,Payton Pritchard; Paul George; Neemias Queta,,3,1115.0
+2026-12-14T05:55:26.194028+00:00,401910108,2026-12-15T01:00Z,Chicago Bulls,Miami Heat,0.31578,0.2943,-0.79,-8.037,Leonard Miller; Norman Powell,,1,1145.0
+2026-12-14T05:55:26.194028+00:00,401910109,2026-12-15T01:00Z,Dallas Mavericks,Milwaukee Bucks,0.75702,0.75864,-0.68,5.77,,Myles Turner,3,1145.0
+2026-12-14T05:55:26.194028+00:00,401910110,2026-12-15T01:00Z,Memphis Grizzlies,Golden State Warriors,0.62522,0.5391,-6.003,-4.772,Ty Jerome,,6,1145.0
+2026-12-14T05:55:26.194028+00:00,401910111,2026-12-15T01:30Z,Houston Rockets,New York Knicks,0.58739,0.6064,-1.873,5.159,,Miles McBride; Jordan Clarkson,0,1175.0
+2026-12-14T05:55:26.194028+00:00,401910112,2026-12-15T02:00Z,Phoenix Suns,Atlanta Hawks,0.40181,0.45878,1.552,1.9,Luke Kennard,Jalen Johnson; Luguentz Dort,5,1205.0
+2026-12-14T05:55:26.194028+00:00,401910113,2026-12-15T02:00Z,Utah Jazz,Minnesota Timberwolves,0.24922,0.30183,1.03,-0.722,Josh Green,LaMelo Ball,4,1205.0
+2026-12-14T05:55:26.194028+00:00,401910114,2026-12-15T03:00Z,Los Angeles Lakers,New Orleans Pelicans,0.86571,0.79603,-5.685,-2.855,Luka Doncic,Bennedict Mathurin; Karlo Matkovic,0,1265.0
