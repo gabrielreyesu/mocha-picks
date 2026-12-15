@@ -1,6 +1,6 @@
 {
   "status": "SHADOW_ONLY_PRODUCTION_UNCHANGED",
-  "updated_utc": "2026-12-13T10:38:29.017820+00:00",
+  "updated_utc": "2026-12-15T06:38:45.875027+00:00",
   "pruebas": {
     "elo_liga": {
       "ligas": [
@@ -9,9 +9,26 @@
         "Serie A"
       ],
       "regla": "Proponer con n >= 300, IC95% inferior > 0 y ECE sin empeorar más de 0,005; ❌ con n >= 300 e IC95% superior < +0,002.",
-      "nuevas_filas": 3,
+      "nuevas_filas": 0,
       "resultado": {
-        "n": 0
+        "n": 29,
+        "logloss_base": 1.13294,
+        "logloss_variante": 1.13437,
+        "acierto_base": 0.3448,
+        "acierto_variante": 0.3103,
+        "ece_base": 0.203,
+        "ece_variante": 0.2037,
+        "por_liga": {
+          "La Liga": 10,
+          "Serie A": 10,
+          "Ligue 1": 9
+        },
+        "mejora_logloss": {
+          "mejora": -0.00143,
+          "ic95_inf": -0.02468,
+          "ic95_sup": 0.01506,
+          "excluye_0": false
+        }
       }
     },
     "posesion": {
@@ -21,7 +38,22 @@
       "regla": "Proponer con n >= 200, IC95% inferior > 0 y ECE sin empeorar más de 0,005; ❌ con n >= 200 e IC95% superior < +0,002.",
       "nuevas_filas": 0,
       "resultado": {
-        "n": 0
+        "n": 9,
+        "logloss_base": 1.10562,
+        "logloss_variante": 1.09905,
+        "acierto_base": 0.4444,
+        "acierto_variante": 0.4444,
+        "ece_base": 0.1214,
+        "ece_variante": 0.1244,
+        "por_liga": {
+          "Bundesliga": 9
+        },
+        "mejora_logloss": {
+          "mejora": 0.00657,
+          "ic95_inf": -0.00545,
+          "ic95_sup": 0.00809,
+          "excluye_0": false
+        }
       }
     }
   }
