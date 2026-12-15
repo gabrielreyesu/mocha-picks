@@ -2372,3 +2372,10 @@ snapshot_utc,event_id,kickoff_utc,home,away,p_base,p_lineup,lineup_gs,abs_gs,out
 2026-12-14T05:55:26.194028+00:00,401910112,2026-12-15T02:00Z,Phoenix Suns,Atlanta Hawks,0.40181,0.45878,1.552,1.9,Luke Kennard,Jalen Johnson; Luguentz Dort,5,1205.0
 2026-12-14T05:55:26.194028+00:00,401910113,2026-12-15T02:00Z,Utah Jazz,Minnesota Timberwolves,0.24922,0.30183,1.03,-0.722,Josh Green,LaMelo Ball,4,1205.0
 2026-12-14T05:55:26.194028+00:00,401910114,2026-12-15T03:00Z,Los Angeles Lakers,New Orleans Pelicans,0.86571,0.79603,-5.685,-2.855,Luka Doncic,Bennedict Mathurin; Karlo Matkovic,0,1265.0
+2026-12-15T12:14:09.437068+00:00,401910115,2026-12-16T01:00Z,Cleveland Cavaliers,San Antonio Spurs,0.26152,0.26077,-3.156,-5.794,,Keldon Johnson; Luke Kornet; De'Aaron Fox,2,766.0
+2026-12-15T12:14:09.437068+00:00,401910116,2026-12-16T04:00Z,Portland Trail Blazers,Denver Nuggets,0.58498,0.49924,-1.292,-8.959,Jrue Holiday; Damian Lillard,Spencer Jones,2,946.0
+2026-12-15T12:14:09.437068+00:00,401910117,2026-12-17T00:00Z,Boston Celtics,Washington Wizards,0.90028,0.86048,-0.135,-0.139,,,3,2146.0
+2026-12-15T12:14:09.437068+00:00,401910118,2026-12-17T00:00Z,Charlotte Hornets,LA Clippers,0.59556,0.57672,-0.564,-0.951,,,3,2146.0
+2026-12-15T12:14:09.437068+00:00,401910119,2026-12-17T00:00Z,Detroit Pistons,Phoenix Suns,0.7176,0.64757,-2.058,-4.413,Javonte Green; Paul Reed; Cade Cunningham,Luke Kennard,3,2146.0
+2026-12-15T12:14:09.437068+00:00,401910120,2026-12-17T00:00Z,Indiana Pacers,Golden State Warriors,0.5409,0.53754,-1.801,0.369,Quenton Jackson,,4,2146.0
+2026-12-15T12:14:09.437068+00:00,401910121,2026-12-17T00:00Z,Orlando Magic,Cleveland Cavaliers,0.71844,0.61933,-3.328,-6.574,Franz Wagner,,5,2146.0
