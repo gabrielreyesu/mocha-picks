@@ -1190,3 +1190,4 @@ snapshot_utc,event_id,kickoff_utc,home,away,p_base,p_lineup,qb_home,qb_away,qb_h
 2026-12-13T07:46:21.464562+00:00,401873123,2026-12-15T01:15Z,Jacksonville Jaguars,Pittsburgh Steelers,0.60965,0.67547,4360310,3116407,Trevor Lawrence,Mason Rudolph,0,1,0.401,1,2489.0
 2026-12-14T05:54:30.918394+00:00,401873123,2026-12-15T01:15Z,Jacksonville Jaguars,Pittsburgh Steelers,0.6102,0.67613,4360310,3116407,Trevor Lawrence,Mason Rudolph,0,1,0.402,1,1160.0
 2026-12-14T05:54:30.918394+00:00,401873124,2026-12-18T01:15Z,Los Angeles Chargers,San Francisco 49ers,0.16574,0.15441,4038941,4361741,Justin Herbert,Brock Purdy,0,0,0.0,1,5480.0
+2026-12-15T12:13:14.471964+00:00,401873124,2026-12-18T01:15Z,Los Angeles Chargers,San Francisco 49ers,0.16574,0.15442,4038941,4361741,Justin Herbert,Brock Purdy,0,0,0.0,1,3662.0
