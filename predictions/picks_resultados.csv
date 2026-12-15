@@ -5584,3 +5584,31 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-14,nba,401910109,Hándicap,Dallas Mavericks gana por más de 7.5,0.5,casas,1
 2026-12-14,nba,401910109,Total de puntos,Más de 231.5,0.5,casas,0
 2026-12-14,nba,401910109,Puntos (línea segura),Más de 217.5,0.7829,casas,1
+2026-12-14,nba,401910110,Ganador,Golden State Warriors,0.5388,Kalshi + casas + modelo,0
+2026-12-14,nba,401910110,Hándicap,Golden State Warriors gana por más de 1.5,0.5,casas,0
+2026-12-14,nba,401910110,Total de puntos,Menos de 224.5,0.5223,casas,0
+2026-12-14,nba,401910110,Puntos (línea segura),Más de 210.5,0.7662,casas,1
+2026-12-14,nba,401910108,Ganador,Miami Heat,0.7355,Kalshi + casas + modelo,1
+2026-12-14,nba,401910108,Hándicap,Miami Heat gana por más de 7.5,0.5,casas,0
+2026-12-14,nba,401910108,Total de puntos,Más de 235.5,0.5,casas,1
+2026-12-14,nba,401910108,Puntos (línea segura),Más de 221.5,0.7829,casas,1
+2026-12-14,nfl,401873123,Ganador,Jacksonville Jaguars,0.6737,Kalshi + casas + modelo,1
+2026-12-14,nfl,401873123,Hándicap,Pittsburgh Steelers +6.5 (gana o pierde por menos de 6.5),0.5157,casas,0
+2026-12-14,nfl,401873123,Total de puntos,Más de 37.5,0.5,casas,0
+2026-12-14,nfl,401873123,Puntos (línea segura),Más de 28.5,0.7556,casas,1
+2026-12-14,nba,401910111,Ganador,Houston Rockets,0.6186,Kalshi + casas + modelo,0
+2026-12-14,nba,401910111,Hándicap,Houston Rockets gana por más de 4.5,0.5,casas,0
+2026-12-14,nba,401910111,Total de puntos,Menos de 213.5,0.5223,casas,0
+2026-12-14,nba,401910111,Puntos (línea segura),Más de 199.5,0.7662,casas,1
+2026-12-14,nba,401910113,Ganador,Minnesota Timberwolves,0.6592,Kalshi + casas + modelo,1
+2026-12-14,nba,401910113,Hándicap,Minnesota Timberwolves gana por más de 5.5,0.5,casas,0
+2026-12-14,nba,401910113,Total de puntos,Más de 222.5,0.5,casas,1
+2026-12-14,nba,401910113,Puntos (línea segura),Más de 208.5,0.7829,casas,1
+2026-12-14,nba,401910112,Ganador,Phoenix Suns,0.5587,Kalshi + casas + modelo,1
+2026-12-14,nba,401910112,Hándicap,Phoenix Suns gana por más de 2.5,0.5,casas,1
+2026-12-14,nba,401910112,Total de puntos,Menos de 223.5,0.5223,casas,0
+2026-12-14,nba,401910112,Puntos (línea segura),Más de 209.5,0.7662,casas,1
+2026-12-14,nba,401910114,Ganador,Los Angeles Lakers,0.6916,Kalshi + casas + modelo,1
+2026-12-14,nba,401910114,Hándicap,Los Angeles Lakers gana por más de 6.5,0.5,casas,1
+2026-12-14,nba,401910114,Total de puntos,Menos de 229.5,0.5223,casas,1
+2026-12-14,nba,401910114,Puntos (línea segura),Más de 215.5,0.7662,casas,0
