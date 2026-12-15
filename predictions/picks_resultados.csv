@@ -5528,3 +5528,59 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-13,nba,401910103,Puntos (línea segura),Más de 217.5,0.7662,casas,1
 2026-12-13,liga,401938872,Ganador,Guadalajara,0.4281,casas + modelo,0
 2026-12-13,liga,401938872,Doble oportunidad,Guadalajara o Cruz Azul (no empate),0.7229,casas + modelo,0
+2026-12-14,liga,401888228,Ganador,Besiktas,0.7213,casas + modelo,1
+2026-12-14,liga,401888228,Doble oportunidad,Besiktas o empate,0.8894,casas + modelo,1
+2026-12-14,liga,401888228,Goles,Más de 2.5,0.5634,modelo,1
+2026-12-14,liga,401888228,Goles (línea segura),Más de 1.5,0.8292,modelo,1
+2026-12-14,liga,401888228,Ambos anotan,Sí,0.5364,modelo,1
+2026-12-14,liga,558497,Ganador,Atalanta,0.5414,Kalshi + casas + modelo,1
+2026-12-14,liga,558497,Doble oportunidad,Atalanta o empate,0.783,Kalshi + casas + modelo,1
+2026-12-14,liga,558497,Goles,Más de 2.5,0.5813,casas + modelo,1
+2026-12-14,liga,558497,Goles (línea segura),Más de 1.5,0.7406,modelo,1
+2026-12-14,liga,558497,Ambos anotan,Sí,0.5297,modelo,0
+2026-12-14,liga,401882289,Ganador,Eldense,0.3801,casas + modelo,0
+2026-12-14,liga,401882289,Doble oportunidad,Eldense o FC Andorra (no empate),0.7128,casas + modelo,1
+2026-12-14,liga,401882289,Goles,Menos de 2.5,0.5135,casas + modelo,0
+2026-12-14,liga,401882289,Goles (línea segura),Más de 1.5,0.7482,modelo,1
+2026-12-14,liga,401882289,Ambos anotan,Sí,0.5599,modelo,1
+2026-12-14,liga,558496,Ganador,Juventus,0.7479,Kalshi + casas + modelo,0
+2026-12-14,liga,558496,Doble oportunidad,Juventus o empate,0.9078,Kalshi + casas + modelo,0
+2026-12-14,liga,558496,Goles,Más de 2.5,0.5493,casas + modelo,1
+2026-12-14,liga,558496,Goles (línea segura),Más de 1.5,0.8185,modelo,1
+2026-12-14,liga,558496,Ambos anotan,No,0.505,modelo,0
+2026-12-14,liga,401876665,Ganador,Montpellier,0.5073,casas + modelo,0
+2026-12-14,liga,401876665,Doble oportunidad,Montpellier o empate,0.775,casas + modelo,1
+2026-12-14,liga,401876665,Goles,Menos de 2.5,0.5133,casas + modelo,1
+2026-12-14,liga,401876665,Goles (línea segura),Más de 1.5,0.7376,modelo,0
+2026-12-14,liga,401876665,Ambos anotan,Sí,0.5175,modelo,0
+2026-12-14,liga,560684,Ganador,Tottenham,0.5333,Kalshi + modelo,0
+2026-12-14,liga,560684,Doble oportunidad,Tottenham o empate,0.798,Kalshi + modelo,0
+2026-12-14,liga,560684,Goles,Más de 2.5,0.5382,modelo,0
+2026-12-14,liga,560684,Goles (línea segura),Más de 1.5,0.7806,modelo,1
+2026-12-14,liga,560684,Ambos anotan,Sí,0.5444,modelo,0
+2026-12-14,liga,401885368,Ganador,Benfica,0.7105,casas + modelo,1
+2026-12-14,liga,401885368,Doble oportunidad,Benfica o empate,0.8821,casas + modelo,1
+2026-12-14,liga,401885368,Goles,Más de 2.5,0.6075,casas + modelo,1
+2026-12-14,liga,401885368,Goles (línea segura),Más de 1.5,0.8532,modelo,1
+2026-12-14,liga,401885368,Ambos anotan,Sí,0.5277,modelo,1
+2026-12-14,nba,401910106,Ganador,Philadelphia 76ers,0.5709,Kalshi + casas + modelo,0
+2026-12-14,nba,401910106,Hándicap,Philadelphia 76ers gana por más de 2.5,0.5,casas,0
+2026-12-14,nba,401910106,Total de puntos,Menos de 211.5,0.5223,casas,0
+2026-12-14,nba,401910106,Puntos (línea segura),Más de 197.5,0.7662,casas,1
+2026-12-14,nba,401910105,Ganador,Detroit Pistons,0.7392,Kalshi + casas + modelo,0
+2026-12-14,nba,401910105,Hándicap,Detroit Pistons gana por más de 8.5,0.5,casas,0
+2026-12-14,nba,401910105,Total de puntos,Menos de 213.5,0.5223,casas,0
+2026-12-14,nba,401910105,Puntos (línea segura),Más de 199.5,0.7662,casas,1
+2026-12-14,nba,401910104,Ganador,Toronto Raptors,0.5394,Kalshi + casas + modelo,0
+2026-12-14,nba,401910104,Hándicap,Toronto Raptors gana por más de 1.5,0.5,casas,0
+2026-12-14,nba,401910104,Total de puntos,Más de 210.5,0.5,casas,0
+2026-12-14,nba,401910104,Puntos (línea segura),Más de 196.5,0.7829,casas,1
+2026-12-14,nba,401910107,Ganador,Boston Celtics,0.7899,Kalshi + casas + modelo,1
+2026-12-14,nba,401910107,Hándicap,Boston Celtics gana por más de 10.5,0.5,casas,1
+2026-12-14,nba,401910107,Hándicap seguro,Boston Celtics gana por más de 1.5,0.7491,casas,1
+2026-12-14,nba,401910107,Total de puntos,Más de 212.5,0.5,casas,1
+2026-12-14,nba,401910107,Puntos (línea segura),Más de 198.5,0.7829,casas,1
+2026-12-14,nba,401910109,Ganador,Dallas Mavericks,0.7235,Kalshi + casas + modelo,1
+2026-12-14,nba,401910109,Hándicap,Dallas Mavericks gana por más de 7.5,0.5,casas,1
+2026-12-14,nba,401910109,Total de puntos,Más de 231.5,0.5,casas,0
+2026-12-14,nba,401910109,Puntos (línea segura),Más de 217.5,0.7829,casas,1
