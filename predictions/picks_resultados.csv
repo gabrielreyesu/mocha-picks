@@ -5656,3 +5656,18 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-15,nba,401910116,Hándicap,Denver Nuggets gana por más de 1.5,0.5,casas,1
 2026-12-15,nba,401910116,Total de puntos,Menos de 232.5,0.5223,casas,1
 2026-12-15,nba,401910116,Puntos (línea segura),Más de 218.5,0.7662,casas,1
+2026-12-16,liga,401900853,Ganador,Al Kholood,0.4217,casas + modelo,1
+2026-12-16,liga,401900853,Doble oportunidad,Al Fateh o Al Kholood (no empate),0.754,casas + modelo,1
+2026-12-16,liga,401900853,Goles,Más de 2.5,0.6109,casas + modelo,1
+2026-12-16,liga,401900853,Goles (línea segura),Más de 1.5,0.8014,modelo,1
+2026-12-16,liga,401900853,Ambos anotan,Sí,0.5817,modelo,1
+2026-12-16,liga,401900847,Ganador,Al Shabab,0.4714,casas + modelo,1
+2026-12-16,liga,401900847,Doble oportunidad,Al Shabab o Neom SC (no empate),0.7506,casas + modelo,1
+2026-12-16,liga,401900847,Goles,Más de 2.5,0.5795,casas + modelo,1
+2026-12-16,liga,401900847,Goles (línea segura),Más de 1.5,0.747,modelo,1
+2026-12-16,liga,401900847,Ambos anotan,Sí,0.5346,modelo,1
+2026-12-16,liga,401900852,Ganador,Al Nassr,0.8058,casas + modelo,1
+2026-12-16,liga,401900852,Doble oportunidad,Al Nassr o empate,0.9241,casas + modelo,1
+2026-12-16,liga,401900852,Goles,Más de 2.5,0.6009,modelo,1
+2026-12-16,liga,401900852,Goles (línea segura),Más de 1.5,0.8151,modelo,1
+2026-12-16,liga,401900852,Ambos anotan,Sí,0.5436,modelo,1
