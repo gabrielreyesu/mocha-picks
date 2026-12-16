@@ -1,4 +1,4 @@
-# Mocha Picks — predicciones actualizadas 16 dic 2026 01:18 (hora Chicago)
+# Mocha Picks — predicciones actualizadas 16 dic 2026 09:19 (hora Chicago)
 
 📱 **Versión para el teléfono:** https://gabrielreyesu.github.io/mocha-picks/ (tarjetas, filtros por deporte y día, buscador).
 
@@ -191,71 +191,61 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 
 | Hora (Chicago) | Competición | Partido | Mercado | Pick | Probabilidad | Confianza | Fuente | Kalshi |
 |---|---|---|---|---|---|---|---|---|
-| mié 16 dic 08:30 | Liga Saudí | Al Fateh vs Al Kholood | Ganador | Al Kholood | 42% | Baja | casas + modelo | — |
-| mié 16 dic 08:30 | Liga Saudí | Al Fateh vs Al Kholood | Doble oportunidad | Al Fateh o Al Kholood (no empate) | 75% | Alta | casas + modelo | — |
-| mié 16 dic 08:30 | Liga Saudí | Al Fateh vs Al Kholood | Goles | Más de 2.5 | 61% | Media | casas + modelo | — |
-| mié 16 dic 08:30 | Liga Saudí | Al Fateh vs Al Kholood | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |
-| mié 16 dic 08:30 | Liga Saudí | Al Fateh vs Al Kholood | Ambos anotan | Sí | 58% | Media | modelo | — |
-| mié 16 dic 08:45 | Liga Saudí | Al Shabab vs Neom SC | Ganador | Al Shabab | 47% | Baja | casas + modelo | — |
-| mié 16 dic 08:45 | Liga Saudí | Al Shabab vs Neom SC | Doble oportunidad | Al Shabab o Neom SC (no empate) | 75% | Alta | casas + modelo | — |
-| mié 16 dic 08:45 | Liga Saudí | Al Shabab vs Neom SC | Goles | Más de 2.5 | 58% | Media | casas + modelo | — |
-| mié 16 dic 08:45 | Liga Saudí | Al Shabab vs Neom SC | Goles (línea segura) | Más de 1.5 | 75% | Alta | modelo | — |
-| mié 16 dic 08:45 | Liga Saudí | Al Shabab vs Neom SC | Ambos anotan | Sí | 53% | Baja | modelo | — |
-| mié 16 dic 10:00 | Liga Saudí | Al Fayha vs Al Nassr | Ganador | Al Nassr | 79% | Alta | casas + modelo | — |
+| mié 16 dic 10:00 | Liga Saudí | Al Fayha vs Al Nassr | Ganador | Al Nassr | 81% | Alta | casas + modelo | — |
 | mié 16 dic 10:00 | Liga Saudí | Al Fayha vs Al Nassr | Doble oportunidad | Al Nassr o empate | 92% | Alta | casas + modelo | — |
 | mié 16 dic 10:00 | Liga Saudí | Al Fayha vs Al Nassr | Goles | Más de 2.5 | 60% | Media | modelo | — |
 | mié 16 dic 10:00 | Liga Saudí | Al Fayha vs Al Nassr | Goles (línea segura) | Más de 1.5 | 82% | Alta | modelo | — |
 | mié 16 dic 10:00 | Liga Saudí | Al Fayha vs Al Nassr | Ambos anotan | Sí | 54% | Baja | modelo | — |
-| mié 16 dic 12:00 | Copa del Rey | Castellón vs Albacete | Ganador | Castellón | 66% | Media | casas + modelo | — |
+| mié 16 dic 12:00 | Copa del Rey | Castellón vs Albacete | Ganador | Castellón | 65% | Media | casas + modelo | — |
 | mié 16 dic 12:00 | Copa del Rey | Castellón vs Albacete | Doble oportunidad | Castellón o empate | 85% | Alta | casas + modelo | — |
 | mié 16 dic 12:00 | Copa del Rey | Castellón vs Albacete | Goles | Más de 2.5 | 56% | Media | casas + modelo | — |
 | mié 16 dic 12:00 | Copa del Rey | Castellón vs Albacete | Goles (línea segura) | Más de 1.5 | 83% | Alta | modelo | — |
 | mié 16 dic 12:00 | Copa del Rey | Castellón vs Albacete | Ambos anotan | Sí | 59% | Media | modelo | — |
-| mié 16 dic 12:00 | Copa del Rey | Reus FC Reddis vs Real Sociedad | Ganador | Real Sociedad | 82% | Alta | casas + modelo | — |
-| mié 16 dic 12:00 | Copa del Rey | Reus FC Reddis vs Real Sociedad | Doble oportunidad | Real Sociedad o empate | 94% | Alta | casas + modelo | — |
+| mié 16 dic 12:00 | Copa del Rey | Girona vs Alavés | Ganador | Alavés | 46% | Baja | casas + modelo | — |
+| mié 16 dic 12:00 | Copa del Rey | Girona vs Alavés | Doble oportunidad | Girona o Alavés (no empate) | 75% | Alta | casas + modelo | — |
+| mié 16 dic 12:00 | Copa del Rey | Girona vs Alavés | Goles | Más de 2.5 | 53% | Baja | casas + modelo | — |
+| mié 16 dic 12:00 | Copa del Rey | Girona vs Alavés | Goles (línea segura) | Más de 1.5 | 84% | Alta | modelo | — |
+| mié 16 dic 12:00 | Copa del Rey | Girona vs Alavés | Ambos anotan | Sí | 60% | Media | modelo | — |
+| mié 16 dic 12:00 | Copa del Rey | Reus FC Reddis vs Real Sociedad | Ganador | Real Sociedad | 84% | Alta | casas + modelo | — |
+| mié 16 dic 12:00 | Copa del Rey | Reus FC Reddis vs Real Sociedad | Doble oportunidad | Real Sociedad o empate | 95% | Alta | casas + modelo | — |
 | mié 16 dic 12:00 | Copa del Rey | Reus FC Reddis vs Real Sociedad | Goles | Más de 2.5 | 73% | Alta | modelo | — |
 | mié 16 dic 12:00 | Copa del Rey | Reus FC Reddis vs Real Sociedad | Goles (línea segura) | Más de 1.5 | 89% | Alta | modelo | — |
 | mié 16 dic 12:00 | Copa del Rey | Reus FC Reddis vs Real Sociedad | Ambos anotan | Sí | 59% | Media | modelo | — |
-| mié 16 dic 12:00 | Copa del Rey | Girona vs Alavés | Ganador | Alavés | 45% | Baja | casas + modelo | — |
-| mié 16 dic 12:00 | Copa del Rey | Girona vs Alavés | Doble oportunidad | Girona o Alavés (no empate) | 74% | Alta | casas + modelo | — |
-| mié 16 dic 12:00 | Copa del Rey | Girona vs Alavés | Goles | Más de 2.5 | 52% | Baja | casas + modelo | — |
-| mié 16 dic 12:00 | Copa del Rey | Girona vs Alavés | Goles (línea segura) | Más de 1.5 | 84% | Alta | modelo | — |
-| mié 16 dic 12:00 | Copa del Rey | Girona vs Alavés | Ambos anotan | Sí | 60% | Media | modelo | — |
-| mié 16 dic 13:30 | Copa de la Liga (Inglaterra) | Crystal Palace vs Sunderland | Ganador | Crystal Palace | 46% | Baja | casas + modelo | — |
-| mié 16 dic 13:30 | Copa de la Liga (Inglaterra) | Crystal Palace vs Sunderland | Doble oportunidad | Crystal Palace o Sunderland (no empate) | 73% | Alta | casas + modelo | — |
-| mié 16 dic 13:30 | Copa de la Liga (Inglaterra) | Crystal Palace vs Sunderland | Goles | Menos de 2.5 | 54% | Baja | casas + modelo | — |
+| mié 16 dic 13:30 | Copa de la Liga (Inglaterra) | Crystal Palace vs Sunderland | Ganador | Crystal Palace | 45% | Baja | casas + modelo | — |
+| mié 16 dic 13:30 | Copa de la Liga (Inglaterra) | Crystal Palace vs Sunderland | Doble oportunidad | Crystal Palace o Sunderland (no empate) | 74% | Alta | casas + modelo | — |
+| mié 16 dic 13:30 | Copa de la Liga (Inglaterra) | Crystal Palace vs Sunderland | Goles | Más de 2.5 | 53% | Baja | casas + modelo | — |
 | mié 16 dic 13:30 | Copa de la Liga (Inglaterra) | Crystal Palace vs Sunderland | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |
 | mié 16 dic 13:30 | Copa de la Liga (Inglaterra) | Crystal Palace vs Sunderland | Ambos anotan | Sí | 60% | Media | modelo | — |
-| mié 16 dic 14:00 | Copa del Rey | Mirandés vs Deportivo | Ganador | Deportivo | 61% | Media | casas + modelo | — |
-| mié 16 dic 14:00 | Copa del Rey | Mirandés vs Deportivo | Doble oportunidad | Deportivo o empate | 82% | Alta | casas + modelo | — |
-| mié 16 dic 14:00 | Copa del Rey | Mirandés vs Deportivo | Goles | Más de 2.5 | 53% | Baja | casas + modelo | — |
-| mié 16 dic 14:00 | Copa del Rey | Mirandés vs Deportivo | Goles (línea segura) | Más de 1.5 | 90% | Alta | modelo | — |
-| mié 16 dic 14:00 | Copa del Rey | Mirandés vs Deportivo | Ambos anotan | Sí | 60% | Media | modelo | — |
-| mié 16 dic 14:00 | Copa del Rey | Arosa vs Atlético Madrid | Ganador | Atlético Madrid | 92% | Alta | casas + modelo | — |
-| mié 16 dic 14:00 | Copa del Rey | Arosa vs Atlético Madrid | Doble oportunidad | Atlético Madrid o empate | 98% | Alta | casas + modelo | — |
-| mié 16 dic 14:00 | Copa del Rey | Arosa vs Atlético Madrid | Goles | Más de 2.5 | 71% | Alta | modelo | — |
-| mié 16 dic 14:00 | Copa del Rey | Arosa vs Atlético Madrid | Goles (línea segura) | Más de 1.5 | 90% | Alta | modelo | — |
-| mié 16 dic 14:00 | Copa del Rey | Arosa vs Atlético Madrid | Ambos anotan | No | 57% | Media | modelo | — |
-| mié 16 dic 14:00 | Copa del Rey | Rayo Majadahonda vs Osasuna | Ganador | Osasuna | 62% | Media | casas + modelo | — |
-| mié 16 dic 14:00 | Copa del Rey | Rayo Majadahonda vs Osasuna | Doble oportunidad | Osasuna o empate | 84% | Alta | casas + modelo | — |
-| mié 16 dic 14:00 | Copa del Rey | Rayo Majadahonda vs Osasuna | Goles | Más de 2.5 | 53% | Baja | casas + modelo | — |
+| mié 16 dic 14:00 | Copa del Rey | Sant Andreu vs Valencia | Ganador | Valencia | 66% | Media | casas + modelo | — |
+| mié 16 dic 14:00 | Copa del Rey | Sant Andreu vs Valencia | Doble oportunidad | Valencia o empate | 86% | Alta | casas + modelo | — |
+| mié 16 dic 14:00 | Copa del Rey | Sant Andreu vs Valencia | Goles | Menos de 2.5 | 50% | Baja | casas + modelo | — |
+| mié 16 dic 14:00 | Copa del Rey | Sant Andreu vs Valencia | Goles (línea segura) | Más de 1.5 | 86% | Alta | modelo | — |
+| mié 16 dic 14:00 | Copa del Rey | Sant Andreu vs Valencia | Ambos anotan | Sí | 53% | Baja | modelo | — |
+| mié 16 dic 14:00 | Copa del Rey | Rayo Majadahonda vs Osasuna | Ganador | Osasuna | 67% | Media | casas + modelo | — |
+| mié 16 dic 14:00 | Copa del Rey | Rayo Majadahonda vs Osasuna | Doble oportunidad | Osasuna o empate | 87% | Alta | casas + modelo | — |
+| mié 16 dic 14:00 | Copa del Rey | Rayo Majadahonda vs Osasuna | Goles | Más de 2.5 | 50% | Baja | casas + modelo | — |
 | mié 16 dic 14:00 | Copa del Rey | Rayo Majadahonda vs Osasuna | Goles (línea segura) | Más de 1.5 | 85% | Alta | modelo | — |
 | mié 16 dic 14:00 | Copa del Rey | Rayo Majadahonda vs Osasuna | Ambos anotan | Sí | 56% | Media | modelo | — |
 | mié 16 dic 14:00 | Coppa Italia | Napoli vs Fiorentina | Ganador | Napoli | 57% | Media | casas + modelo | — |
 | mié 16 dic 14:00 | Coppa Italia | Napoli vs Fiorentina | Doble oportunidad | Napoli o empate | 79% | Alta | casas + modelo | — |
-| mié 16 dic 14:00 | Coppa Italia | Napoli vs Fiorentina | Goles | Más de 2.5 | 58% | Media | casas + modelo | — |
+| mié 16 dic 14:00 | Coppa Italia | Napoli vs Fiorentina | Goles | Más de 2.5 | 66% | Media | modelo | — |
 | mié 16 dic 14:00 | Coppa Italia | Napoli vs Fiorentina | Goles (línea segura) | Más de 1.5 | 84% | Alta | modelo | — |
 | mié 16 dic 14:00 | Coppa Italia | Napoli vs Fiorentina | Ambos anotan | Sí | 66% | Media | modelo | — |
-| mié 16 dic 14:00 | Copa del Rey | Sant Andreu vs Valencia | Ganador | Valencia | 62% | Media | casas + modelo | — |
-| mié 16 dic 14:00 | Copa del Rey | Sant Andreu vs Valencia | Doble oportunidad | Valencia o empate | 84% | Alta | casas + modelo | — |
-| mié 16 dic 14:00 | Copa del Rey | Sant Andreu vs Valencia | Goles | Menos de 2.5 | 52% | Baja | casas + modelo | — |
-| mié 16 dic 14:00 | Copa del Rey | Sant Andreu vs Valencia | Goles (línea segura) | Más de 1.5 | 86% | Alta | modelo | — |
-| mié 16 dic 14:00 | Copa del Rey | Sant Andreu vs Valencia | Ambos anotan | Sí | 53% | Baja | modelo | — |
-| mié 16 dic 14:00 | Copa de la Liga (Inglaterra) | Liverpool vs AFC Bournemouth | Ganador | Liverpool | 49% | Baja | casas + modelo | — |
-| mié 16 dic 14:00 | Copa de la Liga (Inglaterra) | Liverpool vs AFC Bournemouth | Doble oportunidad | Liverpool o AFC Bournemouth (no empate) | 76% | Alta | casas + modelo | — |
-| mié 16 dic 14:00 | Copa de la Liga (Inglaterra) | Liverpool vs AFC Bournemouth | Goles | Más de 2.5 | 59% | Media | casas + modelo | — |
+| mié 16 dic 14:00 | Copa del Rey | Mirandés vs Deportivo | Ganador | Deportivo | 61% | Media | casas + modelo | — |
+| mié 16 dic 14:00 | Copa del Rey | Mirandés vs Deportivo | Doble oportunidad | Deportivo o empate | 82% | Alta | casas + modelo | — |
+| mié 16 dic 14:00 | Copa del Rey | Mirandés vs Deportivo | Goles | Más de 2.5 | 51% | Baja | casas + modelo | — |
+| mié 16 dic 14:00 | Copa del Rey | Mirandés vs Deportivo | Goles (línea segura) | Más de 1.5 | 90% | Alta | modelo | — |
+| mié 16 dic 14:00 | Copa del Rey | Mirandés vs Deportivo | Ambos anotan | Sí | 60% | Media | modelo | — |
+| mié 16 dic 14:00 | Copa de la Liga (Inglaterra) | Liverpool vs AFC Bournemouth | Ganador | Liverpool | 48% | Baja | casas + modelo | — |
+| mié 16 dic 14:00 | Copa de la Liga (Inglaterra) | Liverpool vs AFC Bournemouth | Doble oportunidad | Liverpool o AFC Bournemouth (no empate) | 77% | Alta | casas + modelo | — |
+| mié 16 dic 14:00 | Copa de la Liga (Inglaterra) | Liverpool vs AFC Bournemouth | Goles | Más de 2.5 | 54% | Baja | casas + modelo | — |
 | mié 16 dic 14:00 | Copa de la Liga (Inglaterra) | Liverpool vs AFC Bournemouth | Goles (línea segura) | Más de 1.5 | 81% | Alta | modelo | — |
 | mié 16 dic 14:00 | Copa de la Liga (Inglaterra) | Liverpool vs AFC Bournemouth | Ambos anotan | Sí | 67% | Media | modelo | — |
+| mié 16 dic 14:00 | Copa del Rey | Arosa vs Atlético Madrid | Ganador | Atlético Madrid | 94% | Alta | casas + modelo | — |
+| mié 16 dic 14:00 | Copa del Rey | Arosa vs Atlético Madrid | Doble oportunidad | Atlético Madrid o empate | 98% | Alta | casas + modelo | — |
+| mié 16 dic 14:00 | Copa del Rey | Arosa vs Atlético Madrid | Goles | Más de 2.5 | 71% | Alta | modelo | — |
+| mié 16 dic 14:00 | Copa del Rey | Arosa vs Atlético Madrid | Goles (línea segura) | Más de 1.5 | 90% | Alta | modelo | — |
+| mié 16 dic 14:00 | Copa del Rey | Arosa vs Atlético Madrid | Ambos anotan | No | 57% | Media | modelo | — |
 | mié 16 dic 18:00 | NBA | Phoenix Suns en Detroit Pistons | Ganador | Detroit Pistons | 63% | Media | Kalshi + casas + modelo | 64¢ |
 | mié 16 dic 18:00 | NBA | Phoenix Suns en Detroit Pistons | Hándicap | Detroit Pistons gana por más de 4.5 | 50% | Baja | casas | 52¢ |
 | mié 16 dic 18:00 | NBA | Phoenix Suns en Detroit Pistons | Total de puntos | Más de 215.5 | 50% | Baja | casas | 50¢ |
@@ -311,7 +301,7 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | mié 16 dic 20:30 | NBA | Los Angeles Lakers en Minnesota Timberwolves | Hándicap | Minnesota Timberwolves gana por más de 2.5 | 50% | Baja | casas | 52¢ |
 | mié 16 dic 20:30 | NBA | Los Angeles Lakers en Minnesota Timberwolves | Total de puntos | Más de 225.5 | 50% | Baja | casas | 50¢ |
 | mié 16 dic 20:30 | NBA | Los Angeles Lakers en Minnesota Timberwolves | Puntos (línea segura) | Más de 211.5 | 78% | Alta | casas | 78¢ |
-| jue 17 dic 08:45 | Liga Saudí | Al Riyadh vs Al Ittihad | Ganador | Al Ittihad | 70% | Media | casas + modelo | — |
+| jue 17 dic 08:45 | Liga Saudí | Al Riyadh vs Al Ittihad | Ganador | Al Ittihad | 70% | Alta | casas + modelo | — |
 | jue 17 dic 08:45 | Liga Saudí | Al Riyadh vs Al Ittihad | Doble oportunidad | Al Ittihad o empate | 87% | Alta | casas + modelo | — |
 | jue 17 dic 08:45 | Liga Saudí | Al Riyadh vs Al Ittihad | Goles | Más de 2.5 | 54% | Baja | modelo | — |
 | jue 17 dic 08:45 | Liga Saudí | Al Riyadh vs Al Ittihad | Goles (línea segura) | Más de 1.5 | 79% | Alta | modelo | — |
@@ -331,4 +321,117 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | jue 17 dic 12:00 | Copa del Rey | Cádiz vs Sporting Gijón | Goles | Más de 2.5 | 59% | Media | modelo | — |
 | jue 17 dic 12:00 | Copa del Rey | Cádiz vs Sporting Gijón | Goles (línea segura) | Más de 1.5 | 81% | Alta | modelo | — |
 | jue 17 dic 12:00 | Copa del Rey | Cádiz vs Sporting Gijón | Ambos anotan | Sí | 61% | Media | modelo | — |
+| jue 17 dic 14:00 | Copa del Rey | Real Ávila vs Real Madrid | Ganador | Real Madrid | 95% | Alta | modelo | — |
+| jue 17 dic 14:00 | Copa del Rey | Real Ávila vs Real Madrid | Doble oportunidad | Real Madrid o empate | 99% | Alta | modelo | — |
+| jue 17 dic 14:00 | Copa del Rey | Real Ávila vs Real Madrid | Goles | Más de 2.5 | 87% | Alta | modelo | — |
+| jue 17 dic 14:00 | Copa del Rey | Real Ávila vs Real Madrid | Goles (línea segura) | Más de 1.5 | 96% | Alta | modelo | — |
+| jue 17 dic 14:00 | Copa del Rey | Real Ávila vs Real Madrid | Ambos anotan | No | 56% | Media | modelo | — |
+| jue 17 dic 14:00 | Copa del Rey | Granada vs Athletic Club | Ganador | Athletic Club | 60% | Media | modelo | — |
+| jue 17 dic 14:00 | Copa del Rey | Granada vs Athletic Club | Doble oportunidad | Athletic Club o empate | 82% | Alta | modelo | — |
+| jue 17 dic 14:00 | Copa del Rey | Granada vs Athletic Club | Goles | Más de 2.5 | 62% | Media | modelo | — |
+| jue 17 dic 14:00 | Copa del Rey | Granada vs Athletic Club | Goles (línea segura) | Más de 1.5 | 82% | Alta | modelo | — |
+| jue 17 dic 14:00 | Copa del Rey | Granada vs Athletic Club | Ambos anotan | Sí | 62% | Media | modelo | — |
+| jue 17 dic 14:00 | Conference League | Red Star Belgrade vs Trabzonspor | Ganador | Trabzonspor | 38% | Baja | casas + modelo | — |
+| jue 17 dic 14:00 | Conference League | Red Star Belgrade vs Trabzonspor | Doble oportunidad | Red Star Belgrade o Trabzonspor (no empate) | 75% | Alta | casas + modelo | — |
+| jue 17 dic 14:00 | Conference League | Red Star Belgrade vs Trabzonspor | Goles | Más de 2.5 | 61% | Media | casas + modelo | — |
+| jue 17 dic 14:00 | Conference League | Red Star Belgrade vs Trabzonspor | Goles (línea segura) | Más de 1.5 | 72% | Alta | modelo | — |
+| jue 17 dic 14:00 | Conference League | Red Star Belgrade vs Trabzonspor | Ambos anotan | Sí | 54% | Baja | modelo | — |
+| jue 17 dic 14:00 | Conference League | Kauno Zalgiris vs SC Freiburg | Ganador | SC Freiburg | 84% | Alta | Kalshi + casas + modelo | 80¢ |
+| jue 17 dic 14:00 | Conference League | Kauno Zalgiris vs SC Freiburg | Doble oportunidad | SC Freiburg o empate | 95% | Alta | Kalshi + casas + modelo | — |
+| jue 17 dic 14:00 | Conference League | Kauno Zalgiris vs SC Freiburg | Goles | Más de 2.5 | 58% | Media | modelo | — |
+| jue 17 dic 14:00 | Conference League | Kauno Zalgiris vs SC Freiburg | Goles (línea segura) | Más de 1.5 | 82% | Alta | modelo | — |
+| jue 17 dic 14:00 | Conference League | Kauno Zalgiris vs SC Freiburg | Ambos anotan | Sí | 52% | Baja | modelo | — |
+| jue 17 dic 14:00 | Conference League | CSKA Sofia vs FC Thun | Ganador | CSKA Sofia | 59% | Media | Kalshi + casas + modelo | 57¢ |
+| jue 17 dic 14:00 | Conference League | CSKA Sofia vs FC Thun | Doble oportunidad | CSKA Sofia o empate | 81% | Alta | Kalshi + casas + modelo | — |
+| jue 17 dic 14:00 | Conference League | CSKA Sofia vs FC Thun | Goles | Más de 2.5 | 52% | Baja | modelo | — |
+| jue 17 dic 14:00 | Conference League | CSKA Sofia vs FC Thun | Goles (línea segura) | Más de 1.5 | 78% | Alta | modelo | — |
+| jue 17 dic 14:00 | Conference League | CSKA Sofia vs FC Thun | Ambos anotan | Sí | 57% | Media | modelo | — |
+| jue 17 dic 14:00 | Copa de la Liga (Inglaterra) | Fleetwood Town vs Everton | Ganador | Everton | 83% | Alta | casas + modelo | — |
+| jue 17 dic 14:00 | Copa de la Liga (Inglaterra) | Fleetwood Town vs Everton | Doble oportunidad | Everton o empate | 95% | Alta | casas + modelo | — |
+| jue 17 dic 14:00 | Copa de la Liga (Inglaterra) | Fleetwood Town vs Everton | Goles | Más de 2.5 | 58% | Media | casas + modelo | — |
+| jue 17 dic 14:00 | Copa de la Liga (Inglaterra) | Fleetwood Town vs Everton | Goles (línea segura) | Más de 1.5 | 87% | Alta | modelo | — |
+| jue 17 dic 14:00 | Copa de la Liga (Inglaterra) | Fleetwood Town vs Everton | Ambos anotan | No | 53% | Baja | modelo | — |
+| jue 17 dic 14:00 | Conference League | Jablonec vs Iberia 1999 | Ganador | Jablonec | 70% | Media | Kalshi + casas + modelo | 68¢ |
+| jue 17 dic 14:00 | Conference League | Jablonec vs Iberia 1999 | Doble oportunidad | Jablonec o empate | 88% | Alta | Kalshi + casas + modelo | — |
+| jue 17 dic 14:00 | Conference League | Jablonec vs Iberia 1999 | Goles | Más de 2.5 | 61% | Media | casas + modelo | — |
+| jue 17 dic 14:00 | Conference League | Jablonec vs Iberia 1999 | Goles (línea segura) | Más de 1.5 | 71% | Alta | modelo | — |
+| jue 17 dic 14:00 | Conference League | Jablonec vs Iberia 1999 | Ambos anotan | No | 50% | Baja | modelo | — |
+| jue 17 dic 14:00 | Conference League | Braga vs Egnatia | Ganador | Braga | 82% | Alta | Kalshi + casas + modelo | 80¢ |
+| jue 17 dic 14:00 | Conference League | Braga vs Egnatia | Doble oportunidad | Braga o empate | 94% | Alta | Kalshi + casas + modelo | — |
+| jue 17 dic 14:00 | Conference League | Braga vs Egnatia | Goles | Menos de 2.5 | 52% | Baja | modelo | — |
+| jue 17 dic 14:00 | Conference League | Braga vs Egnatia | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
+| jue 17 dic 14:00 | Conference League | Braga vs Egnatia | Ambos anotan | No | 52% | Baja | modelo | — |
+| jue 17 dic 14:00 | Conference League | Pafos vs Heart of Midlothian | Ganador | Pafos | 41% | Baja | Kalshi + casas + modelo | 40¢ |
+| jue 17 dic 14:00 | Conference League | Pafos vs Heart of Midlothian | Doble oportunidad | Pafos o Heart of Midlothian (no empate) | 76% | Alta | Kalshi + casas + modelo | — |
+| jue 17 dic 14:00 | Conference League | Pafos vs Heart of Midlothian | Goles | Más de 2.5 | 60% | Media | casas + modelo | — |
+| jue 17 dic 14:00 | Conference League | Pafos vs Heart of Midlothian | Goles (línea segura) | Más de 1.5 | 82% | Alta | modelo | — |
+| jue 17 dic 14:00 | Conference League | Pafos vs Heart of Midlothian | Ambos anotan | Sí | 64% | Media | modelo | — |
+| jue 17 dic 14:00 | Conference League | Panathinaikos vs Brighton & Hove Albion | Ganador | Brighton & Hove Albion | 57% | Media | Kalshi + casas + modelo | 54¢ |
+| jue 17 dic 14:00 | Conference League | Panathinaikos vs Brighton & Hove Albion | Doble oportunidad | Brighton & Hove Albion o empate | 81% | Alta | Kalshi + casas + modelo | — |
+| jue 17 dic 14:00 | Conference League | Panathinaikos vs Brighton & Hove Albion | Goles | Más de 2.5 | 54% | Baja | casas + modelo | — |
+| jue 17 dic 14:00 | Conference League | Panathinaikos vs Brighton & Hove Albion | Goles (línea segura) | Más de 1.5 | 75% | Alta | modelo | — |
+| jue 17 dic 14:00 | Conference League | Panathinaikos vs Brighton & Hove Albion | Ambos anotan | Sí | 54% | Baja | modelo | — |
+| jue 17 dic 14:00 | Conference League | Universitatea Craiova vs F.C. København | Ganador | Universitatea Craiova | 39% | Baja | casas + modelo | — |
+| jue 17 dic 14:00 | Conference League | Universitatea Craiova vs F.C. København | Doble oportunidad | Universitatea Craiova o F.C. København (no empate) | 73% | Alta | casas + modelo | — |
+| jue 17 dic 14:00 | Conference League | Universitatea Craiova vs F.C. København | Goles | Más de 2.5 | 51% | Baja | casas + modelo | — |
+| jue 17 dic 14:00 | Conference League | Universitatea Craiova vs F.C. København | Goles (línea segura) | Más de 1.5 | 74% | Alta | modelo | — |
+| jue 17 dic 14:00 | Conference League | Universitatea Craiova vs F.C. København | Ambos anotan | Sí | 52% | Baja | modelo | — |
+| jue 17 dic 14:00 | Conference League | KAA Gent vs SK Brann | Ganador | KAA Gent | 61% | Media | Kalshi + casas + modelo | 58¢ |
+| jue 17 dic 14:00 | Conference League | KAA Gent vs SK Brann | Doble oportunidad | KAA Gent o empate | 81% | Alta | Kalshi + casas + modelo | — |
+| jue 17 dic 14:00 | Conference League | KAA Gent vs SK Brann | Goles | Más de 2.5 | 53% | Baja | modelo | — |
+| jue 17 dic 14:00 | Conference League | KAA Gent vs SK Brann | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |
+| jue 17 dic 14:00 | Conference League | KAA Gent vs SK Brann | Ambos anotan | Sí | 56% | Media | modelo | — |
+| jue 17 dic 14:00 | Conference League | Inter D'Escaldes vs AGF | Ganador | AGF | 65% | Media | casas + modelo | — |
+| jue 17 dic 14:00 | Conference League | Inter D'Escaldes vs AGF | Doble oportunidad | AGF o empate | 84% | Alta | casas + modelo | — |
+| jue 17 dic 14:00 | Conference League | Inter D'Escaldes vs AGF | Goles | Más de 2.5 | 63% | Media | casas + modelo | — |
+| jue 17 dic 14:00 | Conference League | Inter D'Escaldes vs AGF | Goles (línea segura) | Más de 1.5 | 75% | Alta | modelo | — |
+| jue 17 dic 14:00 | Conference League | Inter D'Escaldes vs AGF | Ambos anotan | Sí | 54% | Baja | modelo | — |
+| jue 17 dic 14:00 | Conference League | Atalanta vs Mjällby AIF | Ganador | Atalanta | 86% | Alta | Kalshi + casas + modelo | 82¢ |
+| jue 17 dic 14:00 | Conference League | Atalanta vs Mjällby AIF | Doble oportunidad | Atalanta o empate | 95% | Alta | Kalshi + casas + modelo | — |
+| jue 17 dic 14:00 | Conference League | Atalanta vs Mjällby AIF | Goles | Más de 2.5 | 59% | Media | modelo | — |
+| jue 17 dic 14:00 | Conference League | Atalanta vs Mjällby AIF | Goles (línea segura) | Más de 1.5 | 84% | Alta | modelo | — |
+| jue 17 dic 14:00 | Conference League | Atalanta vs Mjällby AIF | Ambos anotan | Sí | 51% | Baja | modelo | — |
+| jue 17 dic 14:00 | Conference League | AS Monaco vs Lincoln Red Imps | Ganador | AS Monaco | 96% | Alta | Kalshi + casas + modelo | 94¢ |
+| jue 17 dic 14:00 | Conference League | AS Monaco vs Lincoln Red Imps | Doble oportunidad | AS Monaco o empate | 99% | Alta | Kalshi + casas + modelo | — |
+| jue 17 dic 14:00 | Conference League | AS Monaco vs Lincoln Red Imps | Goles | Más de 2.5 | 68% | Media | modelo | — |
+| jue 17 dic 14:00 | Conference League | AS Monaco vs Lincoln Red Imps | Goles (línea segura) | Más de 1.5 | 88% | Alta | modelo | — |
+| jue 17 dic 14:00 | Conference League | AS Monaco vs Lincoln Red Imps | Ambos anotan | No | 54% | Baja | modelo | — |
+| jue 17 dic 14:00 | Conference League | Borac Banja Luka vs Riga FC | Ganador | Borac Banja Luka | 49% | Baja | Kalshi + casas + modelo | 49¢ |
+| jue 17 dic 14:00 | Conference League | Borac Banja Luka vs Riga FC | Doble oportunidad | Borac Banja Luka o Riga FC (no empate) | 76% | Alta | Kalshi + casas + modelo | — |
+| jue 17 dic 14:00 | Conference League | Borac Banja Luka vs Riga FC | Goles | Más de 2.5 | 62% | Media | casas + modelo | — |
+| jue 17 dic 14:00 | Conference League | Borac Banja Luka vs Riga FC | Goles (línea segura) | Más de 1.5 | 72% | Alta | modelo | — |
+| jue 17 dic 14:00 | Conference League | Borac Banja Luka vs Riga FC | Ambos anotan | No | 51% | Baja | modelo | — |
+| jue 17 dic 14:00 | Conference League | FC Nordsjælland vs KuPS Kuopio | Ganador | FC Nordsjælland | 87% | Alta | casas + modelo | — |
+| jue 17 dic 14:00 | Conference League | FC Nordsjælland vs KuPS Kuopio | Doble oportunidad | FC Nordsjælland o empate | 96% | Alta | casas + modelo | — |
+| jue 17 dic 14:00 | Conference League | FC Nordsjælland vs KuPS Kuopio | Goles | Más de 2.5 | 56% | Media | modelo | — |
+| jue 17 dic 14:00 | Conference League | FC Nordsjælland vs KuPS Kuopio | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |
+| jue 17 dic 14:00 | Conference League | FC Nordsjælland vs KuPS Kuopio | Ambos anotan | Sí | 53% | Baja | modelo | — |
+| jue 17 dic 14:00 | Conference League | Ajax Amsterdam vs Getafe | Ganador | Ajax Amsterdam | 71% | Alta | Kalshi + casas + modelo | 68¢ |
+| jue 17 dic 14:00 | Conference League | Ajax Amsterdam vs Getafe | Doble oportunidad | Ajax Amsterdam o empate | 88% | Alta | Kalshi + casas + modelo | — |
+| jue 17 dic 14:00 | Conference League | Ajax Amsterdam vs Getafe | Goles | Más de 2.5 | 61% | Media | casas + modelo | — |
+| jue 17 dic 14:00 | Conference League | Ajax Amsterdam vs Getafe | Goles (línea segura) | Más de 1.5 | 82% | Alta | modelo | — |
+| jue 17 dic 14:00 | Conference League | Ajax Amsterdam vs Getafe | Ambos anotan | Sí | 53% | Baja | modelo | — |
+| jue 17 dic 14:00 | Conference League | FC Twente vs Kairat Almaty | Ganador | FC Twente | 85% | Alta | casas + modelo | — |
+| jue 17 dic 14:00 | Conference League | FC Twente vs Kairat Almaty | Doble oportunidad | FC Twente o empate | 95% | Alta | casas + modelo | — |
+| jue 17 dic 14:00 | Conference League | FC Twente vs Kairat Almaty | Goles | Más de 2.5 | 64% | Media | modelo | — |
+| jue 17 dic 14:00 | Conference League | FC Twente vs Kairat Almaty | Goles (línea segura) | Más de 1.5 | 83% | Alta | modelo | — |
+| jue 17 dic 14:00 | Conference League | FC Twente vs Kairat Almaty | Ambos anotan | Sí | 54% | Baja | modelo | — |
+| jue 17 dic 14:00 | Conference League | FC Midtjylland vs Hajduk Split | Ganador | FC Midtjylland | 64% | Media | Kalshi + modelo | 62¢ |
+| jue 17 dic 14:00 | Conference League | FC Midtjylland vs Hajduk Split | Doble oportunidad | FC Midtjylland o empate | 85% | Alta | Kalshi + modelo | — |
+| jue 17 dic 14:00 | Conference League | FC Midtjylland vs Hajduk Split | Goles | Más de 2.5 | 53% | Baja | modelo | — |
+| jue 17 dic 14:00 | Conference League | FC Midtjylland vs Hajduk Split | Goles (línea segura) | Más de 1.5 | 81% | Alta | modelo | — |
+| jue 17 dic 14:00 | Conference League | FC Midtjylland vs Hajduk Split | Ambos anotan | Sí | 50% | Baja | modelo | — |
+| jue 17 dic 14:00 | Conference League | FC Lugano vs Sint-Truidense | Ganador | FC Lugano | 42% | Baja | casas + modelo | — |
+| jue 17 dic 14:00 | Conference League | FC Lugano vs Sint-Truidense | Doble oportunidad | FC Lugano o Sint-Truidense (no empate) | 76% | Alta | casas + modelo | — |
+| jue 17 dic 14:00 | Conference League | FC Lugano vs Sint-Truidense | Goles | Más de 2.5 | 56% | Media | modelo | — |
+| jue 17 dic 14:00 | Conference League | FC Lugano vs Sint-Truidense | Goles (línea segura) | Más de 1.5 | 81% | Alta | modelo | — |
+| jue 17 dic 14:00 | Conference League | FC Lugano vs Sint-Truidense | Ambos anotan | Sí | 60% | Media | modelo | — |
+| jue 17 dic 18:00 | NBA | Portland Trail Blazers en Indiana Pacers | Ganador | Portland Trail Blazers | 55% | Baja | Kalshi + modelo | 53¢ |
+| jue 17 dic 18:00 | NBA | Dallas Mavericks en Philadelphia 76ers | Ganador | Philadelphia 76ers | 65% | Media | Kalshi + modelo | 64¢ |
+| jue 17 dic 19:15 | NFL | San Francisco 49ers en Los Angeles Chargers | Ganador | San Francisco 49ers | 87% | Alta | Kalshi + casas + modelo | 84¢ |
+| jue 17 dic 19:15 | NFL | San Francisco 49ers en Los Angeles Chargers | Hándicap | San Francisco 49ers gana por más de 10.5 | 50% | Baja | casas | 52¢ |
+| jue 17 dic 19:15 | NFL | San Francisco 49ers en Los Angeles Chargers | Hándicap seguro | San Francisco 49ers gana por más de 3.5 | 71% | Alta | casas | 74¢ |
+| jue 17 dic 19:15 | NFL | San Francisco 49ers en Los Angeles Chargers | Total de puntos | Más de 49.5 | 53% | Baja | casas | 55¢ |
+| jue 17 dic 19:15 | NFL | San Francisco 49ers en Los Angeles Chargers | Puntos (línea segura) | Más de 40.5 | 78% | Alta | casas | 78¢ |
+| jue 17 dic 20:00 | NBA | Atlanta Hawks en Denver Nuggets | Ganador | Denver Nuggets | 65% | Media | Kalshi + modelo | 64¢ |
 
