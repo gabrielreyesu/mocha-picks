@@ -2379,3 +2379,16 @@ snapshot_utc,event_id,kickoff_utc,home,away,p_base,p_lineup,lineup_gs,abs_gs,out
 2026-12-15T12:14:09.437068+00:00,401910119,2026-12-17T00:00Z,Detroit Pistons,Phoenix Suns,0.7176,0.64757,-2.058,-4.413,Javonte Green; Paul Reed; Cade Cunningham,Luke Kennard,3,2146.0
 2026-12-15T12:14:09.437068+00:00,401910120,2026-12-17T00:00Z,Indiana Pacers,Golden State Warriors,0.5409,0.53754,-1.801,0.369,Quenton Jackson,,4,2146.0
 2026-12-15T12:14:09.437068+00:00,401910121,2026-12-17T00:00Z,Orlando Magic,Cleveland Cavaliers,0.71844,0.61933,-3.328,-6.574,Franz Wagner,,5,2146.0
+2026-12-16T07:29:52.269522+00:00,401910117,2026-12-17T00:00Z,Boston Celtics,Washington Wizards,0.90028,0.86044,-0.135,-0.137,,,3,990.0
+2026-12-16T07:29:52.269522+00:00,401910118,2026-12-17T00:00Z,Charlotte Hornets,LA Clippers,0.59552,0.56864,-1.13,-1.515,,Yanic Konan Niederhauser,3,990.0
+2026-12-16T07:29:52.269522+00:00,401910119,2026-12-17T00:00Z,Detroit Pistons,Phoenix Suns,0.71758,0.64056,-2.578,-4.932,Cade Cunningham; Javonte Green; Paul Reed,Koa Peat; Luke Kennard; Collin Gillespie,3,990.0
+2026-12-16T07:29:52.269522+00:00,401910120,2026-12-17T00:00Z,Indiana Pacers,Golden State Warriors,0.54072,0.53735,-1.8,0.366,Quenton Jackson,,5,990.0
+2026-12-16T07:29:52.269522+00:00,401910121,2026-12-17T00:00Z,Orlando Magic,Cleveland Cavaliers,0.78263,0.6839,-3.419,-7.186,Franz Wagner,,5,990.0
+2026-12-16T07:29:52.269522+00:00,401910122,2026-12-17T00:30Z,Brooklyn Nets,Dallas Mavericks,0.39867,0.36386,-0.868,-7.613,Moritz Wagner,,4,1020.0
+2026-12-16T07:29:52.269522+00:00,401910123,2026-12-17T00:30Z,Toronto Raptors,San Antonio Spurs,0.37796,0.37269,0.882,-6.359,Trayce Jackson-Davis,Luke Kornet; Keldon Johnson; De'Aaron Fox; Dylan Harper,2,1020.0
+2026-12-16T07:29:52.269522+00:00,401910124,2026-12-17T01:00Z,Chicago Bulls,Utah Jazz,0.62043,0.59821,0.628,-2.049,Leonard Miller,Josh Green; Darryn Peterson,1,1050.0
+2026-12-16T07:29:52.269522+00:00,401910125,2026-12-17T01:00Z,Memphis Grizzlies,Miami Heat,0.51311,0.44649,-3.193,-7.11,Ty Jerome; Karim Lopez,,3,1050.0
+2026-12-16T07:29:52.269522+00:00,401910126,2026-12-17T01:00Z,New Orleans Pelicans,New York Knicks,0.27576,0.28812,-3.153,-2.618,Bennedict Mathurin; Karlo Matkovic,Jordan Clarkson; Mohamed Diawara; Miles McBride,0,1050.0
+2026-12-16T07:29:52.269522+00:00,401910127,2026-12-17T01:00Z,Oklahoma City Thunder,Sacramento Kings,0.86058,0.85643,-2.167,9.476,,,5,1050.0
+2026-12-16T07:29:52.269522+00:00,401910128,2026-12-17T01:30Z,Houston Rockets,Milwaukee Bucks,0.86586,0.87709,1.254,11.453,,Myles Turner; Jaime Jaquez Jr.,0,1080.0
+2026-12-16T07:29:52.269522+00:00,401910129,2026-12-17T02:30Z,Minnesota Timberwolves,Los Angeles Lakers,0.58875,0.54501,-0.941,-3.791,,Bronny James,3,1140.0
