@@ -5671,3 +5671,50 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-16,liga,401900852,Goles,Más de 2.5,0.6009,modelo,1
 2026-12-16,liga,401900852,Goles (línea segura),Más de 1.5,0.8151,modelo,1
 2026-12-16,liga,401900852,Ambos anotan,Sí,0.5436,modelo,1
+2026-12-16,club,401938088,Ganador,Castellón,0.6048,casas + modelo,1
+2026-12-16,club,401938088,Doble oportunidad,Castellón o empate,0.8071,casas + modelo,1
+2026-12-16,club,401938088,Goles,Más de 2.5,0.6028,modelo,1
+2026-12-16,club,401938088,Goles (línea segura),Más de 1.5,0.8334,modelo,1
+2026-12-16,club,401938088,Ambos anotan,Sí,0.5877,modelo,1
+2026-12-16,club,401938085,Ganador,Alavés,0.5054,casas + modelo,1
+2026-12-16,club,401938085,Doble oportunidad,Girona o Alavés (no empate),0.7608,casas + modelo,1
+2026-12-16,club,401938085,Goles,Más de 2.5,0.5308,casas + modelo,1
+2026-12-16,club,401938085,Goles (línea segura),Más de 1.5,0.8414,modelo,1
+2026-12-16,club,401938085,Ambos anotan,Sí,0.6003,modelo,0
+2026-12-16,club,401938082,Ganador,Real Sociedad,0.8158,casas + modelo,1
+2026-12-16,club,401938082,Doble oportunidad,Real Sociedad o empate,0.9328,casas + modelo,1
+2026-12-16,club,401938082,Goles,Más de 2.5,0.7332,modelo,1
+2026-12-16,club,401938082,Goles (línea segura),Más de 1.5,0.8919,modelo,1
+2026-12-16,club,401938082,Ambos anotan,Sí,0.593,modelo,1
+2026-12-16,club,401932163,Ganador,Crystal Palace,0.4357,casas + modelo,1
+2026-12-16,club,401932163,Doble oportunidad,Crystal Palace o Sunderland (no empate),0.7404,casas + modelo,1
+2026-12-16,club,401932163,Goles,Más de 2.5,0.5565,casas + modelo,0
+2026-12-16,club,401932163,Goles (línea segura),Más de 1.5,0.8001,modelo,0
+2026-12-16,club,401932163,Ambos anotan,Sí,0.5967,modelo,0
+2026-12-16,club,401938067,Ganador,Osasuna,0.6698,casas + modelo,0
+2026-12-16,club,401938067,Doble oportunidad,Osasuna o empate,0.8687,casas + modelo,0
+2026-12-16,club,401938067,Goles,Más de 2.5,0.5005,casas + modelo,1
+2026-12-16,club,401938067,Goles (línea segura),Más de 1.5,0.8492,modelo,1
+2026-12-16,club,401938067,Ambos anotan,Sí,0.5567,modelo,1
+2026-12-16,club,401932187,Ganador,Liverpool,0.5172,casas + modelo,1
+2026-12-16,club,401932187,Doble oportunidad,Liverpool o AFC Bournemouth (no empate),0.769,casas + modelo,1
+2026-12-16,club,401932187,Goles,Más de 2.5,0.5449,casas + modelo,1
+2026-12-16,club,401932187,Goles (línea segura),Más de 1.5,0.8118,modelo,1
+2026-12-16,club,401932187,Ambos anotan,Sí,0.6672,modelo,1
+2026-12-16,club,401912251,Ganador,Napoli,0.5901,casas + modelo,0
+2026-12-16,club,401912251,Doble oportunidad,Napoli o empate,0.8014,casas + modelo,1
+2026-12-16,club,401938069,Ganador,Valencia,0.6653,casas + modelo,1
+2026-12-16,club,401938069,Doble oportunidad,Valencia o empate,0.864,casas + modelo,1
+2026-12-16,club,401938069,Goles,Menos de 2.5,0.504,casas + modelo,0
+2026-12-16,club,401938069,Goles (línea segura),Más de 1.5,0.8604,modelo,1
+2026-12-16,club,401938069,Ambos anotan,Sí,0.5254,modelo,1
+2026-12-16,club,401938084,Ganador,Deportivo,0.6155,casas + modelo,1
+2026-12-16,club,401938084,Doble oportunidad,Deportivo o empate,0.8303,casas + modelo,1
+2026-12-16,club,401938084,Goles,Más de 2.5,0.5121,casas + modelo,1
+2026-12-16,club,401938084,Goles (línea segura),Más de 1.5,0.895,modelo,1
+2026-12-16,club,401938084,Ambos anotan,Sí,0.6038,modelo,1
+2026-12-16,club,401938081,Ganador,Atlético Madrid,0.9368,casas + modelo,1
+2026-12-16,club,401938081,Doble oportunidad,Atlético Madrid o empate,0.9815,casas + modelo,1
+2026-12-16,club,401938081,Goles,Más de 2.5,0.7055,modelo,1
+2026-12-16,club,401938081,Goles (línea segura),Más de 1.5,0.9037,modelo,1
+2026-12-16,club,401938081,Ambos anotan,No,0.5655,modelo,1
