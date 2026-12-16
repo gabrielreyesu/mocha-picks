@@ -5648,3 +5648,11 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-15,club,401938080,Goles,Más de 2.5,0.9171,modelo,1
 2026-12-15,club,401938080,Goles (línea segura),Más de 1.5,0.9762,modelo,1
 2026-12-15,club,401938080,Ambos anotan,No,0.5425,modelo,1
+2026-12-15,nba,401910115,Ganador,San Antonio Spurs,0.6443,Kalshi + casas + modelo,1
+2026-12-15,nba,401910115,Hándicap,San Antonio Spurs gana por más de 4.5,0.5,casas,0
+2026-12-15,nba,401910115,Total de puntos,Más de 225.5,0.5,casas,1
+2026-12-15,nba,401910115,Puntos (línea segura),Más de 211.5,0.7829,casas,1
+2026-12-15,nba,401910116,Ganador,Denver Nuggets,0.5498,Kalshi + casas + modelo,1
+2026-12-15,nba,401910116,Hándicap,Denver Nuggets gana por más de 1.5,0.5,casas,1
+2026-12-15,nba,401910116,Total de puntos,Menos de 232.5,0.5223,casas,1
+2026-12-15,nba,401910116,Puntos (línea segura),Más de 218.5,0.7662,casas,1
