@@ -5612,3 +5612,39 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-14,nba,401910114,Hándicap,Los Angeles Lakers gana por más de 6.5,0.5,casas,1
 2026-12-14,nba,401910114,Total de puntos,Menos de 229.5,0.5223,casas,1
 2026-12-14,nba,401910114,Puntos (línea segura),Más de 215.5,0.7662,casas,0
+2026-12-15,liga,401900851,Ganador,Al Qadsiah,0.7858,casas + modelo,1
+2026-12-15,liga,401900851,Doble oportunidad,Al Qadsiah o empate,0.9136,casas + modelo,1
+2026-12-15,liga,401900851,Goles,Más de 2.5,0.5999,modelo,1
+2026-12-15,liga,401900851,Goles (línea segura),Más de 1.5,0.8379,modelo,1
+2026-12-15,liga,401900851,Ambos anotan,Sí,0.5327,modelo,1
+2026-12-15,liga,401900854,Ganador,Al Ahli,0.7542,casas + modelo,1
+2026-12-15,liga,401900854,Doble oportunidad,Al Ahli o empate,0.9008,casas + modelo,1
+2026-12-15,liga,401900854,Goles,Más de 2.5,0.6691,modelo,1
+2026-12-15,liga,401900854,Goles (línea segura),Más de 1.5,0.8506,modelo,1
+2026-12-15,liga,401900854,Ambos anotan,Sí,0.5943,modelo,1
+2026-12-15,club,401938071,Ganador,Real Betis,0.803,casas + modelo,1
+2026-12-15,club,401938071,Doble oportunidad,Real Betis o empate,0.9316,casas + modelo,1
+2026-12-15,club,401938071,Goles,Más de 2.5,0.718,modelo,1
+2026-12-15,club,401938071,Goles (línea segura),Más de 1.5,0.8964,modelo,1
+2026-12-15,club,401938071,Ambos anotan,Sí,0.5125,modelo,0
+2026-12-15,club,401938086,Ganador,Málaga,0.5239,casas + modelo,0
+2026-12-15,club,401938086,Doble oportunidad,CE Europa o Málaga (no empate),0.7629,casas + modelo,1
+2026-12-15,club,401938086,Goles,Más de 2.5,0.5313,casas + modelo,0
+2026-12-15,club,401938086,Goles (línea segura),Más de 1.5,0.8796,modelo,0
+2026-12-15,club,401938086,Ambos anotan,Sí,0.5998,modelo,0
+2026-12-15,club,401912258,Ganador,Bologna,0.613,casas + modelo,0
+2026-12-15,club,401912258,Doble oportunidad,Bologna o empate,0.8313,casas + modelo,1
+2026-12-15,club,401932185,Ganador,Manchester City,0.8965,casas + modelo,1
+2026-12-15,club,401932185,Doble oportunidad,Manchester City o empate,0.9655,casas + modelo,1
+2026-12-15,club,401932185,Goles,Más de 2.5,0.8005,modelo,1
+2026-12-15,club,401932185,Goles (línea segura),Más de 1.5,0.9047,modelo,1
+2026-12-15,club,401932185,Ambos anotan,Sí,0.5177,modelo,0
+2026-12-15,club,401938072,Ganador,Sevilla,0.7442,casas + modelo,0
+2026-12-15,club,401938072,Doble oportunidad,Sevilla o empate,0.895,casas + modelo,1
+2026-12-15,club,401938087,Ganador,Villarreal,0.7883,casas + modelo,0
+2026-12-15,club,401938087,Doble oportunidad,Villarreal o empate,0.9217,casas + modelo,1
+2026-12-15,club,401938080,Ganador,Barcelona,0.9438,casas + modelo,1
+2026-12-15,club,401938080,Doble oportunidad,Barcelona o empate,0.9821,casas + modelo,1
+2026-12-15,club,401938080,Goles,Más de 2.5,0.9171,modelo,1
+2026-12-15,club,401938080,Goles (línea segura),Más de 1.5,0.9762,modelo,1
+2026-12-15,club,401938080,Ambos anotan,No,0.5425,modelo,1
