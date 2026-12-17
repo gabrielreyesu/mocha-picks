@@ -2408,3 +2408,6 @@ snapshot_utc,event_id,kickoff_utc,home,away,p_base,p_lineup,lineup_gs,abs_gs,out
 2026-12-16T22:47:35.700788+00:00,401910130,2026-12-18T00:00Z,Indiana Pacers,Portland Trail Blazers,0.50412,0.56516,2.141,4.483,Quenton Jackson,Jrue Holiday; Yang Hansen; Damian Lillard,4,1512.0
 2026-12-16T22:47:35.700788+00:00,401910131,2026-12-18T00:00Z,Philadelphia 76ers,Dallas Mavericks,0.52906,0.51858,-0.058,-2.369,Dean Wade; Jaylen Brown,Tobi Lawal; P.J. Washington; Jett Howard,4,1512.0
 2026-12-16T22:47:35.700788+00:00,401910132,2026-12-18T02:00Z,Denver Nuggets,Atlanta Hawks,0.50937,0.63199,2.982,11.639,Spencer Jones,Jalen Johnson,4,1632.0
+2026-12-17T02:52:42.714413+00:00,401910130,2026-12-18T00:00Z,Indiana Pacers,Portland Trail Blazers,0.47188,0.53395,1.787,4.781,Quenton Jackson,Jrue Holiday; Damian Lillard; Yang Hansen,4,1267.0
+2026-12-17T02:52:42.714413+00:00,401910131,2026-12-18T00:00Z,Philadelphia 76ers,Dallas Mavericks,0.52941,0.51895,-0.057,-2.358,Jaylen Brown; Dean Wade,Jett Howard; Tobi Lawal; P.J. Washington,4,1267.0
+2026-12-17T02:52:42.714413+00:00,401910132,2026-12-18T02:00Z,Denver Nuggets,Atlanta Hawks,0.50942,0.63231,2.977,11.625,Spencer Jones,Jalen Johnson,4,1387.0
