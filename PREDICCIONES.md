@@ -1,4 +1,4 @@
-# Mocha Picks — predicciones actualizadas 17 dic 2026 08:08 (hora Chicago)
+# Mocha Picks — predicciones actualizadas 17 dic 2026 10:55 (hora Chicago)
 
 📱 **Versión para el teléfono:** https://gabrielreyesu.github.io/mocha-picks/ (tarjetas, filtros por deporte y día, buscador).
 
@@ -164,21 +164,21 @@
 | jue 17 dic 14:00 | Conference League | Universitatea Craiova vs F.C. København | 36% / 29% / 35% | — / — / — | 41% / 28% / 31% | 74% / 46% / 26% | 52% | 19% / 14% | Sin datos de bajas |
 | jue 17 dic 14:00 | Conference League | FC Nordsjælland vs KuPS Kuopio | 61% / 23% / 16% | — / — / — | 88% / 8% / 4% | 80% / 56% / 35% | 53% | 41% / 5% | Sin datos de bajas |
 | jue 17 dic 14:00 | Conference League | AS Monaco vs Lincoln Red Imps | 81% / 13% / 6% | 94% / 4% / 2% | 91% / 6% / 3% | 88% / 68% / 48% | 46% | 63% / 1% | Sin datos de bajas |
-| jue 17 dic 14:00 | Conference League | Atalanta vs Mjällby AIF | 69% / 19% / 11% | 86% / 10% / 4% | 84% / 10% / 6% | 84% / 59% / 40% | 51% | 53% / 3% | Sin datos de bajas |
+| jue 17 dic 14:00 | Conference League | Atalanta vs Mjällby AIF | 69% / 19% / 11% | 86% / 10% / 4% | 83% / 11% / 6% | 84% / 59% / 40% | 51% | 53% / 3% | Sin datos de bajas |
 | jue 17 dic 14:00 | Conference League | FC Lugano vs Sint-Truidense | 34% / 26% / 40% | — / — / — | 41% / 27% / 33% | 81% / 56% / 36% | 60% | 15% / 22% | Sin datos de bajas |
 | jue 17 dic 14:00 | Conference League | FC Twente vs Kairat Almaty | 70% / 18% / 11% | — / — / — | 82% / 11% / 6% | 83% / 64% / 39% | 54% | 45% / 4% | Sin datos de bajas |
-| jue 17 dic 14:00 | Conference League | Borac Banja Luka vs Riga FC | 40% / 30% / 30% | 50% / 24% / 26% | 50% / 24% / 26% | 72% / 43% / 24% | 49% | 20% / 12% | Sin datos de bajas |
-| jue 17 dic 14:00 | Conference League | Red Star Belgrade vs Trabzonspor | 29% / 28% / 43% | — / — / — | 48% / 25% / 27% | 73% / 49% / 24% | 54% | 13% / 19% | Sin datos de bajas |
+| jue 17 dic 14:00 | Conference League | Borac Banja Luka vs Riga FC | 40% / 30% / 30% | 50% / 24% / 26% | 50% / 24% / 25% | 72% / 43% / 24% | 49% | 20% / 12% | Sin datos de bajas |
+| jue 17 dic 14:00 | Conference League | Red Star Belgrade vs Trabzonspor | 29% / 28% / 43% | — / — / — | 47% / 26% / 27% | 73% / 49% / 24% | 54% | 13% / 19% | Sin datos de bajas |
 | jue 17 dic 14:00 | Conference League | Jablonec vs Iberia 1999 | 47% / 28% / 25% | 74% / 18% / 10% | 72% / 17% / 11% | 71% / 45% / 23% | 50% | 24% / 9% | Sin datos de bajas |
 | jue 17 dic 14:00 | Conference League | Kauno Zalgiris vs SC Freiburg | 14% / 21% / 65% | 4% / 12% / 82% | 6% / 14% / 81% | 82% / 58% / 37% | 52% | 3% / 47% | Sin datos de bajas |
 | jue 17 dic 14:00 | Conference League | Inter D'Escaldes vs AGF | 30% / 28% / 43% | — / — / — | 12% / 18% / 70% | 75% / 49% / 27% | 54% | 11% / 23% | Sin datos de bajas |
-| jue 17 dic 14:00 | Conference League | KAA Gent vs SK Brann | 49% / 26% / 25% | 50% / 24% / 24% | 50% / 25% / 25% | 80% / 53% / 33% | 56% | 31% / 9% | Sin datos de bajas |
-| jue 17 dic 14:00 | Conference League | Pafos vs Heart of Midlothian | 44% / 25% / 31% | 31% / 26% / 44% | 31% / 25% / 44% | 82% / 61% / 37% | 64% | 21% / 16% | Sin datos de bajas |
-| jue 17 dic 14:00 | Conference League | Panathinaikos vs Brighton & Hove Albion | 23% / 26% / 51% | 22% / 26% / 52% | 24% / 25% / 51% | 75% / 52% / 27% | 54% | 10% / 25% | Sin datos de bajas |
-| jue 17 dic 14:00 | Conference League | CSKA Sofia vs FC Thun | 44% / 27% / 29% | 60% / 22% / 18% | 59% / 21% / 20% | 78% / 52% / 31% | 57% | 25% / 11% | Sin datos de bajas |
-| jue 17 dic 14:00 | Conference League | Braga vs Egnatia | 58% / 25% / 17% | 80% / 14% / 6% | 79% / 14% / 7% | 77% / 48% / 29% | 48% | 33% / 6% | Sin datos de bajas |
-| jue 17 dic 14:00 | Conference League | FC Midtjylland vs Hajduk Split | 62% / 23% / 15% | 68% / 20% / 12% | — / — / — | 81% / 53% / 35% | 50% | 44% / 4% | Sin datos de bajas |
-| jue 17 dic 14:00 | Conference League | Ajax Amsterdam vs Getafe | 62% / 22% / 16% | 66% / 18% / 15% | 64% / 20% / 16% | 82% / 57% / 36% | 53% | 39% / 6% | Sin datos de bajas |
+| jue 17 dic 14:00 | Conference League | KAA Gent vs SK Brann | 49% / 26% / 25% | 48% / 26% / 26% | 47% / 26% / 27% | 80% / 53% / 33% | 56% | 31% / 9% | Sin datos de bajas |
+| jue 17 dic 14:00 | Conference League | Pafos vs Heart of Midlothian | 44% / 25% / 31% | 34% / 26% / 40% | 34% / 26% / 40% | 82% / 61% / 37% | 64% | 21% / 16% | Sin datos de bajas |
+| jue 17 dic 14:00 | Conference League | Panathinaikos vs Brighton & Hove Albion | 23% / 26% / 51% | 24% / 26% / 50% | 26% / 25% / 49% | 75% / 52% / 27% | 54% | 10% / 25% | Sin datos de bajas |
+| jue 17 dic 14:00 | Conference League | CSKA Sofia vs FC Thun | 44% / 27% / 29% | 60% / 20% / 20% | 59% / 21% / 20% | 78% / 52% / 31% | 57% | 25% / 11% | Sin datos de bajas |
+| jue 17 dic 14:00 | Conference League | Braga vs Egnatia | 58% / 25% / 17% | 80% / 15% / 6% | 78% / 15% / 8% | 77% / 48% / 29% | 48% | 33% / 6% | Sin datos de bajas |
+| jue 17 dic 14:00 | Conference League | FC Midtjylland vs Hajduk Split | 62% / 23% / 15% | 64% / 20% / 16% | — / — / — | 81% / 53% / 35% | 50% | 44% / 4% | Sin datos de bajas |
+| jue 17 dic 14:00 | Conference League | Ajax Amsterdam vs Getafe | 62% / 22% / 16% | 66% / 20% / 16% | 64% / 20% / 16% | 82% / 57% / 36% | 53% | 39% / 6% | Sin datos de bajas |
 
 ## Fútbol: selecciones (UEFA y CONMEBOL)
 En selecciones, las columnas de goles son poco fiables: en el backtest el "más de 2.5" fue peor que la línea base.
@@ -193,27 +193,17 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 
 | Hora (Chicago) | Competición | Partido | Mercado | Pick | Probabilidad | Confianza | Fuente | Kalshi |
 |---|---|---|---|---|---|---|---|---|
-| jue 17 dic 08:45 | Liga Saudí | Al Riyadh vs Al Ittihad | Ganador | Al Ittihad | 68% | Media | casas + modelo | — |
-| jue 17 dic 08:45 | Liga Saudí | Al Riyadh vs Al Ittihad | Doble oportunidad | Al Ittihad o empate | 86% | Alta | casas + modelo | — |
-| jue 17 dic 08:45 | Liga Saudí | Al Riyadh vs Al Ittihad | Goles | Más de 2.5 | 54% | Baja | modelo | — |
-| jue 17 dic 08:45 | Liga Saudí | Al Riyadh vs Al Ittihad | Goles (línea segura) | Más de 1.5 | 79% | Alta | modelo | — |
-| jue 17 dic 08:45 | Liga Saudí | Al Riyadh vs Al Ittihad | Ambos anotan | Sí | 53% | Baja | modelo | — |
-| jue 17 dic 10:00 | Liga Saudí | Al Hilal vs Abha | Ganador | Al Hilal | 93% | Alta | casas + modelo | — |
-| jue 17 dic 10:00 | Liga Saudí | Al Hilal vs Abha | Doble oportunidad | Al Hilal o empate | 98% | Alta | casas + modelo | — |
-| jue 17 dic 10:00 | Liga Saudí | Al Hilal vs Abha | Goles | Más de 2.5 | 79% | Alta | modelo | — |
-| jue 17 dic 10:00 | Liga Saudí | Al Hilal vs Abha | Goles (línea segura) | Más de 1.5 | 91% | Alta | modelo | — |
-| jue 17 dic 10:00 | Liga Saudí | Al Hilal vs Abha | Ambos anotan | No | 60% | Media | modelo | — |
 | jue 17 dic 12:00 | Copa del Rey | FC Andorra vs Tenerife | Ganador | FC Andorra | 51% | Baja | casas + modelo | — |
 | jue 17 dic 12:00 | Copa del Rey | FC Andorra vs Tenerife | Doble oportunidad | FC Andorra o empate | 76% | Alta | casas + modelo | — |
-| jue 17 dic 12:00 | Copa del Rey | FC Andorra vs Tenerife | Goles | Menos de 2.5 | 56% | Media | casas + modelo | — |
+| jue 17 dic 12:00 | Copa del Rey | FC Andorra vs Tenerife | Goles | Menos de 2.5 | 57% | Media | casas + modelo | — |
 | jue 17 dic 12:00 | Copa del Rey | FC Andorra vs Tenerife | Goles (línea segura) | Más de 1.5 | 81% | Alta | modelo | — |
 | jue 17 dic 12:00 | Copa del Rey | FC Andorra vs Tenerife | Ambos anotan | Sí | 64% | Media | modelo | — |
 | jue 17 dic 12:00 | Copa del Rey | Cádiz vs Sporting Gijón | Ganador | Sporting Gijón | 40% | Baja | casas + modelo | — |
 | jue 17 dic 12:00 | Copa del Rey | Cádiz vs Sporting Gijón | Doble oportunidad | Cádiz o Sporting Gijón (no empate) | 72% | Alta | casas + modelo | — |
-| jue 17 dic 12:00 | Copa del Rey | Cádiz vs Sporting Gijón | Goles | Menos de 2.5 | 56% | Media | casas + modelo | — |
+| jue 17 dic 12:00 | Copa del Rey | Cádiz vs Sporting Gijón | Goles | Menos de 2.5 | 57% | Media | casas + modelo | — |
 | jue 17 dic 12:00 | Copa del Rey | Cádiz vs Sporting Gijón | Goles (línea segura) | Más de 1.5 | 81% | Alta | modelo | — |
 | jue 17 dic 12:00 | Copa del Rey | Cádiz vs Sporting Gijón | Ambos anotan | Sí | 61% | Media | modelo | — |
-| jue 17 dic 14:00 | Conference League | KAA Gent vs SK Brann | Ganador | KAA Gent | 52% | Baja | Kalshi + casas + modelo | 50¢ |
+| jue 17 dic 14:00 | Conference League | KAA Gent vs SK Brann | Ganador | KAA Gent | 50% | Baja | Kalshi + casas + modelo | 48¢ |
 | jue 17 dic 14:00 | Conference League | KAA Gent vs SK Brann | Doble oportunidad | KAA Gent o SK Brann (no empate) | 76% | Alta | Kalshi + casas + modelo | — |
 | jue 17 dic 14:00 | Conference League | KAA Gent vs SK Brann | Goles | Más de 2.5 | 53% | Baja | modelo | — |
 | jue 17 dic 14:00 | Conference League | KAA Gent vs SK Brann | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |
@@ -223,18 +213,18 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | jue 17 dic 14:00 | Conference League | FC Twente vs Kairat Almaty | Goles | Más de 2.5 | 64% | Media | modelo | — |
 | jue 17 dic 14:00 | Conference League | FC Twente vs Kairat Almaty | Goles (línea segura) | Más de 1.5 | 83% | Alta | modelo | — |
 | jue 17 dic 14:00 | Conference League | FC Twente vs Kairat Almaty | Ambos anotan | Sí | 54% | Baja | modelo | — |
-| jue 17 dic 14:00 | Conference League | Ajax Amsterdam vs Getafe | Ganador | Ajax Amsterdam | 70% | Media | Kalshi + casas + modelo | 66¢ |
-| jue 17 dic 14:00 | Conference League | Ajax Amsterdam vs Getafe | Doble oportunidad | Ajax Amsterdam o empate | 87% | Alta | Kalshi + casas + modelo | — |
+| jue 17 dic 14:00 | Conference League | Ajax Amsterdam vs Getafe | Ganador | Ajax Amsterdam | 69% | Media | Kalshi + casas + modelo | 66¢ |
+| jue 17 dic 14:00 | Conference League | Ajax Amsterdam vs Getafe | Doble oportunidad | Ajax Amsterdam o empate | 86% | Alta | Kalshi + casas + modelo | — |
 | jue 17 dic 14:00 | Conference League | Ajax Amsterdam vs Getafe | Goles | Más de 2.5 | 57% | Media | modelo | — |
 | jue 17 dic 14:00 | Conference League | Ajax Amsterdam vs Getafe | Goles (línea segura) | Más de 1.5 | 82% | Alta | modelo | — |
 | jue 17 dic 14:00 | Conference League | Ajax Amsterdam vs Getafe | Ambos anotan | Sí | 53% | Baja | modelo | — |
-| jue 17 dic 14:00 | Copa del Rey | Granada vs Athletic Club | Ganador | Athletic Club | 65% | Media | casas + modelo | — |
+| jue 17 dic 14:00 | Copa del Rey | Granada vs Athletic Club | Ganador | Athletic Club | 66% | Media | casas + modelo | — |
 | jue 17 dic 14:00 | Copa del Rey | Granada vs Athletic Club | Doble oportunidad | Athletic Club o empate | 86% | Alta | casas + modelo | — |
 | jue 17 dic 14:00 | Copa del Rey | Granada vs Athletic Club | Goles | Más de 2.5 | 51% | Baja | casas + modelo | — |
 | jue 17 dic 14:00 | Copa del Rey | Granada vs Athletic Club | Goles (línea segura) | Más de 1.5 | 82% | Alta | modelo | — |
 | jue 17 dic 14:00 | Copa del Rey | Granada vs Athletic Club | Ambos anotan | Sí | 62% | Media | modelo | — |
-| jue 17 dic 14:00 | Conference League | FC Midtjylland vs Hajduk Split | Ganador | FC Midtjylland | 71% | Alta | Kalshi + modelo | 68¢ |
-| jue 17 dic 14:00 | Conference League | FC Midtjylland vs Hajduk Split | Doble oportunidad | FC Midtjylland o empate | 89% | Alta | Kalshi + modelo | — |
+| jue 17 dic 14:00 | Conference League | FC Midtjylland vs Hajduk Split | Ganador | FC Midtjylland | 67% | Media | Kalshi + modelo | 64¢ |
+| jue 17 dic 14:00 | Conference League | FC Midtjylland vs Hajduk Split | Doble oportunidad | FC Midtjylland o empate | 86% | Alta | Kalshi + modelo | — |
 | jue 17 dic 14:00 | Conference League | FC Midtjylland vs Hajduk Split | Goles | Más de 2.5 | 53% | Baja | modelo | — |
 | jue 17 dic 14:00 | Conference League | FC Midtjylland vs Hajduk Split | Goles (línea segura) | Más de 1.5 | 81% | Alta | modelo | — |
 | jue 17 dic 14:00 | Conference League | FC Midtjylland vs Hajduk Split | Ambos anotan | Sí | 50% | Baja | modelo | — |
@@ -244,12 +234,12 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | jue 17 dic 14:00 | Conference League | FC Nordsjælland vs KuPS Kuopio | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |
 | jue 17 dic 14:00 | Conference League | FC Nordsjælland vs KuPS Kuopio | Ambos anotan | Sí | 53% | Baja | modelo | — |
 | jue 17 dic 14:00 | Conference League | AS Monaco vs Lincoln Red Imps | Ganador | AS Monaco | 95% | Alta | Kalshi + casas + modelo | 94¢ |
-| jue 17 dic 14:00 | Conference League | AS Monaco vs Lincoln Red Imps | Doble oportunidad | AS Monaco o empate | 99% | Alta | Kalshi + casas + modelo | — |
+| jue 17 dic 14:00 | Conference League | AS Monaco vs Lincoln Red Imps | Doble oportunidad | AS Monaco o empate | 98% | Alta | Kalshi + casas + modelo | — |
 | jue 17 dic 14:00 | Conference League | AS Monaco vs Lincoln Red Imps | Goles | Más de 2.5 | 68% | Media | modelo | — |
 | jue 17 dic 14:00 | Conference League | AS Monaco vs Lincoln Red Imps | Goles (línea segura) | Más de 1.5 | 88% | Alta | modelo | — |
 | jue 17 dic 14:00 | Conference League | AS Monaco vs Lincoln Red Imps | Ambos anotan | No | 54% | Baja | modelo | — |
 | jue 17 dic 14:00 | Conference League | Atalanta vs Mjällby AIF | Ganador | Atalanta | 89% | Alta | Kalshi + casas + modelo | 86¢ |
-| jue 17 dic 14:00 | Conference League | Atalanta vs Mjällby AIF | Doble oportunidad | Atalanta o empate | 97% | Alta | Kalshi + casas + modelo | — |
+| jue 17 dic 14:00 | Conference League | Atalanta vs Mjällby AIF | Doble oportunidad | Atalanta o empate | 96% | Alta | Kalshi + casas + modelo | — |
 | jue 17 dic 14:00 | Conference League | Atalanta vs Mjällby AIF | Goles | Más de 2.5 | 59% | Media | modelo | — |
 | jue 17 dic 14:00 | Conference League | Atalanta vs Mjällby AIF | Goles (línea segura) | Más de 1.5 | 84% | Alta | modelo | — |
 | jue 17 dic 14:00 | Conference League | Atalanta vs Mjällby AIF | Ambos anotan | Sí | 51% | Baja | modelo | — |
@@ -268,7 +258,7 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | jue 17 dic 14:00 | Conference League | Universitatea Craiova vs F.C. København | Goles | Más de 2.5 | 51% | Baja | casas + modelo | — |
 | jue 17 dic 14:00 | Conference League | Universitatea Craiova vs F.C. København | Goles (línea segura) | Más de 1.5 | 74% | Alta | modelo | — |
 | jue 17 dic 14:00 | Conference League | Universitatea Craiova vs F.C. København | Ambos anotan | Sí | 52% | Baja | modelo | — |
-| jue 17 dic 14:00 | Copa del Rey | Real Ávila vs Real Madrid | Ganador | Real Madrid | 98% | Alta | casas + modelo | — |
+| jue 17 dic 14:00 | Copa del Rey | Real Ávila vs Real Madrid | Ganador | Real Madrid | 97% | Alta | casas + modelo | — |
 | jue 17 dic 14:00 | Copa del Rey | Real Ávila vs Real Madrid | Doble oportunidad | Real Madrid o empate | 99% | Alta | casas + modelo | — |
 | jue 17 dic 14:00 | Copa del Rey | Real Ávila vs Real Madrid | Goles | Más de 2.5 | 87% | Alta | modelo | — |
 | jue 17 dic 14:00 | Copa del Rey | Real Ávila vs Real Madrid | Goles (línea segura) | Más de 1.5 | 96% | Alta | modelo | — |
@@ -278,29 +268,29 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | jue 17 dic 14:00 | Conference League | Jablonec vs Iberia 1999 | Goles | Más de 2.5 | 61% | Media | casas + modelo | — |
 | jue 17 dic 14:00 | Conference League | Jablonec vs Iberia 1999 | Goles (línea segura) | Más de 1.5 | 71% | Alta | modelo | — |
 | jue 17 dic 14:00 | Conference League | Jablonec vs Iberia 1999 | Ambos anotan | No | 50% | Baja | modelo | — |
-| jue 17 dic 14:00 | Conference League | Braga vs Egnatia | Ganador | Braga | 83% | Alta | Kalshi + casas + modelo | 80¢ |
-| jue 17 dic 14:00 | Conference League | Braga vs Egnatia | Doble oportunidad | Braga o empate | 95% | Alta | Kalshi + casas + modelo | — |
+| jue 17 dic 14:00 | Conference League | Braga vs Egnatia | Ganador | Braga | 81% | Alta | Kalshi + casas + modelo | 80¢ |
+| jue 17 dic 14:00 | Conference League | Braga vs Egnatia | Doble oportunidad | Braga o empate | 94% | Alta | Kalshi + casas + modelo | — |
 | jue 17 dic 14:00 | Conference League | Braga vs Egnatia | Goles | Menos de 2.5 | 52% | Baja | modelo | — |
 | jue 17 dic 14:00 | Conference League | Braga vs Egnatia | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
 | jue 17 dic 14:00 | Conference League | Braga vs Egnatia | Ambos anotan | No | 52% | Baja | modelo | — |
-| jue 17 dic 14:00 | Conference League | Panathinaikos vs Brighton & Hove Albion | Ganador | Brighton & Hove Albion | 57% | Media | Kalshi + casas + modelo | 52¢ |
-| jue 17 dic 14:00 | Conference League | Panathinaikos vs Brighton & Hove Albion | Doble oportunidad | Brighton & Hove Albion o empate | 80% | Alta | Kalshi + casas + modelo | — |
-| jue 17 dic 14:00 | Conference League | Panathinaikos vs Brighton & Hove Albion | Goles | Más de 2.5 | 58% | Media | casas + modelo | — |
+| jue 17 dic 14:00 | Conference League | Panathinaikos vs Brighton & Hove Albion | Ganador | Brighton & Hove Albion | 55% | Baja | Kalshi + casas + modelo | 50¢ |
+| jue 17 dic 14:00 | Conference League | Panathinaikos vs Brighton & Hove Albion | Doble oportunidad | Brighton & Hove Albion o empate | 78% | Alta | Kalshi + casas + modelo | — |
+| jue 17 dic 14:00 | Conference League | Panathinaikos vs Brighton & Hove Albion | Goles | Más de 2.5 | 59% | Media | casas + modelo | — |
 | jue 17 dic 14:00 | Conference League | Panathinaikos vs Brighton & Hove Albion | Goles (línea segura) | Más de 1.5 | 75% | Alta | modelo | — |
 | jue 17 dic 14:00 | Conference League | Panathinaikos vs Brighton & Hove Albion | Ambos anotan | Sí | 54% | Baja | modelo | — |
-| jue 17 dic 14:00 | Conference League | Red Star Belgrade vs Trabzonspor | Ganador | Red Star Belgrade | 45% | Baja | casas + modelo | — |
-| jue 17 dic 14:00 | Conference League | Red Star Belgrade vs Trabzonspor | Doble oportunidad | Red Star Belgrade o Trabzonspor (no empate) | 75% | Alta | casas + modelo | — |
+| jue 17 dic 14:00 | Conference League | Red Star Belgrade vs Trabzonspor | Ganador | Red Star Belgrade | 44% | Baja | casas + modelo | — |
+| jue 17 dic 14:00 | Conference League | Red Star Belgrade vs Trabzonspor | Doble oportunidad | Red Star Belgrade o Trabzonspor (no empate) | 74% | Alta | casas + modelo | — |
 | jue 17 dic 14:00 | Conference League | Red Star Belgrade vs Trabzonspor | Goles | Más de 2.5 | 62% | Media | casas + modelo | — |
 | jue 17 dic 14:00 | Conference League | Red Star Belgrade vs Trabzonspor | Goles (línea segura) | Más de 1.5 | 72% | Alta | modelo | — |
 | jue 17 dic 14:00 | Conference League | Red Star Belgrade vs Trabzonspor | Ambos anotan | Sí | 54% | Baja | modelo | — |
-| jue 17 dic 14:00 | Conference League | Pafos vs Heart of Midlothian | Ganador | Heart of Midlothian | 46% | Baja | Kalshi + casas + modelo | 44¢ |
+| jue 17 dic 14:00 | Conference League | Pafos vs Heart of Midlothian | Ganador | Heart of Midlothian | 42% | Baja | Kalshi + casas + modelo | 40¢ |
 | jue 17 dic 14:00 | Conference League | Pafos vs Heart of Midlothian | Doble oportunidad | Pafos o Heart of Midlothian (no empate) | 76% | Alta | Kalshi + casas + modelo | — |
 | jue 17 dic 14:00 | Conference League | Pafos vs Heart of Midlothian | Goles | Más de 2.5 | 61% | Media | modelo | — |
 | jue 17 dic 14:00 | Conference League | Pafos vs Heart of Midlothian | Goles (línea segura) | Más de 1.5 | 82% | Alta | modelo | — |
 | jue 17 dic 14:00 | Conference League | Pafos vs Heart of Midlothian | Ambos anotan | Sí | 64% | Media | modelo | — |
 | jue 17 dic 14:00 | Conference League | Kauno Zalgiris vs SC Freiburg | Ganador | SC Freiburg | 87% | Alta | Kalshi + casas + modelo | 82¢ |
 | jue 17 dic 14:00 | Conference League | Kauno Zalgiris vs SC Freiburg | Doble oportunidad | SC Freiburg o empate | 97% | Alta | Kalshi + casas + modelo | — |
-| jue 17 dic 14:00 | Conference League | Kauno Zalgiris vs SC Freiburg | Goles | Más de 2.5 | 55% | Baja | casas + modelo | — |
+| jue 17 dic 14:00 | Conference League | Kauno Zalgiris vs SC Freiburg | Goles | Más de 2.5 | 57% | Media | casas + modelo | — |
 | jue 17 dic 14:00 | Conference League | Kauno Zalgiris vs SC Freiburg | Goles (línea segura) | Más de 1.5 | 82% | Alta | modelo | — |
 | jue 17 dic 14:00 | Conference League | Kauno Zalgiris vs SC Freiburg | Ambos anotan | Sí | 52% | Baja | modelo | — |
 | jue 17 dic 14:00 | Conference League | Inter D'Escaldes vs AGF | Ganador | AGF | 74% | Alta | casas + modelo | — |
@@ -308,13 +298,13 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | jue 17 dic 14:00 | Conference League | Inter D'Escaldes vs AGF | Goles | Menos de 2.5 | 51% | Baja | modelo | — |
 | jue 17 dic 14:00 | Conference League | Inter D'Escaldes vs AGF | Goles (línea segura) | Más de 1.5 | 75% | Alta | modelo | — |
 | jue 17 dic 14:00 | Conference League | Inter D'Escaldes vs AGF | Ambos anotan | Sí | 54% | Baja | modelo | — |
-| jue 17 dic 14:00 | Copa de la Liga (Inglaterra) | Fleetwood Town vs Everton | Ganador | Everton | 83% | Alta | casas + modelo | — |
-| jue 17 dic 14:00 | Copa de la Liga (Inglaterra) | Fleetwood Town vs Everton | Doble oportunidad | Everton o empate | 95% | Alta | casas + modelo | — |
+| jue 17 dic 14:00 | Copa de la Liga (Inglaterra) | Fleetwood Town vs Everton | Ganador | Everton | 82% | Alta | casas + modelo | — |
+| jue 17 dic 14:00 | Copa de la Liga (Inglaterra) | Fleetwood Town vs Everton | Doble oportunidad | Everton o empate | 94% | Alta | casas + modelo | — |
 | jue 17 dic 14:00 | Copa de la Liga (Inglaterra) | Fleetwood Town vs Everton | Goles | Más de 2.5 | 55% | Media | casas + modelo | — |
 | jue 17 dic 14:00 | Copa de la Liga (Inglaterra) | Fleetwood Town vs Everton | Goles (línea segura) | Más de 1.5 | 87% | Alta | modelo | — |
 | jue 17 dic 14:00 | Copa de la Liga (Inglaterra) | Fleetwood Town vs Everton | Ambos anotan | No | 53% | Baja | modelo | — |
 | jue 17 dic 14:00 | Conference League | CSKA Sofia vs FC Thun | Ganador | CSKA Sofia | 61% | Media | Kalshi + casas + modelo | 60¢ |
-| jue 17 dic 14:00 | Conference League | CSKA Sofia vs FC Thun | Doble oportunidad | CSKA Sofia o empate | 82% | Alta | Kalshi + casas + modelo | — |
+| jue 17 dic 14:00 | Conference League | CSKA Sofia vs FC Thun | Doble oportunidad | CSKA Sofia o empate | 81% | Alta | Kalshi + casas + modelo | — |
 | jue 17 dic 14:00 | Conference League | CSKA Sofia vs FC Thun | Goles | Más de 2.5 | 52% | Baja | modelo | — |
 | jue 17 dic 14:00 | Conference League | CSKA Sofia vs FC Thun | Goles (línea segura) | Más de 1.5 | 78% | Alta | modelo | — |
 | jue 17 dic 14:00 | Conference League | CSKA Sofia vs FC Thun | Ambos anotan | Sí | 57% | Media | modelo | — |
@@ -337,7 +327,7 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | vie 18 dic 07:00 | Liga Saudí | Al Khaleej vs Al Diriyah | Goles | Más de 2.5 | 60% | Media | casas + modelo | — |
 | vie 18 dic 07:00 | Liga Saudí | Al Khaleej vs Al Diriyah | Goles (línea segura) | Más de 1.5 | 76% | Alta | modelo | — |
 | vie 18 dic 07:00 | Liga Saudí | Al Khaleej vs Al Diriyah | Ambos anotan | Sí | 55% | Baja | modelo | — |
-| vie 18 dic 08:45 | Liga Saudí | Al Taawoun vs Al Faisaly | Ganador | Al Taawoun | 46% | Baja | casas + modelo | — |
+| vie 18 dic 08:45 | Liga Saudí | Al Taawoun vs Al Faisaly | Ganador | Al Taawoun | 47% | Baja | casas + modelo | — |
 | vie 18 dic 08:45 | Liga Saudí | Al Taawoun vs Al Faisaly | Doble oportunidad | Al Taawoun o Al Faisaly (no empate) | 74% | Alta | casas + modelo | — |
 | vie 18 dic 08:45 | Liga Saudí | Al Taawoun vs Al Faisaly | Goles | Más de 2.5 | 53% | Baja | casas + modelo | — |
 | vie 18 dic 08:45 | Liga Saudí | Al Taawoun vs Al Faisaly | Goles (línea segura) | Más de 1.5 | 74% | Alta | modelo | — |
@@ -388,7 +378,7 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | vie 18 dic 13:00 | Eredivisie | Telstar vs Willem II | Goles (línea segura) | Más de 1.5 | 79% | Alta | modelo | — |
 | vie 18 dic 13:00 | Eredivisie | Telstar vs Willem II | Ambos anotan | Sí | 59% | Media | modelo | — |
 | vie 18 dic 13:30 | Bundesliga | Bayern Munich vs Werder Bremen | Ganador | Bayern Munich | 76% | Alta | Kalshi + casas + modelo | 70¢ |
-| vie 18 dic 13:30 | Bundesliga | Bayern Munich vs Werder Bremen | Doble oportunidad | Bayern Munich o empate | 90% | Alta | Kalshi + casas + modelo | — |
+| vie 18 dic 13:30 | Bundesliga | Bayern Munich vs Werder Bremen | Doble oportunidad | Bayern Munich o empate | 89% | Alta | Kalshi + casas + modelo | — |
 | vie 18 dic 13:30 | Bundesliga | Bayern Munich vs Werder Bremen | Goles | Más de 2.5 | 73% | Alta | modelo | — |
 | vie 18 dic 13:30 | Bundesliga | Bayern Munich vs Werder Bremen | Goles (línea segura) | Más de 1.5 | 89% | Alta | modelo | — |
 | vie 18 dic 13:30 | Bundesliga | Bayern Munich vs Werder Bremen | Ambos anotan | Sí | 56% | Media | modelo | — |
@@ -397,7 +387,7 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | vie 18 dic 13:30 | Serie B | Hellas Verona vs Cremonese | Goles | Más de 2.5 | 52% | Baja | casas + modelo | — |
 | vie 18 dic 13:30 | Serie B | Hellas Verona vs Cremonese | Goles (línea segura) | Más de 1.5 | 73% | Alta | modelo | — |
 | vie 18 dic 13:30 | Serie B | Hellas Verona vs Cremonese | Ambos anotan | Sí | 53% | Baja | modelo | — |
-| vie 18 dic 13:45 | Serie A | Lecce vs Inter | Ganador | Inter | 82% | Alta | Kalshi + casas + modelo | 76¢ |
+| vie 18 dic 13:45 | Serie A | Lecce vs Inter | Ganador | Inter | 81% | Alta | Kalshi + casas + modelo | 76¢ |
 | vie 18 dic 13:45 | Serie A | Lecce vs Inter | Doble oportunidad | Inter o empate | 93% | Alta | Kalshi + casas + modelo | — |
 | vie 18 dic 13:45 | Serie A | Lecce vs Inter | Goles | Más de 2.5 | 53% | Baja | modelo | — |
 | vie 18 dic 13:45 | Serie A | Lecce vs Inter | Goles (línea segura) | Más de 1.5 | 76% | Alta | modelo | — |

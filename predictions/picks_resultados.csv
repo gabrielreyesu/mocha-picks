@@ -5773,3 +5773,8 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-16,nba,401910129,Hándicap,Minnesota Timberwolves gana por más de 3.5,0.5,casas,0
 2026-12-16,nba,401910129,Total de puntos,Más de 223.5,0.5,casas,1
 2026-12-16,nba,401910129,Puntos (línea segura),Más de 209.5,0.7829,casas,1
+2026-12-17,liga,401900848,Ganador,Al Ittihad,0.6804,casas + modelo,1
+2026-12-17,liga,401900848,Doble oportunidad,Al Ittihad o empate,0.8564,casas + modelo,1
+2026-12-17,liga,401900848,Goles,Más de 2.5,0.5389,modelo,0
+2026-12-17,liga,401900848,Goles (línea segura),Más de 1.5,0.7901,modelo,1
+2026-12-17,liga,401900848,Ambos anotan,Sí,0.5324,modelo,0
