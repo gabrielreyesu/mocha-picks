@@ -5764,3 +5764,12 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-16,nba,401910124,Hándicap,Chicago Bulls gana por más de 1.5,0.5,casas,1
 2026-12-16,nba,401910124,Total de puntos,Más de 236.5,0.5,casas,0
 2026-12-16,nba,401910124,Puntos (línea segura),Más de 222.5,0.7829,casas,1
+2026-12-16,nba,401910128,Ganador,Houston Rockets,0.88,Kalshi + casas + modelo,1
+2026-12-16,nba,401910128,Hándicap,Houston Rockets gana por más de 15.5,0.5,casas,0
+2026-12-16,nba,401910128,Hándicap seguro,Houston Rockets gana por más de 6.5,0.7491,casas,1
+2026-12-16,nba,401910128,Total de puntos,Menos de 230.5,0.5223,casas,0
+2026-12-16,nba,401910128,Puntos (línea segura),Más de 216.5,0.7662,casas,1
+2026-12-16,nba,401910129,Ganador,Minnesota Timberwolves,0.5753,Kalshi + casas + modelo,0
+2026-12-16,nba,401910129,Hándicap,Minnesota Timberwolves gana por más de 3.5,0.5,casas,0
+2026-12-16,nba,401910129,Total de puntos,Más de 223.5,0.5,casas,1
+2026-12-16,nba,401910129,Puntos (línea segura),Más de 209.5,0.7829,casas,1
