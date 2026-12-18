@@ -1,18 +1,24 @@
 {
   "status": "SHADOW_ONLY_PRODUCTION_UNCHANGED",
-  "updated_utc": "2026-12-17T16:54:13.486702+00:00",
+  "updated_utc": "2026-12-18T16:29:20.541604+00:00",
   "regla": "Proponer al dueño solo con n >= 200, IC95% inferior de la mejora > 0 y ECE sin empeorar más de 0,005; descartar con n >= 200 e IC95% superior < +0,002; si no, seguir registrando.",
   "pruebas": {
     "viaje": {
       "nuevas_filas": 0,
       "resultado": {
-        "n": 36,
-        "logloss_base": 0.94449,
-        "logloss_variante": 0.95086,
-        "acierto_base": 0.6389,
-        "acierto_variante": 0.5833,
-        "ece_base": 0.214,
-        "ece_variante": 0.2128
+        "n": 54,
+        "logloss_base": 0.92921,
+        "logloss_variante": 0.9329,
+        "acierto_base": 0.5926,
+        "acierto_variante": 0.5556,
+        "ece_base": 0.1726,
+        "ece_variante": 0.16,
+        "mejora_logloss": {
+          "mejora": -0.0037,
+          "ic95_inf": -0.00637,
+          "ic95_sup": 0.00165,
+          "excluye_0": false
+        }
       }
     },
     "altitud": {
