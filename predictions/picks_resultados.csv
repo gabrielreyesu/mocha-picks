@@ -5949,3 +5949,68 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-18,liga,401885015,Goles,Más de 2.5,0.6112,casas + modelo,1
 2026-12-18,liga,401885015,Goles (línea segura),Más de 1.5,0.7756,modelo,1
 2026-12-18,liga,401885015,Ambos anotan,Sí,0.5431,modelo,1
+2026-12-18,liga,401885012,Ganador,Holstein Kiel,0.575,casas + modelo,0
+2026-12-18,liga,401885012,Doble oportunidad,Holstein Kiel o empate,0.7937,casas + modelo,0
+2026-12-18,liga,401885012,Goles,Más de 2.5,0.513,modelo,0
+2026-12-18,liga,401885012,Goles (línea segura),Más de 1.5,0.7539,modelo,0
+2026-12-18,liga,401885012,Ambos anotan,Sí,0.5636,modelo,0
+2026-12-18,liga,401875503,Ganador,Telstar,0.5589,casas + modelo,1
+2026-12-18,liga,401875503,Doble oportunidad,Telstar o empate,0.7933,casas + modelo,1
+2026-12-18,liga,401875503,Goles,Más de 2.5,0.5559,casas + modelo,0
+2026-12-18,liga,401875503,Goles (línea segura),Más de 1.5,0.7917,modelo,1
+2026-12-18,liga,401875503,Ambos anotan,Sí,0.5902,modelo,0
+2026-12-18,liga,565894,Ganador,Bayern Munich,0.8078,Kalshi + casas + modelo,1
+2026-12-18,liga,565894,Doble oportunidad,Bayern Munich o empate,0.9211,Kalshi + casas + modelo,1
+2026-12-18,liga,565894,Goles,Más de 2.5,0.7315,modelo,0
+2026-12-18,liga,565894,Goles (línea segura),Más de 1.5,0.8949,modelo,1
+2026-12-18,liga,565894,Ambos anotan,Sí,0.563,modelo,0
+2026-12-18,liga,401899484,Ganador,Hellas Verona,0.486,casas + modelo,0
+2026-12-18,liga,401899484,Doble oportunidad,Hellas Verona o empate,0.7546,casas + modelo,1
+2026-12-18,liga,401899484,Goles,Más de 2.5,0.5318,casas + modelo,1
+2026-12-18,liga,401899484,Goles (línea segura),Más de 1.5,0.7303,modelo,1
+2026-12-18,liga,401899484,Ambos anotan,Sí,0.5301,modelo,1
+2026-12-18,liga,558486,Ganador,Inter,0.8236,Kalshi + casas + modelo,1
+2026-12-18,liga,558486,Doble oportunidad,Inter o empate,0.9451,Kalshi + casas + modelo,1
+2026-12-18,liga,558486,Goles,Más de 2.5,0.5344,modelo,1
+2026-12-18,liga,558486,Goles (línea segura),Más de 1.5,0.7601,modelo,1
+2026-12-18,liga,558486,Ambos anotan,Sí,0.503,modelo,1
+2026-12-18,club,401937569,Ganador,Angers,0.5514,casas + modelo,0
+2026-12-18,club,401937569,Doble oportunidad,Angers o empate,0.7971,casas + modelo,0
+2026-12-18,club,401937569,Goles,Menos de 2.5,0.5153,casas + modelo,0
+2026-12-18,club,401937569,Goles (línea segura),Más de 1.5,0.7934,modelo,1
+2026-12-18,club,401937569,Ambos anotan,Sí,0.5837,modelo,0
+2026-12-18,liga,401878914,Ganador,OH Leuven,0.3742,casas + modelo,0
+2026-12-18,liga,401878914,Doble oportunidad,Antwerp o OH Leuven (no empate),0.7425,casas + modelo,1
+2026-12-18,liga,401878914,Goles,Más de 2.5,0.5659,casas + modelo,0
+2026-12-18,liga,401878914,Goles (línea segura),Más de 1.5,0.7769,modelo,0
+2026-12-18,liga,401878914,Ambos anotan,Sí,0.5667,modelo,0
+2026-12-18,club,401937593,Ganador,Nantes,0.4271,casas + modelo,0
+2026-12-18,club,401937593,Doble oportunidad,Versailles 78 o Nantes (no empate),0.7231,casas + modelo,1
+2026-12-18,club,401937593,Goles,Menos de 2.5,0.5275,casas + modelo,0
+2026-12-18,club,401937593,Goles (línea segura),Más de 1.5,0.808,modelo,1
+2026-12-18,club,401937593,Ambos anotan,Sí,0.5928,modelo,0
+2026-12-18,club,401937579,Ganador,Lorient,0.9089,casas + modelo,1
+2026-12-18,club,401937579,Doble oportunidad,Lorient o empate,0.9743,casas + modelo,1
+2026-12-18,club,401937579,Goles,Más de 2.5,0.5829,modelo,1
+2026-12-18,club,401937579,Goles (línea segura),Más de 1.5,0.8323,modelo,1
+2026-12-18,club,401937579,Ambos anotan,Sí,0.5354,modelo,1
+2026-12-18,club,401937581,Ganador,Strasbourg,0.9421,casas + modelo,1
+2026-12-18,club,401937581,Doble oportunidad,Strasbourg o empate,0.984,casas + modelo,1
+2026-12-18,club,401937581,Goles,Más de 2.5,0.7003,modelo,1
+2026-12-18,club,401937581,Goles (línea segura),Más de 1.5,0.8673,modelo,1
+2026-12-18,club,401937581,Ambos anotan,Sí,0.6248,modelo,0
+2026-12-18,club,401937571,Ganador,Red Star FC 93,0.4963,casas + modelo,0
+2026-12-18,club,401937571,Doble oportunidad,Red Star FC 93 o empate,0.7553,casas + modelo,0
+2026-12-18,club,401937571,Goles,Menos de 2.5,0.5507,casas + modelo,0
+2026-12-18,club,401937571,Goles (línea segura),Más de 1.5,0.8126,modelo,1
+2026-12-18,club,401937571,Ambos anotan,Sí,0.6118,modelo,1
+2026-12-18,club,401937563,Ganador,Saint-Étienne,0.75,casas + modelo,1
+2026-12-18,club,401937563,Doble oportunidad,Saint-Étienne o empate,0.9116,casas + modelo,1
+2026-12-18,club,401937563,Goles,Menos de 2.5,0.5202,casas + modelo,0
+2026-12-18,club,401937563,Goles (línea segura),Más de 1.5,0.8657,modelo,1
+2026-12-18,club,401937563,Ambos anotan,Sí,0.6566,modelo,1
+2026-12-18,liga,401880078,Ganador,West Bromwich Albion,0.4692,casas + modelo,1
+2026-12-18,liga,401880078,Doble oportunidad,West Bromwich Albion o empate,0.7458,casas + modelo,1
+2026-12-18,liga,401880078,Goles,Menos de 2.5,0.5629,casas + modelo,1
+2026-12-18,liga,401880078,Goles (línea segura),Más de 1.5,0.7694,modelo,1
+2026-12-18,liga,401880078,Ambos anotan,Sí,0.542,modelo,0
