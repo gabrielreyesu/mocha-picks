@@ -5892,3 +5892,21 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-17,club,401915613,Goles,Más de 2.5,0.5113,casas + modelo,1
 2026-12-17,club,401915613,Goles (línea segura),Más de 1.5,0.7415,modelo,1
 2026-12-17,club,401915613,Ambos anotan,Sí,0.5201,modelo,0
+2026-12-17,nba,401910131,Ganador,Philadelphia 76ers,0.7577,Kalshi + casas + modelo,1
+2026-12-17,nba,401910131,Hándicap,Philadelphia 76ers gana por más de 9.5,0.5,casas,0
+2026-12-17,nba,401910131,Hándicap seguro,Philadelphia 76ers gana por más de 1.5,0.7248,casas,1
+2026-12-17,nba,401910131,Total de puntos,Más de 224.5,0.5,casas,0
+2026-12-17,nba,401910131,Puntos (línea segura),Más de 210.5,0.7829,casas,1
+2026-12-17,nba,401910130,Ganador,Portland Trail Blazers,0.564,Kalshi + casas + modelo,1
+2026-12-17,nba,401910130,Hándicap,Portland Trail Blazers gana por más de 2.5,0.5,casas,1
+2026-12-17,nba,401910130,Total de puntos,Más de 227.5,0.5,casas,0
+2026-12-17,nba,401910130,Puntos (línea segura),Más de 213.5,0.7829,casas,0
+2026-12-17,nfl,401873124,Ganador,San Francisco 49ers,0.8529,Kalshi + casas + modelo,1
+2026-12-17,nfl,401873124,Hándicap,San Francisco 49ers gana por más de 9.5,0.5,casas,1
+2026-12-17,nfl,401873124,Hándicap seguro,San Francisco 49ers gana por más de 2.5,0.7092,casas,1
+2026-12-17,nfl,401873124,Total de puntos,Más de 49.5,0.5307,casas,1
+2026-12-17,nfl,401873124,Puntos (línea segura),Más de 40.5,0.7791,casas,1
+2026-12-17,nba,401910132,Ganador,Denver Nuggets,0.6237,Kalshi + casas + modelo,0
+2026-12-17,nba,401910132,Hándicap,Denver Nuggets gana por más de 4.5,0.5,casas,0
+2026-12-17,nba,401910132,Total de puntos,Más de 234.5,0.5,casas,1
+2026-12-17,nba,401910132,Puntos (línea segura),Más de 220.5,0.7829,casas,1
