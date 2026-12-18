@@ -5944,3 +5944,8 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-18,liga,558482,Goles,Menos de 2.5,0.5015,modelo,0
 2026-12-18,liga,558482,Goles (línea segura),Más de 1.5,0.7432,modelo,1
 2026-12-18,liga,558482,Ambos anotan,Sí,0.5395,modelo,1
+2026-12-18,liga,401885015,Ganador,1. FC Nürnberg,0.5608,casas + modelo,0
+2026-12-18,liga,401885015,Doble oportunidad,1. FC Nürnberg o empate,0.7897,casas + modelo,1
+2026-12-18,liga,401885015,Goles,Más de 2.5,0.6112,casas + modelo,1
+2026-12-18,liga,401885015,Goles (línea segura),Más de 1.5,0.7756,modelo,1
+2026-12-18,liga,401885015,Ambos anotan,Sí,0.5431,modelo,1
