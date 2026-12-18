@@ -5910,3 +5910,13 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-17,nba,401910132,Hándicap,Denver Nuggets gana por más de 4.5,0.5,casas,0
 2026-12-17,nba,401910132,Total de puntos,Más de 234.5,0.5,casas,1
 2026-12-17,nba,401910132,Puntos (línea segura),Más de 220.5,0.7829,casas,1
+2026-12-18,liga,401900849,Ganador,Al Diriyah,0.4089,casas + modelo,1
+2026-12-18,liga,401900849,Doble oportunidad,Al Khaleej o Al Diriyah (no empate),0.7448,casas + modelo,1
+2026-12-18,liga,401900849,Goles,Más de 2.5,0.5981,casas + modelo,1
+2026-12-18,liga,401900849,Goles (línea segura),Más de 1.5,0.7569,modelo,1
+2026-12-18,liga,401900849,Ambos anotan,Sí,0.546,modelo,1
+2026-12-18,liga,401900846,Ganador,Al Taawoun,0.438,casas + modelo,1
+2026-12-18,liga,401900846,Doble oportunidad,Al Taawoun o Al Faisaly (no empate),0.7331,casas + modelo,1
+2026-12-18,liga,401900846,Goles,Más de 2.5,0.5282,casas + modelo,0
+2026-12-18,liga,401900846,Goles (línea segura),Más de 1.5,0.7358,modelo,1
+2026-12-18,liga,401900846,Ambos anotan,Sí,0.519,modelo,0
