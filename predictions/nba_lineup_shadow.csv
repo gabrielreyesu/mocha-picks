@@ -2426,3 +2426,16 @@ snapshot_utc,event_id,kickoff_utc,home,away,p_base,p_lineup,lineup_gs,abs_gs,out
 2026-12-17T20:00:37.411299+00:00,401910142,2026-12-19T01:00Z,Minnesota Timberwolves,Los Angeles Lakers,0.55738,0.51644,-1.206,-3.996,Terrence Shannon Jr.; Joan Beringer,,2,1739.0
 2026-12-17T20:00:37.411299+00:00,401910143,2026-12-19T01:00Z,New Orleans Pelicans,Sacramento Kings,0.67468,0.68406,-2.659,6.481,Bennedict Mathurin; Karlo Matkovic,,1,1739.0
 2026-12-17T20:00:37.411299+00:00,401910144,2026-12-19T01:00Z,San Antonio Spurs,Chicago Bulls,0.83161,0.83559,0.722,7.895,Keldon Johnson; De'Aaron Fox,,2,1739.0
+2026-12-18T01:00:48.988209+00:00,401910132,2026-12-18T02:00Z,Denver Nuggets,Atlanta Hawks,0.5093,0.63205,2.973,11.61,Spencer Jones,Jalen Johnson,7,59.0
+2026-12-18T01:00:48.988209+00:00,401910133,2026-12-19T00:00Z,Charlotte Hornets,Oklahoma City Thunder,0.39811,0.33472,-2.154,-10.035,Coby White,Alex Caruso,5,1379.0
+2026-12-18T01:00:48.988209+00:00,401910139,2026-12-19T00:00Z,Toronto Raptors,Golden State Warriors,0.57776,0.46386,-7.156,-8.062,Collin Murray-Boyles; Trayce Jackson-Davis; Scottie Barnes,,4,1379.0
+2026-12-18T01:00:48.988209+00:00,401910135,2026-12-19T00:00Z,Washington Wizards,New York Knicks,0.23222,0.27003,-0.253,-2.003,,Jordan Clarkson; Miles McBride,3,1379.0
+2026-12-18T01:00:48.988209+00:00,401910136,2026-12-19T00:30Z,Boston Celtics,Utah Jazz,0.87881,0.83652,-0.141,-0.3,Payton Pritchard,Josh Green; Darryn Peterson,0,1409.0
+2026-12-18T01:00:48.988209+00:00,401910137,2026-12-19T00:30Z,Brooklyn Nets,Orlando Magic,0.35916,0.39648,1.032,-0.888,Moritz Wagner,Franz Wagner,5,1409.0
+2026-12-18T01:00:48.988209+00:00,401910138,2026-12-19T00:30Z,Detroit Pistons,Cleveland Cavaliers,0.70224,0.62608,0.717,-7.149,Javonte Green; Paul Reed,,3,1409.0
+2026-12-18T01:00:48.988209+00:00,401910140,2026-12-19T01:00Z,Memphis Grizzlies,Houston Rockets,0.43749,0.38817,-2.375,-7.356,Karim Lopez; Ty Jerome,,3,1439.0
+2026-12-18T01:00:48.988209+00:00,401910134,2026-12-19T01:00Z,Miami Heat,LA Clippers,0.7584,0.79257,0.369,11.14,,,4,1439.0
+2026-12-18T01:00:48.988209+00:00,401910141,2026-12-19T01:00Z,Milwaukee Bucks,Phoenix Suns,0.34161,0.32903,-1.056,-6.25,Myles Turner; Kyle Kuzma; Jaime Jaquez Jr.,Koa Peat; Collin Gillespie; Luke Kennard,1,1439.0
+2026-12-18T01:00:48.988209+00:00,401910142,2026-12-19T01:00Z,Minnesota Timberwolves,Los Angeles Lakers,0.55738,0.51333,-1.42,-4.208,Terrence Shannon Jr.; Joan Beringer,Bronny James,2,1439.0
+2026-12-18T01:00:48.988209+00:00,401910143,2026-12-19T01:00Z,New Orleans Pelicans,Sacramento Kings,0.67468,0.66535,-4.113,5.012,Karlo Matkovic; Bennedict Mathurin,Keegan Murray,1,1439.0
+2026-12-18T01:00:48.988209+00:00,401910144,2026-12-19T01:00Z,San Antonio Spurs,Chicago Bulls,0.83161,0.83558,0.721,7.894,De'Aaron Fox; Keldon Johnson,,2,1439.0
