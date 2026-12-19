@@ -6284,3 +6284,28 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-19,liga,401899485,Goles,Menos de 2.5,0.5293,casas + modelo,1
 2026-12-19,liga,401899485,Goles (línea segura),Más de 1.5,0.7679,modelo,1
 2026-12-19,liga,401899485,Ambos anotan,Sí,0.5425,modelo,0
+2026-12-19,liga,558479,Ganador,Como,0.3825,Kalshi + casas + modelo,0
+2026-12-19,liga,558479,Doble oportunidad,Milan o Como (no empate),0.7325,Kalshi + casas + modelo,0
+2026-12-19,liga,558479,Goles,Más de 2.5,0.5527,casas + modelo,0
+2026-12-19,liga,558479,Goles (línea segura),Más de 1.5,0.7591,modelo,1
+2026-12-19,liga,558479,Ambos anotan,Sí,0.5554,modelo,1
+2026-12-19,club,401937576,Ganador,Le Mans,0.9278,casas + modelo,1
+2026-12-19,club,401937576,Doble oportunidad,Le Mans o empate,0.9732,casas + modelo,1
+2026-12-19,club,401937576,Goles,Más de 2.5,0.6549,modelo,0
+2026-12-19,club,401937576,Goles (línea segura),Más de 1.5,0.8449,modelo,1
+2026-12-19,club,401937576,Ambos anotan,Sí,0.5601,modelo,0
+2026-12-19,club,401937572,Ganador,Brest,0.8167,casas + modelo,1
+2026-12-19,club,401937572,Doble oportunidad,Brest o empate,0.9378,casas + modelo,1
+2026-12-19,club,401937572,Goles,Más de 2.5,0.6307,modelo,0
+2026-12-19,club,401937572,Goles (línea segura),Más de 1.5,0.838,modelo,0
+2026-12-19,club,401937572,Ambos anotan,Sí,0.561,modelo,0
+2026-12-19,club,401937560,Ganador,Troyes,0.5788,modelo,1
+2026-12-19,club,401937560,Doble oportunidad,Troyes o empate,0.8018,modelo,1
+2026-12-19,club,401937560,Goles,Más de 2.5,0.582,modelo,1
+2026-12-19,club,401937560,Goles (línea segura),Más de 1.5,0.8186,modelo,1
+2026-12-19,club,401937560,Ambos anotan,Sí,0.5774,modelo,0
+2026-12-19,club,401937582,Ganador,Le Havre AC,0.5777,casas + modelo,1
+2026-12-19,club,401937582,Doble oportunidad,Le Havre AC o empate,0.79,casas + modelo,1
+2026-12-19,club,401937582,Goles,Más de 2.5,0.5155,casas + modelo,1
+2026-12-19,club,401937582,Goles (línea segura),Más de 1.5,0.8323,modelo,1
+2026-12-19,club,401937582,Ambos anotan,Sí,0.6276,modelo,1
