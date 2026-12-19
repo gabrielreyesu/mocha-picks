@@ -6075,3 +6075,23 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-19,liga,401888217,Goles,Más de 2.5,0.5414,casas + modelo,0
 2026-12-19,liga,401888217,Goles (línea segura),Más de 1.5,0.7401,modelo,0
 2026-12-19,liga,401888217,Ambos anotan,No,0.5138,modelo,1
+2026-12-19,liga,401885019,Ganador,Hertha Berlin,0.4564,casas + modelo,1
+2026-12-19,liga,401885019,Doble oportunidad,St. Pauli o Hertha Berlin (no empate),0.7475,casas + modelo,1
+2026-12-19,liga,401885019,Goles,Más de 2.5,0.6208,casas + modelo,1
+2026-12-19,liga,401885019,Goles (línea segura),Más de 1.5,0.7613,modelo,1
+2026-12-19,liga,401885019,Ambos anotan,Sí,0.549,modelo,1
+2026-12-19,club,401937598,Ganador,St-Ouen L'Aumone,0.3798,casas + modelo,0
+2026-12-19,club,401937598,Doble oportunidad,Les Ulis o St-Ouen L'Aumone (no empate),0.711,casas + modelo,1
+2026-12-19,club,401937598,Goles,Menos de 2.5,0.5077,modelo,1
+2026-12-19,club,401937598,Goles (línea segura),Más de 1.5,0.7508,modelo,0
+2026-12-19,club,401937598,Ambos anotan,Sí,0.5476,modelo,0
+2026-12-19,liga,401885020,Ganador,VfL Wolfsburg,0.5372,casas + modelo,0
+2026-12-19,liga,401885020,Doble oportunidad,VfL Wolfsburg o empate,0.7754,casas + modelo,1
+2026-12-19,liga,401885020,Goles,Más de 2.5,0.5511,casas + modelo,0
+2026-12-19,liga,401885020,Goles (línea segura),Más de 1.5,0.7836,modelo,1
+2026-12-19,liga,401885020,Ambos anotan,Sí,0.6054,modelo,1
+2026-12-19,liga,401885013,Ganador,Dynamo Dresden,0.4344,casas + modelo,1
+2026-12-19,liga,401885013,Doble oportunidad,Karlsruher SC o Dynamo Dresden (no empate),0.7472,casas + modelo,1
+2026-12-19,liga,401885013,Goles,Menos de 2.5,0.5101,modelo,0
+2026-12-19,liga,401885013,Goles (línea segura),Más de 1.5,0.7561,modelo,1
+2026-12-19,liga,401885013,Ambos anotan,Sí,0.5439,modelo,1
