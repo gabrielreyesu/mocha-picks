@@ -1,6 +1,6 @@
 {
   "status": "SHADOW_ONLY_PRODUCTION_UNCHANGED",
-  "updated_utc": "2026-12-18T15:46:04.682242+00:00",
+  "updated_utc": "2026-12-19T14:59:15.744910+00:00",
   "pruebas": {
     "elo_liga": {
       "ligas": [
@@ -9,7 +9,7 @@
         "Serie A"
       ],
       "regla": "Proponer con n >= 300, IC95% inferior > 0 y ECE sin empeorar más de 0,005; ❌ con n >= 300 e IC95% superior < +0,002.",
-      "nuevas_filas": 7,
+      "nuevas_filas": 10,
       "resultado": {
         "n": 29,
         "logloss_base": 1.13294,
@@ -36,7 +36,7 @@
         "Bundesliga"
       ],
       "regla": "Proponer con n >= 200, IC95% inferior > 0 y ECE sin empeorar más de 0,005; ❌ con n >= 200 e IC95% superior < +0,002.",
-      "nuevas_filas": 5,
+      "nuevas_filas": 3,
       "resultado": {
         "n": 9,
         "logloss_base": 1.10562,
