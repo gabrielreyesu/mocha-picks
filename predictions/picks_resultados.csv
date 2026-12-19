@@ -6371,3 +6371,33 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-19,liga,401878911,Goles,Más de 2.5,0.5339,casas + modelo,1
 2026-12-19,liga,401878911,Goles (línea segura),Más de 1.5,0.777,modelo,1
 2026-12-19,liga,401878911,Ambos anotan,Sí,0.5325,modelo,1
+2026-12-19,liga,401878912,Ganador,Royal Charleroi SC,0.418,casas + modelo,0
+2026-12-19,liga,401878912,Doble oportunidad,Royal Charleroi SC o Racing Genk (no empate),0.7518,casas + modelo,1
+2026-12-19,liga,401878912,Goles,Más de 2.5,0.5576,casas + modelo,1
+2026-12-19,liga,401878912,Goles (línea segura),Más de 1.5,0.7998,modelo,1
+2026-12-19,liga,401878912,Ambos anotan,Sí,0.5995,modelo,1
+2026-12-19,liga,564793,Ganador,Barcelona,0.8937,Kalshi + casas + modelo,1
+2026-12-19,liga,564793,Doble oportunidad,Barcelona o empate,0.9618,Kalshi + casas + modelo,1
+2026-12-19,liga,564793,Goles,Más de 2.5,0.6732,modelo,1
+2026-12-19,liga,564793,Goles (línea segura),Más de 1.5,0.8575,modelo,1
+2026-12-19,liga,564793,Ambos anotan,Sí,0.5434,modelo,0
+2026-12-19,liga,401875510,Ganador,Heerenveen,0.4392,casas + modelo,0
+2026-12-19,liga,401875510,Doble oportunidad,FC Utrecht o Heerenveen (no empate),0.753,casas + modelo,0
+2026-12-19,liga,401875510,Goles,Más de 2.5,0.5818,casas + modelo,0
+2026-12-19,liga,401875510,Goles (línea segura),Más de 1.5,0.8508,modelo,0
+2026-12-19,liga,401875510,Ambos anotan,Sí,0.6844,modelo,0
+2026-12-19,club,401937577,Ganador,Paris Saint-Germain,0.9762,casas + modelo,1
+2026-12-19,club,401937577,Doble oportunidad,Paris Saint-Germain o empate,0.9929,casas + modelo,1
+2026-12-19,club,401937577,Goles,Más de 2.5,0.9129,modelo,1
+2026-12-19,club,401937577,Goles (línea segura),Más de 1.5,0.9702,modelo,1
+2026-12-19,club,401937577,Ambos anotan,No,0.5235,modelo,1
+2026-12-19,liga,401883086,Ganador,Almería,0.5923,casas + modelo,0
+2026-12-19,liga,401883086,Doble oportunidad,Almería o empate,0.8217,casas + modelo,0
+2026-12-19,liga,401883086,Goles,Más de 2.5,0.525,casas + modelo,1
+2026-12-19,liga,401883086,Goles (línea segura),Más de 1.5,0.8154,modelo,1
+2026-12-19,liga,401883086,Ambos anotan,Sí,0.5524,modelo,1
+2026-12-19,liga,401885364,Ganador,Arouca,0.483,casas + modelo,0
+2026-12-19,liga,401885364,Doble oportunidad,Arouca o empate,0.7643,casas + modelo,1
+2026-12-19,liga,401885364,Goles,Menos de 2.5,0.5215,casas + modelo,1
+2026-12-19,liga,401885364,Goles (línea segura),Más de 1.5,0.6966,modelo,1
+2026-12-19,liga,401885364,Ambos anotan,No,0.5337,modelo,0
