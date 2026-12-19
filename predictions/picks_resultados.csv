@@ -6309,3 +6309,65 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-19,club,401937582,Goles,Más de 2.5,0.5155,casas + modelo,1
 2026-12-19,club,401937582,Goles (línea segura),Más de 1.5,0.8323,modelo,1
 2026-12-19,club,401937582,Ambos anotan,Sí,0.6276,modelo,1
+2026-12-19,club,401937564,Ganador,AJ Auxerre,0.9202,casas + modelo,0
+2026-12-19,club,401937564,Doble oportunidad,AJ Auxerre o empate,0.9738,casas + modelo,1
+2026-12-19,liga,401878913,Ganador,Zulte-Waregem,0.3869,casas + modelo,0
+2026-12-19,liga,401878913,Doble oportunidad,Cercle Brugge KSV o Zulte-Waregem (no empate),0.7379,casas + modelo,0
+2026-12-19,liga,401878913,Goles,Más de 2.5,0.5832,casas + modelo,1
+2026-12-19,liga,401878913,Goles (línea segura),Más de 1.5,0.774,modelo,1
+2026-12-19,liga,401878913,Ambos anotan,Sí,0.5572,modelo,1
+2026-12-19,liga,564792,Ganador,Villarreal,0.4883,Kalshi + casas + modelo,1
+2026-12-19,liga,564792,Doble oportunidad,Osasuna o Villarreal (no empate),0.7448,Kalshi + casas + modelo,1
+2026-12-19,liga,564792,Goles,Más de 2.5,0.6052,casas + modelo,1
+2026-12-19,liga,564792,Goles (línea segura),Más de 1.5,0.7264,modelo,1
+2026-12-19,liga,564792,Ambos anotan,Sí,0.5277,modelo,1
+2026-12-19,liga,565898,Ganador,RB Leipzig,0.5269,Kalshi + casas + modelo,1
+2026-12-19,liga,565898,Doble oportunidad,RB Leipzig o Dortmund (no empate),0.7921,Kalshi + casas + modelo,1
+2026-12-19,liga,565898,Goles,Más de 2.5,0.5851,modelo,0
+2026-12-19,liga,565898,Goles (línea segura),Más de 1.5,0.8182,modelo,1
+2026-12-19,liga,565898,Ambos anotan,Sí,0.5951,modelo,0
+2026-12-19,liga,560700,Ganador,Liverpool,0.5365,Kalshi + casas + modelo,1
+2026-12-19,liga,560700,Doble oportunidad,Liverpool o empate,0.7734,Kalshi + casas + modelo,1
+2026-12-19,liga,560700,Goles,Más de 2.5,0.5015,modelo,1
+2026-12-19,liga,560700,Goles (línea segura),Más de 1.5,0.7579,modelo,1
+2026-12-19,liga,560700,Ambos anotan,Sí,0.5039,modelo,1
+2026-12-19,liga,401883084,Ganador,Girona,0.4052,casas + modelo,0
+2026-12-19,liga,401883084,Doble oportunidad,Burgos o Girona (no empate),0.7112,casas + modelo,1
+2026-12-19,liga,401883084,Goles,Menos de 2.5,0.5544,casas + modelo,0
+2026-12-19,liga,401883084,Goles (línea segura),Más de 1.5,0.7724,modelo,1
+2026-12-19,liga,401883084,Ambos anotan,Sí,0.5513,modelo,1
+2026-12-19,liga,401882285,Ganador,Córdoba,0.4694,casas + modelo,0
+2026-12-19,liga,401882285,Doble oportunidad,Real Sociedad II o Córdoba (no empate),0.7606,casas + modelo,0
+2026-12-19,liga,401882285,Goles,Más de 2.5,0.5498,modelo,1
+2026-12-19,liga,401882285,Goles (línea segura),Más de 1.5,0.8111,modelo,1
+2026-12-19,liga,401882285,Ambos anotan,Sí,0.5844,modelo,1
+2026-12-19,liga,401875508,Ganador,Fortuna Sittard,0.3817,casas + modelo,0
+2026-12-19,liga,401875508,Doble oportunidad,Fortuna Sittard o Sparta Rotterdam (no empate),0.7386,casas + modelo,1
+2026-12-19,liga,401875508,Goles,Más de 2.5,0.5248,casas + modelo,1
+2026-12-19,liga,401875508,Goles (línea segura),Más de 1.5,0.8048,modelo,1
+2026-12-19,liga,401875508,Ambos anotan,Sí,0.598,modelo,1
+2026-12-19,liga,401885366,Ganador,Alverca,0.3957,casas + modelo,0
+2026-12-19,liga,401885366,Doble oportunidad,Alverca o Gil Vicente (no empate),0.7024,casas + modelo,1
+2026-12-19,liga,401885366,Goles,Menos de 2.5,0.5195,casas + modelo,1
+2026-12-19,liga,401885366,Goles (línea segura),Más de 1.5,0.7283,modelo,0
+2026-12-19,liga,401885366,Ambos anotan,Sí,0.5038,modelo,0
+2026-12-19,liga,401899489,Ganador,Modena,0.4792,casas + modelo,1
+2026-12-19,liga,401899489,Doble oportunidad,Modena o empate,0.7461,casas + modelo,1
+2026-12-19,liga,401899489,Goles,Más de 2.5,0.5474,casas + modelo,0
+2026-12-19,liga,401899489,Goles (línea segura),Más de 1.5,0.7635,modelo,1
+2026-12-19,liga,401899489,Ambos anotan,Sí,0.5606,modelo,0
+2026-12-19,liga,401885014,Ganador,VfL Bochum,0.392,casas + modelo,0
+2026-12-19,liga,401885014,Doble oportunidad,VfL Bochum o 1. FC Magdeburg (no empate),0.7442,casas + modelo,1
+2026-12-19,liga,401885014,Goles,Más de 2.5,0.5659,casas + modelo,1
+2026-12-19,liga,401885014,Goles (línea segura),Más de 1.5,0.7957,modelo,1
+2026-12-19,liga,401885014,Ambos anotan,Sí,0.5767,modelo,1
+2026-12-19,liga,558481,Ganador,Roma,0.482,Kalshi + casas + modelo,0
+2026-12-19,liga,558481,Doble oportunidad,Roma o empate,0.7525,Kalshi + casas + modelo,0
+2026-12-19,liga,558481,Goles,Más de 2.5,0.5685,casas + modelo,1
+2026-12-19,liga,558481,Goles (línea segura),Más de 1.5,0.7669,modelo,1
+2026-12-19,liga,558481,Ambos anotan,Sí,0.5236,modelo,0
+2026-12-19,liga,401878911,Ganador,Lommel SK,0.4009,casas + modelo,0
+2026-12-19,liga,401878911,Doble oportunidad,Lommel SK o RAAL La Louvière (no empate),0.7295,casas + modelo,0
+2026-12-19,liga,401878911,Goles,Más de 2.5,0.5339,casas + modelo,1
+2026-12-19,liga,401878911,Goles (línea segura),Más de 1.5,0.777,modelo,1
+2026-12-19,liga,401878911,Ambos anotan,Sí,0.5325,modelo,1
