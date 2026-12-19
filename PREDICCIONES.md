@@ -1,4 +1,4 @@
-# Mocha Picks — predicciones actualizadas 19 dic 2026 13:01 (hora Chicago)
+# Mocha Picks — predicciones actualizadas 19 dic 2026 15:40 (hora Chicago)
 
 📱 **Versión para el teléfono:** https://gabrielreyesu.github.io/mocha-picks/ (tarjetas, filtros por deporte y día, buscador).
 
@@ -17,12 +17,12 @@
 ## NBA
 | Fecha (hora Chicago) | Partido | Favorito del modelo | Modelo | Kalshi | Polymarket | Casas | Diferencia esperada | Total esperado | Bajas: local / visita |
 |---|---|---|---|---|---|---|---|---|---|
-| sáb 19 dic 17:00 | Portland Trail Blazers en Charlotte Hornets | Portland Trail Blazers | 57% | 60% | 60% | 59% | 2.2 pts | 219 pts | 2 / 5 |
-| sáb 19 dic 18:00 | Orlando Magic en Atlanta Hawks | Atlanta Hawks | 60% | 60% | 60% | 62% | 2.9 pts | 222 pts | 6 / 6 |
-| sáb 19 dic 19:00 | Chicago Bulls en Dallas Mavericks | Dallas Mavericks | 66% | 66% | 68% | 67% | 4.8 pts | 231 pts | 6 / 2 |
-| sáb 19 dic 20:00 | Los Angeles Lakers en Denver Nuggets | Los Angeles Lakers | 56% | 34% | 34% | 34% | 2.0 pts | 233 pts | 1 / 1 |
-| dom 20 dic 14:00 | Washington Wizards en Brooklyn Nets | Brooklyn Nets | 60% | 56% | 55% | — | 2.9 pts | 232 pts | 2 / 4 |
-| dom 20 dic 14:30 | Houston Rockets en Toronto Raptors | Houston Rockets | 62% | 70% | 71% | — | 3.6 pts | 230 pts | 4 / 1 |
+| sáb 19 dic 17:00 | Portland Trail Blazers en Charlotte Hornets | Portland Trail Blazers | 57% | 60% | 60% | 61% | 2.2 pts | 219 pts | 2 / 5 |
+| sáb 19 dic 18:00 | Orlando Magic en Atlanta Hawks | Atlanta Hawks | 60% | 60% | 60% | 61% | 2.9 pts | 222 pts | 6 / 6 |
+| sáb 19 dic 19:00 | Chicago Bulls en Dallas Mavericks | Dallas Mavericks | 66% | 68% | 68% | 68% | 4.8 pts | 231 pts | 6 / 2 |
+| sáb 19 dic 20:00 | Los Angeles Lakers en Denver Nuggets | Los Angeles Lakers | 56% | 30% | 30% | 30% | 2.0 pts | 233 pts | 1 / 1 |
+| dom 20 dic 14:00 | Washington Wizards en Brooklyn Nets | Brooklyn Nets | 60% | 60% | 60% | — | 2.9 pts | 232 pts | 2 / 4 |
+| dom 20 dic 14:30 | Houston Rockets en Toronto Raptors | Houston Rockets | 62% | 70% | 72% | — | 3.6 pts | 230 pts | 4 / 1 |
 | dom 20 dic 15:00 | Phoenix Suns en Memphis Grizzlies | Memphis Grizzlies | 65% | 60% | 62% | — | 4.9 pts | 225 pts | 5 / 4 |
 | dom 20 dic 17:00 | Utah Jazz en Cleveland Cavaliers | Cleveland Cavaliers | 65% | 72% | 72% | — | 4.1 pts | 234 pts | 1 / 2 |
 | dom 20 dic 17:00 | Sacramento Kings en Miami Heat | Miami Heat | 87% | 82% | 82% | — | 14.4 pts | 229 pts | 2 / 2 |
@@ -75,12 +75,12 @@
 | dom 20 dic 12:00 | New Orleans Saints en Tampa Bay Buccaneers | Tampa Bay Buccaneers | 70% | 72% | 72% | 72% | 6.3 pts | 46 pts | 3 / 4 |
 | dom 20 dic 12:00 | Baltimore Ravens en Pittsburgh Steelers | Pittsburgh Steelers | 80% | 57% | 57% | 56% | 10.5 pts | 45 pts | 5 / 6 |
 | dom 20 dic 12:00 | Atlanta Falcons en Washington Commanders | Washington Commanders | 71% | 70% | 70% | 69% | 6.9 pts | 43 pts | 2 / 2 |
-| dom 20 dic 12:00 | Jacksonville Jaguars en Houston Texans | Jacksonville Jaguars | 63% | 36% | 34% | 36% | 3.4 pts | 47 pts | 3 / 2 |
+| dom 20 dic 12:00 | Jacksonville Jaguars en Houston Texans | Jacksonville Jaguars | 63% | 36% | 34% | 35% | 3.4 pts | 47 pts | 3 / 2 |
 | dom 20 dic 12:00 | Miami Dolphins en Green Bay Packers | Green Bay Packers | 81% | 88% | 88% | 86% | 10.7 pts | 46 pts | 5 / 4 |
 | dom 20 dic 12:00 | Cincinnati Bengals en Carolina Panthers | Cincinnati Bengals | 57% | 62% | 64% | 62% | 1.9 pts | 50 pts | 7 / 1 |
-| dom 20 dic 12:00 | Cleveland Browns en New York Giants | New York Giants | 50% | 58% | 59% | 58% | 0.2 pts | 45 pts | 5 / 2 |
+| dom 20 dic 12:00 | Cleveland Browns en New York Giants | New York Giants | 50% | 58% | 59% | 57% | 0.2 pts | 45 pts | 5 / 2 |
 | dom 20 dic 15:05 | New York Jets en Arizona Cardinals | Arizona Cardinals | 56% | 32% | 32% | 33% | 1.7 pts | 45 pts | 1 / 4 |
-| dom 20 dic 15:25 | Denver Broncos en Las Vegas Raiders | Denver Broncos | 78% | 74% | 74% | 73% | 8.7 pts | 47 pts | 0 / 2 |
+| dom 20 dic 15:25 | Denver Broncos en Las Vegas Raiders | Denver Broncos | 78% | 74% | 74% | 72% | 8.7 pts | 47 pts | 0 / 2 |
 | dom 20 dic 15:25 | Dallas Cowboys en Los Angeles Rams | Los Angeles Rams | 69% | — | 66% | — | 6.3 pts | 47 pts | 5 / 2 |
 | dom 20 dic 19:20 | Detroit Lions en Minnesota Vikings | Minnesota Vikings | 50% | 66% | 66% | 65% | 0.5 pts | 43 pts | 3 / 10 |
 | lun 21 dic 19:15 | New England Patriots en Kansas City Chiefs | Kansas City Chiefs | 60% | 84% | 84% | 82% | 3.7 pts | 44 pts | 2 / 5 |
@@ -92,8 +92,6 @@
 ## Fútbol: ligas (Premier, La Liga, Serie A, Bundesliga, Ligue 1)
 | Fecha (hora Chicago) | Liga | Partido | Modelo: local / empate / visita | Kalshi: local / empate / visita | Goles: +1.5 / +2.5 / +3.5 | Ambos anotan | Gana por 2+: local / visita | Bajas: local / visita |
 |---|---|---|---|---|---|---|---|---|
-| sáb 19 dic 13:45 | Serie A | Roma vs Juventus | 57% / 25% / 18% | 44% / 43% / 45% | 77% / 52% / 28% | 52% | 32% / 6% | Sin datos de bajas |
-| sáb 19 dic 14:00 | La Liga | Barcelona vs Sociedad | 83% / 12% / 5% | 66% / 34% / 35% | 86% / 67% / 45% | 54% | 52% / 2% | Sin datos de bajas |
 | dom 20 dic 05:30 | Serie A | Fiorentina vs Bologna | 27% / 27% / 46% | 34% / 60% / 36% | 73% / 48% / 25% | 53% | 10% / 22% | Sin datos de bajas |
 | dom 20 dic 07:00 | La Liga | Vallecano vs Malaga | 67% / 23% / 10% | 37% / 42% / 40% | 71% / 45% / 23% | 48% | 29% / 5% | Sin datos de bajas |
 | dom 20 dic 08:00 | Premier League | Brighton vs Ipswich | 70% / 19% / 11% | 70% / 19% / 12% | 81% / 57% / 35% | 52% | 43% / 5% | Sin datos de bajas |
@@ -103,16 +101,16 @@
 | dom 20 dic 08:00 | Serie A | Torino vs Cagliari | 42% / 28% / 30% | 40% / 39% / 39% | 79% / 55% / 31% | 57% | 24% / 10% | Sin datos de bajas |
 | dom 20 dic 08:30 | Bundesliga | Freiburg vs Stuttgart | 46% / 27% / 27% | 35% / 60% / 34% | 87% / 69% / 48% | 64% | 24% / 16% | Sin datos de bajas |
 | dom 20 dic 09:15 | La Liga | Celta vs Ath Madrid | 25% / 27% / 49% | 32% / 46% / 32% | 76% / 52% / 29% | 56% | 14% / 17% | Sin datos de bajas |
-| dom 20 dic 10:30 | Bundesliga | Union Berlin vs Hoffenheim | 34% / 27% / 39% | 36% / 37% / 45% | 83% / 61% / 39% | 61% | 18% / 20% | Sin datos de bajas |
 | dom 20 dic 10:30 | Premier League | Arsenal vs Man United | 70% / 20% / 10% | 64% / 21% / 16% | 78% / 53% / 31% | 52% | 35% / 7% | Sin datos de bajas |
+| dom 20 dic 10:30 | Bundesliga | Union Berlin vs Hoffenheim | 34% / 27% / 39% | 36% / 37% / 45% | 83% / 61% / 39% | 61% | 18% / 20% | Sin datos de bajas |
 | dom 20 dic 11:00 | Serie A | Genoa vs Udinese | 45% / 28% / 27% | 38% / 40% / 42% | 78% / 55% / 31% | 57% | 15% / 17% | Sin datos de bajas |
-| dom 20 dic 11:30 | La Liga | Alaves vs Elche | 52% / 27% / 21% | 38% / 38% / 36% | 76% / 51% / 28% | 55% | 21% / 11% | Sin datos de bajas |
 | dom 20 dic 11:30 | La Liga | Getafe vs Levante | 47% / 30% / 23% | 46% / 38% / 38% | 68% / 42% / 21% | 47% | 22% / 7% | Sin datos de bajas |
+| dom 20 dic 11:30 | La Liga | Alaves vs Elche | 52% / 27% / 21% | 38% / 38% / 36% | 76% / 51% / 28% | 55% | 21% / 11% | Sin datos de bajas |
 | dom 20 dic 12:30 | Bundesliga | Schalke 04 vs M'gladbach | 39% / 28% / 33% | 41% / 40% / 44% | 80% / 55% / 33% | 58% | 18% / 19% | Sin datos de bajas |
 | dom 20 dic 13:45 | Serie A | Atalanta vs Napoli | 34% / 29% / 37% | 38% / 43% / 38% | 74% / 49% / 26% | 54% | 15% / 16% | Sin datos de bajas |
 | dom 20 dic 14:00 | La Liga | La Coruna vs Real Madrid | 13% / 19% / 68% | 42% / 44% / 43% | 74% / 50% / 27% | 51% | 5% / 36% | Sin datos de bajas |
-| lun 21 dic 14:00 | Premier League | Chelsea vs Aston Villa | 36% / 26% / 38% | 48% / 24% / 26% | 83% / 62% / 40% | 59% | 19% / 18% | Sin datos de bajas |
 | lun 21 dic 14:00 | La Liga | Ath Bilbao vs Betis | 33% / 29% / 37% | 45% / 26% / 28% | 72% / 46% / 24% | 52% | 17% / 12% | Sin datos de bajas |
+| lun 21 dic 14:00 | Premier League | Chelsea vs Aston Villa | 36% / 26% / 38% | 48% / 24% / 26% | 83% / 62% / 40% | 59% | 19% / 18% | Sin datos de bajas |
 | sáb 26 dic 06:30 | Premier League | Aston Villa vs Leeds | 45% / 27% / 28% | 43% / 40% / 44% | 78% / 54% / 31% | 55% | 21% / 15% | Sin datos de bajas |
 | sáb 26 dic 09:00 | Premier League | Everton vs Sunderland | 49% / 26% / 25% | 39% / 40% / 40% | 80% / 56% / 34% | 55% | 26% / 12% | Sin datos de bajas |
 | sáb 26 dic 09:00 | Premier League | Fulham vs Brighton | 33% / 27% / 40% | 44% / 42% / 40% | 76% / 51% / 29% | 53% | 17% / 18% | Sin datos de bajas |
@@ -140,20 +138,20 @@
 | sáb 2 ene 08:00 | Serie A | Fiorentina vs Lazio | 17% / 23% / 59% | 36% / 26% / 38% | 70% / 45% / 23% | 50% | 8% / 23% | Sin datos de bajas |
 | sáb 2 ene 08:00 | Serie A | Torino vs Venezia | 54% / 26% / 19% | 42% / 28% / 30% | 77% / 52% / 28% | 53% | 28% / 7% | Sin datos de bajas |
 | sáb 2 ene 09:00 | Premier League | Nott'm Forest vs Fulham | 41% / 30% / 29% | 45% / 28% / 29% | 68% / 43% / 22% | 46% | 16% / 13% | Sin datos de bajas |
-| sáb 2 ene 09:00 | Premier League | Liverpool vs Coventry | 67% / 20% / 13% | 75% / 16% / 10% | 79% / 54% / 32% | 49% | 44% / 4% | Sin datos de bajas |
 | sáb 2 ene 09:00 | Premier League | Sunderland vs Hull | 38% / 29% / 32% | 50% / 28% / 24% | 72% / 46% / 24% | 48% | 24% / 9% | Sin datos de bajas |
+| sáb 2 ene 09:00 | Premier League | Liverpool vs Coventry | 67% / 20% / 13% | 75% / 16% / 10% | 79% / 54% / 32% | 49% | 44% / 4% | Sin datos de bajas |
 | sáb 2 ene 09:00 | Premier League | Arsenal vs Ipswich | 84% / 12% / 4% | 80% / 15% / 8% | 83% / 60% / 38% | 50% | 52% / 3% | Sin datos de bajas |
 | sáb 2 ene 09:00 | Premier League | Brentford vs Crystal Palace | 68% / 20% / 13% | 58% / 23% / 20% | 81% / 58% / 35% | 52% | 43% / 5% | Sin datos de bajas |
 | sáb 2 ene 09:15 | La Liga | Levante vs Valencia | 36% / 29% / 35% | 36% / 28% / 36% | 76% / 51% / 29% | 56% | 16% / 16% | Sin datos de bajas |
 | sáb 2 ene 10:00 | Ligue 1 | Brest vs Marseille | 32% / 27% / 41% | 36% / 26% / 38% | 77% / 53% / 30% | 55% | 19% / 15% | Sin datos de bajas |
 | sáb 2 ene 11:00 | Serie A | Roma vs Frosinone | 74% / 15% / 11% | 70% / 16% / 13% | 84% / 63% / 39% | 50% | 57% / 2% | Sin datos de bajas |
-| sáb 2 ene 11:30 | Premier League | Bournemouth vs Aston Villa | 41% / 27% / 32% | 42% / 26% / 32% | 79% / 55% / 33% | 56% | 20% / 16% | Sin datos de bajas |
 | sáb 2 ene 11:30 | La Liga | Sociedad vs Osasuna | 54% / 25% / 21% | 55% / 24% / 21% | 81% / 59% / 36% | 57% | 32% / 7% | Sin datos de bajas |
+| sáb 2 ene 11:30 | Premier League | Bournemouth vs Aston Villa | 41% / 27% / 32% | 42% / 26% / 32% | 79% / 55% / 33% | 56% | 20% / 16% | Sin datos de bajas |
 | sáb 2 ene 13:45 | Serie A | Monza vs Milan | 13% / 20% / 68% | 20% / 24% / 55% | 72% / 48% / 25% | 51% | 6% / 31% | Sin datos de bajas |
-| sáb 2 ene 14:00 | La Liga | Espanol vs Barcelona | 10% / 17% / 73% | 8% / 12% / 76% | 75% / 52% / 29% | 50% | 3% / 41% | Sin datos de bajas |
-| sáb 2 ene 14:00 | Ligue 1 | Troyes vs Rennes | 21% / 24% / 55% | 26% / 24% / 48% | 80% / 60% / 37% | 58% | 11% / 25% | Sin datos de bajas |
 | sáb 2 ene 14:00 | Ligue 1 | Toulouse vs Angers | 58% / 26% / 17% | 64% / 21% / 15% | 74% / 48% / 27% | 51% | 26% / 8% | Sin datos de bajas |
 | sáb 2 ene 14:00 | Ligue 1 | Monaco vs Nice | 56% / 26% / 19% | 50% / 25% / 24% | 76% / 51% / 29% | 53% | 28% / 8% | Sin datos de bajas |
+| sáb 2 ene 14:00 | La Liga | Espanol vs Barcelona | 10% / 17% / 73% | 8% / 12% / 76% | 75% / 52% / 29% | 50% | 3% / 41% | Sin datos de bajas |
+| sáb 2 ene 14:00 | Ligue 1 | Troyes vs Rennes | 21% / 24% / 55% | 26% / 24% / 48% | 80% / 60% / 37% | 58% | 11% / 25% | Sin datos de bajas |
 | sáb 2 ene 14:00 | Ligue 1 | Lorient vs Auxerre | 55% / 25% / 19% | 56% / 25% / 19% | 77% / 52% / 30% | 53% | 29% / 8% | Sin datos de bajas |
 
 ## Fútbol: copas europeas (Champions, Europa League, Conference)
@@ -172,76 +170,31 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 
 | Hora (Chicago) | Competición | Partido | Mercado | Pick | Probabilidad | Confianza | Fuente | Kalshi |
 |---|---|---|---|---|---|---|---|---|
-| sáb 19 dic 13:30 | 2. Bundesliga | VfL Bochum vs 1. FC Magdeburg | Ganador | VfL Bochum | 39% | Baja | casas + modelo | — |
-| sáb 19 dic 13:30 | 2. Bundesliga | VfL Bochum vs 1. FC Magdeburg | Doble oportunidad | VfL Bochum o 1. FC Magdeburg (no empate) | 74% | Alta | casas + modelo | — |
-| sáb 19 dic 13:30 | 2. Bundesliga | VfL Bochum vs 1. FC Magdeburg | Goles | Más de 2.5 | 57% | Media | casas + modelo | — |
-| sáb 19 dic 13:30 | 2. Bundesliga | VfL Bochum vs 1. FC Magdeburg | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |
-| sáb 19 dic 13:30 | 2. Bundesliga | VfL Bochum vs 1. FC Magdeburg | Ambos anotan | Sí | 58% | Media | modelo | — |
-| sáb 19 dic 13:45 | Serie A | Roma vs Juventus | Ganador | Roma | 48% | Baja | Kalshi + casas + modelo | 46¢ |
-| sáb 19 dic 13:45 | Serie A | Roma vs Juventus | Doble oportunidad | Roma o empate | 75% | Alta | Kalshi + casas + modelo | — |
-| sáb 19 dic 13:45 | Serie A | Roma vs Juventus | Goles | Más de 2.5 | 57% | Media | casas + modelo | — |
-| sáb 19 dic 13:45 | Serie A | Roma vs Juventus | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
-| sáb 19 dic 13:45 | Serie A | Roma vs Juventus | Ambos anotan | Sí | 52% | Baja | modelo | — |
-| sáb 19 dic 13:45 | Liga de Bélgica | Lommel SK vs RAAL La Louvière | Ganador | Lommel SK | 40% | Baja | casas + modelo | — |
-| sáb 19 dic 13:45 | Liga de Bélgica | Lommel SK vs RAAL La Louvière | Doble oportunidad | Lommel SK o RAAL La Louvière (no empate) | 73% | Alta | casas + modelo | — |
-| sáb 19 dic 13:45 | Liga de Bélgica | Lommel SK vs RAAL La Louvière | Goles | Más de 2.5 | 53% | Baja | casas + modelo | — |
-| sáb 19 dic 13:45 | Liga de Bélgica | Lommel SK vs RAAL La Louvière | Goles (línea segura) | Más de 1.5 | 78% | Alta | modelo | — |
-| sáb 19 dic 13:45 | Liga de Bélgica | Lommel SK vs RAAL La Louvière | Ambos anotan | Sí | 53% | Baja | modelo | — |
-| sáb 19 dic 13:45 | Liga de Bélgica | Royal Charleroi SC vs Racing Genk | Ganador | Royal Charleroi SC | 42% | Baja | casas + modelo | — |
-| sáb 19 dic 13:45 | Liga de Bélgica | Royal Charleroi SC vs Racing Genk | Doble oportunidad | Royal Charleroi SC o Racing Genk (no empate) | 75% | Alta | casas + modelo | — |
-| sáb 19 dic 13:45 | Liga de Bélgica | Royal Charleroi SC vs Racing Genk | Goles | Más de 2.5 | 56% | Media | casas + modelo | — |
-| sáb 19 dic 13:45 | Liga de Bélgica | Royal Charleroi SC vs Racing Genk | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |
-| sáb 19 dic 13:45 | Liga de Bélgica | Royal Charleroi SC vs Racing Genk | Ambos anotan | Sí | 60% | Media | modelo | — |
-| sáb 19 dic 14:00 | La Liga | Barcelona vs Sociedad | Ganador | Barcelona | 89% | Alta | Kalshi + casas + modelo | 86¢ |
-| sáb 19 dic 14:00 | La Liga | Barcelona vs Sociedad | Doble oportunidad | Barcelona o empate | 96% | Alta | Kalshi + casas + modelo | — |
-| sáb 19 dic 14:00 | La Liga | Barcelona vs Sociedad | Goles | Más de 2.5 | 67% | Media | modelo | — |
-| sáb 19 dic 14:00 | La Liga | Barcelona vs Sociedad | Goles (línea segura) | Más de 1.5 | 86% | Alta | modelo | — |
-| sáb 19 dic 14:00 | La Liga | Barcelona vs Sociedad | Ambos anotan | Sí | 54% | Baja | modelo | — |
-| sáb 19 dic 14:00 | Eredivisie | FC Utrecht vs Heerenveen | Ganador | Heerenveen | 44% | Baja | casas + modelo | — |
-| sáb 19 dic 14:00 | Eredivisie | FC Utrecht vs Heerenveen | Doble oportunidad | FC Utrecht o Heerenveen (no empate) | 75% | Alta | casas + modelo | — |
-| sáb 19 dic 14:00 | Eredivisie | FC Utrecht vs Heerenveen | Goles | Más de 2.5 | 58% | Media | casas + modelo | — |
-| sáb 19 dic 14:00 | Eredivisie | FC Utrecht vs Heerenveen | Goles (línea segura) | Más de 1.5 | 85% | Alta | modelo | — |
-| sáb 19 dic 14:00 | Eredivisie | FC Utrecht vs Heerenveen | Ambos anotan | Sí | 68% | Media | modelo | — |
-| sáb 19 dic 14:00 | Copa de Francia | Saint-Pierre Milizac vs Paris Saint-Germain | Ganador | Paris Saint-Germain | 98% | Alta | casas + modelo | — |
-| sáb 19 dic 14:00 | Copa de Francia | Saint-Pierre Milizac vs Paris Saint-Germain | Doble oportunidad | Paris Saint-Germain o empate | 99% | Alta | casas + modelo | — |
-| sáb 19 dic 14:00 | Copa de Francia | Saint-Pierre Milizac vs Paris Saint-Germain | Goles | Más de 2.5 | 91% | Alta | modelo | — |
-| sáb 19 dic 14:00 | Copa de Francia | Saint-Pierre Milizac vs Paris Saint-Germain | Goles (línea segura) | Más de 1.5 | 97% | Alta | modelo | — |
-| sáb 19 dic 14:00 | Copa de Francia | Saint-Pierre Milizac vs Paris Saint-Germain | Ambos anotan | No | 52% | Baja | modelo | — |
-| sáb 19 dic 14:00 | LaLiga 2 | Almería vs Real Valladolid | Ganador | Almería | 59% | Media | casas + modelo | — |
-| sáb 19 dic 14:00 | LaLiga 2 | Almería vs Real Valladolid | Doble oportunidad | Almería o empate | 82% | Alta | casas + modelo | — |
-| sáb 19 dic 14:00 | LaLiga 2 | Almería vs Real Valladolid | Goles | Más de 2.5 | 52% | Baja | casas + modelo | — |
-| sáb 19 dic 14:00 | LaLiga 2 | Almería vs Real Valladolid | Goles (línea segura) | Más de 1.5 | 82% | Alta | modelo | — |
-| sáb 19 dic 14:00 | LaLiga 2 | Almería vs Real Valladolid | Ambos anotan | Sí | 55% | Media | modelo | — |
-| sáb 19 dic 14:30 | Liga Portugal | Arouca vs Casa Pia | Ganador | Arouca | 48% | Baja | casas + modelo | — |
-| sáb 19 dic 14:30 | Liga Portugal | Arouca vs Casa Pia | Doble oportunidad | Arouca o empate | 76% | Alta | casas + modelo | — |
-| sáb 19 dic 14:30 | Liga Portugal | Arouca vs Casa Pia | Goles | Menos de 2.5 | 52% | Baja | casas + modelo | — |
-| sáb 19 dic 14:30 | Liga Portugal | Arouca vs Casa Pia | Goles (línea segura) | Más de 1.5 | 70% | Media | modelo | — |
-| sáb 19 dic 14:30 | Liga Portugal | Arouca vs Casa Pia | Ambos anotan | No | 53% | Baja | modelo | — |
 | sáb 19 dic 16:00 | NFL | Seattle Seahawks en Philadelphia Eagles | Ganador | Seattle Seahawks | 87% | Alta | Kalshi + casas + modelo | 84¢ |
 | sáb 19 dic 16:00 | NFL | Seattle Seahawks en Philadelphia Eagles | Hándicap | Seattle Seahawks gana por más de 10.5 | 53% | Baja | casas | 52¢ |
 | sáb 19 dic 16:00 | NFL | Seattle Seahawks en Philadelphia Eagles | Hándicap seguro | Seattle Seahawks gana por más de 4.5 | 71% | Alta | casas | 72¢ |
-| sáb 19 dic 16:00 | NFL | Seattle Seahawks en Philadelphia Eagles | Total de puntos | Más de 39.5 | 50% | Baja | casas | 50¢ |
-| sáb 19 dic 16:00 | NFL | Seattle Seahawks en Philadelphia Eagles | Puntos (línea segura) | Menos de 49.5 | 78% | Alta | casas | 79¢ |
-| sáb 19 dic 17:00 | NBA | Portland Trail Blazers en Charlotte Hornets | Ganador | Portland Trail Blazers | 61% | Media | Kalshi + casas + modelo | 60¢ |
-| sáb 19 dic 17:00 | NBA | Portland Trail Blazers en Charlotte Hornets | Hándicap | Portland Trail Blazers gana por más de 3.5 | 50% | Baja | casas | 50¢ |
+| sáb 19 dic 16:00 | NFL | Seattle Seahawks en Philadelphia Eagles | Total de puntos | Más de 40.5 | 50% | Baja | casas | 50¢ |
+| sáb 19 dic 16:00 | NFL | Seattle Seahawks en Philadelphia Eagles | Puntos (línea segura) | Más de 31.5 | 76% | Alta | casas | 76¢ |
+| sáb 19 dic 17:00 | NBA | Portland Trail Blazers en Charlotte Hornets | Ganador | Portland Trail Blazers | 62% | Media | Kalshi + casas + modelo | 60¢ |
+| sáb 19 dic 17:00 | NBA | Portland Trail Blazers en Charlotte Hornets | Hándicap | Portland Trail Blazers gana por más de 4.5 | 50% | Baja | casas | 48¢ |
 | sáb 19 dic 17:00 | NBA | Portland Trail Blazers en Charlotte Hornets | Total de puntos | Más de 213.5 | 50% | Baja | casas | 50¢ |
-| sáb 19 dic 17:00 | NBA | Portland Trail Blazers en Charlotte Hornets | Puntos (línea segura) | Más de 199.5 | 78% | Alta | casas | 79¢ |
-| sáb 19 dic 18:00 | NBA | Orlando Magic en Atlanta Hawks | Ganador | Atlanta Hawks | 61% | Media | Kalshi + casas + modelo | 60¢ |
-| sáb 19 dic 18:00 | NBA | Orlando Magic en Atlanta Hawks | Hándicap | Atlanta Hawks gana por más de 4.5 | 50% | Baja | casas | 50¢ |
-| sáb 19 dic 18:00 | NBA | Orlando Magic en Atlanta Hawks | Total de puntos | Más de 216.5 | 50% | Baja | casas | 48¢ |
-| sáb 19 dic 18:00 | NBA | Orlando Magic en Atlanta Hawks | Puntos (línea segura) | Más de 202.5 | 78% | Alta | casas | 79¢ |
-| sáb 19 dic 19:00 | NBA | Chicago Bulls en Dallas Mavericks | Ganador | Dallas Mavericks | 67% | Media | Kalshi + casas + modelo | 66¢ |
-| sáb 19 dic 19:00 | NBA | Chicago Bulls en Dallas Mavericks | Hándicap | Dallas Mavericks gana por más de 6.5 | 50% | Baja | casas | 48¢ |
-| sáb 19 dic 19:00 | NBA | Chicago Bulls en Dallas Mavericks | Total de puntos | Menos de 228.5 | 52% | Baja | casas | 52¢ |
-| sáb 19 dic 19:00 | NBA | Chicago Bulls en Dallas Mavericks | Puntos (línea segura) | Más de 214.5 | 77% | Alta | casas | 78¢ |
+| sáb 19 dic 17:00 | NBA | Portland Trail Blazers en Charlotte Hornets | Puntos (línea segura) | Más de 199.5 | 78% | Alta | casas | 80¢ |
+| sáb 19 dic 18:00 | NBA | Orlando Magic en Atlanta Hawks | Ganador | Atlanta Hawks | 60% | Media | Kalshi + casas + modelo | 60¢ |
+| sáb 19 dic 18:00 | NBA | Orlando Magic en Atlanta Hawks | Hándicap | Atlanta Hawks gana por más de 4.5 | 50% | Baja | casas | 48¢ |
+| sáb 19 dic 18:00 | NBA | Orlando Magic en Atlanta Hawks | Total de puntos | Más de 216.5 | 50% | Baja | casas | 50¢ |
+| sáb 19 dic 18:00 | NBA | Orlando Magic en Atlanta Hawks | Puntos (línea segura) | Más de 202.5 | 78% | Alta | casas | 80¢ |
+| sáb 19 dic 19:00 | NBA | Chicago Bulls en Dallas Mavericks | Ganador | Dallas Mavericks | 68% | Media | Kalshi + casas + modelo | 68¢ |
+| sáb 19 dic 19:00 | NBA | Chicago Bulls en Dallas Mavericks | Hándicap | Dallas Mavericks gana por más de 6.5 | 50% | Baja | casas | 50¢ |
+| sáb 19 dic 19:00 | NBA | Chicago Bulls en Dallas Mavericks | Total de puntos | Más de 226.5 | 50% | Baja | casas | 52¢ |
+| sáb 19 dic 19:00 | NBA | Chicago Bulls en Dallas Mavericks | Puntos (línea segura) | Más de 212.5 | 78% | Alta | casas | 80¢ |
 | sáb 19 dic 19:20 | NFL | Chicago Bears en Buffalo Bills | Ganador | Buffalo Bills | 59% | Media | Kalshi + casas + modelo | 62¢ |
-| sáb 19 dic 19:20 | NFL | Chicago Bears en Buffalo Bills | Hándicap | Chicago Bears +3.5 (gana o pierde por menos de 3.5) | 52% | Baja | casas | 50¢ |
+| sáb 19 dic 19:20 | NFL | Chicago Bears en Buffalo Bills | Hándicap | Chicago Bears +3.5 (gana o pierde por menos de 3.5) | 52% | Baja | casas | 52¢ |
 | sáb 19 dic 19:20 | NFL | Chicago Bears en Buffalo Bills | Total de puntos | Más de 55.5 | 53% | Baja | casas | 50¢ |
 | sáb 19 dic 19:20 | NFL | Chicago Bears en Buffalo Bills | Puntos (línea segura) | Más de 46.5 | 78% | Alta | casas | 76¢ |
-| sáb 19 dic 20:00 | NBA | Los Angeles Lakers en Denver Nuggets | Ganador | Denver Nuggets | 67% | Media | Kalshi + casas + modelo | 66¢ |
-| sáb 19 dic 20:00 | NBA | Los Angeles Lakers en Denver Nuggets | Hándicap | Denver Nuggets gana por más de 5.5 | 50% | Baja | casas | 50¢ |
-| sáb 19 dic 20:00 | NBA | Los Angeles Lakers en Denver Nuggets | Total de puntos | Menos de 233.5 | 52% | Baja | casas | 52¢ |
-| sáb 19 dic 20:00 | NBA | Los Angeles Lakers en Denver Nuggets | Puntos (línea segura) | Más de 219.5 | 77% | Alta | casas | 78¢ |
+| sáb 19 dic 20:00 | NBA | Los Angeles Lakers en Denver Nuggets | Ganador | Denver Nuggets | 71% | Alta | Kalshi + casas + modelo | 70¢ |
+| sáb 19 dic 20:00 | NBA | Los Angeles Lakers en Denver Nuggets | Hándicap | Denver Nuggets gana por más de 6.5 | 50% | Baja | casas | 52¢ |
+| sáb 19 dic 20:00 | NBA | Los Angeles Lakers en Denver Nuggets | Total de puntos | Más de 231.5 | 50% | Baja | casas | 50¢ |
+| sáb 19 dic 20:00 | NBA | Los Angeles Lakers en Denver Nuggets | Puntos (línea segura) | Más de 217.5 | 78% | Alta | casas | 78¢ |
 | dom 20 dic 04:30 | Superliga de Turquía | Genclerbirligi vs Çorum FK | Ganador | Çorum FK | 39% | Baja | casas + modelo | — |
 | dom 20 dic 04:30 | Superliga de Turquía | Genclerbirligi vs Çorum FK | Doble oportunidad | Genclerbirligi o Çorum FK (no empate) | 73% | Alta | casas + modelo | — |
 | dom 20 dic 04:30 | Superliga de Turquía | Genclerbirligi vs Çorum FK | Goles | Más de 2.5 | 50% | Baja | casas + modelo | — |
@@ -262,11 +215,6 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | dom 20 dic 06:00 | Premiership de Escocia | Aberdeen vs Celtic | Goles | Más de 2.5 | 66% | Media | modelo | — |
 | dom 20 dic 06:00 | Premiership de Escocia | Aberdeen vs Celtic | Goles (línea segura) | Más de 1.5 | 86% | Alta | modelo | — |
 | dom 20 dic 06:00 | Premiership de Escocia | Aberdeen vs Celtic | Ambos anotan | Sí | 61% | Media | modelo | — |
-| dom 20 dic 06:30 | 2. Bundesliga | Hannover 96 vs Kaiserslautern | Ganador | Hannover 96 | 42% | Baja | casas + modelo | — |
-| dom 20 dic 06:30 | 2. Bundesliga | Hannover 96 vs Kaiserslautern | Doble oportunidad | Hannover 96 o Kaiserslautern (no empate) | 75% | Alta | casas + modelo | — |
-| dom 20 dic 06:30 | 2. Bundesliga | Hannover 96 vs Kaiserslautern | Goles | Menos de 2.5 | 52% | Baja | modelo | — |
-| dom 20 dic 06:30 | 2. Bundesliga | Hannover 96 vs Kaiserslautern | Goles (línea segura) | Más de 1.5 | 74% | Alta | modelo | — |
-| dom 20 dic 06:30 | 2. Bundesliga | Hannover 96 vs Kaiserslautern | Ambos anotan | Sí | 53% | Baja | modelo | — |
 | dom 20 dic 06:30 | Liga de Bélgica | Standard Liege vs Anderlecht | Ganador | Anderlecht | 48% | Baja | casas + modelo | — |
 | dom 20 dic 06:30 | Liga de Bélgica | Standard Liege vs Anderlecht | Doble oportunidad | Standard Liege o Anderlecht (no empate) | 75% | Alta | casas + modelo | — |
 | dom 20 dic 06:30 | Liga de Bélgica | Standard Liege vs Anderlecht | Goles | Más de 2.5 | 58% | Media | casas + modelo | — |
@@ -277,6 +225,11 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | dom 20 dic 06:30 | 2. Bundesliga | SV Darmstadt 98 vs SpVgg Greuther Fürth | Goles | Más de 2.5 | 54% | Baja | casas + modelo | — |
 | dom 20 dic 06:30 | 2. Bundesliga | SV Darmstadt 98 vs SpVgg Greuther Fürth | Goles (línea segura) | Más de 1.5 | 74% | Alta | modelo | — |
 | dom 20 dic 06:30 | 2. Bundesliga | SV Darmstadt 98 vs SpVgg Greuther Fürth | Ambos anotan | Sí | 52% | Baja | modelo | — |
+| dom 20 dic 06:30 | 2. Bundesliga | Hannover 96 vs Kaiserslautern | Ganador | Hannover 96 | 42% | Baja | casas + modelo | — |
+| dom 20 dic 06:30 | 2. Bundesliga | Hannover 96 vs Kaiserslautern | Doble oportunidad | Hannover 96 o Kaiserslautern (no empate) | 75% | Alta | casas + modelo | — |
+| dom 20 dic 06:30 | 2. Bundesliga | Hannover 96 vs Kaiserslautern | Goles | Menos de 2.5 | 52% | Baja | modelo | — |
+| dom 20 dic 06:30 | 2. Bundesliga | Hannover 96 vs Kaiserslautern | Goles (línea segura) | Más de 1.5 | 74% | Alta | modelo | — |
+| dom 20 dic 06:30 | 2. Bundesliga | Hannover 96 vs Kaiserslautern | Ambos anotan | Sí | 53% | Baja | modelo | — |
 | dom 20 dic 06:30 | 2. Bundesliga | 1. FC Heidenheim 1846 vs TSV Eintracht Braunschweig | Ganador | 1. FC Heidenheim 1846 | 52% | Baja | casas + modelo | — |
 | dom 20 dic 06:30 | 2. Bundesliga | 1. FC Heidenheim 1846 vs TSV Eintracht Braunschweig | Doble oportunidad | 1. FC Heidenheim 1846 o TSV Eintracht Braunschweig (no empate) | 77% | Alta | casas + modelo | — |
 | dom 20 dic 06:30 | 2. Bundesliga | 1. FC Heidenheim 1846 vs TSV Eintracht Braunschweig | Goles | Más de 2.5 | 52% | Baja | modelo | — |
@@ -284,7 +237,7 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | dom 20 dic 06:30 | 2. Bundesliga | 1. FC Heidenheim 1846 vs TSV Eintracht Braunschweig | Ambos anotan | Sí | 55% | Media | modelo | — |
 | dom 20 dic 07:00 | La Liga | Vallecano vs Malaga | Ganador | Vallecano | 66% | Media | Kalshi + casas + modelo | 62¢ |
 | dom 20 dic 07:00 | La Liga | Vallecano vs Malaga | Doble oportunidad | Vallecano o empate | 86% | Alta | Kalshi + casas + modelo | — |
-| dom 20 dic 07:00 | La Liga | Vallecano vs Malaga | Goles | Más de 2.5 | 61% | Media | casas + modelo | — |
+| dom 20 dic 07:00 | La Liga | Vallecano vs Malaga | Goles | Más de 2.5 | 62% | Media | casas + modelo | — |
 | dom 20 dic 07:00 | La Liga | Vallecano vs Malaga | Goles (línea segura) | Más de 1.5 | 71% | Alta | modelo | — |
 | dom 20 dic 07:00 | La Liga | Vallecano vs Malaga | Ambos anotan | No | 52% | Baja | modelo | — |
 | dom 20 dic 07:00 | LaLiga 2 | Albacete vs Mallorca | Ganador | Mallorca | 38% | Baja | casas + modelo | — |
@@ -297,41 +250,41 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | dom 20 dic 07:00 | Superliga de Turquía | Samsunspor vs Gaziantep FK | Goles | Más de 2.5 | 53% | Baja | modelo | — |
 | dom 20 dic 07:00 | Superliga de Turquía | Samsunspor vs Gaziantep FK | Goles (línea segura) | Más de 1.5 | 79% | Alta | modelo | — |
 | dom 20 dic 07:00 | Superliga de Turquía | Samsunspor vs Gaziantep FK | Ambos anotan | Sí | 55% | Media | modelo | — |
-| dom 20 dic 07:30 | Eredivisie | Feyenoord Rotterdam vs FC Twente | Ganador | Feyenoord Rotterdam | 42% | Baja | casas + modelo | — |
-| dom 20 dic 07:30 | Eredivisie | Feyenoord Rotterdam vs FC Twente | Doble oportunidad | Feyenoord Rotterdam o FC Twente (no empate) | 77% | Alta | casas + modelo | — |
-| dom 20 dic 07:30 | Eredivisie | Feyenoord Rotterdam vs FC Twente | Goles | Más de 2.5 | 57% | Media | modelo | — |
-| dom 20 dic 07:30 | Eredivisie | Feyenoord Rotterdam vs FC Twente | Goles (línea segura) | Más de 1.5 | 84% | Alta | modelo | — |
-| dom 20 dic 07:30 | Eredivisie | Feyenoord Rotterdam vs FC Twente | Ambos anotan | Sí | 61% | Media | modelo | — |
 | dom 20 dic 07:30 | Eredivisie | SC Cambuur vs FC Groningen | Ganador | FC Groningen | 39% | Baja | casas + modelo | — |
 | dom 20 dic 07:30 | Eredivisie | SC Cambuur vs FC Groningen | Doble oportunidad | SC Cambuur o FC Groningen (no empate) | 77% | Alta | casas + modelo | — |
 | dom 20 dic 07:30 | Eredivisie | SC Cambuur vs FC Groningen | Goles | Más de 2.5 | 68% | Media | modelo | — |
 | dom 20 dic 07:30 | Eredivisie | SC Cambuur vs FC Groningen | Goles (línea segura) | Más de 1.5 | 88% | Alta | modelo | — |
 | dom 20 dic 07:30 | Eredivisie | SC Cambuur vs FC Groningen | Ambos anotan | Sí | 68% | Media | modelo | — |
-| dom 20 dic 07:45 | Copa de Francia | Sablé FC vs Stade Rennais | Ganador | Stade Rennais | 75% | Alta | modelo | — |
-| dom 20 dic 07:45 | Copa de Francia | Sablé FC vs Stade Rennais | Doble oportunidad | Stade Rennais o empate | 89% | Alta | modelo | — |
-| dom 20 dic 07:45 | Copa de Francia | Sablé FC vs Stade Rennais | Goles | Más de 2.5 | 82% | Alta | modelo | — |
-| dom 20 dic 07:45 | Copa de Francia | Sablé FC vs Stade Rennais | Goles (línea segura) | Más de 1.5 | 95% | Alta | modelo | — |
-| dom 20 dic 07:45 | Copa de Francia | Sablé FC vs Stade Rennais | Ambos anotan | Sí | 71% | Alta | modelo | — |
-| dom 20 dic 07:45 | Copa de Francia | Lyon vs AS Nancy Lorraine | Ganador | Lyon | 72% | Alta | casas + modelo | — |
-| dom 20 dic 07:45 | Copa de Francia | Lyon vs AS Nancy Lorraine | Doble oportunidad | Lyon o empate | 89% | Alta | casas + modelo | — |
-| dom 20 dic 07:45 | Copa de Francia | Lyon vs AS Nancy Lorraine | Goles | Más de 2.5 | 56% | Media | casas + modelo | — |
-| dom 20 dic 07:45 | Copa de Francia | Lyon vs AS Nancy Lorraine | Goles (línea segura) | Más de 1.5 | 82% | Alta | modelo | — |
-| dom 20 dic 07:45 | Copa de Francia | Lyon vs AS Nancy Lorraine | Ambos anotan | Sí | 55% | Media | modelo | — |
-| dom 20 dic 07:45 | Copa de Francia | Valenciennes vs Lille | Ganador | Lille | 80% | Alta | casas + modelo | — |
-| dom 20 dic 07:45 | Copa de Francia | Valenciennes vs Lille | Doble oportunidad | Lille o empate | 93% | Alta | casas + modelo | — |
-| dom 20 dic 07:45 | Copa de Francia | Valenciennes vs Lille | Goles | Más de 2.5 | 58% | Media | casas + modelo | — |
-| dom 20 dic 07:45 | Copa de Francia | Valenciennes vs Lille | Goles (línea segura) | Más de 1.5 | 83% | Alta | modelo | — |
-| dom 20 dic 07:45 | Copa de Francia | Valenciennes vs Lille | Ambos anotan | Sí | 52% | Baja | modelo | — |
-| dom 20 dic 07:45 | Copa de Francia | Castanet vs Marseille | Ganador | Marseille | 91% | Alta | casas + modelo | — |
-| dom 20 dic 07:45 | Copa de Francia | Castanet vs Marseille | Doble oportunidad | Marseille o empate | 97% | Alta | casas + modelo | — |
-| dom 20 dic 07:45 | Copa de Francia | Castanet vs Marseille | Goles | Más de 2.5 | 64% | Media | modelo | — |
-| dom 20 dic 07:45 | Copa de Francia | Castanet vs Marseille | Goles (línea segura) | Más de 1.5 | 86% | Alta | modelo | — |
-| dom 20 dic 07:45 | Copa de Francia | Castanet vs Marseille | Ambos anotan | Sí | 50% | Baja | modelo | — |
+| dom 20 dic 07:30 | Eredivisie | Feyenoord Rotterdam vs FC Twente | Ganador | Feyenoord Rotterdam | 42% | Baja | casas + modelo | — |
+| dom 20 dic 07:30 | Eredivisie | Feyenoord Rotterdam vs FC Twente | Doble oportunidad | Feyenoord Rotterdam o FC Twente (no empate) | 77% | Alta | casas + modelo | — |
+| dom 20 dic 07:30 | Eredivisie | Feyenoord Rotterdam vs FC Twente | Goles | Más de 2.5 | 57% | Media | modelo | — |
+| dom 20 dic 07:30 | Eredivisie | Feyenoord Rotterdam vs FC Twente | Goles (línea segura) | Más de 1.5 | 84% | Alta | modelo | — |
+| dom 20 dic 07:30 | Eredivisie | Feyenoord Rotterdam vs FC Twente | Ambos anotan | Sí | 61% | Media | modelo | — |
 | dom 20 dic 07:45 | Copa de Francia | Paris FC vs Sochaux | Ganador | Paris FC | 81% | Alta | casas + modelo | — |
 | dom 20 dic 07:45 | Copa de Francia | Paris FC vs Sochaux | Doble oportunidad | Paris FC o empate | 94% | Alta | casas + modelo | — |
 | dom 20 dic 07:45 | Copa de Francia | Paris FC vs Sochaux | Goles | Más de 2.5 | 63% | Media | modelo | — |
 | dom 20 dic 07:45 | Copa de Francia | Paris FC vs Sochaux | Goles (línea segura) | Más de 1.5 | 83% | Alta | modelo | — |
 | dom 20 dic 07:45 | Copa de Francia | Paris FC vs Sochaux | Ambos anotan | Sí | 52% | Baja | modelo | — |
+| dom 20 dic 07:45 | Copa de Francia | Valenciennes vs Lille | Ganador | Lille | 80% | Alta | casas + modelo | — |
+| dom 20 dic 07:45 | Copa de Francia | Valenciennes vs Lille | Doble oportunidad | Lille o empate | 93% | Alta | casas + modelo | — |
+| dom 20 dic 07:45 | Copa de Francia | Valenciennes vs Lille | Goles | Más de 2.5 | 58% | Media | casas + modelo | — |
+| dom 20 dic 07:45 | Copa de Francia | Valenciennes vs Lille | Goles (línea segura) | Más de 1.5 | 83% | Alta | modelo | — |
+| dom 20 dic 07:45 | Copa de Francia | Valenciennes vs Lille | Ambos anotan | Sí | 52% | Baja | modelo | — |
+| dom 20 dic 07:45 | Copa de Francia | Lyon vs AS Nancy Lorraine | Ganador | Lyon | 72% | Alta | casas + modelo | — |
+| dom 20 dic 07:45 | Copa de Francia | Lyon vs AS Nancy Lorraine | Doble oportunidad | Lyon o empate | 89% | Alta | casas + modelo | — |
+| dom 20 dic 07:45 | Copa de Francia | Lyon vs AS Nancy Lorraine | Goles | Más de 2.5 | 56% | Media | casas + modelo | — |
+| dom 20 dic 07:45 | Copa de Francia | Lyon vs AS Nancy Lorraine | Goles (línea segura) | Más de 1.5 | 82% | Alta | modelo | — |
+| dom 20 dic 07:45 | Copa de Francia | Lyon vs AS Nancy Lorraine | Ambos anotan | Sí | 55% | Media | modelo | — |
+| dom 20 dic 07:45 | Copa de Francia | Sablé FC vs Stade Rennais | Ganador | Stade Rennais | 75% | Alta | modelo | — |
+| dom 20 dic 07:45 | Copa de Francia | Sablé FC vs Stade Rennais | Doble oportunidad | Stade Rennais o empate | 89% | Alta | modelo | — |
+| dom 20 dic 07:45 | Copa de Francia | Sablé FC vs Stade Rennais | Goles | Más de 2.5 | 82% | Alta | modelo | — |
+| dom 20 dic 07:45 | Copa de Francia | Sablé FC vs Stade Rennais | Goles (línea segura) | Más de 1.5 | 95% | Alta | modelo | — |
+| dom 20 dic 07:45 | Copa de Francia | Sablé FC vs Stade Rennais | Ambos anotan | Sí | 71% | Alta | modelo | — |
+| dom 20 dic 07:45 | Copa de Francia | Castanet vs Marseille | Ganador | Marseille | 91% | Alta | casas + modelo | — |
+| dom 20 dic 07:45 | Copa de Francia | Castanet vs Marseille | Doble oportunidad | Marseille o empate | 97% | Alta | casas + modelo | — |
+| dom 20 dic 07:45 | Copa de Francia | Castanet vs Marseille | Goles | Más de 2.5 | 64% | Media | modelo | — |
+| dom 20 dic 07:45 | Copa de Francia | Castanet vs Marseille | Goles (línea segura) | Más de 1.5 | 86% | Alta | modelo | — |
+| dom 20 dic 07:45 | Copa de Francia | Castanet vs Marseille | Ambos anotan | Sí | 50% | Baja | modelo | — |
 | dom 20 dic 08:00 | Serie A | Venezia vs Monza | Ganador | Venezia | 42% | Baja | Kalshi + casas + modelo | 42¢ |
 | dom 20 dic 08:00 | Serie A | Venezia vs Monza | Doble oportunidad | Venezia o Monza (no empate) | 72% | Alta | Kalshi + casas + modelo | — |
 | dom 20 dic 08:00 | Serie A | Venezia vs Monza | Goles | Más de 2.5 | 52% | Baja | casas + modelo | — |
@@ -342,14 +295,14 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | dom 20 dic 08:00 | Serie A | Torino vs Cagliari | Goles | Menos de 2.5 | 55% | Baja | casas + modelo | — |
 | dom 20 dic 08:00 | Serie A | Torino vs Cagliari | Goles (línea segura) | Más de 1.5 | 79% | Alta | modelo | — |
 | dom 20 dic 08:00 | Serie A | Torino vs Cagliari | Ambos anotan | Sí | 57% | Media | modelo | — |
-| dom 20 dic 08:00 | Premier League | Brighton vs Ipswich | Ganador | Brighton | 78% | Alta | Kalshi + casas + modelo | 74¢ |
+| dom 20 dic 08:00 | Premier League | Brighton vs Ipswich | Ganador | Brighton | 77% | Alta | Kalshi + casas + modelo | 74¢ |
 | dom 20 dic 08:00 | Premier League | Brighton vs Ipswich | Doble oportunidad | Brighton o empate | 92% | Alta | Kalshi + casas + modelo | — |
 | dom 20 dic 08:00 | Premier League | Brighton vs Ipswich | Goles | Más de 2.5 | 57% | Media | modelo | — |
 | dom 20 dic 08:00 | Premier League | Brighton vs Ipswich | Goles (línea segura) | Más de 1.5 | 81% | Alta | modelo | — |
 | dom 20 dic 08:00 | Premier League | Brighton vs Ipswich | Ambos anotan | Sí | 52% | Baja | modelo | — |
 | dom 20 dic 08:00 | Premier League | Sunderland vs Crystal Palace | Ganador | Sunderland | 40% | Baja | Kalshi + casas + modelo | 40¢ |
 | dom 20 dic 08:00 | Premier League | Sunderland vs Crystal Palace | Doble oportunidad | Sunderland o Crystal Palace (no empate) | 71% | Alta | Kalshi + casas + modelo | — |
-| dom 20 dic 08:00 | Premier League | Sunderland vs Crystal Palace | Goles | Menos de 2.5 | 52% | Baja | casas + modelo | — |
+| dom 20 dic 08:00 | Premier League | Sunderland vs Crystal Palace | Goles | Menos de 2.5 | 53% | Baja | casas + modelo | — |
 | dom 20 dic 08:00 | Premier League | Sunderland vs Crystal Palace | Goles (línea segura) | Más de 1.5 | 75% | Alta | modelo | — |
 | dom 20 dic 08:00 | Premier League | Sunderland vs Crystal Palace | Ambos anotan | Sí | 51% | Baja | modelo | — |
 | dom 20 dic 08:00 | Premier League | Nott'm Forest vs Everton | Ganador | Nott'm Forest | 44% | Baja | Kalshi + casas + modelo | 46¢ |
@@ -378,8 +331,8 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | dom 20 dic 09:00 | Liga de Bélgica | Sint-Truidense vs KV Kortrijk | Goles (línea segura) | Más de 1.5 | 79% | Alta | modelo | — |
 | dom 20 dic 09:00 | Liga de Bélgica | Sint-Truidense vs KV Kortrijk | Ambos anotan | Sí | 51% | Baja | modelo | — |
 | dom 20 dic 09:15 | La Liga | Celta vs Ath Madrid | Ganador | Ath Madrid | 51% | Baja | Kalshi + casas + modelo | 46¢ |
-| dom 20 dic 09:15 | La Liga | Celta vs Ath Madrid | Doble oportunidad | Ath Madrid o empate | 78% | Alta | Kalshi + casas + modelo | — |
-| dom 20 dic 09:15 | La Liga | Celta vs Ath Madrid | Goles | Menos de 2.5 | 51% | Baja | casas + modelo | — |
+| dom 20 dic 09:15 | La Liga | Celta vs Ath Madrid | Doble oportunidad | Ath Madrid o empate | 77% | Alta | Kalshi + casas + modelo | — |
+| dom 20 dic 09:15 | La Liga | Celta vs Ath Madrid | Goles | Menos de 2.5 | 52% | Baja | casas + modelo | — |
 | dom 20 dic 09:15 | La Liga | Celta vs Ath Madrid | Goles (línea segura) | Más de 1.5 | 76% | Alta | modelo | — |
 | dom 20 dic 09:15 | La Liga | Celta vs Ath Madrid | Ambos anotan | Sí | 56% | Media | modelo | — |
 | dom 20 dic 09:15 | LaLiga 2 | Tenerife vs Real Oviedo | Ganador | Tenerife | 39% | Baja | casas + modelo | — |
@@ -417,6 +370,16 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | dom 20 dic 10:30 | Premier League | Arsenal vs Man United | Goles | Más de 2.5 | 53% | Baja | modelo | — |
 | dom 20 dic 10:30 | Premier League | Arsenal vs Man United | Goles (línea segura) | Más de 1.5 | 78% | Alta | modelo | — |
 | dom 20 dic 10:30 | Premier League | Arsenal vs Man United | Ambos anotan | Sí | 52% | Baja | modelo | — |
+| dom 20 dic 10:30 | Copa de Francia | FC Fleury 91 vs Concarneau | Ganador | Concarneau | 38% | Baja | casas + modelo | — |
+| dom 20 dic 10:30 | Copa de Francia | FC Fleury 91 vs Concarneau | Doble oportunidad | FC Fleury 91 o Concarneau (no empate) | 74% | Alta | casas + modelo | — |
+| dom 20 dic 10:30 | Copa de Francia | FC Fleury 91 vs Concarneau | Goles | Menos de 2.5 | 54% | Baja | casas + modelo | — |
+| dom 20 dic 10:30 | Copa de Francia | FC Fleury 91 vs Concarneau | Goles (línea segura) | Más de 1.5 | 88% | Alta | modelo | — |
+| dom 20 dic 10:30 | Copa de Francia | FC Fleury 91 vs Concarneau | Ambos anotan | Sí | 70% | Media | modelo | — |
+| dom 20 dic 10:30 | Copa de Francia | Bressuire vs Anglet Genets | Ganador | Bressuire | 38% | Baja | modelo | — |
+| dom 20 dic 10:30 | Copa de Francia | Bressuire vs Anglet Genets | Doble oportunidad | Bressuire o Anglet Genets (no empate) | 75% | Alta | modelo | — |
+| dom 20 dic 10:30 | Copa de Francia | Bressuire vs Anglet Genets | Goles | Más de 2.5 | 60% | Media | modelo | — |
+| dom 20 dic 10:30 | Copa de Francia | Bressuire vs Anglet Genets | Goles (línea segura) | Más de 1.5 | 83% | Alta | modelo | — |
+| dom 20 dic 10:30 | Copa de Francia | Bressuire vs Anglet Genets | Ambos anotan | Sí | 63% | Media | modelo | — |
 | dom 20 dic 10:30 | Copa de Francia | Pays de Saint-Omer vs Racing Besancon | Ganador | Racing Besancon | 48% | Baja | casas + modelo | — |
 | dom 20 dic 10:30 | Copa de Francia | Pays de Saint-Omer vs Racing Besancon | Doble oportunidad | Pays de Saint-Omer o Racing Besancon (no empate) | 75% | Alta | casas + modelo | — |
 | dom 20 dic 10:30 | Copa de Francia | Pays de Saint-Omer vs Racing Besancon | Goles | Más de 2.5 | 55% | Media | modelo | — |
@@ -432,16 +395,6 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | dom 20 dic 10:30 | Copa de Francia | Riviera vs AS Monaco | Goles | Más de 2.5 | 76% | Alta | modelo | — |
 | dom 20 dic 10:30 | Copa de Francia | Riviera vs AS Monaco | Goles (línea segura) | Más de 1.5 | 92% | Alta | modelo | — |
 | dom 20 dic 10:30 | Copa de Francia | Riviera vs AS Monaco | Ambos anotan | Sí | 59% | Media | modelo | — |
-| dom 20 dic 10:30 | Copa de Francia | Bressuire vs Anglet Genets | Ganador | Bressuire | 38% | Baja | modelo | — |
-| dom 20 dic 10:30 | Copa de Francia | Bressuire vs Anglet Genets | Doble oportunidad | Bressuire o Anglet Genets (no empate) | 75% | Alta | modelo | — |
-| dom 20 dic 10:30 | Copa de Francia | Bressuire vs Anglet Genets | Goles | Más de 2.5 | 60% | Media | modelo | — |
-| dom 20 dic 10:30 | Copa de Francia | Bressuire vs Anglet Genets | Goles (línea segura) | Más de 1.5 | 83% | Alta | modelo | — |
-| dom 20 dic 10:30 | Copa de Francia | Bressuire vs Anglet Genets | Ambos anotan | Sí | 63% | Media | modelo | — |
-| dom 20 dic 10:30 | Copa de Francia | FC Fleury 91 vs Concarneau | Ganador | Concarneau | 38% | Baja | casas + modelo | — |
-| dom 20 dic 10:30 | Copa de Francia | FC Fleury 91 vs Concarneau | Doble oportunidad | FC Fleury 91 o Concarneau (no empate) | 74% | Alta | casas + modelo | — |
-| dom 20 dic 10:30 | Copa de Francia | FC Fleury 91 vs Concarneau | Goles | Menos de 2.5 | 54% | Baja | casas + modelo | — |
-| dom 20 dic 10:30 | Copa de Francia | FC Fleury 91 vs Concarneau | Goles (línea segura) | Más de 1.5 | 88% | Alta | modelo | — |
-| dom 20 dic 10:30 | Copa de Francia | FC Fleury 91 vs Concarneau | Ambos anotan | Sí | 70% | Media | modelo | — |
 | dom 20 dic 11:00 | Serie A | Genoa vs Udinese | Ganador | Genoa | 42% | Baja | Kalshi + casas + modelo | 42¢ |
 | dom 20 dic 11:00 | Serie A | Genoa vs Udinese | Doble oportunidad | Genoa o empate | 73% | Alta | Kalshi + casas + modelo | — |
 | dom 20 dic 11:00 | Serie A | Genoa vs Udinese | Goles | Menos de 2.5 | 61% | Media | casas + modelo | — |
@@ -457,6 +410,11 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | dom 20 dic 11:30 | La Liga | Alaves vs Elche | Goles | Más de 2.5 | 53% | Baja | casas + modelo | — |
 | dom 20 dic 11:30 | La Liga | Alaves vs Elche | Goles (línea segura) | Más de 1.5 | 76% | Alta | modelo | — |
 | dom 20 dic 11:30 | La Liga | Alaves vs Elche | Ambos anotan | Sí | 55% | Media | modelo | — |
+| dom 20 dic 11:30 | LaLiga 2 | Sporting Gijón vs Leganés | Ganador | Sporting Gijón | 51% | Baja | casas + modelo | — |
+| dom 20 dic 11:30 | LaLiga 2 | Sporting Gijón vs Leganés | Doble oportunidad | Sporting Gijón o empate | 78% | Alta | casas + modelo | — |
+| dom 20 dic 11:30 | LaLiga 2 | Sporting Gijón vs Leganés | Goles | Menos de 2.5 | 54% | Baja | casas + modelo | — |
+| dom 20 dic 11:30 | LaLiga 2 | Sporting Gijón vs Leganés | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |
+| dom 20 dic 11:30 | LaLiga 2 | Sporting Gijón vs Leganés | Ambos anotan | Sí | 55% | Baja | modelo | — |
 | dom 20 dic 11:30 | LaLiga 2 | FC Andorra vs Cádiz | Ganador | FC Andorra | 61% | Media | casas + modelo | — |
 | dom 20 dic 11:30 | LaLiga 2 | FC Andorra vs Cádiz | Doble oportunidad | FC Andorra o empate | 83% | Alta | casas + modelo | — |
 | dom 20 dic 11:30 | LaLiga 2 | FC Andorra vs Cádiz | Goles | Más de 2.5 | 53% | Baja | casas + modelo | — |
@@ -467,39 +425,34 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | dom 20 dic 11:30 | Liga de Bélgica | Union St.-Gilloise vs Club Brugge | Goles | Más de 2.5 | 63% | Media | modelo | — |
 | dom 20 dic 11:30 | Liga de Bélgica | Union St.-Gilloise vs Club Brugge | Goles (línea segura) | Más de 1.5 | 85% | Alta | modelo | — |
 | dom 20 dic 11:30 | Liga de Bélgica | Union St.-Gilloise vs Club Brugge | Ambos anotan | Sí | 64% | Media | modelo | — |
-| dom 20 dic 11:30 | LaLiga 2 | Sporting Gijón vs Leganés | Ganador | Sporting Gijón | 51% | Baja | casas + modelo | — |
-| dom 20 dic 11:30 | LaLiga 2 | Sporting Gijón vs Leganés | Doble oportunidad | Sporting Gijón o empate | 78% | Alta | casas + modelo | — |
-| dom 20 dic 11:30 | LaLiga 2 | Sporting Gijón vs Leganés | Goles | Menos de 2.5 | 54% | Baja | casas + modelo | — |
-| dom 20 dic 11:30 | LaLiga 2 | Sporting Gijón vs Leganés | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |
-| dom 20 dic 11:30 | LaLiga 2 | Sporting Gijón vs Leganés | Ambos anotan | Sí | 55% | Baja | modelo | — |
 | dom 20 dic 12:00 | NFL | Indianapolis Colts en Tennessee Titans | Ganador | Indianapolis Colts | 57% | Media | Kalshi + casas + modelo | 52¢ |
-| dom 20 dic 12:00 | NFL | Indianapolis Colts en Tennessee Titans | Hándicap | Indianapolis Colts gana por más de 1.5 | 50% | Baja | casas | 49¢ |
-| dom 20 dic 12:00 | NFL | Indianapolis Colts en Tennessee Titans | Total de puntos | Más de 48.5 | 50% | Baja | casas | 48¢ |
-| dom 20 dic 12:00 | NFL | Indianapolis Colts en Tennessee Titans | Puntos (línea segura) | Menos de 58.5 | 78% | Alta | casas | 78¢ |
+| dom 20 dic 12:00 | NFL | Indianapolis Colts en Tennessee Titans | Hándicap | Indianapolis Colts gana por más de 1.5 | 50% | Baja | casas | 48¢ |
+| dom 20 dic 12:00 | NFL | Indianapolis Colts en Tennessee Titans | Total de puntos | Más de 47.5 | 50% | Baja | casas | 52¢ |
+| dom 20 dic 12:00 | NFL | Indianapolis Colts en Tennessee Titans | Puntos (línea segura) | Más de 37.5 | 78% | Alta | casas | 78¢ |
 | dom 20 dic 12:00 | NFL | Cincinnati Bengals en Carolina Panthers | Ganador | Cincinnati Bengals | 65% | Media | Kalshi + casas + modelo | 62¢ |
 | dom 20 dic 12:00 | NFL | Cincinnati Bengals en Carolina Panthers | Hándicap | Cincinnati Bengals gana por más de 3.5 | 50% | Baja | casas | 48¢ |
 | dom 20 dic 12:00 | NFL | Cincinnati Bengals en Carolina Panthers | Total de puntos | Más de 54.5 | 53% | Baja | casas | 56¢ |
 | dom 20 dic 12:00 | NFL | Cincinnati Bengals en Carolina Panthers | Puntos (línea segura) | Más de 45.5 | 78% | Alta | casas | 78¢ |
 | dom 20 dic 12:00 | NFL | Miami Dolphins en Green Bay Packers | Ganador | Green Bay Packers | 87% | Alta | Kalshi + casas + modelo | 88¢ |
-| dom 20 dic 12:00 | NFL | Miami Dolphins en Green Bay Packers | Hándicap | Green Bay Packers gana por más de 13.5 | 50% | Baja | casas | 54¢ |
+| dom 20 dic 12:00 | NFL | Miami Dolphins en Green Bay Packers | Hándicap | Green Bay Packers gana por más de 13.5 | 50% | Baja | casas | 50¢ |
 | dom 20 dic 12:00 | NFL | Miami Dolphins en Green Bay Packers | Hándicap seguro | Green Bay Packers gana por más de 6.5 | 71% | Alta | casas | 72¢ |
-| dom 20 dic 12:00 | NFL | Miami Dolphins en Green Bay Packers | Total de puntos | Más de 42.5 | 50% | Baja | casas | 52¢ |
-| dom 20 dic 12:00 | NFL | Miami Dolphins en Green Bay Packers | Puntos (línea segura) | Menos de 52.5 | 78% | Alta | casas | 77¢ |
-| dom 20 dic 12:00 | NFL | Jacksonville Jaguars en Houston Texans | Ganador | Houston Texans | 57% | Media | Kalshi + casas + modelo | 64¢ |
+| dom 20 dic 12:00 | NFL | Miami Dolphins en Green Bay Packers | Total de puntos | Más de 43.5 | 50% | Baja | casas | 49¢ |
+| dom 20 dic 12:00 | NFL | Miami Dolphins en Green Bay Packers | Puntos (línea segura) | Más de 34.5 | 76% | Alta | casas | 75¢ |
+| dom 20 dic 12:00 | NFL | Jacksonville Jaguars en Houston Texans | Ganador | Houston Texans | 58% | Media | Kalshi + casas + modelo | 64¢ |
 | dom 20 dic 12:00 | NFL | Jacksonville Jaguars en Houston Texans | Hándicap | Houston Texans gana por más de 4.5 | 50% | Baja | casas | 48¢ |
-| dom 20 dic 12:00 | NFL | Jacksonville Jaguars en Houston Texans | Total de puntos | Más de 38.5 | 53% | Baja | casas | 56¢ |
-| dom 20 dic 12:00 | NFL | Jacksonville Jaguars en Houston Texans | Puntos (línea segura) | Menos de 48.5 | 76% | Alta | casas | 74¢ |
+| dom 20 dic 12:00 | NFL | Jacksonville Jaguars en Houston Texans | Total de puntos | Menos de 41.5 | 53% | Baja | casas | 55¢ |
+| dom 20 dic 12:00 | NFL | Jacksonville Jaguars en Houston Texans | Puntos (línea segura) | Menos de 49.5 | 76% | Alta | casas | 76¢ |
 | dom 20 dic 12:00 | NFL | Cleveland Browns en New York Giants | Ganador | New York Giants | 53% | Baja | Kalshi + casas + modelo | 58¢ |
-| dom 20 dic 12:00 | NFL | Cleveland Browns en New York Giants | Hándicap | Cleveland Browns +3.5 (gana o pierde por menos de 3.5) | 52% | Baja | casas | 56¢ |
-| dom 20 dic 12:00 | NFL | Cleveland Browns en New York Giants | Total de puntos | Más de 40.5 | 53% | Baja | casas | 54¢ |
+| dom 20 dic 12:00 | NFL | Cleveland Browns en New York Giants | Hándicap | New York Giants gana por más de 2.5 | 50% | Baja | casas | 55¢ |
+| dom 20 dic 12:00 | NFL | Cleveland Browns en New York Giants | Total de puntos | Más de 40.5 | 53% | Baja | casas | 55¢ |
 | dom 20 dic 12:00 | NFL | Cleveland Browns en New York Giants | Puntos (línea segura) | Más de 31.5 | 78% | Alta | casas | 80¢ |
 | dom 20 dic 12:00 | NFL | Baltimore Ravens en Pittsburgh Steelers | Ganador | Pittsburgh Steelers | 58% | Media | Kalshi + casas + modelo | 57¢ |
 | dom 20 dic 12:00 | NFL | Baltimore Ravens en Pittsburgh Steelers | Hándicap | Pittsburgh Steelers gana por más de 2.5 | 50% | Baja | casas | 52¢ |
-| dom 20 dic 12:00 | NFL | Baltimore Ravens en Pittsburgh Steelers | Total de puntos | Más de 39.5 | 50% | Baja | casas | 52¢ |
-| dom 20 dic 12:00 | NFL | Baltimore Ravens en Pittsburgh Steelers | Puntos (línea segura) | Menos de 49.5 | 78% | Alta | casas | 78¢ |
+| dom 20 dic 12:00 | NFL | Baltimore Ravens en Pittsburgh Steelers | Total de puntos | Más de 40.5 | 50% | Baja | casas | 50¢ |
+| dom 20 dic 12:00 | NFL | Baltimore Ravens en Pittsburgh Steelers | Puntos (línea segura) | Más de 31.5 | 76% | Alta | casas | 76¢ |
 | dom 20 dic 12:00 | NFL | New Orleans Saints en Tampa Bay Buccaneers | Ganador | Tampa Bay Buccaneers | 71% | Alta | Kalshi + casas + modelo | 72¢ |
 | dom 20 dic 12:00 | NFL | New Orleans Saints en Tampa Bay Buccaneers | Hándicap | Tampa Bay Buccaneers gana por más de 6.5 | 50% | Baja | casas | 50¢ |
-| dom 20 dic 12:00 | NFL | New Orleans Saints en Tampa Bay Buccaneers | Total de puntos | Más de 42.5 | 50% | Baja | casas | 50¢ |
+| dom 20 dic 12:00 | NFL | New Orleans Saints en Tampa Bay Buccaneers | Total de puntos | Más de 42.5 | 50% | Baja | casas | 52¢ |
 | dom 20 dic 12:00 | NFL | New Orleans Saints en Tampa Bay Buccaneers | Puntos (línea segura) | Más de 32.5 | 78% | Alta | casas | 80¢ |
 | dom 20 dic 12:00 | NFL | Atlanta Falcons en Washington Commanders | Ganador | Washington Commanders | 69% | Media | Kalshi + casas + modelo | 70¢ |
 | dom 20 dic 12:00 | NFL | Atlanta Falcons en Washington Commanders | Hándicap | Washington Commanders gana por más de 5.5 | 50% | Baja | casas | 50¢ |
@@ -530,31 +483,31 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | dom 20 dic 13:45 | Serie A | Atalanta vs Napoli | Goles | Menos de 2.5 | 51% | Baja | modelo | — |
 | dom 20 dic 13:45 | Serie A | Atalanta vs Napoli | Goles (línea segura) | Más de 1.5 | 74% | Alta | modelo | — |
 | dom 20 dic 13:45 | Serie A | Atalanta vs Napoli | Ambos anotan | Sí | 54% | Baja | modelo | — |
-| dom 20 dic 14:00 | NBA | Washington Wizards en Brooklyn Nets | Ganador | Brooklyn Nets | 55% | Baja | Kalshi + modelo | 56¢ |
+| dom 20 dic 14:00 | NBA | Washington Wizards en Brooklyn Nets | Ganador | Brooklyn Nets | 60% | Media | Kalshi + modelo | 60¢ |
 | dom 20 dic 14:00 | La Liga | La Coruna vs Real Madrid | Ganador | Real Madrid | 85% | Alta | Kalshi + casas + modelo | 80¢ |
 | dom 20 dic 14:00 | La Liga | La Coruna vs Real Madrid | Doble oportunidad | Real Madrid o empate | 95% | Alta | Kalshi + casas + modelo | — |
 | dom 20 dic 14:00 | La Liga | La Coruna vs Real Madrid | Goles | Más de 2.5 | 50% | Baja | modelo | — |
 | dom 20 dic 14:00 | La Liga | La Coruna vs Real Madrid | Goles (línea segura) | Más de 1.5 | 74% | Alta | modelo | — |
 | dom 20 dic 14:00 | La Liga | La Coruna vs Real Madrid | Ambos anotan | Sí | 51% | Baja | modelo | — |
-| dom 20 dic 14:00 | Copa de Francia | Lens vs Reipertswiller | Ganador | Lens | 74% | Alta | modelo | — |
-| dom 20 dic 14:00 | Copa de Francia | Lens vs Reipertswiller | Doble oportunidad | Lens o empate | 89% | Alta | modelo | — |
-| dom 20 dic 14:00 | Copa de Francia | Lens vs Reipertswiller | Goles | Más de 2.5 | 69% | Media | modelo | — |
-| dom 20 dic 14:00 | Copa de Francia | Lens vs Reipertswiller | Goles (línea segura) | Más de 1.5 | 89% | Alta | modelo | — |
-| dom 20 dic 14:00 | Copa de Francia | Lens vs Reipertswiller | Ambos anotan | Sí | 61% | Media | modelo | — |
 | dom 20 dic 14:00 | LaLiga 2 | Castellón vs Granada | Ganador | Castellón | 71% | Alta | casas + modelo | — |
 | dom 20 dic 14:00 | LaLiga 2 | Castellón vs Granada | Doble oportunidad | Castellón o empate | 89% | Alta | casas + modelo | — |
 | dom 20 dic 14:00 | LaLiga 2 | Castellón vs Granada | Goles | Más de 2.5 | 58% | Media | casas + modelo | — |
 | dom 20 dic 14:00 | LaLiga 2 | Castellón vs Granada | Goles (línea segura) | Más de 1.5 | 78% | Alta | modelo | — |
 | dom 20 dic 14:00 | LaLiga 2 | Castellón vs Granada | Ambos anotan | Sí | 51% | Baja | modelo | — |
-| dom 20 dic 14:30 | NBA | Houston Rockets en Toronto Raptors | Ganador | Houston Rockets | 72% | Alta | Kalshi + modelo | 71¢ |
+| dom 20 dic 14:00 | Copa de Francia | Lens vs Reipertswiller | Ganador | Lens | 74% | Alta | modelo | — |
+| dom 20 dic 14:00 | Copa de Francia | Lens vs Reipertswiller | Doble oportunidad | Lens o empate | 89% | Alta | modelo | — |
+| dom 20 dic 14:00 | Copa de Francia | Lens vs Reipertswiller | Goles | Más de 2.5 | 69% | Media | modelo | — |
+| dom 20 dic 14:00 | Copa de Francia | Lens vs Reipertswiller | Goles (línea segura) | Más de 1.5 | 89% | Alta | modelo | — |
+| dom 20 dic 14:00 | Copa de Francia | Lens vs Reipertswiller | Ambos anotan | Sí | 61% | Media | modelo | — |
+| dom 20 dic 14:30 | NBA | Houston Rockets en Toronto Raptors | Ganador | Houston Rockets | 72% | Alta | Kalshi + modelo | 72¢ |
 | dom 20 dic 14:30 | Liga Portugal | Santa Clara vs Vitória de Guimaraes | Ganador | Santa Clara | 41% | Baja | casas + modelo | — |
 | dom 20 dic 14:30 | Liga Portugal | Santa Clara vs Vitória de Guimaraes | Doble oportunidad | Santa Clara o Vitória de Guimaraes (no empate) | 71% | Alta | casas + modelo | — |
 | dom 20 dic 14:30 | Liga Portugal | Santa Clara vs Vitória de Guimaraes | Goles | Menos de 2.5 | 55% | Media | casas + modelo | — |
 | dom 20 dic 14:30 | Liga Portugal | Santa Clara vs Vitória de Guimaraes | Goles (línea segura) | Más de 1.5 | 70% | Media | modelo | — |
 | dom 20 dic 14:30 | Liga Portugal | Santa Clara vs Vitória de Guimaraes | Ambos anotan | No | 53% | Baja | modelo | — |
 | dom 20 dic 15:00 | NBA | Phoenix Suns en Memphis Grizzlies | Ganador | Memphis Grizzlies | 60% | Media | Kalshi + modelo | 60¢ |
-| dom 20 dic 15:05 | NFL | New York Jets en Arizona Cardinals | Ganador | New York Jets | 67% | Media | Kalshi + casas + modelo | 68¢ |
-| dom 20 dic 15:05 | NFL | New York Jets en Arizona Cardinals | Hándicap | New York Jets gana por más de 4.5 | 50% | Baja | casas | 51¢ |
+| dom 20 dic 15:05 | NFL | New York Jets en Arizona Cardinals | Ganador | New York Jets | 66% | Media | Kalshi + casas + modelo | 68¢ |
+| dom 20 dic 15:05 | NFL | New York Jets en Arizona Cardinals | Hándicap | New York Jets gana por más de 4.5 | 50% | Baja | casas | 50¢ |
 | dom 20 dic 15:05 | NFL | New York Jets en Arizona Cardinals | Total de puntos | Más de 43.5 | 50% | Baja | casas | 48¢ |
 | dom 20 dic 15:05 | NFL | New York Jets en Arizona Cardinals | Puntos (línea segura) | Más de 33.5 | 78% | Alta | casas | 78¢ |
 | dom 20 dic 15:25 | NFL | Denver Broncos en Las Vegas Raiders | Ganador | Denver Broncos | 79% | Alta | Kalshi + casas + modelo | 74¢ |
