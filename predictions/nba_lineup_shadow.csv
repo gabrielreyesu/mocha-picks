@@ -2477,3 +2477,7 @@ snapshot_utc,event_id,kickoff_utc,home,away,p_base,p_lineup,lineup_gs,abs_gs,out
 2026-12-19T00:54:38.535430+00:00,401910146,2026-12-20T00:00Z,Atlanta Hawks,Orlando Magic,0.59326,0.58981,0.225,-0.231,Jalen Johnson; Aaron Wiggins,Wendell Carter Jr.; Franz Wagner,8,1385.0
 2026-12-19T00:54:38.535430+00:00,401910147,2026-12-20T01:00Z,Dallas Mavericks,Chicago Bulls,0.64448,0.64742,-1.947,3.524,Kyrie Irving; P.J. Washington; Jett Howard,Noa Essengue,4,1445.0
 2026-12-19T00:54:38.535430+00:00,401910148,2026-12-20T02:00Z,Denver Nuggets,Los Angeles Lakers,0.42366,0.45952,-1.484,2.221,Trevon Brazile; Spencer Jones,Bronny James,0,1505.0
+2026-12-19T07:00:21.616179+00:00,401910145,2026-12-19T23:00Z,Charlotte Hornets,Portland Trail Blazers,0.4376,0.4212,0.023,-3.998,,Damian Lillard; Yang Hansen; Jrue Holiday,3,960.0
+2026-12-19T07:00:21.616179+00:00,401910146,2026-12-20T00:00Z,Atlanta Hawks,Orlando Magic,0.66163,0.64911,-0.33,-0.354,Aaron Wiggins; Jalen Johnson,Franz Wagner,8,1020.0
+2026-12-19T07:00:21.616179+00:00,401910147,2026-12-20T01:00Z,Dallas Mavericks,Chicago Bulls,0.70573,0.7094,-1.22,3.866,Kyrie Irving; P.J. Washington; Jett Howard,,4,1080.0
+2026-12-19T07:00:21.616179+00:00,401910148,2026-12-20T02:00Z,Denver Nuggets,Los Angeles Lakers,0.48309,0.47956,-3.538,-0.633,Trevon Brazile,Bronny James,0,1140.0
