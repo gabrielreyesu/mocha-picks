@@ -6014,3 +6014,54 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-18,liga,401880078,Goles,Menos de 2.5,0.5629,casas + modelo,1
 2026-12-18,liga,401880078,Goles (línea segura),Más de 1.5,0.7694,modelo,1
 2026-12-18,liga,401880078,Ambos anotan,Sí,0.542,modelo,0
+2026-12-18,nba,401910133,Ganador,Oklahoma City Thunder,0.615,Kalshi + casas + modelo,0
+2026-12-18,nba,401910133,Hándicap,Oklahoma City Thunder gana por más de 3.5,0.5,casas,0
+2026-12-18,nba,401910133,Total de puntos,Menos de 212.5,0.5223,casas,0
+2026-12-18,nba,401910133,Puntos (línea segura),Más de 198.5,0.7662,casas,1
+2026-12-18,nba,401910139,Ganador,Golden State Warriors,0.5801,Kalshi + modelo,0
+2026-12-18,nba,401910139,Hándicap,Toronto Raptors gana por más de 2.5,0.5006,modelo,1
+2026-12-18,nba,401910139,Total de puntos,Menos de 222.5,0.5134,modelo,0
+2026-12-18,nba,401910139,Puntos (línea segura),Más de 208.5,0.7621,modelo,1
+2026-12-18,nba,401910135,Ganador,New York Knicks,0.7065,Kalshi + casas + modelo,0
+2026-12-18,nba,401910135,Hándicap,New York Knicks gana por más de 7.5,0.5,casas,0
+2026-12-18,nba,401910135,Total de puntos,Menos de 220.5,0.5223,casas,1
+2026-12-18,nba,401910135,Puntos (línea segura),Más de 206.5,0.7662,casas,1
+2026-12-18,nba,401910137,Ganador,Orlando Magic,0.594,Kalshi + casas + modelo,1
+2026-12-18,nba,401910137,Hándicap,Orlando Magic gana por más de 3.5,0.5,casas,1
+2026-12-18,nba,401910137,Total de puntos,Más de 214.5,0.5,casas,0
+2026-12-18,nba,401910137,Puntos (línea segura),Más de 200.5,0.7829,casas,0
+2026-12-18,nba,401910138,Ganador,Cleveland Cavaliers,0.5175,Kalshi + casas + modelo,0
+2026-12-18,nba,401910138,Hándicap,Detroit Pistons gana por más de 1.5,0.5,casas,1
+2026-12-18,nba,401910138,Total de puntos,Menos de 223.5,0.5223,casas,0
+2026-12-18,nba,401910138,Puntos (línea segura),Más de 209.5,0.7662,casas,1
+2026-12-18,nba,401910136,Ganador,Boston Celtics,0.8287,Kalshi + casas + modelo,1
+2026-12-18,nba,401910136,Hándicap,Boston Celtics gana por más de 12.5,0.5,casas,1
+2026-12-18,nba,401910136,Hándicap seguro,Boston Celtics gana por más de 4.5,0.7248,casas,1
+2026-12-18,nba,401910136,Total de puntos,Más de 225.5,0.5,casas,1
+2026-12-18,nba,401910136,Puntos (línea segura),Más de 211.5,0.7829,casas,1
+2026-12-18,nba,401910144,Ganador,San Antonio Spurs,0.8325,Kalshi + casas + modelo,0
+2026-12-18,nba,401910144,Hándicap,San Antonio Spurs gana por más de 12.5,0.5,casas,0
+2026-12-18,nba,401910144,Hándicap seguro,San Antonio Spurs gana por más de 4.5,0.7248,casas,0
+2026-12-18,nba,401910144,Total de puntos,Más de 224.5,0.5,casas,0
+2026-12-18,nba,401910144,Puntos (línea segura),Más de 210.5,0.7829,casas,1
+2026-12-18,nba,401910141,Ganador,Phoenix Suns,0.711,Kalshi + casas + modelo,1
+2026-12-18,nba,401910141,Hándicap,Phoenix Suns gana por más de 6.5,0.5,casas,0
+2026-12-18,nba,401910141,Total de puntos,Más de 226.5,0.5,casas,1
+2026-12-18,nba,401910141,Puntos (línea segura),Más de 212.5,0.7829,casas,1
+2026-12-18,nba,401910142,Ganador,Minnesota Timberwolves,0.5382,Kalshi + casas + modelo,0
+2026-12-18,nba,401910142,Hándicap,Minnesota Timberwolves gana por más de 2.5,0.5,casas,0
+2026-12-18,nba,401910142,Total de puntos,Más de 225.5,0.5,casas,1
+2026-12-18,nba,401910142,Puntos (línea segura),Más de 211.5,0.7829,casas,1
+2026-12-18,nba,401910143,Ganador,New Orleans Pelicans,0.7379,Kalshi + casas + modelo,0
+2026-12-18,nba,401910143,Hándicap,New Orleans Pelicans gana por más de 8.5,0.5,casas,0
+2026-12-18,nba,401910143,Total de puntos,Más de 231.5,0.5,casas,1
+2026-12-18,nba,401910143,Puntos (línea segura),Más de 217.5,0.7829,casas,1
+2026-12-18,nba,401910134,Ganador,Miami Heat,0.7861,Kalshi + casas + modelo,1
+2026-12-18,nba,401910134,Hándicap,Miami Heat gana por más de 10.5,0.5,casas,1
+2026-12-18,nba,401910134,Hándicap seguro,Miami Heat gana por más de 2.5,0.7248,casas,1
+2026-12-18,nba,401910134,Total de puntos,Más de 231.5,0.5,casas,0
+2026-12-18,nba,401910134,Puntos (línea segura),Más de 217.5,0.7829,casas,1
+2026-12-18,nba,401910140,Ganador,Houston Rockets,0.6785,Kalshi + casas + modelo,1
+2026-12-18,nba,401910140,Hándicap,Houston Rockets gana por más de 5.5,0.5,casas,1
+2026-12-18,nba,401910140,Total de puntos,Menos de 224.5,0.5223,casas,0
+2026-12-18,nba,401910140,Puntos (línea segura),Más de 210.5,0.7662,casas,1
