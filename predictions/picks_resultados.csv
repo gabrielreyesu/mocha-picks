@@ -6426,3 +6426,8 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-19,nba,401910148,Hándicap,Denver Nuggets gana por más de 7.5,0.5,casas,0
 2026-12-19,nba,401910148,Total de puntos,Menos de 233.5,0.5223,casas,1
 2026-12-19,nba,401910148,Puntos (línea segura),Más de 219.5,0.7662,casas,1
+2026-12-20,liga,401888362,Ganador,Çorum FK,0.3937,casas + modelo,0
+2026-12-20,liga,401888362,Doble oportunidad,Genclerbirligi o Çorum FK (no empate),0.7295,casas + modelo,1
+2026-12-20,liga,401888362,Goles,Más de 2.5,0.5042,casas + modelo,1
+2026-12-20,liga,401888362,Goles (línea segura),Más de 1.5,0.7811,modelo,1
+2026-12-20,liga,401888362,Ambos anotan,Sí,0.5912,modelo,1
