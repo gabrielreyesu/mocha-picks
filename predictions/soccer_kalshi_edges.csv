@@ -1,23 +1,25 @@
 liga,kickoff_utc,partido,resultado,p_modelo,ask,ventaja_bruta,volumen_evento
-Serie A,2026-12-20T11:30:00+00:00,Fiorentina - Bologna,Bologna,0.4496,0.28,0.1696,2520.36
-Serie A,2026-12-19T19:45:00+00:00,Roma - Juventus,Roma,0.5555,0.46,0.0955,86208.97
-Premier League,2026-12-20T14:00:00+00:00,Sunderland - Crystal Palace,Sunderland,0.4712,0.4,0.0712,9300.67
-La Liga,2026-12-20T20:00:00+00:00,La Coruna - Real Madrid,Empate,0.1988,0.13,0.0688,108695.42
-La Liga,2026-12-20T20:00:00+00:00,La Coruna - Real Madrid,La Coruna,0.1375,0.08,0.0575,108695.42
-La Liga,2026-12-20T13:00:00+00:00,Vallecano - Malaga,Vallecano,0.6745,0.62,0.0545,4228.62
-Bundesliga,2026-12-20T16:30:00+00:00,Union Berlin - Hoffenheim,Empate,0.2656,0.22,0.0456,806.4
-Serie A,2026-12-20T14:00:00+00:00,Torino - Cagliari,Cagliari,0.2706,0.23,0.0406,2413.69
-Serie A,2026-12-20T19:45:00+00:00,Atalanta - Napoli,Empate,0.2906,0.25,0.0406,22171.73
-Bundesliga,2026-12-20T16:30:00+00:00,Union Berlin - Hoffenheim,Union Berlin,0.2889,0.25,0.0389,806.4
-La Liga,2026-12-20T17:30:00+00:00,Getafe - Levante,Getafe,0.4386,0.4,0.0386,2734.24
-Premier League,2026-12-20T14:00:00+00:00,Nott'm Forest - Everton,Everton,0.308,0.27,0.038,10119.02
-Serie A,2026-12-20T17:00:00+00:00,Genoa - Udinese,Genoa,0.4587,0.43,0.0287,2306.77
-Premier League,2026-12-20T16:30:00+00:00,Arsenal - Man United,Empate,0.197,0.17,0.027,320269.06
-Bundesliga,2026-12-20T18:30:00+00:00,Schalke 04 - M'gladbach,Empate,0.2846,0.26,0.0246,1108.27
-La Liga,2026-12-19T20:00:00+00:00,Barcelona - Sociedad,Empate,0.1063,0.09,0.0163,1396445.08
-Premier League,2026-12-20T14:00:00+00:00,Brighton - Ipswich,Empate,0.1806,0.17,0.0106,12523.08
-Premier League,2026-12-20T14:00:00+00:00,Nott'm Forest - Everton,Empate,0.298,0.29,0.008,10119.02
-Bundesliga,2026-12-20T14:30:00+00:00,Freiburg - Stuttgart,Freiburg,0.4958,0.49,0.0058,1484.46
-La Liga,2026-12-20T15:15:00+00:00,Celta - Ath Madrid,Celta,0.2654,0.26,0.0054,38920.8
-Serie A,2026-12-20T14:00:00+00:00,Venezia - Monza,Venezia,0.4253,0.42,0.0053,2136.22
-La Liga,2026-12-20T13:00:00+00:00,Vallecano - Malaga,Empate,0.2234,0.22,0.0034,4228.62
+La Liga,2026-12-21T20:00:00+00:00,Ath Bilbao - Betis,Betis,0.3678,0.25,0.1178,40203.44
+Premier League,2026-12-20T14:00:00+00:00,Sunderland - Crystal Palace,Sunderland,0.4712,0.37,0.1012,147755.22999999998
+Premier League,2026-12-21T20:00:00+00:00,Chelsea - Aston Villa,Aston Villa,0.3681,0.29,0.0781,27017.85
+La Liga,2026-12-20T20:00:00+00:00,La Coruna - Real Madrid,Empate,0.1988,0.13,0.0688,317919.69
+La Liga,2026-12-20T20:00:00+00:00,La Coruna - Real Madrid,La Coruna,0.1375,0.07,0.0675,317919.69
+Bundesliga,2026-12-20T16:30:00+00:00,Union Berlin - Hoffenheim,Union Berlin,0.2889,0.24,0.0489,5410.66
+Bundesliga,2026-12-20T16:30:00+00:00,Union Berlin - Hoffenheim,Empate,0.2656,0.22,0.0456,5410.66
+La Liga,2026-12-20T17:30:00+00:00,Getafe - Levante,Getafe,0.4386,0.4,0.0386,16112.89
+La Liga,2026-12-21T20:00:00+00:00,Ath Bilbao - Betis,Empate,0.2885,0.25,0.0385,40203.44
+Serie A,2026-12-20T19:45:00+00:00,Atalanta - Napoli,Empate,0.2906,0.26,0.0306,36794.9
+Premier League,2026-12-20T16:30:00+00:00,Arsenal - Man United,Empate,0.197,0.17,0.027,935682.9099999999
+Serie A,2026-12-20T14:00:00+00:00,Venezia - Monza,Venezia,0.4253,0.4,0.0253,26575.87
+La Liga,2026-12-20T13:00:00+00:00,Vallecano - Malaga,Vallecano,0.6745,0.65,0.0245,64382.5
+Serie A,2026-12-20T14:00:00+00:00,Torino - Cagliari,Cagliari,0.2706,0.25,0.0206,14844.19
+Premier League,2026-12-20T14:00:00+00:00,Brighton - Ipswich,Empate,0.1806,0.16,0.0206,117698.62
+Serie A,2026-12-20T17:00:00+00:00,Genoa - Udinese,Genoa,0.4587,0.44,0.0187,8309.67
+Premier League,2026-12-20T14:00:00+00:00,Nott'm Forest - Everton,Everton,0.308,0.29,0.018,109510.75
+Bundesliga,2026-12-20T14:30:00+00:00,Freiburg - Stuttgart,Freiburg,0.4958,0.48,0.0158,23048.760000000002
+La Liga,2026-12-20T15:15:00+00:00,Celta - Ath Madrid,Celta,0.2654,0.25,0.0154,368945.56999999995
+Premier League,2026-12-21T20:00:00+00:00,Chelsea - Aston Villa,Empate,0.2646,0.25,0.0146,27017.85
+Bundesliga,2026-12-20T18:30:00+00:00,Schalke 04 - M'gladbach,Empate,0.2846,0.27,0.0146,3893.7299999999996
+La Liga,2026-12-20T13:00:00+00:00,Vallecano - Malaga,Empate,0.2234,0.21,0.0134,64382.5
+Premier League,2026-12-20T14:00:00+00:00,Brighton - Ipswich,Ipswich,0.0981,0.09,0.0081,117698.62
+Serie A,2026-12-20T17:00:00+00:00,Genoa - Udinese,Udinese,0.2626,0.26,0.0026,8309.67
