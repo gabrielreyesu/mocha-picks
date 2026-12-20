@@ -2530,3 +2530,23 @@ snapshot_utc,event_id,kickoff_utc,home,away,p_base,p_lineup,lineup_gs,abs_gs,out
 2026-12-20T07:07:48.199712+00:00,401910156,2026-12-21T01:00Z,Boston Celtics,Detroit Pistons,0.70505,0.68677,-0.966,1.756,,Javonte Green; Paul Reed,2,1072.0
 2026-12-20T07:07:48.199712+00:00,401910157,2026-12-21T01:00Z,Milwaukee Bucks,Golden State Warriors,0.36354,0.32673,-2.736,-7.695,Jaime Jaquez Jr.; Myles Turner,,3,1072.0
 2026-12-20T07:07:48.199712+00:00,401910158,2026-12-21T03:00Z,LA Clippers,Indiana Pacers,0.45825,0.44023,2.113,-6.787,Yanic Konan Niederhauser,Tyrese Haliburton; Quenton Jackson,5,1192.0
+2026-12-20T19:37:26.762489+00:00,401910149,2026-12-20T20:00Z,Brooklyn Nets,Washington Wizards,0.61555,0.53793,-3.608,-5.314,,Tre Johnson,4,23.0
+2026-12-20T19:37:26.762489+00:00,401910150,2026-12-20T20:30Z,Toronto Raptors,Houston Rockets,0.34924,0.26789,-4.894,-13.223,Trayce Jackson-Davis; Scottie Barnes; Jakob Poeltl,Steven Adams,1,53.0
+2026-12-20T19:37:26.762489+00:00,401910151,2026-12-20T21:00Z,Memphis Grizzlies,Phoenix Suns,0.57158,0.5458,-1.505,-1.886,Ty Jerome; Quinten Post,Collin Gillespie; Luke Kennard; Koa Peat,5,83.0
+2026-12-20T19:37:26.762489+00:00,401910152,2026-12-20T23:00Z,Cleveland Cavaliers,Utah Jazz,0.69895,0.70005,-0.642,3.56,,Josh Green; Darryn Peterson,1,203.0
+2026-12-20T19:37:26.762489+00:00,401910153,2026-12-20T23:00Z,Miami Heat,Sacramento Kings,0.85571,0.8517,-2.623,9.943,,Keegan Murray,1,203.0
+2026-12-20T19:37:26.762489+00:00,401910154,2026-12-21T00:00Z,Atlanta Hawks,Oklahoma City Thunder,0.52312,0.49079,0.815,-5.01,Jalen Johnson; Aaron Wiggins,Ajay Mitchell; Alex Caruso,8,263.0
+2026-12-20T19:37:26.762489+00:00,401910155,2026-12-21T00:00Z,New Orleans Pelicans,San Antonio Spurs,0.18124,0.17869,-3.267,-8.091,Bennedict Mathurin; Karlo Matkovic,De'Aaron Fox; Tobias Harris; Keldon Johnson,1,263.0
+2026-12-20T19:37:26.762489+00:00,401910156,2026-12-21T01:00Z,Boston Celtics,Detroit Pistons,0.70505,0.71549,1.404,4.126,,Jalen Duren; Paul Reed; Javonte Green,2,323.0
+2026-12-20T19:37:26.762489+00:00,401910157,2026-12-21T01:00Z,Milwaukee Bucks,Golden State Warriors,0.36354,0.32371,-2.973,-7.932,Caris LeVert; Jaime Jaquez Jr.; Nate Ament; Myles Turner,Draymond Green,3,323.0
+2026-12-20T19:37:26.762489+00:00,401910158,2026-12-21T03:00Z,LA Clippers,Indiana Pacers,0.45825,0.44023,2.113,-6.787,Yanic Konan Niederhauser,Tyrese Haliburton; Quenton Jackson,5,443.0
+2026-12-20T19:37:26.762489+00:00,401910159,2026-12-22T00:00Z,Charlotte Hornets,Philadelphia 76ers,0.49164,0.43844,-0.544,-7.053,,,2,1703.0
+2026-12-20T19:37:26.762489+00:00,401910160,2026-12-22T00:00Z,Cleveland Cavaliers,New York Knicks,0.40287,0.44435,-1.126,2.125,,Mohamed Diawara; Miles McBride; Jordan Clarkson,1,1703.0
+2026-12-20T19:37:26.762489+00:00,401910161,2026-12-22T00:00Z,Orlando Magic,Sacramento Kings,0.82117,0.76021,-4.689,0.283,Franz Wagner,Keegan Murray,5,1703.0
+2026-12-20T19:37:26.762489+00:00,401910162,2026-12-22T00:30Z,Brooklyn Nets,Portland Trail Blazers,0.36443,0.36168,-1.271,-3.87,,Damian Lillard,3,1733.0
+2026-12-20T19:37:26.762489+00:00,401910163,2026-12-22T00:30Z,Miami Heat,Chicago Bulls,0.74171,0.75606,-0.147,6.775,,,1,1733.0
+2026-12-20T19:37:26.762489+00:00,401910164,2026-12-22T01:00Z,Minnesota Timberwolves,Phoenix Suns,0.67871,0.67111,0.523,1.29,Terrence Shannon Jr.; Joan Beringer,Collin Gillespie; Luke Kennard; Koa Peat,3,1763.0
+2026-12-20T19:37:26.762489+00:00,401910165,2026-12-22T01:00Z,New Orleans Pelicans,Memphis Grizzlies,0.3659,0.41098,-0.051,1.226,Bennedict Mathurin; Karlo Matkovic,Ty Jerome; Quinten Post,4,1763.0
+2026-12-20T19:37:26.762489+00:00,401910166,2026-12-22T01:00Z,San Antonio Spurs,Milwaukee Bucks,0.90345,0.90231,0.16,10.861,De'Aaron Fox; Tobias Harris; Keldon Johnson,Caris LeVert; Jaime Jaquez Jr.; Nate Ament; Myles Turner,1,1763.0
+2026-12-20T19:37:26.762489+00:00,401910167,2026-12-22T03:00Z,Los Angeles Lakers,Indiana Pacers,0.73458,0.75107,3.256,4.55,Bronny James,Tyrese Haliburton; Quenton Jackson,2,1883.0
+2026-12-20T19:37:26.762489+00:00,401910168,2026-12-22T03:30Z,LA Clippers,Denver Nuggets,0.42282,0.4318,6.383,-7.218,Yanic Konan Niederhauser,,3,1913.0
