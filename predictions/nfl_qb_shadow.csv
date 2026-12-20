@@ -1330,3 +1330,5 @@ snapshot_utc,event_id,kickoff_utc,home,away,p_base,p_lineup,qb_home,qb_away,qb_h
 2026-12-20T19:35:29.829308+00:00,401873136,2026-12-20T21:25Z,Los Angeles Rams,Dallas Cowboys,0.69331,0.65601,12483,2577417,Matthew Stafford,Dak Prescott,0,0,0.0,1,110.0
 2026-12-20T19:35:29.829308+00:00,401873138,2026-12-21T01:20Z,Minnesota Vikings,Detroit Lions,0.50248,0.44668,14880,3046779,Kirk Cousins,Jared Goff,0,0,0.0,1,345.0
 2026-12-20T19:35:29.829308+00:00,401873139,2026-12-22T01:15Z,Kansas City Chiefs,New England Patriots,0.59707,0.69856,3139477,4240391,Patrick Mahomes,Tommy DeVito,0,0,0.0,1,1780.0
+2026-12-20T22:49:45.409836+00:00,401873138,2026-12-21T01:20Z,Minnesota Vikings,Detroit Lions,0.50316,0.44659,14880,3046779,Kirk Cousins,Jared Goff,0,0,0.0,1,150.0
+2026-12-20T22:49:45.409836+00:00,401873139,2026-12-22T01:15Z,Kansas City Chiefs,New England Patriots,0.59575,0.69795,3139477,4240391,Patrick Mahomes,Tommy DeVito,0,0,0.0,1,1585.0
