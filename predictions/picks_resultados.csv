@@ -6613,3 +6613,72 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-20,liga,558485,Goles,Menos de 2.5,0.6055,casas + modelo,1
 2026-12-20,liga,558485,Goles (línea segura),Más de 1.5,0.7818,modelo,1
 2026-12-20,liga,558485,Ambos anotan,Sí,0.5742,modelo,0
+2026-12-20,liga,564790,Ganador,Alaves,0.5506,Kalshi + casas + modelo,1
+2026-12-20,liga,564790,Doble oportunidad,Alaves o empate,0.8053,Kalshi + casas + modelo,1
+2026-12-20,liga,564790,Goles,Más de 2.5,0.5128,casas + modelo,0
+2026-12-20,liga,564790,Goles (línea segura),Más de 1.5,0.757,modelo,1
+2026-12-20,liga,564790,Ambos anotan,Sí,0.5508,modelo,0
+2026-12-20,liga,564789,Ganador,Getafe,0.3995,Kalshi + casas + modelo,1
+2026-12-20,liga,564789,Doble oportunidad,Getafe o empate,0.7005,Kalshi + casas + modelo,1
+2026-12-20,liga,564789,Goles,Menos de 2.5,0.5134,casas + modelo,1
+2026-12-20,liga,564789,Goles (línea segura),Más de 1.5,0.6822,modelo,0
+2026-12-20,liga,564789,Ambos anotan,No,0.5272,modelo,1
+2026-12-20,liga,401883085,Ganador,FC Andorra,0.6079,casas + modelo,1
+2026-12-20,liga,401883085,Doble oportunidad,FC Andorra o empate,0.8194,casas + modelo,1
+2026-12-20,liga,401883085,Goles,Más de 2.5,0.5671,casas + modelo,0
+2026-12-20,liga,401883085,Goles (línea segura),Más de 1.5,0.8112,modelo,0
+2026-12-20,liga,401883085,Ambos anotan,Sí,0.5614,modelo,0
+2026-12-20,liga,401883081,Ganador,Sporting Gijón,0.5454,casas + modelo,1
+2026-12-20,liga,401883081,Doble oportunidad,Sporting Gijón o empate,0.8029,casas + modelo,1
+2026-12-20,liga,401883081,Goles,Menos de 2.5,0.5528,casas + modelo,0
+2026-12-20,liga,401883081,Goles (línea segura),Más de 1.5,0.7998,modelo,1
+2026-12-20,liga,401883081,Ambos anotan,Sí,0.5488,modelo,0
+2026-12-20,liga,401878908,Ganador,Union St.-Gilloise,0.4569,casas + modelo,0
+2026-12-20,liga,401878908,Doble oportunidad,Union St.-Gilloise o Club Brugge (no empate),0.7677,casas + modelo,0
+2026-12-20,liga,401878908,Goles,Más de 2.5,0.6314,modelo,1
+2026-12-20,liga,401878908,Goles (línea segura),Más de 1.5,0.8498,modelo,1
+2026-12-20,liga,401878908,Ambos anotan,Sí,0.6386,modelo,1
+2026-12-20,nfl,401873129,Ganador,Cincinnati Bengals,0.6698,Kalshi + casas + modelo,0
+2026-12-20,nfl,401873129,Hándicap,Cincinnati Bengals gana por más de 3.5,0.5,casas,0
+2026-12-20,nfl,401873129,Total de puntos,Menos de 57.5,0.5307,casas,0
+2026-12-20,nfl,401873129,Puntos (línea segura),Menos de 66.5,0.7791,casas,1
+2026-12-20,nfl,401873133,Ganador,Green Bay Packers,0.8704,Kalshi + casas + modelo,1
+2026-12-20,nfl,401873133,Hándicap,Green Bay Packers gana por más de 13.5,0.5,casas,1
+2026-12-20,nfl,401873133,Hándicap seguro,Green Bay Packers gana por más de 6.5,0.7092,casas,1
+2026-12-20,nfl,401873133,Total de puntos,Más de 45.5,0.5,casas,0
+2026-12-20,nfl,401873133,Puntos (línea segura),Menos de 55.5,0.7791,casas,1
+2026-12-20,nfl,401873132,Ganador,Houston Texans,0.5721,Kalshi + casas + modelo,0
+2026-12-20,nfl,401873132,Hándicap,Houston Texans gana por más de 3.5,0.5,casas,0
+2026-12-20,nfl,401873132,Total de puntos,Menos de 41.5,0.5307,casas,1
+2026-12-20,nfl,401873132,Puntos (línea segura),Menos de 49.5,0.7556,casas,1
+2026-12-20,nfl,401873130,Ganador,New York Giants,0.5174,Kalshi + casas + modelo,1
+2026-12-20,nfl,401873130,Hándicap,New York Giants gana por más de 2.5,0.5,casas,1
+2026-12-20,nfl,401873130,Total de puntos,Más de 40.5,0.5,casas,0
+2026-12-20,nfl,401873130,Puntos (línea segura),Más de 31.5,0.7556,casas,1
+2026-12-20,nfl,401873134,Ganador,Tampa Bay Buccaneers,0.7076,Kalshi + casas + modelo,0
+2026-12-20,nfl,401873134,Hándicap,Tampa Bay Buccaneers gana por más de 6.5,0.5,casas,0
+2026-12-20,nfl,401873134,Total de puntos,Más de 43.5,0.5,casas,1
+2026-12-20,nfl,401873134,Puntos (línea segura),Menos de 53.5,0.7791,casas,1
+2026-12-20,nfl,401873131,Ganador,Indianapolis Colts,0.5193,Kalshi + casas + modelo,0
+2026-12-20,nfl,401873131,Hándicap,Tennessee Titans gana por más de 1.5,0.5,casas,1
+2026-12-20,nfl,401873131,Total de puntos,Más de 47.5,0.5,casas,0
+2026-12-20,nfl,401873131,Puntos (línea segura),Más de 37.5,0.7791,casas,0
+2026-12-20,nfl,401873127,Ganador,Washington Commanders,0.6981,Kalshi + casas + modelo,0
+2026-12-20,nfl,401873127,Hándicap,Washington Commanders gana por más de 5.5,0.5,casas,0
+2026-12-20,nfl,401873127,Total de puntos,Más de 43.5,0.5,casas,0
+2026-12-20,nfl,401873127,Puntos (línea segura),Más de 34.5,0.7556,casas,1
+2026-12-20,liga,401885365,Ganador,Estrela,0.4612,casas + modelo,0
+2026-12-20,liga,401885365,Doble oportunidad,Estrela o empate,0.7368,casas + modelo,1
+2026-12-20,liga,401885365,Goles,Menos de 2.5,0.5351,casas + modelo,1
+2026-12-20,liga,401885365,Goles (línea segura),Más de 1.5,0.7939,modelo,1
+2026-12-20,liga,401885365,Ambos anotan,Sí,0.5654,modelo,1
+2026-12-20,liga,401878907,Ganador,KAA Gent,0.4443,casas + modelo,0
+2026-12-20,liga,401878907,Doble oportunidad,KVC Westerlo o KAA Gent (no empate),0.7456,casas + modelo,1
+2026-12-20,liga,401878907,Goles,Más de 2.5,0.576,casas + modelo,1
+2026-12-20,liga,401878907,Goles (línea segura),Más de 1.5,0.7995,modelo,1
+2026-12-20,liga,401878907,Ambos anotan,Sí,0.5908,modelo,1
+2026-12-20,liga,401875505,Ganador,PSV Eindhoven,0.9149,casas + modelo,1
+2026-12-20,liga,401875505,Doble oportunidad,PSV Eindhoven o empate,0.9713,casas + modelo,1
+2026-12-20,liga,401875505,Goles,Más de 2.5,0.6886,modelo,0
+2026-12-20,liga,401875505,Goles (línea segura),Más de 1.5,0.8884,modelo,0
+2026-12-20,liga,401875505,Ambos anotan,Sí,0.5172,modelo,0
