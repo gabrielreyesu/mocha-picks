@@ -1,4 +1,4 @@
-# Mocha Picks — predicciones actualizadas 20 dic 2026 06:52 (hora Chicago)
+# Mocha Picks — predicciones actualizadas 20 dic 2026 07:11 (hora Chicago)
 
 📱 **Versión para el teléfono:** https://gabrielreyesu.github.io/mocha-picks/ (tarjetas, filtros por deporte y día, buscador).
 
@@ -95,36 +95,35 @@
 ## Fútbol: ligas (Premier, La Liga, Serie A, Bundesliga, Ligue 1)
 | Fecha (hora Chicago) | Liga | Partido | Modelo: local / empate / visita | Kalshi: local / empate / visita | Goles: +1.5 / +2.5 / +3.5 | Ambos anotan | Gana por 2+: local / visita | Bajas: local / visita |
 |---|---|---|---|---|---|---|---|---|
-| dom 20 dic 07:00 | La Liga | Vallecano vs Malaga | 67% / 23% / 10% | 37% / 42% / 40% | 71% / 45% / 23% | 48% | 29% / 5% | Sin datos de bajas |
 | dom 20 dic 08:00 | Premier League | Brighton vs Ipswich | 70% / 19% / 11% | 70% / 19% / 12% | 81% / 57% / 35% | 52% | 43% / 5% | Sin datos de bajas |
+| dom 20 dic 08:00 | Serie A | Torino vs Cagliari | 42% / 28% / 30% | 40% / 39% / 39% | 79% / 55% / 31% | 57% | 24% / 10% | Sin datos de bajas |
+| dom 20 dic 08:00 | Serie A | Venezia vs Monza | 45% / 29% / 26% | 43% / 43% / 43% | 75% / 49% / 26% | 53% | 24% / 9% | Sin datos de bajas |
 | dom 20 dic 08:00 | Premier League | Nott'm Forest vs Everton | 38% / 29% / 32% | 30% / 30% / 39% | 71% / 45% / 23% | 48% | 18% / 13% | Sin datos de bajas |
 | dom 20 dic 08:00 | Premier League | Sunderland vs Crystal Palace | 47% / 28% / 25% | 43% / 25% / 29% | 75% / 49% / 27% | 51% | 22% / 12% | Sin datos de bajas |
-| dom 20 dic 08:00 | Serie A | Venezia vs Monza | 45% / 29% / 26% | 43% / 43% / 43% | 75% / 49% / 26% | 53% | 24% / 9% | Sin datos de bajas |
-| dom 20 dic 08:00 | Serie A | Torino vs Cagliari | 42% / 28% / 30% | 40% / 39% / 39% | 79% / 55% / 31% | 57% | 24% / 10% | Sin datos de bajas |
 | dom 20 dic 08:30 | Bundesliga | Freiburg vs Stuttgart | 46% / 27% / 27% | 35% / 60% / 34% | 87% / 69% / 48% | 64% | 24% / 16% | Sin datos de bajas |
 | dom 20 dic 09:15 | La Liga | Celta vs Ath Madrid | 25% / 27% / 49% | 32% / 46% / 32% | 76% / 52% / 29% | 56% | 14% / 17% | Sin datos de bajas |
 | dom 20 dic 10:30 | Premier League | Arsenal vs Man United | 70% / 20% / 10% | 64% / 21% / 16% | 78% / 53% / 31% | 52% | 35% / 7% | Sin datos de bajas |
 | dom 20 dic 10:30 | Bundesliga | Union Berlin vs Hoffenheim | 34% / 27% / 39% | 36% / 37% / 45% | 83% / 61% / 39% | 61% | 18% / 20% | Sin datos de bajas |
 | dom 20 dic 11:00 | Serie A | Genoa vs Udinese | 45% / 28% / 27% | 38% / 40% / 42% | 78% / 55% / 31% | 57% | 15% / 17% | Sin datos de bajas |
-| dom 20 dic 11:30 | La Liga | Alaves vs Elche | 52% / 27% / 21% | 38% / 38% / 36% | 76% / 51% / 28% | 55% | 21% / 11% | Sin datos de bajas |
 | dom 20 dic 11:30 | La Liga | Getafe vs Levante | 47% / 30% / 23% | 46% / 38% / 38% | 68% / 42% / 21% | 47% | 22% / 7% | Sin datos de bajas |
+| dom 20 dic 11:30 | La Liga | Alaves vs Elche | 52% / 27% / 21% | 38% / 38% / 36% | 76% / 51% / 28% | 55% | 21% / 11% | Sin datos de bajas |
 | dom 20 dic 12:30 | Bundesliga | Schalke 04 vs M'gladbach | 39% / 28% / 33% | 41% / 40% / 44% | 80% / 55% / 33% | 58% | 18% / 19% | Sin datos de bajas |
 | dom 20 dic 13:45 | Serie A | Atalanta vs Napoli | 34% / 29% / 37% | 38% / 43% / 38% | 74% / 49% / 26% | 54% | 15% / 16% | Sin datos de bajas |
 | dom 20 dic 14:00 | La Liga | La Coruna vs Real Madrid | 13% / 19% / 68% | 42% / 44% / 43% | 74% / 50% / 27% | 51% | 5% / 36% | Sin datos de bajas |
-| lun 21 dic 14:00 | La Liga | Ath Bilbao vs Betis | 33% / 29% / 37% | 45% / 26% / 28% | 72% / 46% / 24% | 52% | 17% / 12% | Sin datos de bajas |
 | lun 21 dic 14:00 | Premier League | Chelsea vs Aston Villa | 36% / 26% / 38% | 48% / 24% / 26% | 83% / 62% / 40% | 59% | 19% / 18% | Sin datos de bajas |
+| lun 21 dic 14:00 | La Liga | Ath Bilbao vs Betis | 33% / 29% / 37% | 45% / 26% / 28% | 72% / 46% / 24% | 52% | 17% / 12% | Sin datos de bajas |
 | sáb 26 dic 06:30 | Premier League | Aston Villa vs Leeds | 45% / 27% / 28% | 43% / 40% / 44% | 78% / 54% / 31% | 55% | 21% / 15% | Sin datos de bajas |
+| sáb 26 dic 09:00 | Premier League | Ipswich vs Brentford | 19% / 22% / 59% | 37% / 40% / 42% | 79% / 56% / 33% | 53% | 7% / 37% | Sin datos de bajas |
+| sáb 26 dic 09:00 | Premier League | Tottenham vs Bournemouth | 32% / 26% / 42% | 40% / 50% / 48% | 79% / 57% / 34% | 56% | 15% / 22% | Sin datos de bajas |
 | sáb 26 dic 09:00 | Premier League | Everton vs Sunderland | 49% / 26% / 25% | 39% / 40% / 40% | 80% / 56% / 34% | 55% | 26% / 12% | Sin datos de bajas |
 | sáb 26 dic 09:00 | Premier League | Fulham vs Brighton | 33% / 27% / 40% | 44% / 42% / 40% | 76% / 51% / 29% | 53% | 17% / 18% | Sin datos de bajas |
-| sáb 26 dic 09:00 | Premier League | Tottenham vs Bournemouth | 32% / 26% / 42% | 40% / 50% / 48% | 79% / 57% / 34% | 56% | 15% / 22% | Sin datos de bajas |
-| sáb 26 dic 09:00 | Premier League | Ipswich vs Brentford | 19% / 22% / 59% | 37% / 40% / 42% | 79% / 56% / 33% | 53% | 7% / 37% | Sin datos de bajas |
 | sáb 26 dic 11:30 | Premier League | Hull vs Liverpool | 30% / 26% / 44% | 38% / 40% / 32% | 81% / 59% / 36% | 58% | 17% / 20% | Sin datos de bajas |
 | sáb 26 dic 14:00 | Premier League | Newcastle vs Man City | 24% / 24% / 52% | 43% / 47% / 46% | 81% / 60% / 37% | 57% | 11% / 28% | Sin datos de bajas |
 | dom 27 dic 08:00 | Premier League | Coventry vs Chelsea | 37% / 26% / 37% | 20% / 22% / 57% | 81% / 59% / 36% | 57% | 22% / 15% | Sin datos de bajas |
 | dom 27 dic 10:30 | Premier League | Man United vs Nott'm Forest | 46% / 26% / 28% | 49% / 24% / 26% | 84% / 64% / 42% | 60% | 22% / 16% | Sin datos de bajas |
 | dom 27 dic 13:00 | Premier League | Crystal Palace vs Arsenal | 11% / 17% / 72% | 11% / 18% / 69% | 75% / 51% / 28% | 49% | 6% / 37% | Sin datos de bajas |
-| mar 29 dic 13:30 | Premier League | Tottenham vs Brighton | 29% / 26% / 44% | 45% / 45% / 45% | 75% / 50% / 28% | 53% | 13% / 22% | Sin datos de bajas |
 | mar 29 dic 13:30 | Premier League | Hull vs Leeds | 39% / 27% / 34% | 44% / 44% / 44% | 77% / 52% / 30% | 54% | 21% / 14% | Sin datos de bajas |
+| mar 29 dic 13:30 | Premier League | Tottenham vs Brighton | 29% / 26% / 44% | 45% / 45% / 45% | 75% / 50% / 28% | 53% | 13% / 22% | Sin datos de bajas |
 | mar 29 dic 14:15 | Premier League | Everton vs Man City | 23% / 24% / 54% | 44% / 44% / 44% | 80% / 58% / 35% | 56% | 11% / 29% | Sin datos de bajas |
 | mié 30 dic 13:30 | Premier League | Fulham vs Arsenal | 16% / 21% / 63% | 18% / 24% / 58% | 76% / 51% / 29% | 52% | 10% / 28% | Sin datos de bajas |
 | mié 30 dic 13:30 | Premier League | Coventry vs Brentford | 26% / 25% / 49% | 24% / 24% / 54% | 80% / 58% / 35% | 57% | 13% / 25% | Sin datos de bajas |
@@ -139,22 +138,38 @@
 | sáb 2 ene 07:00 | La Liga | Vallecano vs Ath Madrid | 28% / 27% / 45% | 21% / 24% / 55% | 76% / 51% / 28% | 56% | 14% / 18% | Sin datos de bajas |
 | sáb 2 ene 08:00 | Serie A | Fiorentina vs Lazio | 17% / 23% / 59% | 36% / 26% / 38% | 70% / 45% / 23% | 50% | 8% / 23% | Sin datos de bajas |
 | sáb 2 ene 08:00 | Serie A | Torino vs Venezia | 54% / 26% / 19% | 42% / 28% / 30% | 77% / 52% / 28% | 53% | 28% / 7% | Sin datos de bajas |
-| sáb 2 ene 09:00 | Premier League | Nott'm Forest vs Fulham | 41% / 30% / 29% | 45% / 28% / 29% | 68% / 43% / 22% | 46% | 16% / 13% | Sin datos de bajas |
+| sáb 2 ene 09:00 | Premier League | Brentford vs Crystal Palace | 68% / 20% / 13% | 58% / 23% / 20% | 81% / 58% / 35% | 52% | 43% / 5% | Sin datos de bajas |
+| sáb 2 ene 09:00 | Premier League | Arsenal vs Ipswich | 84% / 12% / 4% | 80% / 15% / 8% | 83% / 60% / 38% | 50% | 52% / 3% | Sin datos de bajas |
 | sáb 2 ene 09:00 | Premier League | Sunderland vs Hull | 38% / 29% / 32% | 50% / 28% / 24% | 72% / 46% / 24% | 48% | 24% / 9% | Sin datos de bajas |
 | sáb 2 ene 09:00 | Premier League | Liverpool vs Coventry | 67% / 20% / 13% | 75% / 16% / 10% | 79% / 54% / 32% | 49% | 44% / 4% | Sin datos de bajas |
-| sáb 2 ene 09:00 | Premier League | Arsenal vs Ipswich | 84% / 12% / 4% | 80% / 15% / 8% | 83% / 60% / 38% | 50% | 52% / 3% | Sin datos de bajas |
-| sáb 2 ene 09:00 | Premier League | Brentford vs Crystal Palace | 68% / 20% / 13% | 58% / 23% / 20% | 81% / 58% / 35% | 52% | 43% / 5% | Sin datos de bajas |
+| sáb 2 ene 09:00 | Premier League | Nott'm Forest vs Fulham | 41% / 30% / 29% | 45% / 28% / 29% | 68% / 43% / 22% | 46% | 16% / 13% | Sin datos de bajas |
 | sáb 2 ene 09:15 | La Liga | Levante vs Valencia | 36% / 29% / 35% | 36% / 28% / 36% | 76% / 51% / 29% | 56% | 16% / 16% | Sin datos de bajas |
 | sáb 2 ene 10:00 | Ligue 1 | Brest vs Marseille | 32% / 27% / 41% | 36% / 26% / 38% | 77% / 53% / 30% | 55% | 19% / 15% | Sin datos de bajas |
 | sáb 2 ene 11:00 | Serie A | Roma vs Frosinone | 74% / 15% / 11% | 70% / 16% / 13% | 84% / 63% / 39% | 50% | 57% / 2% | Sin datos de bajas |
 | sáb 2 ene 11:30 | La Liga | Sociedad vs Osasuna | 54% / 25% / 21% | 55% / 24% / 21% | 81% / 59% / 36% | 57% | 32% / 7% | Sin datos de bajas |
 | sáb 2 ene 11:30 | Premier League | Bournemouth vs Aston Villa | 41% / 27% / 32% | 42% / 26% / 32% | 79% / 55% / 33% | 56% | 20% / 16% | Sin datos de bajas |
 | sáb 2 ene 13:45 | Serie A | Monza vs Milan | 13% / 20% / 68% | 20% / 24% / 55% | 72% / 48% / 25% | 51% | 6% / 31% | Sin datos de bajas |
-| sáb 2 ene 14:00 | Ligue 1 | Toulouse vs Angers | 58% / 26% / 17% | 64% / 21% / 15% | 74% / 48% / 27% | 51% | 26% / 8% | Sin datos de bajas |
-| sáb 2 ene 14:00 | Ligue 1 | Monaco vs Nice | 56% / 26% / 19% | 50% / 25% / 24% | 76% / 51% / 29% | 53% | 28% / 8% | Sin datos de bajas |
-| sáb 2 ene 14:00 | La Liga | Espanol vs Barcelona | 10% / 17% / 73% | 8% / 12% / 76% | 75% / 52% / 29% | 50% | 3% / 41% | Sin datos de bajas |
-| sáb 2 ene 14:00 | Ligue 1 | Troyes vs Rennes | 21% / 24% / 55% | 26% / 24% / 48% | 80% / 60% / 37% | 58% | 11% / 25% | Sin datos de bajas |
 | sáb 2 ene 14:00 | Ligue 1 | Lorient vs Auxerre | 55% / 25% / 19% | 56% / 25% / 19% | 77% / 52% / 30% | 53% | 29% / 8% | Sin datos de bajas |
+| sáb 2 ene 14:00 | Ligue 1 | Monaco vs Nice | 56% / 26% / 19% | 50% / 25% / 24% | 76% / 51% / 29% | 53% | 28% / 8% | Sin datos de bajas |
+| sáb 2 ene 14:00 | Ligue 1 | Toulouse vs Angers | 58% / 26% / 17% | 64% / 21% / 15% | 74% / 48% / 27% | 51% | 26% / 8% | Sin datos de bajas |
+| sáb 2 ene 14:00 | Ligue 1 | Troyes vs Rennes | 21% / 24% / 55% | 26% / 24% / 48% | 80% / 60% / 37% | 58% | 11% / 25% | Sin datos de bajas |
+| sáb 2 ene 14:00 | La Liga | Espanol vs Barcelona | 10% / 17% / 73% | 8% / 12% / 76% | 75% / 52% / 29% | 50% | 3% / 41% | Sin datos de bajas |
+| dom 3 ene 05:30 | Serie A | Inter vs Sassuolo | 81% / 13% / 6% | 80% / 12% / 8% | 85% / 65% / 42% | 53% | 52% / 3% | Sin datos de bajas |
+| dom 3 ene 07:00 | La Liga | Villarreal vs Sevilla | 58% / 24% / 18% | 50% / 25% / 26% | 81% / 59% / 36% | 57% | 34% / 6% | Sin datos de bajas |
+| dom 3 ene 08:00 | Premier League | Chelsea vs Newcastle | 43% / 27% / 30% | 52% / 24% / 24% | 79% / 56% / 33% | 56% | 19% / 17% | Sin datos de bajas |
+| dom 3 ene 08:00 | Serie A | Udinese vs Atalanta | 22% / 25% / 52% | 29% / 26% / 46% | 73% / 48% / 25% | 52% | 9% / 23% | Sin datos de bajas |
+| dom 3 ene 08:00 | Serie A | Como vs Lecce | 71% / 21% / 9% | 76% / 15% / 9% | 75% / 49% / 26% | 49% | 34% / 4% | Sin datos de bajas |
+| dom 3 ene 08:00 | Ligue 1 | Le Mans vs Lyon | 32% / 27% / 40% | 23% / 26% / 50% | 75% / 50% / 28% | 54% | 14% / 19% | Sin datos de bajas |
+| dom 3 ene 09:15 | La Liga | Real Madrid vs Getafe | 82% / 13% / 5% | 90% / 8% / 4% | 77% / 51% / 29% | 43% | 50% / 1% | Sin datos de bajas |
+| dom 3 ene 10:15 | Ligue 1 | Lille vs Strasbourg | 55% / 26% / 19% | 49% / 27% / 24% | 77% / 52% / 30% | 54% | 25% / 11% | Sin datos de bajas |
+| dom 3 ene 10:15 | Ligue 1 | Paris FC vs Le Havre | 64% / 22% / 13% | 72% / 18% / 10% | 78% / 54% / 32% | 53% | 33% / 7% | Sin datos de bajas |
+| dom 3 ene 10:30 | Premier League | Man City vs Tottenham | 66% / 21% / 12% | 62% / 20% / 18% | 78% / 52% / 30% | 50% | 36% / 6% | Sin datos de bajas |
+| dom 3 ene 11:00 | Serie A | Parma vs Napoli | 21% / 24% / 55% | 11% / 18% / 71% | 70% / 46% / 23% | 49% | 6% / 27% | Sin datos de bajas |
+| dom 3 ene 11:30 | La Liga | Santander vs Ath Bilbao | 43% / 28% / 29% | 22% / 22% / 56% | 81% / 60% / 37% | 60% | 19% / 14% | Sin datos de bajas |
+| dom 3 ene 11:30 | La Liga | Malaga vs Elche | 28% / 27% / 45% | 37% / 28% / 36% | 73% / 48% / 25% | 52% | 8% / 25% | Sin datos de bajas |
+| dom 3 ene 13:45 | Ligue 1 | Lens vs Paris SG | 24% / 25% / 51% | 20% / 20% / 60% | 77% / 53% / 31% | 56% | 15% / 19% | Sin datos de bajas |
+| dom 3 ene 13:45 | Serie A | Bologna vs Juventus | 33% / 27% / 39% | 26% / 29% / 45% | 72% / 47% / 24% | 51% | 7% / 27% | Sin datos de bajas |
+| dom 3 ene 14:00 | La Liga | Celta vs La Coruna | 54% / 25% / 20% | 53% / 28% / 20% | 77% / 52% / 29% | 53% | 32% / 6% | Sin datos de bajas |
 
 ## Fútbol: copas europeas (Champions, Europa League, Conference)
 _No hay partidos próximos registrados._
@@ -162,7 +177,9 @@ _No hay partidos próximos registrados._
 ## Fútbol: selecciones (UEFA y CONMEBOL)
 En selecciones, las columnas de goles son poco fiables: en el backtest el "más de 2.5" fue peor que la línea base.
 
-_No hay partidos próximos registrados._
+| Fecha (hora Chicago) | Competición | Partido | Modelo: local / empate / visita | Kalshi | Casas | Goles: +1.5 / +2.5 / +3.5 | Ambos anotan | Gana por 2+: local / visita | Bajas: local / visita |
+|---|---|---|---|---|---|---|---|---|---|
+| sáb 2 ene 09:00 | Amistoso | Saudi Arabia vs Jordan | 50% / 28% / 22% | — / — / — | — / — / — | 71% / 45% / 23% | 48% | 26% / 8% | Sin datos de bajas |
 
 ## Resumen de picks de hoy y mañana
 Varios mercados por partido: ganador, doble oportunidad, hándicap, total de puntos/goles y ambos anotan.
@@ -172,57 +189,57 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 
 | Hora (Chicago) | Competición | Partido | Mercado | Pick | Probabilidad | Confianza | Fuente | Kalshi |
 |---|---|---|---|---|---|---|---|---|
-| dom 20 dic 07:00 | La Liga | Vallecano vs Malaga | Ganador | Vallecano | 69% | Media | Kalshi + casas + modelo | 64¢ |
-| dom 20 dic 07:00 | La Liga | Vallecano vs Malaga | Doble oportunidad | Vallecano o empate | 88% | Alta | Kalshi + casas + modelo | — |
-| dom 20 dic 07:00 | La Liga | Vallecano vs Malaga | Goles | Más de 2.5 | 62% | Media | casas + modelo | — |
-| dom 20 dic 07:00 | La Liga | Vallecano vs Malaga | Goles (línea segura) | Más de 1.5 | 71% | Alta | modelo | — |
-| dom 20 dic 07:00 | La Liga | Vallecano vs Malaga | Ambos anotan | No | 52% | Baja | modelo | — |
-| dom 20 dic 07:00 | LaLiga 2 | Albacete vs Mallorca | Ganador | Albacete | 35% | Baja | casas + modelo | — |
-| dom 20 dic 07:00 | LaLiga 2 | Albacete vs Mallorca | Doble oportunidad | Albacete o Mallorca (no empate) | 70% | Alta | casas + modelo | — |
-| dom 20 dic 07:00 | LaLiga 2 | Albacete vs Mallorca | Goles | Menos de 2.5 | 55% | Baja | casas + modelo | — |
-| dom 20 dic 07:00 | LaLiga 2 | Albacete vs Mallorca | Goles (línea segura) | Más de 1.5 | 73% | Alta | modelo | — |
-| dom 20 dic 07:00 | LaLiga 2 | Albacete vs Mallorca | Ambos anotan | Sí | 52% | Baja | modelo | — |
-| dom 20 dic 07:00 | Superliga de Turquía | Samsunspor vs Gaziantep FK | Ganador | Samsunspor | 50% | Baja | casas + modelo | — |
-| dom 20 dic 07:00 | Superliga de Turquía | Samsunspor vs Gaziantep FK | Doble oportunidad | Samsunspor o Gaziantep FK (no empate) | 75% | Alta | casas + modelo | — |
-| dom 20 dic 07:00 | Superliga de Turquía | Samsunspor vs Gaziantep FK | Goles | Más de 2.5 | 53% | Baja | modelo | — |
-| dom 20 dic 07:00 | Superliga de Turquía | Samsunspor vs Gaziantep FK | Goles (línea segura) | Más de 1.5 | 79% | Alta | modelo | — |
-| dom 20 dic 07:00 | Superliga de Turquía | Samsunspor vs Gaziantep FK | Ambos anotan | Sí | 55% | Media | modelo | — |
-| dom 20 dic 07:30 | Eredivisie | SC Cambuur vs FC Groningen | Ganador | FC Groningen | 40% | Baja | casas + modelo | — |
-| dom 20 dic 07:30 | Eredivisie | SC Cambuur vs FC Groningen | Doble oportunidad | SC Cambuur o FC Groningen (no empate) | 77% | Alta | casas + modelo | — |
-| dom 20 dic 07:30 | Eredivisie | SC Cambuur vs FC Groningen | Goles | Más de 2.5 | 68% | Media | modelo | — |
-| dom 20 dic 07:30 | Eredivisie | SC Cambuur vs FC Groningen | Goles (línea segura) | Más de 1.5 | 88% | Alta | modelo | — |
-| dom 20 dic 07:30 | Eredivisie | SC Cambuur vs FC Groningen | Ambos anotan | Sí | 68% | Media | modelo | — |
 | dom 20 dic 07:30 | Eredivisie | Feyenoord Rotterdam vs FC Twente | Ganador | Feyenoord Rotterdam | 43% | Baja | casas + modelo | — |
 | dom 20 dic 07:30 | Eredivisie | Feyenoord Rotterdam vs FC Twente | Doble oportunidad | Feyenoord Rotterdam o FC Twente (no empate) | 76% | Alta | casas + modelo | — |
 | dom 20 dic 07:30 | Eredivisie | Feyenoord Rotterdam vs FC Twente | Goles | Más de 2.5 | 57% | Media | modelo | — |
 | dom 20 dic 07:30 | Eredivisie | Feyenoord Rotterdam vs FC Twente | Goles (línea segura) | Más de 1.5 | 84% | Alta | modelo | — |
 | dom 20 dic 07:30 | Eredivisie | Feyenoord Rotterdam vs FC Twente | Ambos anotan | Sí | 61% | Media | modelo | — |
-| dom 20 dic 07:45 | Copa de Francia | Paris FC vs Sochaux | Ganador | Paris FC | 82% | Alta | casas + modelo | — |
-| dom 20 dic 07:45 | Copa de Francia | Paris FC vs Sochaux | Doble oportunidad | Paris FC o empate | 94% | Alta | casas + modelo | — |
-| dom 20 dic 07:45 | Copa de Francia | Paris FC vs Sochaux | Goles | Más de 2.5 | 63% | Media | modelo | — |
-| dom 20 dic 07:45 | Copa de Francia | Paris FC vs Sochaux | Goles (línea segura) | Más de 1.5 | 83% | Alta | modelo | — |
-| dom 20 dic 07:45 | Copa de Francia | Paris FC vs Sochaux | Ambos anotan | Sí | 52% | Baja | modelo | — |
-| dom 20 dic 07:45 | Copa de Francia | Valenciennes vs Lille | Ganador | Lille | 79% | Alta | casas + modelo | — |
-| dom 20 dic 07:45 | Copa de Francia | Valenciennes vs Lille | Doble oportunidad | Lille o empate | 93% | Alta | casas + modelo | — |
-| dom 20 dic 07:45 | Copa de Francia | Valenciennes vs Lille | Goles | Más de 2.5 | 58% | Media | casas + modelo | — |
-| dom 20 dic 07:45 | Copa de Francia | Valenciennes vs Lille | Goles (línea segura) | Más de 1.5 | 83% | Alta | modelo | — |
-| dom 20 dic 07:45 | Copa de Francia | Valenciennes vs Lille | Ambos anotan | Sí | 52% | Baja | modelo | — |
-| dom 20 dic 07:45 | Copa de Francia | Lyon vs AS Nancy Lorraine | Ganador | Lyon | 73% | Alta | casas + modelo | — |
-| dom 20 dic 07:45 | Copa de Francia | Lyon vs AS Nancy Lorraine | Doble oportunidad | Lyon o empate | 89% | Alta | casas + modelo | — |
-| dom 20 dic 07:45 | Copa de Francia | Lyon vs AS Nancy Lorraine | Goles | Más de 2.5 | 57% | Media | casas + modelo | — |
-| dom 20 dic 07:45 | Copa de Francia | Lyon vs AS Nancy Lorraine | Goles (línea segura) | Más de 1.5 | 82% | Alta | modelo | — |
-| dom 20 dic 07:45 | Copa de Francia | Lyon vs AS Nancy Lorraine | Ambos anotan | Sí | 55% | Media | modelo | — |
-| dom 20 dic 07:45 | Copa de Francia | Sablé FC vs Stade Rennais | Ganador | Stade Rennais | 75% | Alta | modelo | — |
-| dom 20 dic 07:45 | Copa de Francia | Sablé FC vs Stade Rennais | Doble oportunidad | Stade Rennais o empate | 89% | Alta | modelo | — |
-| dom 20 dic 07:45 | Copa de Francia | Sablé FC vs Stade Rennais | Goles | Más de 2.5 | 82% | Alta | modelo | — |
-| dom 20 dic 07:45 | Copa de Francia | Sablé FC vs Stade Rennais | Goles (línea segura) | Más de 1.5 | 95% | Alta | modelo | — |
-| dom 20 dic 07:45 | Copa de Francia | Sablé FC vs Stade Rennais | Ambos anotan | Sí | 71% | Alta | modelo | — |
+| dom 20 dic 07:30 | Eredivisie | SC Cambuur vs FC Groningen | Ganador | FC Groningen | 40% | Baja | casas + modelo | — |
+| dom 20 dic 07:30 | Eredivisie | SC Cambuur vs FC Groningen | Doble oportunidad | SC Cambuur o FC Groningen (no empate) | 77% | Alta | casas + modelo | — |
+| dom 20 dic 07:30 | Eredivisie | SC Cambuur vs FC Groningen | Goles | Más de 2.5 | 68% | Media | modelo | — |
+| dom 20 dic 07:30 | Eredivisie | SC Cambuur vs FC Groningen | Goles (línea segura) | Más de 1.5 | 88% | Alta | modelo | — |
+| dom 20 dic 07:30 | Eredivisie | SC Cambuur vs FC Groningen | Ambos anotan | Sí | 68% | Media | modelo | — |
 | dom 20 dic 07:45 | Copa de Francia | Castanet vs Marseille | Ganador | Marseille | 94% | Alta | casas + modelo | — |
 | dom 20 dic 07:45 | Copa de Francia | Castanet vs Marseille | Doble oportunidad | Marseille o empate | 98% | Alta | casas + modelo | — |
 | dom 20 dic 07:45 | Copa de Francia | Castanet vs Marseille | Goles | Más de 2.5 | 64% | Media | modelo | — |
 | dom 20 dic 07:45 | Copa de Francia | Castanet vs Marseille | Goles (línea segura) | Más de 1.5 | 86% | Alta | modelo | — |
 | dom 20 dic 07:45 | Copa de Francia | Castanet vs Marseille | Ambos anotan | Sí | 50% | Baja | modelo | — |
-| dom 20 dic 08:00 | Serie A | Venezia vs Monza | Ganador | Venezia | 40% | Baja | Kalshi + casas + modelo | 40¢ |
+| dom 20 dic 07:45 | Copa de Francia | Paris FC vs Sochaux | Ganador | Paris FC | 84% | Alta | casas + modelo | — |
+| dom 20 dic 07:45 | Copa de Francia | Paris FC vs Sochaux | Doble oportunidad | Paris FC o empate | 94% | Alta | casas + modelo | — |
+| dom 20 dic 07:45 | Copa de Francia | Paris FC vs Sochaux | Goles | Más de 2.5 | 63% | Media | modelo | — |
+| dom 20 dic 07:45 | Copa de Francia | Paris FC vs Sochaux | Goles (línea segura) | Más de 1.5 | 83% | Alta | modelo | — |
+| dom 20 dic 07:45 | Copa de Francia | Paris FC vs Sochaux | Ambos anotan | Sí | 52% | Baja | modelo | — |
+| dom 20 dic 07:45 | Copa de Francia | Sablé FC vs Stade Rennais | Ganador | Stade Rennais | 91% | Alta | casas + modelo | — |
+| dom 20 dic 07:45 | Copa de Francia | Sablé FC vs Stade Rennais | Doble oportunidad | Stade Rennais o empate | 97% | Alta | casas + modelo | — |
+| dom 20 dic 07:45 | Copa de Francia | Sablé FC vs Stade Rennais | Goles | Más de 2.5 | 82% | Alta | modelo | — |
+| dom 20 dic 07:45 | Copa de Francia | Sablé FC vs Stade Rennais | Goles (línea segura) | Más de 1.5 | 95% | Alta | modelo | — |
+| dom 20 dic 07:45 | Copa de Francia | Sablé FC vs Stade Rennais | Ambos anotan | Sí | 71% | Alta | modelo | — |
+| dom 20 dic 07:45 | Copa de Francia | Lyon vs AS Nancy Lorraine | Ganador | Lyon | 74% | Alta | casas + modelo | — |
+| dom 20 dic 07:45 | Copa de Francia | Lyon vs AS Nancy Lorraine | Doble oportunidad | Lyon o empate | 90% | Alta | casas + modelo | — |
+| dom 20 dic 07:45 | Copa de Francia | Lyon vs AS Nancy Lorraine | Goles | Más de 2.5 | 57% | Media | casas + modelo | — |
+| dom 20 dic 07:45 | Copa de Francia | Lyon vs AS Nancy Lorraine | Goles (línea segura) | Más de 1.5 | 82% | Alta | modelo | — |
+| dom 20 dic 07:45 | Copa de Francia | Lyon vs AS Nancy Lorraine | Ambos anotan | Sí | 55% | Media | modelo | — |
+| dom 20 dic 07:45 | Copa de Francia | Valenciennes vs Lille | Ganador | Lille | 79% | Alta | casas + modelo | — |
+| dom 20 dic 07:45 | Copa de Francia | Valenciennes vs Lille | Doble oportunidad | Lille o empate | 93% | Alta | casas + modelo | — |
+| dom 20 dic 07:45 | Copa de Francia | Valenciennes vs Lille | Goles | Más de 2.5 | 58% | Media | casas + modelo | — |
+| dom 20 dic 07:45 | Copa de Francia | Valenciennes vs Lille | Goles (línea segura) | Más de 1.5 | 83% | Alta | modelo | — |
+| dom 20 dic 07:45 | Copa de Francia | Valenciennes vs Lille | Ambos anotan | Sí | 52% | Baja | modelo | — |
+| dom 20 dic 08:00 | Premier League | Brighton vs Ipswich | Ganador | Brighton | 79% | Alta | Kalshi + casas + modelo | 76¢ |
+| dom 20 dic 08:00 | Premier League | Brighton vs Ipswich | Doble oportunidad | Brighton o empate | 93% | Alta | Kalshi + casas + modelo | — |
+| dom 20 dic 08:00 | Premier League | Brighton vs Ipswich | Goles | Más de 2.5 | 57% | Media | modelo | — |
+| dom 20 dic 08:00 | Premier League | Brighton vs Ipswich | Goles (línea segura) | Más de 1.5 | 81% | Alta | modelo | — |
+| dom 20 dic 08:00 | Premier League | Brighton vs Ipswich | Ambos anotan | Sí | 52% | Baja | modelo | — |
+| dom 20 dic 08:00 | Premier League | Nott'm Forest vs Everton | Ganador | Nott'm Forest | 40% | Baja | Kalshi + casas + modelo | 40¢ |
+| dom 20 dic 08:00 | Premier League | Nott'm Forest vs Everton | Doble oportunidad | Nott'm Forest o Everton (no empate) | 71% | Alta | Kalshi + casas + modelo | — |
+| dom 20 dic 08:00 | Premier League | Nott'm Forest vs Everton | Goles | Menos de 2.5 | 52% | Baja | casas + modelo | — |
+| dom 20 dic 08:00 | Premier League | Nott'm Forest vs Everton | Goles (línea segura) | Más de 1.5 | 71% | Alta | modelo | — |
+| dom 20 dic 08:00 | Premier League | Nott'm Forest vs Everton | Ambos anotan | No | 52% | Baja | modelo | — |
+| dom 20 dic 08:00 | Premier League | Sunderland vs Crystal Palace | Ganador | Sunderland | 37% | Baja | Kalshi + casas + modelo | 36¢ |
+| dom 20 dic 08:00 | Premier League | Sunderland vs Crystal Palace | Doble oportunidad | Sunderland o Crystal Palace (no empate) | 70% | Media | Kalshi + casas + modelo | — |
+| dom 20 dic 08:00 | Premier League | Sunderland vs Crystal Palace | Goles | Menos de 2.5 | 58% | Media | casas + modelo | — |
+| dom 20 dic 08:00 | Premier League | Sunderland vs Crystal Palace | Goles (línea segura) | Más de 1.5 | 75% | Alta | modelo | — |
+| dom 20 dic 08:00 | Premier League | Sunderland vs Crystal Palace | Ambos anotan | Sí | 51% | Baja | modelo | — |
+| dom 20 dic 08:00 | Serie A | Venezia vs Monza | Ganador | Venezia | 39% | Baja | Kalshi + casas + modelo | 40¢ |
 | dom 20 dic 08:00 | Serie A | Venezia vs Monza | Doble oportunidad | Venezia o Monza (no empate) | 72% | Alta | Kalshi + casas + modelo | — |
 | dom 20 dic 08:00 | Serie A | Venezia vs Monza | Goles | Más de 2.5 | 54% | Baja | casas + modelo | — |
 | dom 20 dic 08:00 | Serie A | Venezia vs Monza | Goles (línea segura) | Más de 1.5 | 75% | Alta | modelo | — |
@@ -232,21 +249,6 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | dom 20 dic 08:00 | Serie A | Torino vs Cagliari | Goles | Menos de 2.5 | 56% | Media | casas + modelo | — |
 | dom 20 dic 08:00 | Serie A | Torino vs Cagliari | Goles (línea segura) | Más de 1.5 | 79% | Alta | modelo | — |
 | dom 20 dic 08:00 | Serie A | Torino vs Cagliari | Ambos anotan | Sí | 57% | Media | modelo | — |
-| dom 20 dic 08:00 | Premier League | Brighton vs Ipswich | Ganador | Brighton | 79% | Alta | Kalshi + casas + modelo | 76¢ |
-| dom 20 dic 08:00 | Premier League | Brighton vs Ipswich | Doble oportunidad | Brighton o empate | 93% | Alta | Kalshi + casas + modelo | — |
-| dom 20 dic 08:00 | Premier League | Brighton vs Ipswich | Goles | Más de 2.5 | 57% | Media | modelo | — |
-| dom 20 dic 08:00 | Premier League | Brighton vs Ipswich | Goles (línea segura) | Más de 1.5 | 81% | Alta | modelo | — |
-| dom 20 dic 08:00 | Premier League | Brighton vs Ipswich | Ambos anotan | Sí | 52% | Baja | modelo | — |
-| dom 20 dic 08:00 | Premier League | Sunderland vs Crystal Palace | Ganador | Sunderland | 37% | Baja | Kalshi + casas + modelo | 36¢ |
-| dom 20 dic 08:00 | Premier League | Sunderland vs Crystal Palace | Doble oportunidad | Sunderland o Crystal Palace (no empate) | 71% | Alta | Kalshi + casas + modelo | — |
-| dom 20 dic 08:00 | Premier League | Sunderland vs Crystal Palace | Goles | Menos de 2.5 | 58% | Media | casas + modelo | — |
-| dom 20 dic 08:00 | Premier League | Sunderland vs Crystal Palace | Goles (línea segura) | Más de 1.5 | 75% | Alta | modelo | — |
-| dom 20 dic 08:00 | Premier League | Sunderland vs Crystal Palace | Ambos anotan | Sí | 51% | Baja | modelo | — |
-| dom 20 dic 08:00 | Premier League | Nott'm Forest vs Everton | Ganador | Nott'm Forest | 41% | Baja | Kalshi + casas + modelo | 42¢ |
-| dom 20 dic 08:00 | Premier League | Nott'm Forest vs Everton | Doble oportunidad | Nott'm Forest o Everton (no empate) | 71% | Alta | Kalshi + casas + modelo | — |
-| dom 20 dic 08:00 | Premier League | Nott'm Forest vs Everton | Goles | Menos de 2.5 | 52% | Baja | casas + modelo | — |
-| dom 20 dic 08:00 | Premier League | Nott'm Forest vs Everton | Goles (línea segura) | Más de 1.5 | 71% | Alta | modelo | — |
-| dom 20 dic 08:00 | Premier League | Nott'm Forest vs Everton | Ambos anotan | No | 52% | Baja | modelo | — |
 | dom 20 dic 08:00 | Serie B | Catanzaro vs Arezzo | Ganador | Catanzaro | 56% | Media | casas + modelo | — |
 | dom 20 dic 08:00 | Serie B | Catanzaro vs Arezzo | Doble oportunidad | Catanzaro o empate | 81% | Alta | casas + modelo | — |
 | dom 20 dic 08:00 | Serie B | Catanzaro vs Arezzo | Goles | Menos de 2.5 | 51% | Baja | casas + modelo | — |
@@ -282,8 +284,8 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | dom 20 dic 09:30 | Liga Portugal | C.D. Nacional vs Moreirense | Goles | Menos de 2.5 | 61% | Media | casas + modelo | — |
 | dom 20 dic 09:30 | Liga Portugal | C.D. Nacional vs Moreirense | Goles (línea segura) | Más de 1.5 | 74% | Alta | modelo | — |
 | dom 20 dic 09:30 | Liga Portugal | C.D. Nacional vs Moreirense | Ambos anotan | Sí | 53% | Baja | modelo | — |
-| dom 20 dic 09:45 | Eredivisie | Go Ahead Eagles vs Ajax Amsterdam | Ganador | Ajax Amsterdam | 69% | Media | casas + modelo | — |
-| dom 20 dic 09:45 | Eredivisie | Go Ahead Eagles vs Ajax Amsterdam | Doble oportunidad | Ajax Amsterdam o empate | 86% | Alta | casas + modelo | — |
+| dom 20 dic 09:45 | Eredivisie | Go Ahead Eagles vs Ajax Amsterdam | Ganador | Ajax Amsterdam | 70% | Alta | casas + modelo | — |
+| dom 20 dic 09:45 | Eredivisie | Go Ahead Eagles vs Ajax Amsterdam | Doble oportunidad | Ajax Amsterdam o empate | 87% | Alta | casas + modelo | — |
 | dom 20 dic 09:45 | Eredivisie | Go Ahead Eagles vs Ajax Amsterdam | Goles | Más de 2.5 | 66% | Media | modelo | — |
 | dom 20 dic 09:45 | Eredivisie | Go Ahead Eagles vs Ajax Amsterdam | Goles (línea segura) | Más de 1.5 | 83% | Alta | modelo | — |
 | dom 20 dic 09:45 | Eredivisie | Go Ahead Eagles vs Ajax Amsterdam | Ambos anotan | Sí | 62% | Media | modelo | — |
@@ -307,57 +309,57 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | dom 20 dic 10:30 | Premier League | Arsenal vs Man United | Goles | Más de 2.5 | 53% | Baja | modelo | — |
 | dom 20 dic 10:30 | Premier League | Arsenal vs Man United | Goles (línea segura) | Más de 1.5 | 78% | Alta | modelo | — |
 | dom 20 dic 10:30 | Premier League | Arsenal vs Man United | Ambos anotan | Sí | 52% | Baja | modelo | — |
-| dom 20 dic 10:30 | Copa de Francia | FC Fleury 91 vs Concarneau | Ganador | FC Fleury 91 | 42% | Baja | casas + modelo | — |
-| dom 20 dic 10:30 | Copa de Francia | FC Fleury 91 vs Concarneau | Doble oportunidad | FC Fleury 91 o Concarneau (no empate) | 74% | Alta | casas + modelo | — |
-| dom 20 dic 10:30 | Copa de Francia | FC Fleury 91 vs Concarneau | Goles | Menos de 2.5 | 54% | Baja | casas + modelo | — |
-| dom 20 dic 10:30 | Copa de Francia | FC Fleury 91 vs Concarneau | Goles (línea segura) | Más de 1.5 | 88% | Alta | modelo | — |
-| dom 20 dic 10:30 | Copa de Francia | FC Fleury 91 vs Concarneau | Ambos anotan | Sí | 70% | Media | modelo | — |
-| dom 20 dic 10:30 | Copa de Francia | Bressuire vs Anglet Genets | Ganador | Bressuire | 38% | Baja | modelo | — |
-| dom 20 dic 10:30 | Copa de Francia | Bressuire vs Anglet Genets | Doble oportunidad | Bressuire o Anglet Genets (no empate) | 75% | Alta | modelo | — |
-| dom 20 dic 10:30 | Copa de Francia | Bressuire vs Anglet Genets | Goles | Más de 2.5 | 60% | Media | modelo | — |
-| dom 20 dic 10:30 | Copa de Francia | Bressuire vs Anglet Genets | Goles (línea segura) | Más de 1.5 | 83% | Alta | modelo | — |
-| dom 20 dic 10:30 | Copa de Francia | Bressuire vs Anglet Genets | Ambos anotan | Sí | 63% | Media | modelo | — |
 | dom 20 dic 10:30 | Copa de Francia | Pays de Saint-Omer vs Racing Besancon | Ganador | Racing Besancon | 48% | Baja | casas + modelo | — |
 | dom 20 dic 10:30 | Copa de Francia | Pays de Saint-Omer vs Racing Besancon | Doble oportunidad | Pays de Saint-Omer o Racing Besancon (no empate) | 75% | Alta | casas + modelo | — |
 | dom 20 dic 10:30 | Copa de Francia | Pays de Saint-Omer vs Racing Besancon | Goles | Más de 2.5 | 55% | Media | modelo | — |
 | dom 20 dic 10:30 | Copa de Francia | Pays de Saint-Omer vs Racing Besancon | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |
 | dom 20 dic 10:30 | Copa de Francia | Pays de Saint-Omer vs Racing Besancon | Ambos anotan | Sí | 60% | Media | modelo | — |
-| dom 20 dic 10:30 | Copa de Francia | US Marseille Endoume vs Bourg-Peronnas | Ganador | US Marseille Endoume | 40% | Baja | modelo | — |
-| dom 20 dic 10:30 | Copa de Francia | US Marseille Endoume vs Bourg-Peronnas | Doble oportunidad | US Marseille Endoume o Bourg-Peronnas (no empate) | 77% | Alta | modelo | — |
+| dom 20 dic 10:30 | Copa de Francia | US Marseille Endoume vs Bourg-Peronnas | Ganador | Bourg-Peronnas | 60% | Media | casas + modelo | — |
+| dom 20 dic 10:30 | Copa de Francia | US Marseille Endoume vs Bourg-Peronnas | Doble oportunidad | Bourg-Peronnas o empate | 81% | Alta | casas + modelo | — |
 | dom 20 dic 10:30 | Copa de Francia | US Marseille Endoume vs Bourg-Peronnas | Goles | Más de 2.5 | 66% | Media | modelo | — |
 | dom 20 dic 10:30 | Copa de Francia | US Marseille Endoume vs Bourg-Peronnas | Goles (línea segura) | Más de 1.5 | 86% | Alta | modelo | — |
 | dom 20 dic 10:30 | Copa de Francia | US Marseille Endoume vs Bourg-Peronnas | Ambos anotan | Sí | 68% | Media | modelo | — |
+| dom 20 dic 10:30 | Copa de Francia | Bressuire vs Anglet Genets | Ganador | Anglet Genets | 48% | Baja | casas + modelo | — |
+| dom 20 dic 10:30 | Copa de Francia | Bressuire vs Anglet Genets | Doble oportunidad | Bressuire o Anglet Genets (no empate) | 75% | Alta | casas + modelo | — |
+| dom 20 dic 10:30 | Copa de Francia | Bressuire vs Anglet Genets | Goles | Más de 2.5 | 60% | Media | modelo | — |
+| dom 20 dic 10:30 | Copa de Francia | Bressuire vs Anglet Genets | Goles (línea segura) | Más de 1.5 | 83% | Alta | modelo | — |
+| dom 20 dic 10:30 | Copa de Francia | Bressuire vs Anglet Genets | Ambos anotan | Sí | 63% | Media | modelo | — |
 | dom 20 dic 10:30 | Copa de Francia | Riviera vs AS Monaco | Ganador | AS Monaco | 94% | Alta | casas + modelo | — |
 | dom 20 dic 10:30 | Copa de Francia | Riviera vs AS Monaco | Doble oportunidad | AS Monaco o empate | 98% | Alta | casas + modelo | — |
 | dom 20 dic 10:30 | Copa de Francia | Riviera vs AS Monaco | Goles | Más de 2.5 | 76% | Alta | modelo | — |
 | dom 20 dic 10:30 | Copa de Francia | Riviera vs AS Monaco | Goles (línea segura) | Más de 1.5 | 92% | Alta | modelo | — |
 | dom 20 dic 10:30 | Copa de Francia | Riviera vs AS Monaco | Ambos anotan | Sí | 59% | Media | modelo | — |
+| dom 20 dic 10:30 | Copa de Francia | FC Fleury 91 vs Concarneau | Ganador | FC Fleury 91 | 42% | Baja | casas + modelo | — |
+| dom 20 dic 10:30 | Copa de Francia | FC Fleury 91 vs Concarneau | Doble oportunidad | FC Fleury 91 o Concarneau (no empate) | 74% | Alta | casas + modelo | — |
+| dom 20 dic 10:30 | Copa de Francia | FC Fleury 91 vs Concarneau | Goles | Menos de 2.5 | 54% | Baja | casas + modelo | — |
+| dom 20 dic 10:30 | Copa de Francia | FC Fleury 91 vs Concarneau | Goles (línea segura) | Más de 1.5 | 88% | Alta | modelo | — |
+| dom 20 dic 10:30 | Copa de Francia | FC Fleury 91 vs Concarneau | Ambos anotan | Sí | 70% | Media | modelo | — |
 | dom 20 dic 11:00 | Serie A | Genoa vs Udinese | Ganador | Genoa | 43% | Baja | Kalshi + casas + modelo | 44¢ |
 | dom 20 dic 11:00 | Serie A | Genoa vs Udinese | Doble oportunidad | Genoa o empate | 74% | Alta | Kalshi + casas + modelo | — |
 | dom 20 dic 11:00 | Serie A | Genoa vs Udinese | Goles | Menos de 2.5 | 61% | Media | casas + modelo | — |
 | dom 20 dic 11:00 | Serie A | Genoa vs Udinese | Goles (línea segura) | Más de 1.5 | 78% | Alta | modelo | — |
 | dom 20 dic 11:00 | Serie A | Genoa vs Udinese | Ambos anotan | Sí | 57% | Media | modelo | — |
-| dom 20 dic 11:30 | La Liga | Getafe vs Levante | Ganador | Getafe | 40% | Baja | Kalshi + casas + modelo | 40¢ |
-| dom 20 dic 11:30 | La Liga | Getafe vs Levante | Doble oportunidad | Getafe o empate | 70% | Alta | Kalshi + casas + modelo | — |
-| dom 20 dic 11:30 | La Liga | Getafe vs Levante | Goles | Menos de 2.5 | 51% | Baja | casas + modelo | — |
-| dom 20 dic 11:30 | La Liga | Getafe vs Levante | Goles (línea segura) | Más de 1.5 | 68% | Media | modelo | — |
-| dom 20 dic 11:30 | La Liga | Getafe vs Levante | Ambos anotan | No | 53% | Baja | modelo | — |
 | dom 20 dic 11:30 | La Liga | Alaves vs Elche | Ganador | Alaves | 55% | Media | Kalshi + casas + modelo | 54¢ |
 | dom 20 dic 11:30 | La Liga | Alaves vs Elche | Doble oportunidad | Alaves o empate | 81% | Alta | Kalshi + casas + modelo | — |
 | dom 20 dic 11:30 | La Liga | Alaves vs Elche | Goles | Más de 2.5 | 51% | Baja | casas + modelo | — |
 | dom 20 dic 11:30 | La Liga | Alaves vs Elche | Goles (línea segura) | Más de 1.5 | 76% | Alta | modelo | — |
 | dom 20 dic 11:30 | La Liga | Alaves vs Elche | Ambos anotan | Sí | 55% | Media | modelo | — |
-| dom 20 dic 11:30 | LaLiga 2 | Sporting Gijón vs Leganés | Ganador | Sporting Gijón | 55% | Baja | casas + modelo | — |
-| dom 20 dic 11:30 | LaLiga 2 | Sporting Gijón vs Leganés | Doble oportunidad | Sporting Gijón o empate | 80% | Alta | casas + modelo | — |
-| dom 20 dic 11:30 | LaLiga 2 | Sporting Gijón vs Leganés | Goles | Menos de 2.5 | 55% | Media | casas + modelo | — |
-| dom 20 dic 11:30 | LaLiga 2 | Sporting Gijón vs Leganés | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |
-| dom 20 dic 11:30 | LaLiga 2 | Sporting Gijón vs Leganés | Ambos anotan | Sí | 55% | Baja | modelo | — |
+| dom 20 dic 11:30 | La Liga | Getafe vs Levante | Ganador | Getafe | 40% | Baja | Kalshi + casas + modelo | 40¢ |
+| dom 20 dic 11:30 | La Liga | Getafe vs Levante | Doble oportunidad | Getafe o empate | 70% | Alta | Kalshi + casas + modelo | — |
+| dom 20 dic 11:30 | La Liga | Getafe vs Levante | Goles | Menos de 2.5 | 51% | Baja | casas + modelo | — |
+| dom 20 dic 11:30 | La Liga | Getafe vs Levante | Goles (línea segura) | Más de 1.5 | 68% | Media | modelo | — |
+| dom 20 dic 11:30 | La Liga | Getafe vs Levante | Ambos anotan | No | 53% | Baja | modelo | — |
 | dom 20 dic 11:30 | LaLiga 2 | FC Andorra vs Cádiz | Ganador | FC Andorra | 61% | Media | casas + modelo | — |
 | dom 20 dic 11:30 | LaLiga 2 | FC Andorra vs Cádiz | Doble oportunidad | FC Andorra o empate | 82% | Alta | casas + modelo | — |
 | dom 20 dic 11:30 | LaLiga 2 | FC Andorra vs Cádiz | Goles | Más de 2.5 | 57% | Media | casas + modelo | — |
 | dom 20 dic 11:30 | LaLiga 2 | FC Andorra vs Cádiz | Goles (línea segura) | Más de 1.5 | 81% | Alta | modelo | — |
 | dom 20 dic 11:30 | LaLiga 2 | FC Andorra vs Cádiz | Ambos anotan | Sí | 56% | Media | modelo | — |
-| dom 20 dic 11:30 | Liga de Bélgica | Union St.-Gilloise vs Club Brugge | Ganador | Union St.-Gilloise | 45% | Baja | casas + modelo | — |
+| dom 20 dic 11:30 | LaLiga 2 | Sporting Gijón vs Leganés | Ganador | Sporting Gijón | 55% | Baja | casas + modelo | — |
+| dom 20 dic 11:30 | LaLiga 2 | Sporting Gijón vs Leganés | Doble oportunidad | Sporting Gijón o empate | 80% | Alta | casas + modelo | — |
+| dom 20 dic 11:30 | LaLiga 2 | Sporting Gijón vs Leganés | Goles | Menos de 2.5 | 55% | Media | casas + modelo | — |
+| dom 20 dic 11:30 | LaLiga 2 | Sporting Gijón vs Leganés | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |
+| dom 20 dic 11:30 | LaLiga 2 | Sporting Gijón vs Leganés | Ambos anotan | Sí | 55% | Baja | modelo | — |
+| dom 20 dic 11:30 | Liga de Bélgica | Union St.-Gilloise vs Club Brugge | Ganador | Union St.-Gilloise | 46% | Baja | casas + modelo | — |
 | dom 20 dic 11:30 | Liga de Bélgica | Union St.-Gilloise vs Club Brugge | Doble oportunidad | Union St.-Gilloise o Club Brugge (no empate) | 77% | Alta | casas + modelo | — |
 | dom 20 dic 11:30 | Liga de Bélgica | Union St.-Gilloise vs Club Brugge | Goles | Más de 2.5 | 63% | Media | modelo | — |
 | dom 20 dic 11:30 | Liga de Bélgica | Union St.-Gilloise vs Club Brugge | Goles (línea segura) | Más de 1.5 | 85% | Alta | modelo | — |
@@ -400,7 +402,7 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | dom 20 dic 12:00 | Liga Portugal | Estrela vs Maritimo | Goles | Menos de 2.5 | 55% | Baja | casas + modelo | — |
 | dom 20 dic 12:00 | Liga Portugal | Estrela vs Maritimo | Goles (línea segura) | Más de 1.5 | 79% | Alta | modelo | — |
 | dom 20 dic 12:00 | Liga Portugal | Estrela vs Maritimo | Ambos anotan | Sí | 57% | Media | modelo | — |
-| dom 20 dic 12:15 | Liga de Bélgica | KVC Westerlo vs KAA Gent | Ganador | KAA Gent | 46% | Baja | casas + modelo | — |
+| dom 20 dic 12:15 | Liga de Bélgica | KVC Westerlo vs KAA Gent | Ganador | KAA Gent | 44% | Baja | casas + modelo | — |
 | dom 20 dic 12:15 | Liga de Bélgica | KVC Westerlo vs KAA Gent | Doble oportunidad | KVC Westerlo o KAA Gent (no empate) | 75% | Alta | casas + modelo | — |
 | dom 20 dic 12:15 | Liga de Bélgica | KVC Westerlo vs KAA Gent | Goles | Más de 2.5 | 57% | Media | casas + modelo | — |
 | dom 20 dic 12:15 | Liga de Bélgica | KVC Westerlo vs KAA Gent | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |
@@ -431,7 +433,7 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | dom 20 dic 14:00 | La Liga | La Coruna vs Real Madrid | Ambos anotan | Sí | 51% | Baja | modelo | — |
 | dom 20 dic 14:00 | LaLiga 2 | Castellón vs Granada | Ganador | Castellón | 72% | Alta | casas + modelo | — |
 | dom 20 dic 14:00 | LaLiga 2 | Castellón vs Granada | Doble oportunidad | Castellón o empate | 90% | Alta | casas + modelo | — |
-| dom 20 dic 14:00 | LaLiga 2 | Castellón vs Granada | Goles | Más de 2.5 | 58% | Media | casas + modelo | — |
+| dom 20 dic 14:00 | LaLiga 2 | Castellón vs Granada | Goles | Más de 2.5 | 57% | Media | casas + modelo | — |
 | dom 20 dic 14:00 | LaLiga 2 | Castellón vs Granada | Goles (línea segura) | Más de 1.5 | 78% | Alta | modelo | — |
 | dom 20 dic 14:00 | LaLiga 2 | Castellón vs Granada | Ambos anotan | Sí | 51% | Baja | modelo | — |
 | dom 20 dic 14:00 | Copa de Francia | Lens vs Reipertswiller | Ganador | Lens | 74% | Alta | modelo | — |
@@ -505,9 +507,9 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | lun 21 dic 11:00 | Liga Saudí | Al Ittihad vs Al Shabab | Goles | Más de 2.5 | 55% | Baja | modelo | — |
 | lun 21 dic 11:00 | Liga Saudí | Al Ittihad vs Al Shabab | Goles (línea segura) | Más de 1.5 | 79% | Alta | modelo | — |
 | lun 21 dic 11:00 | Liga Saudí | Al Ittihad vs Al Shabab | Ambos anotan | Sí | 54% | Baja | modelo | — |
-| lun 21 dic 11:00 | Superliga de Turquía | Trabzonspor vs Kocaelispor | Ganador | Trabzonspor | 69% | Media | casas + modelo | — |
+| lun 21 dic 11:00 | Superliga de Turquía | Trabzonspor vs Kocaelispor | Ganador | Trabzonspor | 68% | Media | casas + modelo | — |
 | lun 21 dic 11:00 | Superliga de Turquía | Trabzonspor vs Kocaelispor | Doble oportunidad | Trabzonspor o empate | 87% | Alta | casas + modelo | — |
-| lun 21 dic 11:00 | Superliga de Turquía | Trabzonspor vs Kocaelispor | Goles | Más de 2.5 | 60% | Media | casas + modelo | — |
+| lun 21 dic 11:00 | Superliga de Turquía | Trabzonspor vs Kocaelispor | Goles | Más de 2.5 | 59% | Media | casas + modelo | — |
 | lun 21 dic 11:00 | Superliga de Turquía | Trabzonspor vs Kocaelispor | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
 | lun 21 dic 11:00 | Superliga de Turquía | Trabzonspor vs Kocaelispor | Ambos anotan | No | 51% | Baja | modelo | — |
 | lun 21 dic 12:45 | Liga Portugal | Rio Ave vs Benfica | Ganador | Benfica | 89% | Alta | casas + modelo | — |
@@ -540,4 +542,7 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | lun 21 dic 18:00 | NBA | Sacramento Kings en Orlando Magic | Ganador | Orlando Magic | 81% | Alta | Kalshi + modelo | 80¢ |
 | lun 21 dic 18:30 | NBA | Portland Trail Blazers en Brooklyn Nets | Ganador | Portland Trail Blazers | 69% | Media | Kalshi + modelo | 70¢ |
 | lun 21 dic 18:30 | NBA | Chicago Bulls en Miami Heat | Ganador | Miami Heat | 67% | Media | Kalshi + modelo | 68¢ |
+| lun 21 dic 19:00 | NBA | Phoenix Suns en Minnesota Timberwolves | Ganador | Minnesota Timberwolves | 75% | Alta | Kalshi + modelo | 75¢ |
+| lun 21 dic 19:00 | NBA | Milwaukee Bucks en San Antonio Spurs | Ganador | San Antonio Spurs | 84% | Alta | Kalshi + modelo | 84¢ |
+| lun 21 dic 19:00 | NBA | Memphis Grizzlies en New Orleans Pelicans | Ganador | Memphis Grizzlies | 59% | Media | Kalshi + modelo | 59¢ |
 
