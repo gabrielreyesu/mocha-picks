@@ -6401,3 +6401,16 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-19,liga,401885364,Goles,Menos de 2.5,0.5215,casas + modelo,1
 2026-12-19,liga,401885364,Goles (línea segura),Más de 1.5,0.6966,modelo,1
 2026-12-19,liga,401885364,Ambos anotan,No,0.5337,modelo,0
+2026-12-19,nfl,401873125,Ganador,Seattle Seahawks,0.8668,Kalshi + casas + modelo,1
+2026-12-19,nfl,401873125,Hándicap,Seattle Seahawks gana por más de 10.5,0.5314,casas,0
+2026-12-19,nfl,401873125,Hándicap seguro,Seattle Seahawks gana por más de 4.5,0.7092,casas,1
+2026-12-19,nfl,401873125,Total de puntos,Más de 40.5,0.5,casas,1
+2026-12-19,nfl,401873125,Puntos (línea segura),Más de 31.5,0.7556,casas,1
+2026-12-19,nba,401910145,Ganador,Portland Trail Blazers,0.6218,Kalshi + casas + modelo,1
+2026-12-19,nba,401910145,Hándicap,Portland Trail Blazers gana por más de 4.5,0.5,casas,1
+2026-12-19,nba,401910145,Total de puntos,Más de 213.5,0.5,casas,1
+2026-12-19,nba,401910145,Puntos (línea segura),Más de 199.5,0.7829,casas,1
+2026-12-19,nba,401910146,Ganador,Atlanta Hawks,0.5825,Kalshi + casas + modelo,1
+2026-12-19,nba,401910146,Hándicap,Atlanta Hawks gana por más de 3.5,0.5,casas,1
+2026-12-19,nba,401910146,Total de puntos,Más de 218.5,0.5,casas,0
+2026-12-19,nba,401910146,Puntos (línea segura),Más de 204.5,0.7829,casas,0
