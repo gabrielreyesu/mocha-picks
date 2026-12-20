@@ -6568,3 +6568,48 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-20,liga,401875507,Goles,Más de 2.5,0.657,modelo,0
 2026-12-20,liga,401875507,Goles (línea segura),Más de 1.5,0.829,modelo,0
 2026-12-20,liga,401875507,Ambos anotan,Sí,0.617,modelo,0
+2026-12-20,liga,401888215,Ganador,Besiktas,0.7488,casas + modelo,1
+2026-12-20,liga,401888215,Doble oportunidad,Besiktas o empate,0.8933,casas + modelo,1
+2026-12-20,liga,401888215,Goles,Más de 2.5,0.6458,modelo,1
+2026-12-20,liga,401888215,Goles (línea segura),Más de 1.5,0.8411,modelo,1
+2026-12-20,liga,401888215,Ambos anotan,Sí,0.5948,modelo,0
+2026-12-20,liga,401899480,Ganador,Palermo,0.7526,casas + modelo,1
+2026-12-20,liga,401899480,Doble oportunidad,Palermo o empate,0.9165,casas + modelo,1
+2026-12-20,liga,401899480,Goles,Más de 2.5,0.5378,casas + modelo,1
+2026-12-20,liga,401899480,Goles (línea segura),Más de 1.5,0.8227,modelo,1
+2026-12-20,liga,401899480,Ambos anotan,Sí,0.504,modelo,0
+2026-12-20,liga,565900,Ganador,Hoffenheim,0.5737,Kalshi + casas + modelo,1
+2026-12-20,liga,565900,Doble oportunidad,Union Berlin o Hoffenheim (no empate),0.7929,Kalshi + casas + modelo,1
+2026-12-20,liga,565900,Goles,Más de 2.5,0.6095,modelo,1
+2026-12-20,liga,565900,Goles (línea segura),Más de 1.5,0.8284,modelo,1
+2026-12-20,liga,565900,Ambos anotan,Sí,0.6132,modelo,1
+2026-12-20,club,401937574,Ganador,Bourg-Peronnas,0.5959,casas + modelo,0
+2026-12-20,club,401937574,Doble oportunidad,Bourg-Peronnas o empate,0.8083,casas + modelo,0
+2026-12-20,club,401937574,Goles,Más de 2.5,0.661,modelo,0
+2026-12-20,club,401937574,Goles (línea segura),Más de 1.5,0.8614,modelo,0
+2026-12-20,club,401937574,Ambos anotan,Sí,0.676,modelo,0
+2026-12-20,club,401937578,Ganador,FC Fleury 91,0.4155,casas + modelo,0
+2026-12-20,club,401937578,Doble oportunidad,FC Fleury 91 o Concarneau (no empate),0.7384,casas + modelo,1
+2026-12-20,club,401937578,Goles,Menos de 2.5,0.5436,casas + modelo,0
+2026-12-20,club,401937578,Goles (línea segura),Más de 1.5,0.8766,modelo,1
+2026-12-20,club,401937578,Ambos anotan,Sí,0.696,modelo,1
+2026-12-20,club,401937570,Ganador,Anglet Genets,0.4826,casas + modelo,1
+2026-12-20,club,401937570,Doble oportunidad,Bressuire o Anglet Genets (no empate),0.7515,casas + modelo,1
+2026-12-20,club,401937570,Goles,Más de 2.5,0.6039,modelo,1
+2026-12-20,club,401937570,Goles (línea segura),Más de 1.5,0.8272,modelo,1
+2026-12-20,club,401937570,Ambos anotan,Sí,0.6331,modelo,1
+2026-12-20,club,401937583,Ganador,Racing Besancon,0.4807,casas + modelo,1
+2026-12-20,club,401937583,Doble oportunidad,Pays de Saint-Omer o Racing Besancon (no empate),0.7469,casas + modelo,1
+2026-12-20,club,401937583,Goles,Más de 2.5,0.5547,modelo,1
+2026-12-20,club,401937583,Goles (línea segura),Más de 1.5,0.7952,modelo,1
+2026-12-20,club,401937583,Ambos anotan,Sí,0.5954,modelo,1
+2026-12-20,club,401937573,Ganador,AS Monaco,0.9371,casas + modelo,1
+2026-12-20,club,401937573,Doble oportunidad,AS Monaco o empate,0.9817,casas + modelo,1
+2026-12-20,club,401937573,Goles,Más de 2.5,0.7552,modelo,1
+2026-12-20,club,401937573,Goles (línea segura),Más de 1.5,0.9221,modelo,1
+2026-12-20,club,401937573,Ambos anotan,Sí,0.5874,modelo,0
+2026-12-20,liga,558485,Ganador,Genoa,0.4311,Kalshi + casas + modelo,0
+2026-12-20,liga,558485,Doble oportunidad,Genoa o empate,0.7394,Kalshi + casas + modelo,0
+2026-12-20,liga,558485,Goles,Menos de 2.5,0.6055,casas + modelo,1
+2026-12-20,liga,558485,Goles (línea segura),Más de 1.5,0.7818,modelo,1
+2026-12-20,liga,558485,Ambos anotan,Sí,0.5742,modelo,0
