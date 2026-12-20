@@ -2509,3 +2509,14 @@ snapshot_utc,event_id,kickoff_utc,home,away,p_base,p_lineup,lineup_gs,abs_gs,out
 2026-12-19T22:35:17.912599+00:00,401910156,2026-12-21T01:00Z,Boston Celtics,Detroit Pistons,0.70488,0.68668,-0.969,1.755,,Javonte Green; Paul Reed,2,1585.0
 2026-12-19T22:35:17.912599+00:00,401910157,2026-12-21T01:00Z,Milwaukee Bucks,Golden State Warriors,0.36394,0.32677,-2.74,-7.711,Myles Turner; Jaime Jaquez Jr.,,3,1585.0
 2026-12-19T22:35:17.912599+00:00,401910158,2026-12-21T03:00Z,LA Clippers,Indiana Pacers,0.45801,0.41561,0.365,-8.492,,Tyrese Haliburton; Quenton Jackson,4,1705.0
+2026-12-20T01:28:24.268356+00:00,401910148,2026-12-20T02:00Z,Denver Nuggets,Los Angeles Lakers,0.48309,0.58116,3.529,6.433,Trevon Brazile,Adou Thiero; Matisse Thybulle; Bronny James; Luka Doncic,0,32.0
+2026-12-20T01:28:24.268356+00:00,401910149,2026-12-20T20:00Z,Brooklyn Nets,Washington Wizards,0.61566,0.5569,-2.291,-3.996,,,4,1112.0
+2026-12-20T01:28:24.268356+00:00,401910150,2026-12-20T20:30Z,Toronto Raptors,Houston Rockets,0.3493,0.28057,-3.793,-12.121,Scottie Barnes; Trayce Jackson-Davis,Steven Adams,1,1142.0
+2026-12-20T01:28:24.268356+00:00,401910151,2026-12-20T21:00Z,Memphis Grizzlies,Phoenix Suns,0.57158,0.54581,-1.506,-1.885,Quinten Post; Ty Jerome,Koa Peat; Luke Kennard; Collin Gillespie,5,1172.0
+2026-12-20T01:28:24.268356+00:00,401910152,2026-12-20T23:00Z,Cleveland Cavaliers,Utah Jazz,0.6985,0.69982,-0.642,3.56,,Darryn Peterson; Josh Green,1,1292.0
+2026-12-20T01:28:24.268356+00:00,401910153,2026-12-20T23:00Z,Miami Heat,Sacramento Kings,0.8556,0.85165,-2.623,9.943,,Keegan Murray,1,1292.0
+2026-12-20T01:28:24.268356+00:00,401910154,2026-12-21T00:00Z,Atlanta Hawks,Oklahoma City Thunder,0.58023,0.53755,0.305,-5.327,Jalen Johnson; Aaron Wiggins,Ajay Mitchell; Alex Caruso,8,1352.0
+2026-12-20T01:28:24.268356+00:00,401910155,2026-12-21T00:00Z,New Orleans Pelicans,San Antonio Spurs,0.1816,0.17891,-3.267,-8.091,Karlo Matkovic; Bennedict Mathurin,Keldon Johnson; Tobias Harris; De'Aaron Fox,1,1352.0
+2026-12-20T01:28:24.268356+00:00,401910156,2026-12-21T01:00Z,Boston Celtics,Detroit Pistons,0.70488,0.6867,-0.966,1.756,,Paul Reed; Javonte Green,2,1412.0
+2026-12-20T01:28:24.268356+00:00,401910157,2026-12-21T01:00Z,Milwaukee Bucks,Golden State Warriors,0.36394,0.32692,-2.736,-7.694,Jaime Jaquez Jr.; Myles Turner,,3,1412.0
+2026-12-20T01:28:24.268356+00:00,401910158,2026-12-21T03:00Z,LA Clippers,Indiana Pacers,0.45801,0.41572,0.364,-8.477,,Tyrese Haliburton; Quenton Jackson,5,1532.0
