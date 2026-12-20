@@ -6414,3 +6414,15 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-19,nba,401910146,Hándicap,Atlanta Hawks gana por más de 3.5,0.5,casas,1
 2026-12-19,nba,401910146,Total de puntos,Más de 218.5,0.5,casas,0
 2026-12-19,nba,401910146,Puntos (línea segura),Más de 204.5,0.7829,casas,0
+2026-12-19,nba,401910147,Ganador,Dallas Mavericks,0.6548,Kalshi + casas + modelo,1
+2026-12-19,nba,401910147,Hándicap,Dallas Mavericks gana por más de 5.5,0.5,casas,1
+2026-12-19,nba,401910147,Total de puntos,Menos de 228.5,0.5223,casas,0
+2026-12-19,nba,401910147,Puntos (línea segura),Más de 214.5,0.7662,casas,1
+2026-12-19,nfl,401873126,Ganador,Buffalo Bills,0.5892,Kalshi + casas + modelo,1
+2026-12-19,nfl,401873126,Hándicap,Chicago Bears +3.5 (gana o pierde por menos de 3.5),0.5157,casas,0
+2026-12-19,nfl,401873126,Total de puntos,Más de 55.5,0.5307,casas,1
+2026-12-19,nfl,401873126,Puntos (línea segura),Más de 46.5,0.7791,casas,1
+2026-12-19,nba,401910148,Ganador,Denver Nuggets,0.7074,Kalshi + casas + modelo,0
+2026-12-19,nba,401910148,Hándicap,Denver Nuggets gana por más de 7.5,0.5,casas,0
+2026-12-19,nba,401910148,Total de puntos,Menos de 233.5,0.5223,casas,1
+2026-12-19,nba,401910148,Puntos (línea segura),Más de 219.5,0.7662,casas,1
