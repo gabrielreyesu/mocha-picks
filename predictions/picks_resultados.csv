@@ -6767,3 +6767,28 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-21,liga,401900900,Goles,Más de 2.5,0.7038,modelo,1
 2026-12-21,liga,401900900,Goles (línea segura),Más de 1.5,0.8407,modelo,1
 2026-12-21,liga,401900900,Ambos anotan,Sí,0.5085,modelo,0
+2026-12-21,liga,401888220,Ganador,Trabzonspor,0.6364,casas + modelo,0
+2026-12-21,liga,401888220,Doble oportunidad,Trabzonspor o empate,0.8528,casas + modelo,0
+2026-12-21,liga,401888220,Goles,Más de 2.5,0.5268,casas + modelo,0
+2026-12-21,liga,401888220,Goles (línea segura),Más de 1.5,0.7718,modelo,0
+2026-12-21,liga,401888220,Ambos anotan,No,0.509,modelo,1
+2026-12-21,liga,401900903,Ganador,Al Ittihad,0.4678,casas + modelo,0
+2026-12-21,liga,401900903,Doble oportunidad,Al Ittihad o Al Shabab (no empate),0.7691,casas + modelo,0
+2026-12-21,liga,401900903,Goles,Más de 2.5,0.5481,modelo,1
+2026-12-21,liga,401900903,Goles (línea segura),Más de 1.5,0.7927,modelo,1
+2026-12-21,liga,401900903,Ambos anotan,Sí,0.5437,modelo,1
+2026-12-21,liga,401885360,Ganador,Benfica,0.9165,casas + modelo,1
+2026-12-21,liga,401885360,Doble oportunidad,Benfica o empate,0.9755,casas + modelo,1
+2026-12-21,liga,401885360,Goles,Más de 2.5,0.6612,modelo,1
+2026-12-21,liga,401885360,Goles (línea segura),Más de 1.5,0.8827,modelo,1
+2026-12-21,liga,401885360,Ambos anotan,Sí,0.5172,modelo,1
+2026-12-21,liga,401883300,Ganador,Eldense,0.3648,casas + modelo,1
+2026-12-21,liga,401883300,Doble oportunidad,RC Celta Fortuna o Eldense (no empate),0.7229,casas + modelo,1
+2026-12-21,liga,401883300,Goles,Más de 2.5,0.5096,modelo,1
+2026-12-21,liga,401883300,Goles (línea segura),Más de 1.5,0.7567,modelo,1
+2026-12-21,liga,401883300,Ambos anotan,Sí,0.5597,modelo,1
+2026-12-21,liga,560701,Ganador,Chelsea,0.4602,Kalshi + casas + modelo,0
+2026-12-21,liga,560701,Doble oportunidad,Chelsea o Aston Villa (no empate),0.7531,Kalshi + casas + modelo,1
+2026-12-21,liga,560701,Goles,Más de 2.5,0.6057,casas + modelo,0
+2026-12-21,liga,560701,Goles (línea segura),Más de 1.5,0.8272,modelo,1
+2026-12-21,liga,560701,Ambos anotan,Sí,0.5895,modelo,0
