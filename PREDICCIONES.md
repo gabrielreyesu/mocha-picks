@@ -1,4 +1,4 @@
-# Mocha Picks — predicciones actualizadas 21 dic 2026 10:48 (hora Chicago)
+# Mocha Picks — predicciones actualizadas 21 dic 2026 11:11 (hora Chicago)
 
 📱 **Versión para el teléfono:** https://gabrielreyesu.github.io/mocha-picks/ (tarjetas, filtros por deporte y día, buscador).
 
@@ -174,16 +174,6 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 
 | Hora (Chicago) | Competición | Partido | Mercado | Pick | Probabilidad | Confianza | Fuente | Kalshi |
 |---|---|---|---|---|---|---|---|---|
-| lun 21 dic 11:00 | Liga Saudí | Al Ittihad vs Al Shabab | Ganador | Al Ittihad | 47% | Baja | casas + modelo | — |
-| lun 21 dic 11:00 | Liga Saudí | Al Ittihad vs Al Shabab | Doble oportunidad | Al Ittihad o Al Shabab (no empate) | 77% | Alta | casas + modelo | — |
-| lun 21 dic 11:00 | Liga Saudí | Al Ittihad vs Al Shabab | Goles | Más de 2.5 | 55% | Baja | modelo | — |
-| lun 21 dic 11:00 | Liga Saudí | Al Ittihad vs Al Shabab | Goles (línea segura) | Más de 1.5 | 79% | Alta | modelo | — |
-| lun 21 dic 11:00 | Liga Saudí | Al Ittihad vs Al Shabab | Ambos anotan | Sí | 54% | Baja | modelo | — |
-| lun 21 dic 11:00 | Superliga de Turquía | Trabzonspor vs Kocaelispor | Ganador | Trabzonspor | 64% | Media | casas + modelo | — |
-| lun 21 dic 11:00 | Superliga de Turquía | Trabzonspor vs Kocaelispor | Doble oportunidad | Trabzonspor o empate | 85% | Alta | casas + modelo | — |
-| lun 21 dic 11:00 | Superliga de Turquía | Trabzonspor vs Kocaelispor | Goles | Más de 2.5 | 53% | Baja | casas + modelo | — |
-| lun 21 dic 11:00 | Superliga de Turquía | Trabzonspor vs Kocaelispor | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
-| lun 21 dic 11:00 | Superliga de Turquía | Trabzonspor vs Kocaelispor | Ambos anotan | No | 51% | Baja | modelo | — |
 | lun 21 dic 12:45 | Liga Portugal | Rio Ave vs Benfica | Ganador | Benfica | 92% | Alta | casas + modelo | — |
 | lun 21 dic 12:45 | Liga Portugal | Rio Ave vs Benfica | Doble oportunidad | Benfica o empate | 98% | Alta | casas + modelo | — |
 | lun 21 dic 12:45 | Liga Portugal | Rio Ave vs Benfica | Goles | Más de 2.5 | 66% | Media | modelo | — |
@@ -199,14 +189,14 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | lun 21 dic 14:00 | Premier League | Chelsea vs Aston Villa | Goles | Más de 2.5 | 61% | Media | casas + modelo | — |
 | lun 21 dic 14:00 | Premier League | Chelsea vs Aston Villa | Goles (línea segura) | Más de 1.5 | 83% | Alta | modelo | — |
 | lun 21 dic 14:00 | Premier League | Chelsea vs Aston Villa | Ambos anotan | Sí | 59% | Media | modelo | — |
-| lun 21 dic 14:00 | La Liga | Ath Bilbao vs Betis | Ganador | Ath Bilbao | 49% | Baja | Kalshi + casas + modelo | 50¢ |
+| lun 21 dic 14:00 | La Liga | Ath Bilbao vs Betis | Ganador | Ath Bilbao | 48% | Baja | Kalshi + casas + modelo | 50¢ |
 | lun 21 dic 14:00 | La Liga | Ath Bilbao vs Betis | Doble oportunidad | Ath Bilbao o Betis (no empate) | 76% | Alta | Kalshi + casas + modelo | — |
 | lun 21 dic 14:00 | La Liga | Ath Bilbao vs Betis | Goles | Menos de 2.5 | 54% | Baja | modelo | — |
 | lun 21 dic 14:00 | La Liga | Ath Bilbao vs Betis | Goles (línea segura) | Más de 1.5 | 72% | Alta | modelo | — |
 | lun 21 dic 14:00 | La Liga | Ath Bilbao vs Betis | Ambos anotan | Sí | 52% | Baja | modelo | — |
 | lun 21 dic 14:45 | Liga Portugal | FC Famalicao vs FC Porto | Ganador | FC Porto | 76% | Alta | casas + modelo | — |
 | lun 21 dic 14:45 | Liga Portugal | FC Famalicao vs FC Porto | Doble oportunidad | FC Porto o empate | 92% | Alta | casas + modelo | — |
-| lun 21 dic 14:45 | Liga Portugal | FC Famalicao vs FC Porto | Goles | Más de 2.5 | 55% | Baja | casas + modelo | — |
+| lun 21 dic 14:45 | Liga Portugal | FC Famalicao vs FC Porto | Goles | Más de 2.5 | 56% | Media | casas + modelo | — |
 | lun 21 dic 14:45 | Liga Portugal | FC Famalicao vs FC Porto | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |
 | lun 21 dic 14:45 | Liga Portugal | FC Famalicao vs FC Porto | Ambos anotan | Sí | 56% | Media | modelo | — |
 | lun 21 dic 18:00 | NBA | Philadelphia 76ers en Charlotte Hornets | Ganador | Philadelphia 76ers | 58% | Media | Kalshi + casas + modelo | 56¢ |
