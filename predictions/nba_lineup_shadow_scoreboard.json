@@ -1,8 +1,8 @@
 {
   "status": "SHADOW_ONLY_PRODUCTION_UNCHANGED",
-  "updated_utc": "2026-12-21T09:44:29.989014+00:00",
+  "updated_utc": "2026-12-21T22:45:19.473604+00:00",
   "regla": "Activar solo con n >= 200, IC95% de mejora_logloss > 0 y autorización explícita.",
-  "nuevas_filas": 10,
+  "nuevas_filas": 13,
   "resultado": {
     "n": 251,
     "acierto_base": 0.6335,
