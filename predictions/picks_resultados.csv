@@ -6719,3 +6719,12 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-20,nba,401910151,Hándicap,Memphis Grizzlies gana por más de 5.5,0.5,casas,0
 2026-12-20,nba,401910151,Total de puntos,Menos de 221.5,0.5223,casas,1
 2026-12-20,nba,401910151,Puntos (línea segura),Más de 207.5,0.7662,casas,0
+2026-12-20,nfl,401873135,Ganador,New York Jets,0.6515,Kalshi + casas + modelo,1
+2026-12-20,nfl,401873135,Hándicap,New York Jets gana por más de 4.5,0.5,casas,1
+2026-12-20,nfl,401873135,Total de puntos,Más de 42.5,0.5,casas,1
+2026-12-20,nfl,401873135,Puntos (línea segura),Más de 33.5,0.7556,casas,1
+2026-12-20,nfl,401873137,Ganador,Denver Broncos,0.783,Kalshi + casas + modelo,1
+2026-12-20,nfl,401873137,Hándicap,Denver Broncos gana por más de 6.5,0.5,casas,0
+2026-12-20,nfl,401873137,Total de puntos,Más de 44.5,0.5,casas,1
+2026-12-20,nfl,401873137,Puntos (línea segura),Más de 35.5,0.7556,casas,1
+2026-12-20,nfl,401873136,Ganador,Los Angeles Rams,0.6926,modelo,1
