@@ -1,4 +1,4 @@
-# Mocha Picks — predicciones actualizadas 20 dic 2026 18:07 (hora Chicago)
+# Mocha Picks — predicciones actualizadas 20 dic 2026 18:43 (hora Chicago)
 
 📱 **Versión para el teléfono:** https://gabrielreyesu.github.io/mocha-picks/ (tarjetas, filtros por deporte y día, buscador).
 
@@ -17,12 +17,12 @@
 ## NBA
 | Fecha (hora Chicago) | Partido | Favorito del modelo | Modelo | Kalshi | Polymarket | Casas | Diferencia esperada | Total esperado | Bajas: local / visita |
 |---|---|---|---|---|---|---|---|---|---|
-| dom 20 dic 19:00 | Detroit Pistons en Boston Celtics | Boston Celtics | 66% | 76% | 74% | 75% | 4.8 pts | 214 pts | 1 / 5 |
-| dom 20 dic 19:00 | Golden State Warriors en Milwaukee Bucks | Golden State Warriors | 64% | 70% | 70% | 69% | 4.2 pts | 230 pts | 4 / 4 |
+| dom 20 dic 19:00 | Detroit Pistons en Boston Celtics | Boston Celtics | 66% | 74% | 74% | 75% | 4.8 pts | 214 pts | 1 / 5 |
+| dom 20 dic 19:00 | Golden State Warriors en Milwaukee Bucks | Golden State Warriors | 64% | 74% | 74% | 74% | 4.2 pts | 230 pts | 4 / 4 |
 | dom 20 dic 21:00 | Indiana Pacers en LA Clippers | Indiana Pacers | 51% | 62% | 64% | 62% | 0.5 pts | 228 pts | 4 / 4 |
-| lun 21 dic 18:00 | Philadelphia 76ers en Charlotte Hornets | Philadelphia 76ers | 51% | 52% | 54% | — | 0.0 pts | 223 pts | 1 / 2 |
-| lun 21 dic 18:00 | New York Knicks en Cleveland Cavaliers | New York Knicks | 63% | 43% | 42% | — | 3.7 pts | 228 pts | 1 / 5 |
-| lun 21 dic 18:00 | Sacramento Kings en Orlando Magic | Orlando Magic | 86% | 78% | 78% | — | 13.2 pts | 218 pts | 6 / 2 |
+| lun 21 dic 18:00 | Philadelphia 76ers en Charlotte Hornets | Philadelphia 76ers | 51% | 51% | 55% | 52% | 0.0 pts | 223 pts | 1 / 2 |
+| lun 21 dic 18:00 | New York Knicks en Cleveland Cavaliers | New York Knicks | 63% | 42% | 42% | — | 3.7 pts | 228 pts | 1 / 5 |
+| lun 21 dic 18:00 | Sacramento Kings en Orlando Magic | Orlando Magic | 86% | 80% | 80% | — | 13.2 pts | 218 pts | 6 / 2 |
 | lun 21 dic 18:30 | Portland Trail Blazers en Brooklyn Nets | Portland Trail Blazers | 63% | 70% | 70% | — | 3.8 pts | 228 pts | 1 / 3 |
 | lun 21 dic 18:30 | Chicago Bulls en Miami Heat | Miami Heat | 76% | 70% | 68% | — | 8.3 pts | 236 pts | 1 / 2 |
 | lun 21 dic 19:00 | Phoenix Suns en Minnesota Timberwolves | Minnesota Timberwolves | 75% | 74% | 74% | — | 8.1 pts | 225 pts | 4 / 4 |
@@ -73,7 +73,7 @@
 ## NFL
 | Fecha (hora Chicago) | Partido | Favorito del modelo | Modelo | Kalshi | Polymarket | Casas | Diferencia esperada | Total esperado | Bajas: local / visita |
 |---|---|---|---|---|---|---|---|---|---|
-| dom 20 dic 19:20 | Detroit Lions en Minnesota Vikings | Minnesota Vikings | 50% | 64% | 64% | 62% | 0.5 pts | 43 pts | 9 / 12 |
+| dom 20 dic 19:20 | Detroit Lions en Minnesota Vikings | Minnesota Vikings | 50% | 64% | 64% | 64% | 0.5 pts | 43 pts | 9 / 12 |
 | lun 21 dic 19:15 | New England Patriots en Kansas City Chiefs | Kansas City Chiefs | 60% | 84% | 84% | 82% | 3.7 pts | 44 pts | 2 / 5 |
 | jue 24 dic 19:15 | Houston Texans en Philadelphia Eagles | Houston Texans | 68% | 76% | 76% | 76% | 5.2 pts | 45 pts | 7 / 7 |
 | vie 25 dic 12:00 | Green Bay Packers en Chicago Bears | Chicago Bears | 73% | 66% | 66% | 65% | 7.5 pts | 50 pts | 13 / 11 |
@@ -172,20 +172,20 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 
 | Hora (Chicago) | Competición | Partido | Mercado | Pick | Probabilidad | Confianza | Fuente | Kalshi |
 |---|---|---|---|---|---|---|---|---|
-| dom 20 dic 19:00 | NBA | Detroit Pistons en Boston Celtics | Ganador | Boston Celtics | 76% | Alta | Kalshi + casas + modelo | 76¢ |
-| dom 20 dic 19:00 | NBA | Detroit Pistons en Boston Celtics | Hándicap | Boston Celtics gana por más de 8.5 | 50% | Baja | casas | 52¢ |
-| dom 20 dic 19:00 | NBA | Detroit Pistons en Boston Celtics | Total de puntos | Menos de 214.5 | 52% | Baja | casas | 50¢ |
-| dom 20 dic 19:00 | NBA | Detroit Pistons en Boston Celtics | Puntos (línea segura) | Más de 200.5 | 77% | Alta | casas | 82¢ |
-| dom 20 dic 19:00 | NBA | Golden State Warriors en Milwaukee Bucks | Ganador | Golden State Warriors | 72% | Alta | Kalshi + casas + modelo | 72¢ |
-| dom 20 dic 19:00 | NBA | Golden State Warriors en Milwaukee Bucks | Hándicap | Golden State Warriors gana por más de 6.5 | 50% | Baja | casas | 52¢ |
-| dom 20 dic 19:00 | NBA | Golden State Warriors en Milwaukee Bucks | Total de puntos | Más de 231.5 | 50% | Baja | casas | 53¢ |
-| dom 20 dic 19:00 | NBA | Golden State Warriors en Milwaukee Bucks | Puntos (línea segura) | Más de 217.5 | 78% | Alta | casas | 80¢ |
-| dom 20 dic 19:20 | NFL | Detroit Lions en Minnesota Vikings | Ganador | Minnesota Vikings | 58% | Media | Kalshi + casas + modelo | 64¢ |
-| dom 20 dic 19:20 | NFL | Detroit Lions en Minnesota Vikings | Hándicap | Minnesota Vikings gana por más de 3.5 | 50% | Baja | casas | 50¢ |
-| dom 20 dic 19:20 | NFL | Detroit Lions en Minnesota Vikings | Total de puntos | Más de 46.5 | 50% | Baja | casas | 50¢ |
-| dom 20 dic 19:20 | NFL | Detroit Lions en Minnesota Vikings | Puntos (línea segura) | Más de 37.5 | 76% | Alta | casas | 75¢ |
+| dom 20 dic 19:00 | NBA | Detroit Pistons en Boston Celtics | Ganador | Boston Celtics | 75% | Alta | Kalshi + casas + modelo | 74¢ |
+| dom 20 dic 19:00 | NBA | Detroit Pistons en Boston Celtics | Hándicap | Boston Celtics gana por más de 8.5 | 50% | Baja | casas | 50¢ |
+| dom 20 dic 19:00 | NBA | Detroit Pistons en Boston Celtics | Total de puntos | Menos de 214.5 | 52% | Baja | casas | 48¢ |
+| dom 20 dic 19:00 | NBA | Detroit Pistons en Boston Celtics | Puntos (línea segura) | Más de 200.5 | 77% | Alta | casas | 80¢ |
+| dom 20 dic 19:00 | NBA | Golden State Warriors en Milwaukee Bucks | Ganador | Golden State Warriors | 76% | Alta | Kalshi + casas + modelo | 74¢ |
+| dom 20 dic 19:00 | NBA | Golden State Warriors en Milwaukee Bucks | Hándicap | Golden State Warriors gana por más de 8.5 | 50% | Baja | casas | 48¢ |
+| dom 20 dic 19:00 | NBA | Golden State Warriors en Milwaukee Bucks | Total de puntos | Más de 233.5 | 50% | Baja | casas | 52¢ |
+| dom 20 dic 19:00 | NBA | Golden State Warriors en Milwaukee Bucks | Puntos (línea segura) | Más de 219.5 | 78% | Alta | casas | 80¢ |
+| dom 20 dic 19:20 | NFL | Detroit Lions en Minnesota Vikings | Ganador | Minnesota Vikings | 59% | Media | Kalshi + casas + modelo | 64¢ |
+| dom 20 dic 19:20 | NFL | Detroit Lions en Minnesota Vikings | Hándicap | Minnesota Vikings gana por más de 4.5 | 50% | Baja | casas | 46¢ |
+| dom 20 dic 19:20 | NFL | Detroit Lions en Minnesota Vikings | Total de puntos | Más de 46.5 | 50% | Baja | casas | 52¢ |
+| dom 20 dic 19:20 | NFL | Detroit Lions en Minnesota Vikings | Puntos (línea segura) | Más de 37.5 | 76% | Alta | casas | 76¢ |
 | dom 20 dic 21:00 | NBA | Indiana Pacers en LA Clippers | Ganador | Indiana Pacers | 64% | Media | Kalshi + casas + modelo | 64¢ |
-| dom 20 dic 21:00 | NBA | Indiana Pacers en LA Clippers | Hándicap | Indiana Pacers gana por más de 4.5 | 50% | Baja | casas | 51¢ |
+| dom 20 dic 21:00 | NBA | Indiana Pacers en LA Clippers | Hándicap | Indiana Pacers gana por más de 4.5 | 50% | Baja | casas | 52¢ |
 | dom 20 dic 21:00 | NBA | Indiana Pacers en LA Clippers | Total de puntos | Más de 224.5 | 50% | Baja | casas | 52¢ |
 | dom 20 dic 21:00 | NBA | Indiana Pacers en LA Clippers | Puntos (línea segura) | Más de 210.5 | 78% | Alta | casas | 80¢ |
 | lun 21 dic 08:45 | Liga Saudí | Al Riyadh vs Al Hilal | Ganador | Al Hilal | 92% | Alta | casas + modelo | — |
@@ -228,9 +228,12 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | lun 21 dic 14:45 | Liga Portugal | FC Famalicao vs FC Porto | Goles | Más de 2.5 | 52% | Baja | casas + modelo | — |
 | lun 21 dic 14:45 | Liga Portugal | FC Famalicao vs FC Porto | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |
 | lun 21 dic 14:45 | Liga Portugal | FC Famalicao vs FC Porto | Ambos anotan | Sí | 56% | Media | modelo | — |
-| lun 21 dic 18:00 | NBA | Philadelphia 76ers en Charlotte Hornets | Ganador | Philadelphia 76ers | 53% | Baja | Kalshi + modelo | 55¢ |
-| lun 21 dic 18:00 | NBA | New York Knicks en Cleveland Cavaliers | Ganador | Cleveland Cavaliers | 58% | Media | Kalshi + modelo | 57¢ |
-| lun 21 dic 18:00 | NBA | Sacramento Kings en Orlando Magic | Ganador | Orlando Magic | 78% | Alta | Kalshi + modelo | 78¢ |
+| lun 21 dic 18:00 | NBA | Philadelphia 76ers en Charlotte Hornets | Ganador | Philadelphia 76ers | 52% | Baja | Kalshi + casas + modelo | 52¢ |
+| lun 21 dic 18:00 | NBA | Philadelphia 76ers en Charlotte Hornets | Hándicap | Philadelphia 76ers gana por más de 1.5 | 50% | Baja | casas | 48¢ |
+| lun 21 dic 18:00 | NBA | Philadelphia 76ers en Charlotte Hornets | Total de puntos | Menos de 210.5 | 52% | Baja | casas | 49¢ |
+| lun 21 dic 18:00 | NBA | Philadelphia 76ers en Charlotte Hornets | Puntos (línea segura) | Más de 196.5 | 77% | Alta | casas | 76¢ |
+| lun 21 dic 18:00 | NBA | New York Knicks en Cleveland Cavaliers | Ganador | Cleveland Cavaliers | 58% | Media | Kalshi + modelo | 58¢ |
+| lun 21 dic 18:00 | NBA | Sacramento Kings en Orlando Magic | Ganador | Orlando Magic | 79% | Alta | Kalshi + modelo | 80¢ |
 | lun 21 dic 18:30 | NBA | Portland Trail Blazers en Brooklyn Nets | Ganador | Portland Trail Blazers | 71% | Alta | Kalshi + modelo | 70¢ |
 | lun 21 dic 18:30 | NBA | Chicago Bulls en Miami Heat | Ganador | Miami Heat | 69% | Media | Kalshi + modelo | 70¢ |
 | lun 21 dic 19:00 | NBA | Phoenix Suns en Minnesota Timberwolves | Ganador | Minnesota Timberwolves | 74% | Alta | Kalshi + modelo | 74¢ |
