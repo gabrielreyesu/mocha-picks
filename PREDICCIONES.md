@@ -1,4 +1,4 @@
-# Mocha Picks — predicciones actualizadas 20 dic 2026 15:30 (hora Chicago)
+# Mocha Picks — predicciones actualizadas 20 dic 2026 18:07 (hora Chicago)
 
 📱 **Versión para el teléfono:** https://gabrielreyesu.github.io/mocha-picks/ (tarjetas, filtros por deporte y día, buscador).
 
@@ -17,72 +17,78 @@
 ## NBA
 | Fecha (hora Chicago) | Partido | Favorito del modelo | Modelo | Kalshi | Polymarket | Casas | Diferencia esperada | Total esperado | Bajas: local / visita |
 |---|---|---|---|---|---|---|---|---|---|
-| dom 20 dic 17:00 | Utah Jazz en Cleveland Cavaliers | Cleveland Cavaliers | 65% | 72% | 72% | 72% | 4.1 pts | 234 pts | 1 / 2 |
-| dom 20 dic 17:00 | Sacramento Kings en Miami Heat | Miami Heat | 87% | 86% | 86% | 85% | 14.4 pts | 229 pts | 0 / 2 |
-| dom 20 dic 18:00 | Oklahoma City Thunder en Atlanta Hawks | Atlanta Hawks | 59% | 48% | 50% | 49% | 2.9 pts | 229 pts | 6 / 6 |
-| dom 20 dic 18:00 | San Antonio Spurs en New Orleans Pelicans | San Antonio Spurs | 81% | 80% | 80% | 78% | 10.7 pts | 228 pts | 2 / 4 |
-| dom 20 dic 19:00 | Detroit Pistons en Boston Celtics | Boston Celtics | 66% | 76% | 76% | 76% | 4.8 pts | 214 pts | 0 / 4 |
-| dom 20 dic 19:00 | Golden State Warriors en Milwaukee Bucks | Golden State Warriors | 64% | 60% | 60% | 59% | 4.2 pts | 230 pts | 2 / 3 |
-| dom 20 dic 21:00 | Indiana Pacers en LA Clippers | Indiana Pacers | 51% | 62% | 62% | 62% | 0.5 pts | 228 pts | 2 / 4 |
-| lun 21 dic 18:00 | Philadelphia 76ers en Charlotte Hornets | Philadelphia 76ers | 51% | 56% | 56% | — | 0.0 pts | 223 pts | 1 / 1 |
-| lun 21 dic 18:00 | New York Knicks en Cleveland Cavaliers | New York Knicks | 63% | 58% | 57% | — | 3.7 pts | 228 pts | 1 / 3 |
-| lun 21 dic 18:00 | Sacramento Kings en Orlando Magic | Orlando Magic | 86% | 80% | 80% | — | 13.2 pts | 218 pts | 5 / 2 |
-| lun 21 dic 18:30 | Portland Trail Blazers en Brooklyn Nets | Portland Trail Blazers | 63% | 68% | 70% | — | 3.8 pts | 228 pts | 1 / 3 |
-| lun 21 dic 18:30 | Chicago Bulls en Miami Heat | Miami Heat | 76% | 68% | 66% | — | 8.3 pts | 236 pts | 0 / 3 |
-| lun 21 dic 19:00 | Milwaukee Bucks en San Antonio Spurs | San Antonio Spurs | 91% | 86% | 86% | — | 16.8 pts | 228 pts | 4 / 2 |
+| dom 20 dic 19:00 | Detroit Pistons en Boston Celtics | Boston Celtics | 66% | 76% | 74% | 75% | 4.8 pts | 214 pts | 1 / 5 |
+| dom 20 dic 19:00 | Golden State Warriors en Milwaukee Bucks | Golden State Warriors | 64% | 70% | 70% | 69% | 4.2 pts | 230 pts | 4 / 4 |
+| dom 20 dic 21:00 | Indiana Pacers en LA Clippers | Indiana Pacers | 51% | 62% | 64% | 62% | 0.5 pts | 228 pts | 4 / 4 |
+| lun 21 dic 18:00 | Philadelphia 76ers en Charlotte Hornets | Philadelphia 76ers | 51% | 52% | 54% | — | 0.0 pts | 223 pts | 1 / 2 |
+| lun 21 dic 18:00 | New York Knicks en Cleveland Cavaliers | New York Knicks | 63% | 43% | 42% | — | 3.7 pts | 228 pts | 1 / 5 |
+| lun 21 dic 18:00 | Sacramento Kings en Orlando Magic | Orlando Magic | 86% | 78% | 78% | — | 13.2 pts | 218 pts | 6 / 2 |
+| lun 21 dic 18:30 | Portland Trail Blazers en Brooklyn Nets | Portland Trail Blazers | 63% | 70% | 70% | — | 3.8 pts | 228 pts | 1 / 3 |
+| lun 21 dic 18:30 | Chicago Bulls en Miami Heat | Miami Heat | 76% | 70% | 68% | — | 8.3 pts | 236 pts | 1 / 2 |
 | lun 21 dic 19:00 | Phoenix Suns en Minnesota Timberwolves | Minnesota Timberwolves | 75% | 74% | 74% | — | 8.1 pts | 225 pts | 4 / 4 |
-| lun 21 dic 19:00 | Memphis Grizzlies en New Orleans Pelicans | Memphis Grizzlies | 65% | 60% | 62% | — | 4.6 pts | 227 pts | 2 / 6 |
-| lun 21 dic 21:00 | Indiana Pacers en Los Angeles Lakers | Los Angeles Lakers | 72% | 74% | 74% | — | 6.6 pts | 229 pts | 4 / 4 |
-| lun 21 dic 21:30 | Denver Nuggets en LA Clippers | Denver Nuggets | 58% | 70% | 70% | — | 2.2 pts | 230 pts | 2 / 1 |
-| mar 22 dic 18:00 | Toronto Raptors en Washington Wizards | Toronto Raptors | 65% | 57% | 57% | — | 4.6 pts | 226 pts | 3 / 3 |
-| mar 22 dic 19:00 | Detroit Pistons en Oklahoma City Thunder | Oklahoma City Thunder | 53% | 56% | 57% | — | 0.8 pts | 225 pts | 6 / 4 |
-| mar 22 dic 21:30 | Dallas Mavericks en Golden State Warriors | Golden State Warriors | 54% | 55% | 56% | — | 1.1 pts | 226 pts | 3 / 6 |
-| mié 23 dic 18:00 | Detroit Pistons en Atlanta Hawks | Atlanta Hawks | 55% | 56% | 57% | — | 1.7 pts | 219 pts | 6 / 4 |
-| mié 23 dic 18:00 | Charlotte Hornets en Orlando Magic | Orlando Magic | 67% | 60% | 60% | — | 5.3 pts | 217 pts | 5 / 1 |
-| mié 23 dic 18:00 | Cleveland Cavaliers en Washington Wizards | Cleveland Cavaliers | 62% | 69% | 69% | — | 3.3 pts | 235 pts | 3 / 1 |
-| mié 23 dic 18:30 | Houston Rockets en Philadelphia 76ers | Houston Rockets | 61% | 62% | 60% | — | 3.6 pts | 233 pts | 1 / 1 |
-| mié 23 dic 18:30 | Utah Jazz en New York Knicks | New York Knicks | 84% | 75% | 74% | — | 11.6 pts | 224 pts | 3 / 2 |
-| mié 23 dic 18:30 | Portland Trail Blazers en Boston Celtics | Boston Celtics | 76% | 68% | 68% | — | 8.2 pts | 217 pts | 0 / 3 |
-| mié 23 dic 18:30 | San Antonio Spurs en Brooklyn Nets | San Antonio Spurs | 80% | 77% | 78% | — | 10.2 pts | 227 pts | 1 / 4 |
-| mié 23 dic 18:30 | Chicago Bulls en Miami Heat | Miami Heat | 72% | 73% | 73% | — | 7.0 pts | 235 pts | 0 / 3 |
-| mié 23 dic 19:00 | Toronto Raptors en Memphis Grizzlies | Memphis Grizzlies | 63% | 62% | 64% | — | 4.2 pts | 222 pts | 6 / 3 |
-| mié 23 dic 19:00 | Minnesota Timberwolves en Milwaukee Bucks | Minnesota Timberwolves | 80% | 72% | 73% | — | 9.9 pts | 230 pts | 2 / 4 |
-| mié 23 dic 19:00 | Oklahoma City Thunder en New Orleans Pelicans | Oklahoma City Thunder | 68% | 62% | 60% | — | 5.4 pts | 232 pts | 2 / 6 |
-| mié 23 dic 20:00 | Indiana Pacers en Phoenix Suns | Phoenix Suns | 58% | 42% | 44% | — | 2.1 pts | 231 pts | 4 / 4 |
-| mié 23 dic 21:00 | Denver Nuggets en Los Angeles Lakers | Los Angeles Lakers | 66% | 60% | 60% | — | 4.9 pts | 232 pts | 4 / 1 |
-| mié 23 dic 21:00 | Dallas Mavericks en Sacramento Kings | Dallas Mavericks | 73% | 70% | 68% | — | 7.2 pts | 226 pts | 2 / 6 |
-| mié 23 dic 21:30 | Golden State Warriors en LA Clippers | Golden State Warriors | 54% | 55% | 53% | — | 1.1 pts | 223 pts | 2 / 3 |
-| vie 25 dic 11:00 | San Antonio Spurs en New York Knicks | San Antonio Spurs | 57% | — | 58% | — | 2.2 pts | 220 pts | 3 / 4 |
-| vie 25 dic 13:30 | Miami Heat en Boston Celtics | Boston Celtics | 71% | — | 66% | — | 6.3 pts | 225 pts | 0 / 0 |
-| vie 25 dic 16:00 | Philadelphia 76ers en Los Angeles Lakers | Los Angeles Lakers | 70% | — | 55% | — | 6.4 pts | 227 pts | 4 / 1 |
-| vie 25 dic 19:00 | Oklahoma City Thunder en Minnesota Timberwolves | Minnesota Timberwolves | 60% | — | 52% | — | 3.2 pts | 230 pts | 4 / 6 |
-| vie 25 dic 21:30 | Denver Nuggets en Golden State Warriors | Denver Nuggets | 51% | — | 50% | — | 0.3 pts | 232 pts | 3 / 1 |
-| sáb 26 dic 12:00 | Portland Trail Blazers en Washington Wizards | Portland Trail Blazers | 68% | — | 64% | — | 5.4 pts | 223 pts | 3 / 3 |
+| lun 21 dic 19:00 | Memphis Grizzlies en New Orleans Pelicans | Memphis Grizzlies | 65% | 62% | 62% | — | 4.6 pts | 227 pts | 3 / 6 |
+| lun 21 dic 19:00 | Milwaukee Bucks en San Antonio Spurs | San Antonio Spurs | 91% | 84% | 84% | — | 16.8 pts | 228 pts | 4 / 4 |
+| lun 21 dic 21:00 | Indiana Pacers en Los Angeles Lakers | Los Angeles Lakers | 72% | 78% | 78% | — | 6.6 pts | 229 pts | 1 / 4 |
+| lun 21 dic 21:30 | Denver Nuggets en LA Clippers | Denver Nuggets | 58% | 72% | 72% | — | 2.2 pts | 230 pts | 4 / 0 |
+| mar 22 dic 18:00 | Toronto Raptors en Washington Wizards | Toronto Raptors | 65% | 56% | 58% | — | 4.6 pts | 226 pts | 4 / 4 |
+| mar 22 dic 19:00 | Detroit Pistons en Oklahoma City Thunder | Oklahoma City Thunder | 53% | 55% | 55% | — | 0.8 pts | 225 pts | 7 / 5 |
+| mar 22 dic 21:30 | Dallas Mavericks en Golden State Warriors | Golden State Warriors | 54% | 53% | 52% | — | 1.1 pts | 226 pts | 4 / 5 |
+| mié 23 dic 18:00 | Detroit Pistons en Atlanta Hawks | Atlanta Hawks | 55% | 58% | 57% | — | 1.7 pts | 219 pts | 6 / 5 |
+| mié 23 dic 18:00 | Charlotte Hornets en Orlando Magic | Orlando Magic | 67% | 59% | 60% | — | 5.3 pts | 217 pts | 6 / 1 |
+| mié 23 dic 18:00 | Cleveland Cavaliers en Washington Wizards | Cleveland Cavaliers | 62% | 70% | 68% | — | 3.3 pts | 235 pts | 4 / 1 |
+| mié 23 dic 18:30 | Portland Trail Blazers en Boston Celtics | Boston Celtics | 76% | 70% | 68% | — | 8.2 pts | 217 pts | 1 / 3 |
+| mié 23 dic 18:30 | San Antonio Spurs en Brooklyn Nets | San Antonio Spurs | 80% | 77% | 79% | — | 10.2 pts | 227 pts | 1 / 4 |
+| mié 23 dic 18:30 | Chicago Bulls en Miami Heat | Miami Heat | 72% | 73% | 74% | — | 7.0 pts | 235 pts | 1 / 2 |
+| mié 23 dic 18:30 | Utah Jazz en New York Knicks | New York Knicks | 84% | 75% | 74% | — | 11.6 pts | 224 pts | 5 / 2 |
+| mié 23 dic 18:30 | Houston Rockets en Philadelphia 76ers | Houston Rockets | 61% | 64% | 61% | — | 3.6 pts | 233 pts | 2 / 1 |
+| mié 23 dic 19:00 | Oklahoma City Thunder en New Orleans Pelicans | Oklahoma City Thunder | 68% | 62% | 60% | — | 5.4 pts | 232 pts | 3 / 7 |
+| mié 23 dic 19:00 | Minnesota Timberwolves en Milwaukee Bucks | Minnesota Timberwolves | 80% | 74% | 76% | — | 9.9 pts | 230 pts | 4 / 4 |
+| mié 23 dic 19:00 | Toronto Raptors en Memphis Grizzlies | Memphis Grizzlies | 63% | 64% | 68% | — | 4.2 pts | 222 pts | 6 / 4 |
+| mié 23 dic 20:00 | Indiana Pacers en Phoenix Suns | Phoenix Suns | 58% | 47% | 44% | — | 2.1 pts | 231 pts | 4 / 4 |
+| mié 23 dic 21:00 | Denver Nuggets en Los Angeles Lakers | Los Angeles Lakers | 66% | 62% | 62% | — | 4.9 pts | 232 pts | 1 / 0 |
+| mié 23 dic 21:00 | Dallas Mavericks en Sacramento Kings | Dallas Mavericks | 73% | 72% | 68% | — | 7.2 pts | 226 pts | 2 / 5 |
+| mié 23 dic 21:30 | Golden State Warriors en LA Clippers | Golden State Warriors | 54% | 55% | 51% | — | 1.1 pts | 223 pts | 4 / 4 |
+| vie 25 dic 11:00 | San Antonio Spurs en New York Knicks | San Antonio Spurs | 57% | — | 57% | — | 2.2 pts | 220 pts | 5 / 4 |
+| vie 25 dic 13:30 | Miami Heat en Boston Celtics | Boston Celtics | 71% | — | 66% | — | 6.3 pts | 225 pts | 1 / 1 |
+| vie 25 dic 16:00 | Philadelphia 76ers en Los Angeles Lakers | Los Angeles Lakers | 70% | — | 57% | — | 6.4 pts | 227 pts | 1 / 2 |
+| vie 25 dic 19:00 | Oklahoma City Thunder en Minnesota Timberwolves | Minnesota Timberwolves | 60% | — | 51% | — | 3.2 pts | 230 pts | 4 / 7 |
+| vie 25 dic 21:30 | Denver Nuggets en Golden State Warriors | Denver Nuggets | 51% | — | 49% | — | 0.3 pts | 232 pts | 4 / 0 |
+| sáb 26 dic 12:00 | Portland Trail Blazers en Washington Wizards | Portland Trail Blazers | 68% | — | 62% | — | 5.4 pts | 223 pts | 4 / 3 |
 | sáb 26 dic 14:30 | Charlotte Hornets en Atlanta Hawks | Atlanta Hawks | 68% | — | 66% | — | 5.3 pts | 219 pts | 6 / 1 |
-| sáb 26 dic 16:00 | Indiana Pacers en Utah Jazz | Indiana Pacers | 59% | — | 60% | — | 2.8 pts | 233 pts | 2 / 4 |
-| sáb 26 dic 17:00 | New Orleans Pelicans en Brooklyn Nets | Brooklyn Nets | 60% | — | 52% | — | 2.8 pts | 230 pts | 1 / 2 |
-| sáb 26 dic 18:00 | Toronto Raptors en Orlando Magic | Orlando Magic | 63% | — | 60% | — | 3.9 pts | 219 pts | 5 / 3 |
-| sáb 26 dic 19:00 | Detroit Pistons en Chicago Bulls | Detroit Pistons | 60% | — | 59% | — | 2.9 pts | 221 pts | 3 / 4 |
-| sáb 26 dic 19:00 | Phoenix Suns en Dallas Mavericks | Dallas Mavericks | 56% | — | 54% | — | 1.8 pts | 228 pts | 6 / 4 |
-| sáb 26 dic 21:30 | Memphis Grizzlies en LA Clippers | Memphis Grizzlies | 59% | — | 55% | — | 2.8 pts | 220 pts | 2 / 6 |
+| sáb 26 dic 16:00 | Indiana Pacers en Utah Jazz | Indiana Pacers | 59% | — | 58% | — | 2.8 pts | 233 pts | 2 / 4 |
+| sáb 26 dic 17:00 | New Orleans Pelicans en Brooklyn Nets | Brooklyn Nets | 60% | — | 53% | — | 2.8 pts | 230 pts | 1 / 3 |
+| sáb 26 dic 18:00 | Toronto Raptors en Orlando Magic | Orlando Magic | 63% | — | 60% | — | 3.9 pts | 219 pts | 6 / 4 |
+| sáb 26 dic 19:00 | Detroit Pistons en Chicago Bulls | Detroit Pistons | 60% | — | 59% | — | 2.9 pts | 221 pts | 2 / 5 |
+| sáb 26 dic 19:00 | Phoenix Suns en Dallas Mavericks | Dallas Mavericks | 56% | — | 54% | — | 1.8 pts | 228 pts | 5 / 4 |
+| sáb 26 dic 21:30 | Memphis Grizzlies en LA Clippers | Memphis Grizzlies | 59% | — | 53% | — | 2.8 pts | 220 pts | 4 / 6 |
+| dom 27 dic 14:30 | Oklahoma City Thunder en Houston Rockets | Houston Rockets | 65% | — | 62% | — | 4.7 pts | 231 pts | 1 / 7 |
+| dom 27 dic 17:00 | Washington Wizards en Cleveland Cavaliers | Cleveland Cavaliers | 73% | — | 71% | — | 7.3 pts | 229 pts | 1 / 4 |
+| dom 27 dic 17:00 | Charlotte Hornets en Miami Heat | Miami Heat | 71% | — | 73% | — | 6.5 pts | 227 pts | 1 / 1 |
+| dom 27 dic 17:00 | Brooklyn Nets en New York Knicks | New York Knicks | 79% | — | 76% | — | 9.7 pts | 222 pts | 5 / 1 |
+| dom 27 dic 17:00 | Milwaukee Bucks en Orlando Magic | Orlando Magic | 82% | — | 70% | — | 11.2 pts | 227 pts | 6 / 4 |
+| dom 27 dic 17:00 | Utah Jazz en Sacramento Kings | Utah Jazz | 51% | — | 49% | — | 0.6 pts | 229 pts | 2 / 2 |
+| dom 27 dic 18:00 | Portland Trail Blazers en Detroit Pistons | Detroit Pistons | 62% | — | 56% | — | 3.8 pts | 217 pts | 5 / 3 |
+| dom 27 dic 18:00 | Atlanta Hawks en San Antonio Spurs | San Antonio Spurs | 71% | — | 72% | — | 6.5 pts | 221 pts | 4 / 6 |
 
 ## NFL
 | Fecha (hora Chicago) | Partido | Favorito del modelo | Modelo | Kalshi | Polymarket | Casas | Diferencia esperada | Total esperado | Bajas: local / visita |
 |---|---|---|---|---|---|---|---|---|---|
-| dom 20 dic 19:20 | Detroit Lions en Minnesota Vikings | Minnesota Vikings | 50% | 64% | 64% | 62% | 0.5 pts | 43 pts | 3 / 11 |
-| lun 21 dic 19:15 | New England Patriots en Kansas City Chiefs | Kansas City Chiefs | 60% | 84% | 84% | 83% | 3.7 pts | 44 pts | 2 / 5 |
-| jue 24 dic 19:15 | Houston Texans en Philadelphia Eagles | Houston Texans | 68% | 77% | 77% | — | 5.2 pts | 45 pts | 9 / 3 |
-| vie 25 dic 12:00 | Green Bay Packers en Chicago Bears | Chicago Bears | 73% | 67% | 67% | — | 7.5 pts | 50 pts | 12 / 6 |
-| vie 25 dic 15:30 | Buffalo Bills en Denver Broncos | Buffalo Bills | 56% | 58% | 60% | — | 1.4 pts | 47 pts | 2 / 8 |
-| vie 25 dic 19:15 | Los Angeles Rams en Seattle Seahawks | Seattle Seahawks | 63% | — | 69% | — | 4.2 pts | 43 pts | 8 / 5 |
-| sáb 26 dic 15:30 | Cincinnati Bengals en Indianapolis Colts | Cincinnati Bengals | 69% | 78% | 78% | — | 5.8 pts | 44 pts | 5 / 1 |
-| sáb 26 dic 19:00 | Washington Commanders en Minnesota Vikings | Minnesota Vikings | 72% | 74% | 74% | — | 6.8 pts | 41 pts | 3 / 2 |
-| dom 27 dic 12:00 | Tampa Bay Buccaneers en Atlanta Falcons | Tampa Bay Buccaneers | 61% | 63% | 63% | — | 3.2 pts | 42 pts | 1 / 3 |
-| dom 27 dic 12:00 | Cleveland Browns en Baltimore Ravens | Cleveland Browns | 58% | 50% | 50% | — | 2.2 pts | 43 pts | 5 / 2 |
-| dom 27 dic 12:00 | Los Angeles Chargers en Miami Dolphins | Los Angeles Chargers | 51% | 66% | 65% | — | 0.4 pts | 43 pts | 3 / 6 |
-| dom 27 dic 12:00 | Arizona Cardinals en New Orleans Saints | New Orleans Saints | 57% | 60% | 60% | — | 2.6 pts | 44 pts | 4 / 1 |
-| dom 27 dic 12:00 | New England Patriots en New York Jets | New England Patriots | 67% | 45% | 45% | — | 4.7 pts | 45 pts | 3 / 5 |
-| dom 27 dic 12:00 | Carolina Panthers en Pittsburgh Steelers | Pittsburgh Steelers | 59% | 49% | 49% | — | 3.2 pts | 45 pts | 5 / 7 |
+| dom 20 dic 19:20 | Detroit Lions en Minnesota Vikings | Minnesota Vikings | 50% | 64% | 64% | 62% | 0.5 pts | 43 pts | 9 / 12 |
+| lun 21 dic 19:15 | New England Patriots en Kansas City Chiefs | Kansas City Chiefs | 60% | 84% | 84% | 82% | 3.7 pts | 44 pts | 2 / 5 |
+| jue 24 dic 19:15 | Houston Texans en Philadelphia Eagles | Houston Texans | 68% | 76% | 76% | 76% | 5.2 pts | 45 pts | 7 / 7 |
+| vie 25 dic 12:00 | Green Bay Packers en Chicago Bears | Chicago Bears | 73% | 66% | 66% | 65% | 7.5 pts | 50 pts | 13 / 11 |
+| vie 25 dic 15:30 | Buffalo Bills en Denver Broncos | Buffalo Bills | 56% | 62% | 63% | 61% | 1.4 pts | 47 pts | 7 / 8 |
+| vie 25 dic 19:15 | Los Angeles Rams en Seattle Seahawks | Seattle Seahawks | 63% | — | 69% | — | 4.2 pts | 43 pts | 7 / 10 |
+| sáb 26 dic 15:30 | Cincinnati Bengals en Indianapolis Colts | Cincinnati Bengals | 69% | 78% | 78% | 75% | 5.8 pts | 44 pts | 10 / 6 |
+| sáb 26 dic 19:00 | Washington Commanders en Minnesota Vikings | Minnesota Vikings | 72% | 75% | 74% | 73% | 6.8 pts | 41 pts | 9 / 7 |
+| dom 27 dic 12:00 | Tampa Bay Buccaneers en Atlanta Falcons | Tampa Bay Buccaneers | 61% | 57% | 57% | 58% | 3.2 pts | 42 pts | 6 / 5 |
+| dom 27 dic 12:00 | Cleveland Browns en Baltimore Ravens | Cleveland Browns | 58% | 49% | 49% | 48% | 2.2 pts | 43 pts | 11 / 7 |
+| dom 27 dic 12:00 | Los Angeles Chargers en Miami Dolphins | Los Angeles Chargers | 51% | 68% | 66% | 65% | 0.4 pts | 43 pts | 6 / 6 |
+| dom 27 dic 12:00 | Arizona Cardinals en New Orleans Saints | New Orleans Saints | 57% | 66% | 66% | 67% | 2.6 pts | 44 pts | 7 / 9 |
+| dom 27 dic 12:00 | New England Patriots en New York Jets | New England Patriots | 67% | 40% | 40% | 42% | 4.7 pts | 45 pts | 7 / 5 |
+| dom 27 dic 12:00 | Carolina Panthers en Pittsburgh Steelers | Pittsburgh Steelers | 59% | 44% | 44% | 47% | 3.2 pts | 45 pts | 10 / 10 |
+| dom 27 dic 15:05 | Tennessee Titans en Las Vegas Raiders | Las Vegas Raiders | 64% | 52% | 53% | 56% | 4.1 pts | 50 pts | 6 / 8 |
+| dom 27 dic 15:25 | San Francisco 49ers en Kansas City Chiefs | San Francisco 49ers | 53% | 60% | 60% | 57% | 1.0 pts | 47 pts | 2 / 6 |
 
 ## Fútbol: ligas (Premier, La Liga, Serie A, Bundesliga, Ligue 1)
 | Fecha (hora Chicago) | Liga | Partido | Modelo: local / empate / visita | Kalshi: local / empate / visita | Goles: +1.5 / +2.5 / +3.5 | Ambos anotan | Gana por 2+: local / visita | Bajas: local / visita |
@@ -166,40 +172,21 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 
 | Hora (Chicago) | Competición | Partido | Mercado | Pick | Probabilidad | Confianza | Fuente | Kalshi |
 |---|---|---|---|---|---|---|---|---|
-| dom 20 dic 17:00 | NBA | Sacramento Kings en Miami Heat | Ganador | Miami Heat | 87% | Alta | Kalshi + casas + modelo | 86¢ |
-| dom 20 dic 17:00 | NBA | Sacramento Kings en Miami Heat | Hándicap | Miami Heat gana por más de 13.5 | 50% | Baja | casas | 54¢ |
-| dom 20 dic 17:00 | NBA | Sacramento Kings en Miami Heat | Hándicap seguro | Miami Heat gana por más de 5.5 | 72% | Alta | casas | 76¢ |
-| dom 20 dic 17:00 | NBA | Sacramento Kings en Miami Heat | Total de puntos | Menos de 234.5 | 52% | Baja | casas | 55¢ |
-| dom 20 dic 17:00 | NBA | Sacramento Kings en Miami Heat | Puntos (línea segura) | Más de 220.5 | 77% | Alta | casas | 77¢ |
-| dom 20 dic 17:00 | NBA | Utah Jazz en Cleveland Cavaliers | Ganador | Cleveland Cavaliers | 73% | Alta | Kalshi + casas + modelo | 72¢ |
-| dom 20 dic 17:00 | NBA | Utah Jazz en Cleveland Cavaliers | Hándicap | Cleveland Cavaliers gana por más de 8.5 | 50% | Baja | casas | 48¢ |
-| dom 20 dic 17:00 | NBA | Utah Jazz en Cleveland Cavaliers | Total de puntos | Más de 237.5 | 50% | Baja | casas | 50¢ |
-| dom 20 dic 17:00 | NBA | Utah Jazz en Cleveland Cavaliers | Puntos (línea segura) | Más de 223.5 | 78% | Alta | casas | 80¢ |
-| dom 20 dic 18:00 | NBA | San Antonio Spurs en New Orleans Pelicans | Ganador | San Antonio Spurs | 80% | Alta | Kalshi + casas + modelo | 80¢ |
-| dom 20 dic 18:00 | NBA | San Antonio Spurs en New Orleans Pelicans | Hándicap | San Antonio Spurs gana por más de 10.5 | 50% | Baja | casas | 48¢ |
-| dom 20 dic 18:00 | NBA | San Antonio Spurs en New Orleans Pelicans | Hándicap seguro | San Antonio Spurs gana por más de 2.5 | 72% | Alta | casas | 76¢ |
-| dom 20 dic 18:00 | NBA | San Antonio Spurs en New Orleans Pelicans | Total de puntos | Más de 224.5 | 50% | Baja | casas | 50¢ |
-| dom 20 dic 18:00 | NBA | San Antonio Spurs en New Orleans Pelicans | Puntos (línea segura) | Más de 210.5 | 78% | Alta | casas | 80¢ |
-| dom 20 dic 18:00 | NBA | Oklahoma City Thunder en Atlanta Hawks | Ganador | Oklahoma City Thunder | 52% | Baja | Kalshi + casas + modelo | 52¢ |
-| dom 20 dic 18:00 | NBA | Oklahoma City Thunder en Atlanta Hawks | Hándicap | Oklahoma City Thunder gana por más de 1.5 | 50% | Baja | casas | 50¢ |
-| dom 20 dic 18:00 | NBA | Oklahoma City Thunder en Atlanta Hawks | Total de puntos | Menos de 230.5 | 52% | Baja | casas | 52¢ |
-| dom 20 dic 18:00 | NBA | Oklahoma City Thunder en Atlanta Hawks | Puntos (línea segura) | Más de 216.5 | 77% | Alta | casas | 76¢ |
-| dom 20 dic 19:00 | NBA | Golden State Warriors en Milwaukee Bucks | Ganador | Golden State Warriors | 60% | Media | Kalshi + casas + modelo | 60¢ |
-| dom 20 dic 19:00 | NBA | Golden State Warriors en Milwaukee Bucks | Hándicap | Golden State Warriors gana por más de 3.5 | 50% | Baja | casas | 51¢ |
-| dom 20 dic 19:00 | NBA | Golden State Warriors en Milwaukee Bucks | Total de puntos | Menos de 233.5 | 52% | Baja | casas | 50¢ |
-| dom 20 dic 19:00 | NBA | Golden State Warriors en Milwaukee Bucks | Puntos (línea segura) | Más de 219.5 | 77% | Alta | casas | 78¢ |
-| dom 20 dic 19:00 | NBA | Detroit Pistons en Boston Celtics | Ganador | Boston Celtics | 77% | Alta | Kalshi + casas + modelo | 76¢ |
-| dom 20 dic 19:00 | NBA | Detroit Pistons en Boston Celtics | Hándicap | Boston Celtics gana por más de 9.5 | 50% | Baja | casas | 48¢ |
-| dom 20 dic 19:00 | NBA | Detroit Pistons en Boston Celtics | Hándicap seguro | Boston Celtics gana por más de 1.5 | 72% | Alta | casas | 74¢ |
-| dom 20 dic 19:00 | NBA | Detroit Pistons en Boston Celtics | Total de puntos | Más de 214.5 | 50% | Baja | casas | 50¢ |
-| dom 20 dic 19:00 | NBA | Detroit Pistons en Boston Celtics | Puntos (línea segura) | Más de 200.5 | 78% | Alta | casas | 80¢ |
+| dom 20 dic 19:00 | NBA | Detroit Pistons en Boston Celtics | Ganador | Boston Celtics | 76% | Alta | Kalshi + casas + modelo | 76¢ |
+| dom 20 dic 19:00 | NBA | Detroit Pistons en Boston Celtics | Hándicap | Boston Celtics gana por más de 8.5 | 50% | Baja | casas | 52¢ |
+| dom 20 dic 19:00 | NBA | Detroit Pistons en Boston Celtics | Total de puntos | Menos de 214.5 | 52% | Baja | casas | 50¢ |
+| dom 20 dic 19:00 | NBA | Detroit Pistons en Boston Celtics | Puntos (línea segura) | Más de 200.5 | 77% | Alta | casas | 82¢ |
+| dom 20 dic 19:00 | NBA | Golden State Warriors en Milwaukee Bucks | Ganador | Golden State Warriors | 72% | Alta | Kalshi + casas + modelo | 72¢ |
+| dom 20 dic 19:00 | NBA | Golden State Warriors en Milwaukee Bucks | Hándicap | Golden State Warriors gana por más de 6.5 | 50% | Baja | casas | 52¢ |
+| dom 20 dic 19:00 | NBA | Golden State Warriors en Milwaukee Bucks | Total de puntos | Más de 231.5 | 50% | Baja | casas | 53¢ |
+| dom 20 dic 19:00 | NBA | Golden State Warriors en Milwaukee Bucks | Puntos (línea segura) | Más de 217.5 | 78% | Alta | casas | 80¢ |
 | dom 20 dic 19:20 | NFL | Detroit Lions en Minnesota Vikings | Ganador | Minnesota Vikings | 58% | Media | Kalshi + casas + modelo | 64¢ |
 | dom 20 dic 19:20 | NFL | Detroit Lions en Minnesota Vikings | Hándicap | Minnesota Vikings gana por más de 3.5 | 50% | Baja | casas | 50¢ |
-| dom 20 dic 19:20 | NFL | Detroit Lions en Minnesota Vikings | Total de puntos | Más de 45.5 | 50% | Baja | casas | 50¢ |
-| dom 20 dic 19:20 | NFL | Detroit Lions en Minnesota Vikings | Puntos (línea segura) | Menos de 55.5 | 78% | Alta | casas | 76¢ |
-| dom 20 dic 21:00 | NBA | Indiana Pacers en LA Clippers | Ganador | Indiana Pacers | 64% | Media | Kalshi + casas + modelo | 62¢ |
-| dom 20 dic 21:00 | NBA | Indiana Pacers en LA Clippers | Hándicap | Indiana Pacers gana por más de 4.5 | 50% | Baja | casas | 50¢ |
-| dom 20 dic 21:00 | NBA | Indiana Pacers en LA Clippers | Total de puntos | Más de 224.5 | 50% | Baja | casas | 50¢ |
+| dom 20 dic 19:20 | NFL | Detroit Lions en Minnesota Vikings | Total de puntos | Más de 46.5 | 50% | Baja | casas | 50¢ |
+| dom 20 dic 19:20 | NFL | Detroit Lions en Minnesota Vikings | Puntos (línea segura) | Más de 37.5 | 76% | Alta | casas | 75¢ |
+| dom 20 dic 21:00 | NBA | Indiana Pacers en LA Clippers | Ganador | Indiana Pacers | 64% | Media | Kalshi + casas + modelo | 64¢ |
+| dom 20 dic 21:00 | NBA | Indiana Pacers en LA Clippers | Hándicap | Indiana Pacers gana por más de 4.5 | 50% | Baja | casas | 51¢ |
+| dom 20 dic 21:00 | NBA | Indiana Pacers en LA Clippers | Total de puntos | Más de 224.5 | 50% | Baja | casas | 52¢ |
 | dom 20 dic 21:00 | NBA | Indiana Pacers en LA Clippers | Puntos (línea segura) | Más de 210.5 | 78% | Alta | casas | 80¢ |
 | lun 21 dic 08:45 | Liga Saudí | Al Riyadh vs Al Hilal | Ganador | Al Hilal | 92% | Alta | casas + modelo | — |
 | lun 21 dic 08:45 | Liga Saudí | Al Riyadh vs Al Hilal | Doble oportunidad | Al Hilal o empate | 97% | Alta | casas + modelo | — |
@@ -241,19 +228,19 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | lun 21 dic 14:45 | Liga Portugal | FC Famalicao vs FC Porto | Goles | Más de 2.5 | 52% | Baja | casas + modelo | — |
 | lun 21 dic 14:45 | Liga Portugal | FC Famalicao vs FC Porto | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |
 | lun 21 dic 14:45 | Liga Portugal | FC Famalicao vs FC Porto | Ambos anotan | Sí | 56% | Media | modelo | — |
-| lun 21 dic 18:00 | NBA | New York Knicks en Cleveland Cavaliers | Ganador | New York Knicks | 59% | Media | Kalshi + modelo | 58¢ |
-| lun 21 dic 18:00 | NBA | Philadelphia 76ers en Charlotte Hornets | Ganador | Philadelphia 76ers | 58% | Media | Kalshi + modelo | 56¢ |
-| lun 21 dic 18:00 | NBA | Sacramento Kings en Orlando Magic | Ganador | Orlando Magic | 80% | Alta | Kalshi + modelo | 80¢ |
-| lun 21 dic 18:30 | NBA | Portland Trail Blazers en Brooklyn Nets | Ganador | Portland Trail Blazers | 70% | Media | Kalshi + modelo | 70¢ |
-| lun 21 dic 18:30 | NBA | Chicago Bulls en Miami Heat | Ganador | Miami Heat | 67% | Media | Kalshi + modelo | 68¢ |
-| lun 21 dic 19:00 | NBA | Phoenix Suns en Minnesota Timberwolves | Ganador | Minnesota Timberwolves | 75% | Alta | Kalshi + modelo | 74¢ |
-| lun 21 dic 19:00 | NBA | Milwaukee Bucks en San Antonio Spurs | Ganador | San Antonio Spurs | 85% | Alta | Kalshi + modelo | 86¢ |
-| lun 21 dic 19:00 | NBA | Memphis Grizzlies en New Orleans Pelicans | Ganador | Memphis Grizzlies | 61% | Media | Kalshi + modelo | 62¢ |
+| lun 21 dic 18:00 | NBA | Philadelphia 76ers en Charlotte Hornets | Ganador | Philadelphia 76ers | 53% | Baja | Kalshi + modelo | 55¢ |
+| lun 21 dic 18:00 | NBA | New York Knicks en Cleveland Cavaliers | Ganador | Cleveland Cavaliers | 58% | Media | Kalshi + modelo | 57¢ |
+| lun 21 dic 18:00 | NBA | Sacramento Kings en Orlando Magic | Ganador | Orlando Magic | 78% | Alta | Kalshi + modelo | 78¢ |
+| lun 21 dic 18:30 | NBA | Portland Trail Blazers en Brooklyn Nets | Ganador | Portland Trail Blazers | 71% | Alta | Kalshi + modelo | 70¢ |
+| lun 21 dic 18:30 | NBA | Chicago Bulls en Miami Heat | Ganador | Miami Heat | 69% | Media | Kalshi + modelo | 70¢ |
+| lun 21 dic 19:00 | NBA | Phoenix Suns en Minnesota Timberwolves | Ganador | Minnesota Timberwolves | 74% | Alta | Kalshi + modelo | 74¢ |
+| lun 21 dic 19:00 | NBA | Milwaukee Bucks en San Antonio Spurs | Ganador | San Antonio Spurs | 83% | Alta | Kalshi + modelo | 84¢ |
+| lun 21 dic 19:00 | NBA | Memphis Grizzlies en New Orleans Pelicans | Ganador | Memphis Grizzlies | 64% | Media | Kalshi + modelo | 62¢ |
 | lun 21 dic 19:15 | NFL | New England Patriots en Kansas City Chiefs | Ganador | Kansas City Chiefs | 79% | Alta | Kalshi + casas + modelo | 84¢ |
 | lun 21 dic 19:15 | NFL | New England Patriots en Kansas City Chiefs | Hándicap | Kansas City Chiefs gana por más de 10.5 | 50% | Baja | casas | 50¢ |
 | lun 21 dic 19:15 | NFL | New England Patriots en Kansas City Chiefs | Hándicap seguro | Kansas City Chiefs gana por más de 3.5 | 71% | Alta | casas | 74¢ |
 | lun 21 dic 19:15 | NFL | New England Patriots en Kansas City Chiefs | Total de puntos | Más de 37.5 | 50% | Baja | casas | 47¢ |
 | lun 21 dic 19:15 | NFL | New England Patriots en Kansas City Chiefs | Puntos (línea segura) | Menos de 47.5 | 78% | Alta | casas | 80¢ |
-| lun 21 dic 21:00 | NBA | Indiana Pacers en Los Angeles Lakers | Ganador | Los Angeles Lakers | 74% | Alta | Kalshi + modelo | 74¢ |
-| lun 21 dic 21:30 | NBA | Denver Nuggets en LA Clippers | Ganador | Denver Nuggets | 72% | Alta | Kalshi + modelo | 71¢ |
+| lun 21 dic 21:00 | NBA | Indiana Pacers en Los Angeles Lakers | Ganador | Los Angeles Lakers | 78% | Alta | Kalshi + modelo | 78¢ |
+| lun 21 dic 21:30 | NBA | Denver Nuggets en LA Clippers | Ganador | Denver Nuggets | 73% | Alta | Kalshi + modelo | 72¢ |
 
