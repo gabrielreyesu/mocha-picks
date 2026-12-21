@@ -1,4 +1,4 @@
-# Mocha Picks — predicciones actualizadas 21 dic 2026 16:22 (hora Chicago)
+# Mocha Picks — predicciones actualizadas 21 dic 2026 17:48 (hora Chicago)
 
 📱 **Versión para el teléfono:** https://gabrielreyesu.github.io/mocha-picks/ (tarjetas, filtros por deporte y día, buscador).
 
@@ -17,10 +17,10 @@
 ## NBA
 | Fecha (hora Chicago) | Partido | Favorito del modelo | Modelo | Kalshi | Polymarket | Casas | Diferencia esperada | Total esperado | Bajas: local / visita |
 |---|---|---|---|---|---|---|---|---|---|
-| lun 21 dic 18:00 | Philadelphia 76ers en Charlotte Hornets | Philadelphia 76ers | 51% | 53% | 52% | 53% | 0.0 pts | 223 pts | 1 / 2 |
-| lun 21 dic 18:00 | New York Knicks en Cleveland Cavaliers | New York Knicks | 63% | 48% | 48% | 47% | 3.7 pts | 228 pts | 1 / 5 |
-| lun 21 dic 18:00 | Sacramento Kings en Orlando Magic | Orlando Magic | 86% | 82% | 82% | 81% | 13.2 pts | 218 pts | 6 / 2 |
-| lun 21 dic 18:30 | Portland Trail Blazers en Brooklyn Nets | Portland Trail Blazers | 63% | 74% | 74% | 75% | 3.8 pts | 228 pts | 1 / 3 |
+| lun 21 dic 18:00 | Philadelphia 76ers en Charlotte Hornets | Philadelphia 76ers | 51% | 54% | 54% | 53% | 0.0 pts | 223 pts | 1 / 2 |
+| lun 21 dic 18:00 | New York Knicks en Cleveland Cavaliers | New York Knicks | 63% | 44% | 44% | 44% | 3.7 pts | 228 pts | 1 / 5 |
+| lun 21 dic 18:00 | Sacramento Kings en Orlando Magic | Orlando Magic | 86% | 82% | 80% | 81% | 13.2 pts | 218 pts | 6 / 2 |
+| lun 21 dic 18:30 | Portland Trail Blazers en Brooklyn Nets | Portland Trail Blazers | 63% | 76% | 76% | 75% | 3.8 pts | 228 pts | 1 / 3 |
 | lun 21 dic 18:30 | Chicago Bulls en Miami Heat | Miami Heat | 76% | 70% | 70% | 71% | 8.3 pts | 236 pts | 1 / 2 |
 | lun 21 dic 19:00 | Phoenix Suns en Minnesota Timberwolves | Minnesota Timberwolves | 75% | 74% | 74% | 74% | 8.1 pts | 225 pts | 4 / 4 |
 | lun 21 dic 19:00 | Memphis Grizzlies en New Orleans Pelicans | Memphis Grizzlies | 65% | 62% | 62% | 62% | 4.6 pts | 227 pts | 3 / 6 |
@@ -174,54 +174,54 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 |---|---|---|---|---|---|---|---|---|
 | lun 21 dic 18:00 | NBA | Philadelphia 76ers en Charlotte Hornets | Ganador | Philadelphia 76ers | 54% | Baja | Kalshi + casas + modelo | 54¢ |
 | lun 21 dic 18:00 | NBA | Philadelphia 76ers en Charlotte Hornets | Hándicap | Philadelphia 76ers gana por más de 1.5 | 50% | Baja | casas | 50¢ |
-| lun 21 dic 18:00 | NBA | Philadelphia 76ers en Charlotte Hornets | Total de puntos | Menos de 214.5 | 52% | Baja | casas | 51¢ |
+| lun 21 dic 18:00 | NBA | Philadelphia 76ers en Charlotte Hornets | Total de puntos | Menos de 214.5 | 52% | Baja | casas | 52¢ |
 | lun 21 dic 18:00 | NBA | Philadelphia 76ers en Charlotte Hornets | Puntos (línea segura) | Más de 200.5 | 77% | Alta | casas | 80¢ |
-| lun 21 dic 18:00 | NBA | New York Knicks en Cleveland Cavaliers | Ganador | Cleveland Cavaliers | 52% | Baja | Kalshi + casas + modelo | 52¢ |
-| lun 21 dic 18:00 | NBA | New York Knicks en Cleveland Cavaliers | Hándicap | Cleveland Cavaliers gana por más de 1.5 | 50% | Baja | casas | 50¢ |
-| lun 21 dic 18:00 | NBA | New York Knicks en Cleveland Cavaliers | Total de puntos | Menos de 219.5 | 52% | Baja | casas | 52¢ |
-| lun 21 dic 18:00 | NBA | New York Knicks en Cleveland Cavaliers | Puntos (línea segura) | Más de 205.5 | 77% | Alta | casas | 80¢ |
+| lun 21 dic 18:00 | NBA | New York Knicks en Cleveland Cavaliers | Ganador | Cleveland Cavaliers | 56% | Media | Kalshi + casas + modelo | 56¢ |
+| lun 21 dic 18:00 | NBA | New York Knicks en Cleveland Cavaliers | Hándicap | Cleveland Cavaliers gana por más de 2.5 | 50% | Baja | casas | 48¢ |
+| lun 21 dic 18:00 | NBA | New York Knicks en Cleveland Cavaliers | Total de puntos | Más de 219.5 | 50% | Baja | casas | 50¢ |
+| lun 21 dic 18:00 | NBA | New York Knicks en Cleveland Cavaliers | Puntos (línea segura) | Más de 205.5 | 78% | Alta | casas | 80¢ |
 | lun 21 dic 18:00 | NBA | Sacramento Kings en Orlando Magic | Ganador | Orlando Magic | 82% | Alta | Kalshi + casas + modelo | 82¢ |
 | lun 21 dic 18:00 | NBA | Sacramento Kings en Orlando Magic | Hándicap | Orlando Magic gana por más de 11.5 | 50% | Baja | casas | 52¢ |
 | lun 21 dic 18:00 | NBA | Sacramento Kings en Orlando Magic | Hándicap seguro | Orlando Magic gana por más de 3.5 | 72% | Alta | casas | 76¢ |
-| lun 21 dic 18:00 | NBA | Sacramento Kings en Orlando Magic | Total de puntos | Más de 216.5 | 50% | Baja | casas | 52¢ |
-| lun 21 dic 18:00 | NBA | Sacramento Kings en Orlando Magic | Puntos (línea segura) | Más de 202.5 | 78% | Alta | casas | 80¢ |
+| lun 21 dic 18:00 | NBA | Sacramento Kings en Orlando Magic | Total de puntos | Más de 218.5 | 50% | Baja | casas | 50¢ |
+| lun 21 dic 18:00 | NBA | Sacramento Kings en Orlando Magic | Puntos (línea segura) | Más de 204.5 | 78% | Alta | casas | 80¢ |
 | lun 21 dic 18:30 | NBA | Portland Trail Blazers en Brooklyn Nets | Ganador | Portland Trail Blazers | 77% | Alta | Kalshi + casas + modelo | 76¢ |
 | lun 21 dic 18:30 | NBA | Portland Trail Blazers en Brooklyn Nets | Hándicap | Portland Trail Blazers gana por más de 9.5 | 50% | Baja | casas | 50¢ |
 | lun 21 dic 18:30 | NBA | Portland Trail Blazers en Brooklyn Nets | Hándicap seguro | Portland Trail Blazers gana por más de 1.5 | 72% | Alta | casas | 74¢ |
 | lun 21 dic 18:30 | NBA | Portland Trail Blazers en Brooklyn Nets | Total de puntos | Más de 221.5 | 50% | Baja | casas | 48¢ |
-| lun 21 dic 18:30 | NBA | Portland Trail Blazers en Brooklyn Nets | Puntos (línea segura) | Más de 207.5 | 78% | Alta | casas | 78¢ |
+| lun 21 dic 18:30 | NBA | Portland Trail Blazers en Brooklyn Nets | Puntos (línea segura) | Más de 207.5 | 78% | Alta | casas | 80¢ |
 | lun 21 dic 18:30 | NBA | Chicago Bulls en Miami Heat | Ganador | Miami Heat | 71% | Alta | Kalshi + casas + modelo | 70¢ |
 | lun 21 dic 18:30 | NBA | Chicago Bulls en Miami Heat | Hándicap | Miami Heat gana por más de 7.5 | 50% | Baja | casas | 50¢ |
-| lun 21 dic 18:30 | NBA | Chicago Bulls en Miami Heat | Total de puntos | Menos de 236.5 | 52% | Baja | casas | 52¢ |
+| lun 21 dic 18:30 | NBA | Chicago Bulls en Miami Heat | Total de puntos | Menos de 236.5 | 52% | Baja | casas | 53¢ |
 | lun 21 dic 18:30 | NBA | Chicago Bulls en Miami Heat | Puntos (línea segura) | Más de 222.5 | 77% | Alta | casas | 78¢ |
 | lun 21 dic 19:00 | NBA | Phoenix Suns en Minnesota Timberwolves | Ganador | Minnesota Timberwolves | 75% | Alta | Kalshi + casas + modelo | 74¢ |
 | lun 21 dic 19:00 | NBA | Phoenix Suns en Minnesota Timberwolves | Hándicap | Minnesota Timberwolves gana por más de 8.5 | 50% | Baja | casas | 50¢ |
-| lun 21 dic 19:00 | NBA | Phoenix Suns en Minnesota Timberwolves | Total de puntos | Más de 220.5 | 50% | Baja | casas | 50¢ |
-| lun 21 dic 19:00 | NBA | Phoenix Suns en Minnesota Timberwolves | Puntos (línea segura) | Más de 206.5 | 78% | Alta | casas | 82¢ |
+| lun 21 dic 19:00 | NBA | Phoenix Suns en Minnesota Timberwolves | Total de puntos | Más de 220.5 | 50% | Baja | casas | 48¢ |
+| lun 21 dic 19:00 | NBA | Phoenix Suns en Minnesota Timberwolves | Puntos (línea segura) | Más de 206.5 | 78% | Alta | casas | 80¢ |
 | lun 21 dic 19:00 | NBA | Memphis Grizzlies en New Orleans Pelicans | Ganador | Memphis Grizzlies | 64% | Media | Kalshi + casas + modelo | 62¢ |
 | lun 21 dic 19:00 | NBA | Memphis Grizzlies en New Orleans Pelicans | Hándicap | Memphis Grizzlies gana por más de 4.5 | 50% | Baja | casas | 48¢ |
 | lun 21 dic 19:00 | NBA | Memphis Grizzlies en New Orleans Pelicans | Total de puntos | Más de 228.5 | 50% | Baja | casas | 50¢ |
 | lun 21 dic 19:00 | NBA | Memphis Grizzlies en New Orleans Pelicans | Puntos (línea segura) | Más de 214.5 | 78% | Alta | casas | 80¢ |
-| lun 21 dic 19:00 | NBA | Milwaukee Bucks en San Antonio Spurs | Ganador | San Antonio Spurs | 82% | Alta | Kalshi + casas + modelo | 82¢ |
+| lun 21 dic 19:00 | NBA | Milwaukee Bucks en San Antonio Spurs | Ganador | San Antonio Spurs | 81% | Alta | Kalshi + casas + modelo | 82¢ |
 | lun 21 dic 19:00 | NBA | Milwaukee Bucks en San Antonio Spurs | Hándicap | San Antonio Spurs gana por más de 11.5 | 50% | Baja | casas | 50¢ |
 | lun 21 dic 19:00 | NBA | Milwaukee Bucks en San Antonio Spurs | Hándicap seguro | San Antonio Spurs gana por más de 2.5 | 75% | Alta | casas | 78¢ |
 | lun 21 dic 19:00 | NBA | Milwaukee Bucks en San Antonio Spurs | Total de puntos | Menos de 224.5 | 52% | Baja | casas | 54¢ |
 | lun 21 dic 19:00 | NBA | Milwaukee Bucks en San Antonio Spurs | Puntos (línea segura) | Más de 210.5 | 77% | Alta | casas | 78¢ |
-| lun 21 dic 19:15 | NFL | New England Patriots en Kansas City Chiefs | Ganador | Kansas City Chiefs | 78% | Alta | Kalshi + casas + modelo | 84¢ |
+| lun 21 dic 19:15 | NFL | New England Patriots en Kansas City Chiefs | Ganador | Kansas City Chiefs | 79% | Alta | Kalshi + casas + modelo | 84¢ |
 | lun 21 dic 19:15 | NFL | New England Patriots en Kansas City Chiefs | Hándicap | Kansas City Chiefs gana por más de 10.5 | 50% | Baja | casas | 50¢ |
 | lun 21 dic 19:15 | NFL | New England Patriots en Kansas City Chiefs | Hándicap seguro | Kansas City Chiefs gana por más de 3.5 | 71% | Alta | casas | 74¢ |
-| lun 21 dic 19:15 | NFL | New England Patriots en Kansas City Chiefs | Total de puntos | Más de 36.5 | 50% | Baja | casas | 50¢ |
+| lun 21 dic 19:15 | NFL | New England Patriots en Kansas City Chiefs | Total de puntos | Más de 36.5 | 50% | Baja | casas | 52¢ |
 | lun 21 dic 19:15 | NFL | New England Patriots en Kansas City Chiefs | Puntos (línea segura) | Más de 26.5 | 78% | Alta | casas | 82¢ |
 | lun 21 dic 21:00 | NBA | Indiana Pacers en Los Angeles Lakers | Ganador | Los Angeles Lakers | 79% | Alta | Kalshi + casas + modelo | 78¢ |
-| lun 21 dic 21:00 | NBA | Indiana Pacers en Los Angeles Lakers | Hándicap | Los Angeles Lakers gana por más de 9.5 | 50% | Baja | casas | 50¢ |
+| lun 21 dic 21:00 | NBA | Indiana Pacers en Los Angeles Lakers | Hándicap | Los Angeles Lakers gana por más de 9.5 | 50% | Baja | casas | 52¢ |
 | lun 21 dic 21:00 | NBA | Indiana Pacers en Los Angeles Lakers | Hándicap seguro | Los Angeles Lakers gana por más de 1.5 | 72% | Alta | casas | 76¢ |
 | lun 21 dic 21:00 | NBA | Indiana Pacers en Los Angeles Lakers | Total de puntos | Menos de 231.5 | 52% | Baja | casas | 52¢ |
-| lun 21 dic 21:00 | NBA | Indiana Pacers en Los Angeles Lakers | Puntos (línea segura) | Más de 217.5 | 77% | Alta | casas | 76¢ |
+| lun 21 dic 21:00 | NBA | Indiana Pacers en Los Angeles Lakers | Puntos (línea segura) | Más de 217.5 | 77% | Alta | casas | 78¢ |
 | lun 21 dic 21:30 | NBA | Denver Nuggets en LA Clippers | Ganador | Denver Nuggets | 82% | Alta | Kalshi + casas + modelo | 80¢ |
 | lun 21 dic 21:30 | NBA | Denver Nuggets en LA Clippers | Hándicap | Denver Nuggets gana por más de 11.5 | 50% | Baja | casas | 48¢ |
 | lun 21 dic 21:30 | NBA | Denver Nuggets en LA Clippers | Hándicap seguro | Denver Nuggets gana por más de 3.5 | 72% | Alta | casas | 74¢ |
-| lun 21 dic 21:30 | NBA | Denver Nuggets en LA Clippers | Total de puntos | Menos de 233.5 | 52% | Baja | casas | 55¢ |
-| lun 21 dic 21:30 | NBA | Denver Nuggets en LA Clippers | Puntos (línea segura) | Más de 219.5 | 77% | Alta | casas | 78¢ |
+| lun 21 dic 21:30 | NBA | Denver Nuggets en LA Clippers | Total de puntos | Menos de 231.5 | 52% | Baja | casas | 52¢ |
+| lun 21 dic 21:30 | NBA | Denver Nuggets en LA Clippers | Puntos (línea segura) | Más de 217.5 | 77% | Alta | casas | 78¢ |
 | mar 22 dic 12:45 | Liga Portugal | Braga vs Académico de Viseu | Ganador | Braga | 70% | Media | casas + modelo | — |
 | mar 22 dic 12:45 | Liga Portugal | Braga vs Académico de Viseu | Doble oportunidad | Braga o empate | 88% | Alta | casas + modelo | — |
 | mar 22 dic 12:45 | Liga Portugal | Braga vs Académico de Viseu | Goles | Más de 2.5 | 57% | Media | casas + modelo | — |
