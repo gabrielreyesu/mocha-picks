@@ -2601,3 +2601,6 @@ snapshot_utc,event_id,kickoff_utc,home,away,p_base,p_lineup,lineup_gs,abs_gs,out
 2026-12-21T22:45:19.473604+00:00,401910169,2026-12-23T00:00Z,Washington Wizards,Toronto Raptors,0.35866,0.44813,2.984,4.133,,Scottie Barnes; Trayce Jackson-Davis,4,1515.0
 2026-12-21T22:45:19.473604+00:00,401910170,2026-12-23T01:00Z,Oklahoma City Thunder,Detroit Pistons,0.57197,0.55325,-5.452,1.957,Ajay Mitchell,,6,1575.0
 2026-12-21T22:45:19.473604+00:00,401910171,2026-12-23T03:30Z,Golden State Warriors,Dallas Mavericks,0.52119,0.55289,2.502,0.625,De'Anthony Melton,P.J. Washington; Kyrie Irving; Jett Howard,6,1725.0
+2026-12-22T03:32:36.974011+00:00,401910169,2026-12-23T00:00Z,Washington Wizards,Toronto Raptors,0.3588,0.44818,2.98,4.127,,Trayce Jackson-Davis; Scottie Barnes,4,1227.0
+2026-12-22T03:32:36.974011+00:00,401910170,2026-12-23T01:00Z,Oklahoma City Thunder,Detroit Pistons,0.57222,0.58381,-3.314,4.089,Ajay Mitchell; Alex Caruso,Jalen Duren,6,1287.0
+2026-12-22T03:32:36.974011+00:00,401910171,2026-12-23T03:30Z,Golden State Warriors,Dallas Mavericks,0.52133,0.55289,2.497,0.617,De'Anthony Melton,Kyrie Irving; P.J. Washington; Jett Howard,6,1437.0
