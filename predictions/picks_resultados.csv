@@ -6797,3 +6797,43 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-21,liga,401885362,Goles,Más de 2.5,0.5594,casas + modelo,1
 2026-12-21,liga,401885362,Goles (línea segura),Más de 1.5,0.801,modelo,1
 2026-12-21,liga,401885362,Ambos anotan,Sí,0.5586,modelo,1
+2026-12-21,nba,401910160,Ganador,Cleveland Cavaliers,0.5617,Kalshi + casas + modelo,1
+2026-12-21,nba,401910160,Hándicap,Cleveland Cavaliers gana por más de 2.5,0.5,casas,1
+2026-12-21,nba,401910160,Total de puntos,Más de 219.5,0.5,casas,0
+2026-12-21,nba,401910160,Puntos (línea segura),Más de 205.5,0.7829,casas,1
+2026-12-21,nba,401910159,Ganador,Philadelphia 76ers,0.5433,Kalshi + casas + modelo,0
+2026-12-21,nba,401910159,Hándicap,Philadelphia 76ers gana por más de 1.5,0.5,casas,0
+2026-12-21,nba,401910159,Total de puntos,Menos de 214.5,0.5223,casas,1
+2026-12-21,nba,401910159,Puntos (línea segura),Más de 200.5,0.7662,casas,1
+2026-12-21,nba,401910161,Ganador,Orlando Magic,0.816,Kalshi + casas + modelo,1
+2026-12-21,nba,401910161,Hándicap,Orlando Magic gana por más de 11.5,0.5,casas,1
+2026-12-21,nba,401910161,Hándicap seguro,Orlando Magic gana por más de 3.5,0.7248,casas,1
+2026-12-21,nba,401910161,Total de puntos,Más de 218.5,0.5,casas,1
+2026-12-21,nba,401910161,Puntos (línea segura),Más de 204.5,0.7829,casas,1
+2026-12-21,nba,401910162,Ganador,Portland Trail Blazers,0.7725,Kalshi + casas + modelo,0
+2026-12-21,nba,401910162,Hándicap,Portland Trail Blazers gana por más de 9.5,0.5,casas,0
+2026-12-21,nba,401910162,Hándicap seguro,Portland Trail Blazers gana por más de 1.5,0.7248,casas,0
+2026-12-21,nba,401910162,Total de puntos,Más de 221.5,0.5,casas,0
+2026-12-21,nba,401910162,Puntos (línea segura),Más de 207.5,0.7829,casas,0
+2026-12-21,nba,401910163,Ganador,Miami Heat,0.7064,Kalshi + casas + modelo,1
+2026-12-21,nba,401910163,Hándicap,Miami Heat gana por más de 7.5,0.5,casas,0
+2026-12-21,nba,401910163,Total de puntos,Menos de 236.5,0.5223,casas,0
+2026-12-21,nba,401910163,Puntos (línea segura),Más de 222.5,0.7662,casas,1
+2026-12-21,nba,401910165,Ganador,Memphis Grizzlies,0.6394,Kalshi + casas + modelo,1
+2026-12-21,nba,401910165,Hándicap,Memphis Grizzlies gana por más de 4.5,0.5,casas,1
+2026-12-21,nba,401910165,Total de puntos,Más de 228.5,0.5,casas,0
+2026-12-21,nba,401910165,Puntos (línea segura),Más de 214.5,0.7829,casas,0
+2026-12-21,nba,401910166,Ganador,San Antonio Spurs,0.8131,Kalshi + casas + modelo,1
+2026-12-21,nba,401910166,Hándicap,San Antonio Spurs gana por más de 11.5,0.5,casas,1
+2026-12-21,nba,401910166,Hándicap seguro,San Antonio Spurs gana por más de 2.5,0.7491,casas,1
+2026-12-21,nba,401910166,Total de puntos,Menos de 224.5,0.5223,casas,1
+2026-12-21,nba,401910166,Puntos (línea segura),Más de 210.5,0.7662,casas,1
+2026-12-21,nba,401910164,Ganador,Minnesota Timberwolves,0.7464,Kalshi + casas + modelo,0
+2026-12-21,nba,401910164,Hándicap,Minnesota Timberwolves gana por más de 8.5,0.5,casas,0
+2026-12-21,nba,401910164,Total de puntos,Más de 220.5,0.5,casas,1
+2026-12-21,nba,401910164,Puntos (línea segura),Más de 206.5,0.7829,casas,1
+2026-12-21,nfl,401873139,Ganador,Kansas City Chiefs,0.7853,Kalshi + casas + modelo,0
+2026-12-21,nfl,401873139,Hándicap,Kansas City Chiefs gana por más de 10.5,0.5,casas,0
+2026-12-21,nfl,401873139,Hándicap seguro,Kansas City Chiefs gana por más de 3.5,0.7092,casas,0
+2026-12-21,nfl,401873139,Total de puntos,Más de 36.5,0.5,casas,1
+2026-12-21,nfl,401873139,Puntos (línea segura),Más de 26.5,0.7791,casas,1
