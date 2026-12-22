@@ -1,4 +1,4 @@
-# Mocha Picks — predicciones actualizadas 21 dic 2026 22:51 (hora Chicago)
+# Mocha Picks — predicciones actualizadas 22 dic 2026 08:56 (hora Chicago)
 
 📱 **Versión para el teléfono:** https://gabrielreyesu.github.io/mocha-picks/ (tarjetas, filtros por deporte y día, buscador).
 
@@ -101,11 +101,11 @@
 | mar 29 dic 13:30 | Premier League | Hull vs Leeds | 39% / 27% / 34% | 44% / 44% / 44% | 77% / 52% / 30% | 54% | 21% / 14% | Sin datos de bajas |
 | mar 29 dic 13:30 | Premier League | Tottenham vs Brighton | 29% / 26% / 44% | 45% / 45% / 45% | 75% / 50% / 28% | 53% | 13% / 22% | Sin datos de bajas |
 | mar 29 dic 14:15 | Premier League | Everton vs Man City | 23% / 24% / 54% | 44% / 44% / 44% | 80% / 58% / 35% | 56% | 11% / 29% | Sin datos de bajas |
-| mié 30 dic 13:30 | Premier League | Crystal Palace vs Bournemouth | 24% / 24% / 52% | 31% / 26% / 45% | 80% / 58% / 35% | 56% | 11% / 29% | Sin datos de bajas |
-| mié 30 dic 13:30 | Premier League | Man United vs Sunderland | 52% / 24% / 24% | 57% / 24% / 18% | 83% / 63% / 41% | 57% | 34% / 9% | Sin datos de bajas |
-| mié 30 dic 13:30 | Premier League | Newcastle vs Nott'm Forest | 46% / 26% / 28% | 44% / 26% / 31% | 83% / 62% / 39% | 59% | 19% / 18% | Sin datos de bajas |
-| mié 30 dic 13:30 | Premier League | Coventry vs Brentford | 26% / 25% / 49% | 24% / 24% / 54% | 80% / 58% / 35% | 57% | 13% / 25% | Sin datos de bajas |
 | mié 30 dic 13:30 | Premier League | Fulham vs Arsenal | 16% / 21% / 63% | 18% / 24% / 58% | 76% / 51% / 29% | 52% | 10% / 28% | Sin datos de bajas |
+| mié 30 dic 13:30 | Premier League | Coventry vs Brentford | 26% / 25% / 49% | 24% / 24% / 54% | 80% / 58% / 35% | 57% | 13% / 25% | Sin datos de bajas |
+| mié 30 dic 13:30 | Premier League | Newcastle vs Nott'm Forest | 46% / 26% / 28% | 44% / 26% / 31% | 83% / 62% / 39% | 59% | 19% / 18% | Sin datos de bajas |
+| mié 30 dic 13:30 | Premier League | Man United vs Sunderland | 52% / 24% / 24% | 57% / 24% / 18% | 83% / 63% / 41% | 57% | 34% / 9% | Sin datos de bajas |
+| mié 30 dic 13:30 | Premier League | Crystal Palace vs Bournemouth | 24% / 24% / 52% | 31% / 26% / 45% | 80% / 58% / 35% | 56% | 11% / 29% | Sin datos de bajas |
 | mié 30 dic 14:15 | Premier League | Aston Villa vs Liverpool | 39% / 27% / 34% | 31% / 25% / 45% | 80% / 58% / 35% | 57% | 17% / 20% | Sin datos de bajas |
 | mié 30 dic 14:15 | Premier League | Ipswich vs Chelsea | 21% / 23% / 56% | 22% / 24% / 54% | 81% / 60% / 37% | 55% | 7% / 37% | Sin datos de bajas |
 | vie 1 ene 14:00 | Premier League | Leeds vs Everton | 52% / 26% / 22% | 47% / 28% / 26% | 76% / 50% / 28% | 50% | 30% / 8% | Sin datos de bajas |
@@ -114,39 +114,47 @@
 | sáb 2 ene 07:00 | La Liga | Vallecano vs Ath Madrid | 28% / 27% / 45% | 21% / 24% / 55% | 76% / 51% / 28% | 56% | 14% / 18% | Sin datos de bajas |
 | sáb 2 ene 08:00 | Serie A | Fiorentina vs Lazio | 17% / 23% / 59% | 36% / 26% / 38% | 70% / 45% / 23% | 50% | 8% / 23% | Sin datos de bajas |
 | sáb 2 ene 08:00 | Serie A | Torino vs Venezia | 54% / 26% / 19% | 42% / 28% / 30% | 77% / 52% / 28% | 53% | 28% / 7% | Sin datos de bajas |
-| sáb 2 ene 09:00 | Premier League | Brentford vs Crystal Palace | 68% / 20% / 13% | 58% / 23% / 20% | 81% / 58% / 35% | 52% | 43% / 5% | Sin datos de bajas |
-| sáb 2 ene 09:00 | Premier League | Arsenal vs Ipswich | 84% / 12% / 4% | 80% / 15% / 8% | 83% / 60% / 38% | 50% | 52% / 3% | Sin datos de bajas |
+| sáb 2 ene 09:00 | Premier League | Nott'm Forest vs Fulham | 41% / 30% / 29% | 45% / 28% / 29% | 68% / 43% / 22% | 46% | 16% / 13% | Sin datos de bajas |
 | sáb 2 ene 09:00 | Premier League | Sunderland vs Hull | 38% / 29% / 32% | 50% / 28% / 24% | 72% / 46% / 24% | 48% | 24% / 9% | Sin datos de bajas |
 | sáb 2 ene 09:00 | Premier League | Liverpool vs Coventry | 67% / 20% / 13% | 75% / 16% / 10% | 79% / 54% / 32% | 49% | 44% / 4% | Sin datos de bajas |
-| sáb 2 ene 09:00 | Premier League | Nott'm Forest vs Fulham | 41% / 30% / 29% | 45% / 28% / 29% | 68% / 43% / 22% | 46% | 16% / 13% | Sin datos de bajas |
+| sáb 2 ene 09:00 | Premier League | Arsenal vs Ipswich | 84% / 12% / 4% | 80% / 15% / 8% | 83% / 60% / 38% | 50% | 52% / 3% | Sin datos de bajas |
+| sáb 2 ene 09:00 | Premier League | Brentford vs Crystal Palace | 68% / 20% / 13% | 58% / 23% / 20% | 81% / 58% / 35% | 52% | 43% / 5% | Sin datos de bajas |
 | sáb 2 ene 09:15 | La Liga | Levante vs Valencia | 36% / 29% / 35% | 36% / 28% / 36% | 76% / 51% / 29% | 56% | 16% / 16% | Sin datos de bajas |
 | sáb 2 ene 10:00 | Ligue 1 | Brest vs Marseille | 32% / 27% / 41% | 36% / 26% / 38% | 77% / 53% / 30% | 55% | 19% / 15% | Sin datos de bajas |
 | sáb 2 ene 11:00 | Serie A | Roma vs Frosinone | 74% / 15% / 11% | 70% / 16% / 13% | 84% / 63% / 39% | 50% | 57% / 2% | Sin datos de bajas |
-| sáb 2 ene 11:30 | La Liga | Sociedad vs Osasuna | 54% / 25% / 21% | 55% / 24% / 21% | 81% / 59% / 36% | 57% | 32% / 7% | Sin datos de bajas |
 | sáb 2 ene 11:30 | Premier League | Bournemouth vs Aston Villa | 41% / 27% / 32% | 42% / 26% / 32% | 79% / 55% / 33% | 56% | 20% / 16% | Sin datos de bajas |
+| sáb 2 ene 11:30 | La Liga | Sociedad vs Osasuna | 54% / 25% / 21% | 55% / 24% / 21% | 81% / 59% / 36% | 57% | 32% / 7% | Sin datos de bajas |
 | sáb 2 ene 13:45 | Serie A | Monza vs Milan | 13% / 20% / 68% | 20% / 24% / 55% | 72% / 48% / 25% | 51% | 6% / 31% | Sin datos de bajas |
-| sáb 2 ene 14:00 | Ligue 1 | Troyes vs Rennes | 21% / 24% / 55% | 26% / 24% / 48% | 80% / 60% / 37% | 58% | 11% / 25% | Sin datos de bajas |
-| sáb 2 ene 14:00 | Ligue 1 | Toulouse vs Angers | 58% / 26% / 17% | 64% / 21% / 15% | 74% / 48% / 27% | 51% | 26% / 8% | Sin datos de bajas |
-| sáb 2 ene 14:00 | Ligue 1 | Monaco vs Nice | 56% / 26% / 19% | 50% / 25% / 24% | 76% / 51% / 29% | 53% | 28% / 8% | Sin datos de bajas |
 | sáb 2 ene 14:00 | Ligue 1 | Lorient vs Auxerre | 55% / 25% / 19% | 56% / 25% / 19% | 77% / 52% / 30% | 53% | 29% / 8% | Sin datos de bajas |
+| sáb 2 ene 14:00 | Ligue 1 | Monaco vs Nice | 56% / 26% / 19% | 50% / 25% / 24% | 76% / 51% / 29% | 53% | 28% / 8% | Sin datos de bajas |
+| sáb 2 ene 14:00 | Ligue 1 | Toulouse vs Angers | 58% / 26% / 17% | 64% / 21% / 15% | 74% / 48% / 27% | 51% | 26% / 8% | Sin datos de bajas |
+| sáb 2 ene 14:00 | Ligue 1 | Troyes vs Rennes | 21% / 24% / 55% | 26% / 24% / 48% | 80% / 60% / 37% | 58% | 11% / 25% | Sin datos de bajas |
 | sáb 2 ene 14:00 | La Liga | Espanol vs Barcelona | 10% / 17% / 73% | 8% / 12% / 76% | 75% / 52% / 29% | 50% | 3% / 41% | Sin datos de bajas |
 | dom 3 ene 05:30 | Serie A | Inter vs Sassuolo | 81% / 13% / 6% | 80% / 12% / 8% | 85% / 65% / 42% | 53% | 52% / 3% | Sin datos de bajas |
 | dom 3 ene 07:00 | La Liga | Villarreal vs Sevilla | 58% / 24% / 18% | 50% / 25% / 26% | 81% / 59% / 36% | 57% | 34% / 6% | Sin datos de bajas |
-| dom 3 ene 08:00 | Ligue 1 | Le Mans vs Lyon | 32% / 27% / 40% | 23% / 26% / 50% | 75% / 50% / 28% | 54% | 14% / 19% | Sin datos de bajas |
 | dom 3 ene 08:00 | Premier League | Chelsea vs Newcastle | 43% / 27% / 30% | 52% / 24% / 24% | 79% / 56% / 33% | 56% | 19% / 17% | Sin datos de bajas |
-| dom 3 ene 08:00 | Serie A | Como vs Lecce | 71% / 21% / 9% | 76% / 15% / 9% | 75% / 49% / 26% | 49% | 34% / 4% | Sin datos de bajas |
+| dom 3 ene 08:00 | Ligue 1 | Le Mans vs Lyon | 32% / 27% / 40% | 23% / 26% / 50% | 75% / 50% / 28% | 54% | 14% / 19% | Sin datos de bajas |
 | dom 3 ene 08:00 | Serie A | Udinese vs Atalanta | 22% / 25% / 52% | 29% / 26% / 46% | 73% / 48% / 25% | 52% | 9% / 23% | Sin datos de bajas |
+| dom 3 ene 08:00 | Serie A | Como vs Lecce | 71% / 21% / 9% | 76% / 15% / 9% | 75% / 49% / 26% | 49% | 34% / 4% | Sin datos de bajas |
 | dom 3 ene 09:15 | La Liga | Real Madrid vs Getafe | 82% / 13% / 5% | 90% / 8% / 4% | 77% / 51% / 29% | 43% | 50% / 1% | Sin datos de bajas |
-| dom 3 ene 10:15 | Ligue 1 | Paris FC vs Le Havre | 64% / 22% / 13% | 72% / 18% / 10% | 78% / 54% / 32% | 53% | 33% / 7% | Sin datos de bajas |
 | dom 3 ene 10:15 | Ligue 1 | Lille vs Strasbourg | 55% / 26% / 19% | 49% / 27% / 24% | 77% / 52% / 30% | 54% | 25% / 11% | Sin datos de bajas |
+| dom 3 ene 10:15 | Ligue 1 | Paris FC vs Le Havre | 64% / 22% / 13% | 72% / 18% / 10% | 78% / 54% / 32% | 53% | 33% / 7% | Sin datos de bajas |
 | dom 3 ene 10:30 | Premier League | Man City vs Tottenham | 66% / 21% / 12% | 62% / 20% / 18% | 78% / 52% / 30% | 50% | 36% / 6% | Sin datos de bajas |
 | dom 3 ene 11:00 | Serie A | Parma vs Napoli | 21% / 24% / 55% | 11% / 18% / 71% | 70% / 46% / 23% | 49% | 6% / 27% | Sin datos de bajas |
-| dom 3 ene 11:30 | La Liga | Malaga vs Elche | 28% / 27% / 45% | 37% / 28% / 36% | 73% / 48% / 25% | 52% | 8% / 25% | Sin datos de bajas |
 | dom 3 ene 11:30 | La Liga | Santander vs Ath Bilbao | 43% / 28% / 29% | 22% / 22% / 56% | 81% / 60% / 37% | 60% | 19% / 14% | Sin datos de bajas |
-| dom 3 ene 13:45 | Serie A | Bologna vs Juventus | 33% / 27% / 39% | 26% / 29% / 45% | 72% / 47% / 24% | 51% | 7% / 27% | Sin datos de bajas |
+| dom 3 ene 11:30 | La Liga | Malaga vs Elche | 28% / 27% / 45% | 37% / 28% / 36% | 73% / 48% / 25% | 52% | 8% / 25% | Sin datos de bajas |
 | dom 3 ene 13:45 | Ligue 1 | Lens vs Paris SG | 24% / 25% / 51% | 20% / 20% / 60% | 77% / 53% / 31% | 56% | 15% / 19% | Sin datos de bajas |
+| dom 3 ene 13:45 | Serie A | Bologna vs Juventus | 33% / 27% / 39% | 26% / 29% / 45% | 72% / 47% / 24% | 51% | 7% / 27% | Sin datos de bajas |
 | dom 3 ene 14:00 | La Liga | Celta vs La Coruna | 54% / 25% / 20% | 53% / 28% / 20% | 77% / 52% / 29% | 53% | 32% / 6% | Sin datos de bajas |
 | lun 4 ene 14:00 | La Liga | Betis vs Alaves | 61% / 24% / 15% | 57% / 24% / 20% | 79% / 55% / 32% | 55% | 29% / 7% | Sin datos de bajas |
+| mar 5 ene 11:30 | Serie A | Venezia vs Roma | 12% / 19% / 68% | 18% / 22% / 62% | 74% / 49% / 26% | 52% | 6% / 31% | Sin datos de bajas |
+| mar 5 ene 11:30 | Serie A | Genoa vs Monza | 52% / 25% / 23% | 41% / 29% / 30% | 81% / 58% / 35% | 56% | 33% / 7% | Sin datos de bajas |
+| mar 5 ene 13:30 | Premier League | Arsenal vs Brentford | 64% / 22% / 13% | 64% / 22% / 16% | 79% / 54% / 32% | 53% | 33% / 8% | Sin datos de bajas |
+| mar 5 ene 13:30 | Premier League | Brighton vs Bournemouth | 51% / 25% / 24% | 50% / 24% / 26% | 79% / 55% / 32% | 53% | 34% / 7% | Sin datos de bajas |
+| mar 5 ene 13:30 | Premier League | Nott'm Forest vs Hull | 45% / 28% / 26% | 62% / 22% / 15% | 72% / 46% / 24% | 46% | 29% / 7% | Sin datos de bajas |
+| mar 5 ene 13:30 | Premier League | Everton vs Aston Villa | 29% / 26% / 45% | 38% / 26% / 36% | 81% / 59% / 36% | 57% | 15% / 22% | Sin datos de bajas |
+| mar 5 ene 13:45 | Serie A | Milan vs Fiorentina | 68% / 22% / 11% | 54% / 24% / 22% | 80% / 58% / 34% | 57% | 28% / 8% | Sin datos de bajas |
+| mar 5 ene 14:15 | Premier League | Sunderland vs Liverpool | 24% / 25% / 51% | 22% / 24% / 54% | 74% / 49% / 27% | 51% | 11% / 25% | Sin datos de bajas |
 
 ## Fútbol: copas europeas (Champions, Europa League, Conference)
 _No hay partidos próximos registrados._
@@ -166,13 +174,13 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 
 | Hora (Chicago) | Competición | Partido | Mercado | Pick | Probabilidad | Confianza | Fuente | Kalshi |
 |---|---|---|---|---|---|---|---|---|
-| mar 22 dic 12:45 | Liga Portugal | Braga vs Académico de Viseu | Ganador | Braga | 70% | Media | casas + modelo | — |
-| mar 22 dic 12:45 | Liga Portugal | Braga vs Académico de Viseu | Doble oportunidad | Braga o empate | 88% | Alta | casas + modelo | — |
-| mar 22 dic 12:45 | Liga Portugal | Braga vs Académico de Viseu | Goles | Más de 2.5 | 57% | Media | casas + modelo | — |
+| mar 22 dic 12:45 | Liga Portugal | Braga vs Académico de Viseu | Ganador | Braga | 68% | Media | casas + modelo | — |
+| mar 22 dic 12:45 | Liga Portugal | Braga vs Académico de Viseu | Doble oportunidad | Braga o empate | 87% | Alta | casas + modelo | — |
+| mar 22 dic 12:45 | Liga Portugal | Braga vs Académico de Viseu | Goles | Más de 2.5 | 62% | Media | casas + modelo | — |
 | mar 22 dic 12:45 | Liga Portugal | Braga vs Académico de Viseu | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
 | mar 22 dic 12:45 | Liga Portugal | Braga vs Académico de Viseu | Ambos anotan | No | 50% | Baja | modelo | — |
 | mar 22 dic 14:45 | Liga Portugal | Sporting CP vs Estoril | Ganador | Sporting CP | 86% | Alta | casas + modelo | — |
-| mar 22 dic 14:45 | Liga Portugal | Sporting CP vs Estoril | Doble oportunidad | Sporting CP o empate | 95% | Alta | casas + modelo | — |
+| mar 22 dic 14:45 | Liga Portugal | Sporting CP vs Estoril | Doble oportunidad | Sporting CP o empate | 96% | Alta | casas + modelo | — |
 | mar 22 dic 14:45 | Liga Portugal | Sporting CP vs Estoril | Goles | Más de 2.5 | 68% | Media | modelo | — |
 | mar 22 dic 14:45 | Liga Portugal | Sporting CP vs Estoril | Goles (línea segura) | Más de 1.5 | 85% | Alta | modelo | — |
 | mar 22 dic 14:45 | Liga Portugal | Sporting CP vs Estoril | Ambos anotan | No | 60% | Media | modelo | — |
@@ -185,4 +193,16 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | mar 22 dic 19:00 | NBA | Detroit Pistons en Oklahoma City Thunder | Total de puntos | Más de 217.5 | 50% | Baja | casas | 50¢ |
 | mar 22 dic 19:00 | NBA | Detroit Pistons en Oklahoma City Thunder | Puntos (línea segura) | Más de 203.5 | 78% | Alta | casas | 80¢ |
 | mar 22 dic 21:30 | NBA | Dallas Mavericks en Golden State Warriors | Ganador | Golden State Warriors | 54% | Baja | Kalshi + modelo | 55¢ |
+| mié 23 dic 18:00 | NBA | Cleveland Cavaliers en Washington Wizards | Ganador | Cleveland Cavaliers | 67% | Media | Kalshi + modelo | 66¢ |
+| mié 23 dic 18:00 | NBA | Charlotte Hornets en Orlando Magic | Ganador | Orlando Magic | 50% | Baja | Kalshi + modelo | 52¢ |
+| mié 23 dic 18:00 | NBA | Detroit Pistons en Atlanta Hawks | Ganador | Atlanta Hawks | 57% | Media | Kalshi + modelo | 57¢ |
+| mié 23 dic 18:30 | NBA | San Antonio Spurs en Brooklyn Nets | Ganador | San Antonio Spurs | 79% | Alta | Kalshi + modelo | 78¢ |
+| mié 23 dic 18:30 | NBA | Portland Trail Blazers en Boston Celtics | Ganador | Boston Celtics | 72% | Alta | Kalshi + modelo | 72¢ |
+| mié 23 dic 18:30 | NBA | Houston Rockets en Philadelphia 76ers | Ganador | Houston Rockets | 64% | Media | Kalshi + modelo | 63¢ |
+| mié 23 dic 18:30 | NBA | Chicago Bulls en Miami Heat | Ganador | Miami Heat | 77% | Alta | Kalshi + modelo | 76¢ |
+| mié 23 dic 18:30 | NBA | Utah Jazz en New York Knicks | Ganador | New York Knicks | 70% | Media | Kalshi + modelo | 70¢ |
+| mié 23 dic 19:00 | NBA | Toronto Raptors en Memphis Grizzlies | Ganador | Memphis Grizzlies | 68% | Media | Kalshi + modelo | 68¢ |
+| mié 23 dic 19:00 | NBA | Minnesota Timberwolves en Milwaukee Bucks | Ganador | Minnesota Timberwolves | 77% | Alta | Kalshi + modelo | 77¢ |
+| mié 23 dic 19:00 | NBA | Oklahoma City Thunder en New Orleans Pelicans | Ganador | Oklahoma City Thunder | 60% | Media | Kalshi + modelo | 62¢ |
+| mié 23 dic 20:00 | NBA | Indiana Pacers en Phoenix Suns | Ganador | Indiana Pacers | 51% | Baja | Kalshi + modelo | 52¢ |
 

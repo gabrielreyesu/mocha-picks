@@ -6837,3 +6837,13 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-21,nfl,401873139,Hándicap seguro,Kansas City Chiefs gana por más de 3.5,0.7092,casas,0
 2026-12-21,nfl,401873139,Total de puntos,Más de 36.5,0.5,casas,1
 2026-12-21,nfl,401873139,Puntos (línea segura),Más de 26.5,0.7791,casas,1
+2026-12-21,nba,401910167,Ganador,Los Angeles Lakers,0.7851,Kalshi + casas + modelo,1
+2026-12-21,nba,401910167,Hándicap,Los Angeles Lakers gana por más de 9.5,0.5,casas,0
+2026-12-21,nba,401910167,Hándicap seguro,Los Angeles Lakers gana por más de 1.5,0.7248,casas,0
+2026-12-21,nba,401910167,Total de puntos,Menos de 231.5,0.5223,casas,1
+2026-12-21,nba,401910167,Puntos (línea segura),Más de 217.5,0.7662,casas,0
+2026-12-21,nba,401910168,Ganador,Denver Nuggets,0.8215,Kalshi + casas + modelo,1
+2026-12-21,nba,401910168,Hándicap,Denver Nuggets gana por más de 11.5,0.5,casas,1
+2026-12-21,nba,401910168,Hándicap seguro,Denver Nuggets gana por más de 3.5,0.7248,casas,1
+2026-12-21,nba,401910168,Total de puntos,Menos de 231.5,0.5223,casas,1
+2026-12-21,nba,401910168,Puntos (línea segura),Más de 217.5,0.7662,casas,0
