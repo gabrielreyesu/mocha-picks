@@ -1,4 +1,4 @@
-# Mocha Picks — predicciones actualizadas 22 dic 2026 08:56 (hora Chicago)
+# Mocha Picks — predicciones actualizadas 22 dic 2026 14:34 (hora Chicago)
 
 📱 **Versión para el teléfono:** https://gabrielreyesu.github.io/mocha-picks/ (tarjetas, filtros por deporte y día, buscador).
 
@@ -174,11 +174,6 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 
 | Hora (Chicago) | Competición | Partido | Mercado | Pick | Probabilidad | Confianza | Fuente | Kalshi |
 |---|---|---|---|---|---|---|---|---|
-| mar 22 dic 12:45 | Liga Portugal | Braga vs Académico de Viseu | Ganador | Braga | 68% | Media | casas + modelo | — |
-| mar 22 dic 12:45 | Liga Portugal | Braga vs Académico de Viseu | Doble oportunidad | Braga o empate | 87% | Alta | casas + modelo | — |
-| mar 22 dic 12:45 | Liga Portugal | Braga vs Académico de Viseu | Goles | Más de 2.5 | 62% | Media | casas + modelo | — |
-| mar 22 dic 12:45 | Liga Portugal | Braga vs Académico de Viseu | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
-| mar 22 dic 12:45 | Liga Portugal | Braga vs Académico de Viseu | Ambos anotan | No | 50% | Baja | modelo | — |
 | mar 22 dic 14:45 | Liga Portugal | Sporting CP vs Estoril | Ganador | Sporting CP | 86% | Alta | casas + modelo | — |
 | mar 22 dic 14:45 | Liga Portugal | Sporting CP vs Estoril | Doble oportunidad | Sporting CP o empate | 96% | Alta | casas + modelo | — |
 | mar 22 dic 14:45 | Liga Portugal | Sporting CP vs Estoril | Goles | Más de 2.5 | 68% | Media | modelo | — |
@@ -205,4 +200,7 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | mié 23 dic 19:00 | NBA | Minnesota Timberwolves en Milwaukee Bucks | Ganador | Minnesota Timberwolves | 77% | Alta | Kalshi + modelo | 77¢ |
 | mié 23 dic 19:00 | NBA | Oklahoma City Thunder en New Orleans Pelicans | Ganador | Oklahoma City Thunder | 60% | Media | Kalshi + modelo | 62¢ |
 | mié 23 dic 20:00 | NBA | Indiana Pacers en Phoenix Suns | Ganador | Indiana Pacers | 51% | Baja | Kalshi + modelo | 52¢ |
+| mié 23 dic 21:00 | NBA | Denver Nuggets en Los Angeles Lakers | Ganador | Los Angeles Lakers | 64% | Media | Kalshi + modelo | 64¢ |
+| mié 23 dic 21:00 | NBA | Dallas Mavericks en Sacramento Kings | Ganador | Dallas Mavericks | 65% | Media | Kalshi + modelo | 64¢ |
+| mié 23 dic 21:30 | NBA | Golden State Warriors en LA Clippers | Ganador | Golden State Warriors | 53% | Baja | Kalshi + modelo | 52¢ |
 
