@@ -2622,3 +2622,19 @@ snapshot_utc,event_id,kickoff_utc,home,away,p_base,p_lineup,lineup_gs,abs_gs,out
 2026-12-22T21:04:52.396216+00:00,401910184,2026-12-24T03:00Z,Los Angeles Lakers,Denver Nuggets,0.67636,0.70775,6.207,2.772,,,0,1795.0
 2026-12-22T21:04:52.396216+00:00,401910185,2026-12-24T03:00Z,Sacramento Kings,Dallas Mavericks,0.26737,0.27926,2.423,-7.565,Keegan Murray,Kyrie Irving; Jett Howard; P.J. Washington,4,1795.0
 2026-12-22T21:04:52.396216+00:00,401910186,2026-12-24T03:30Z,LA Clippers,Golden State Warriors,0.38641,0.37864,1.735,-6.484,,Stephen Curry; De'Anthony Melton; Draymond Green; Al Horford,5,1825.0
+2026-12-23T01:47:35.163830+00:00,401910171,2026-12-23T03:30Z,Golden State Warriors,Dallas Mavericks,0.52137,0.50443,-0.873,-2.754,Stephen Curry; De'Anthony Melton; Al Horford; Draymond Green,Kyrie Irving; P.J. Washington; Jett Howard,6,102.0
+2026-12-23T01:47:35.163830+00:00,401910172,2026-12-24T00:00Z,Atlanta Hawks,Detroit Pistons,0.54147,0.52722,-2.002,-0.779,Jalen Johnson; Aaron Wiggins,Jalen Duren,6,1332.0
+2026-12-23T01:47:35.163830+00:00,401910173,2026-12-24T00:00Z,Orlando Magic,Charlotte Hornets,0.66906,0.66399,-0.304,2.076,Franz Wagner; Goga Bitadze,Moussa Diabate,5,1332.0
+2026-12-23T01:47:35.163830+00:00,401910174,2026-12-24T00:00Z,Washington Wizards,Cleveland Cavaliers,0.38298,0.38933,1.47,-4.569,,,4,1332.0
+2026-12-23T01:47:35.163830+00:00,401910175,2026-12-24T00:30Z,Boston Celtics,Portland Trail Blazers,0.78449,0.75925,0.16,1.856,,Damian Lillard,2,1362.0
+2026-12-23T01:47:35.163830+00:00,401910176,2026-12-24T00:30Z,Brooklyn Nets,San Antonio Spurs,0.22613,0.20021,-1.781,-11.735,,Keldon Johnson; De'Aaron Fox,2,1362.0
+2026-12-23T01:47:35.163830+00:00,401910177,2026-12-24T00:30Z,Miami Heat,Chicago Bulls,0.74324,0.76276,0.867,7.155,,Jalen Smith,1,1362.0
+2026-12-23T01:47:35.163830+00:00,401910178,2026-12-24T00:30Z,New York Knicks,Utah Jazz,0.81219,0.80141,2.681,2.382,Jordan Clarkson; Landry Shamet; Mohamed Diawara; Miles McBride,Darryn Peterson; Josh Green,0,1362.0
+2026-12-23T01:47:35.163830+00:00,401910179,2026-12-24T00:30Z,Philadelphia 76ers,Houston Rockets,0.37328,0.28775,-7.03,-11.741,LeBron James; Joel Embiid,Jabari Smith Jr.,1,1362.0
+2026-12-23T01:47:35.163830+00:00,401910180,2026-12-24T01:00Z,Memphis Grizzlies,Toronto Raptors,0.5705,0.62163,2.705,4.705,Ty Jerome; Quinten Post,Jakob Poeltl; Scottie Barnes; Trayce Jackson-Davis,4,1392.0
+2026-12-23T01:47:35.163830+00:00,401910181,2026-12-24T01:00Z,Milwaukee Bucks,Minnesota Timberwolves,0.21318,0.19452,-3.602,-9.729,Jaime Jaquez Jr.; Caris LeVert; Tyler Herro,Joan Beringer,3,1392.0
+2026-12-23T01:47:35.163830+00:00,401910182,2026-12-24T01:00Z,New Orleans Pelicans,Oklahoma City Thunder,0.25492,0.27773,-0.497,-3.486,Bennedict Mathurin; Karlo Matkovic,Ajay Mitchell; Alex Caruso; Jaylin Williams,4,1392.0
+2026-12-23T01:47:35.163830+00:00,401910183,2026-12-24T02:00Z,Phoenix Suns,Indiana Pacers,0.61747,0.61401,1.909,-1.007,Dillon Brooks; Collin Gillespie; Koa Peat,Tyrese Haliburton; Quenton Jackson,2,1452.0
+2026-12-23T01:47:35.163830+00:00,401910184,2026-12-24T03:00Z,Los Angeles Lakers,Denver Nuggets,0.67636,0.69621,5.253,1.819,,Trevon Brazile,0,1512.0
+2026-12-23T01:47:35.163830+00:00,401910185,2026-12-24T03:00Z,Sacramento Kings,Dallas Mavericks,0.26737,0.27932,2.418,-7.552,Keegan Murray,Kyrie Irving; P.J. Washington; Jett Howard,4,1512.0
+2026-12-23T01:47:35.163830+00:00,401910186,2026-12-24T03:30Z,LA Clippers,Golden State Warriors,0.38641,0.37335,1.336,-6.867,Keaton Wagler; Isaiah Jackson,Stephen Curry; De'Anthony Melton; Al Horford; Draymond Green,5,1542.0
