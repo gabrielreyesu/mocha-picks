@@ -2672,3 +2672,5 @@ snapshot_utc,event_id,kickoff_utc,home,away,p_base,p_lineup,lineup_gs,abs_gs,out
 2026-12-24T01:58:04.097231+00:00,401910184,2026-12-24T03:00Z,Los Angeles Lakers,Denver Nuggets,0.67624,0.69609,5.246,1.813,,Trevon Brazile,0,62.0
 2026-12-24T01:58:04.097231+00:00,401910185,2026-12-24T03:00Z,Sacramento Kings,Dallas Mavericks,0.32384,0.34511,3.601,-6.64,Leaky Black; Keegan Murray,P.J. Washington; Tobi Lawal; Jett Howard; Kyrie Irving,3,62.0
 2026-12-24T01:58:04.097231+00:00,401910186,2026-12-24T03:30Z,LA Clippers,Golden State Warriors,0.48024,0.37591,-4.206,-12.744,Keaton Wagler; Isaiah Jackson,Draymond Green; De'Anthony Melton,5,92.0
+2026-12-24T09:28:14.718707+00:00,401909097,2026-12-25T17:00Z,New York Knicks,San Antonio Spurs,0.39105,0.40544,2.108,-4.273,Landry Shamet; Miles McBride; Mohamed Diawara,De'Aaron Fox; Keldon Johnson,2,1892.0
+2026-12-24T09:28:14.718707+00:00,401909098,2026-12-25T19:30Z,Boston Celtics,Miami Heat,0.77025,0.71019,0.432,-4.527,Amari Williams,,0,2042.0
