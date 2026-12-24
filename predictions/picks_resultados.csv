@@ -6869,3 +6869,66 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-22,nba,401910171,Hándicap,Dallas Mavericks gana por más de 3.5,0.5,casas,1
 2026-12-22,nba,401910171,Total de puntos,Más de 221.5,0.5,casas,1
 2026-12-22,nba,401910171,Puntos (línea segura),Más de 207.5,0.7829,casas,1
+2026-12-23,nba,401910172,Ganador,Atlanta Hawks,0.5637,Kalshi + casas + modelo,1
+2026-12-23,nba,401910172,Hándicap,Atlanta Hawks gana por más de 2.5,0.5,casas,1
+2026-12-23,nba,401910172,Total de puntos,Más de 219.5,0.5,casas,1
+2026-12-23,nba,401910172,Puntos (línea segura),Más de 205.5,0.7829,casas,1
+2026-12-23,nba,401910173,Ganador,Orlando Magic,0.598,Kalshi + casas + modelo,0
+2026-12-23,nba,401910173,Hándicap,Orlando Magic gana por más de 3.5,0.5,casas,0
+2026-12-23,nba,401910173,Total de puntos,Más de 207.5,0.5,casas,1
+2026-12-23,nba,401910173,Puntos (línea segura),Más de 193.5,0.7829,casas,1
+2026-12-23,nba,401910174,Ganador,Cleveland Cavaliers,0.7634,Kalshi + casas + modelo,1
+2026-12-23,nba,401910174,Hándicap,Cleveland Cavaliers gana por más de 8.5,0.5,casas,1
+2026-12-23,nba,401910174,Total de puntos,Más de 224.5,0.5,casas,1
+2026-12-23,nba,401910174,Puntos (línea segura),Más de 210.5,0.7829,casas,1
+2026-12-23,nba,401910178,Ganador,New York Knicks,0.6849,Kalshi + casas + modelo,0
+2026-12-23,nba,401910178,Hándicap,New York Knicks gana por más de 6.5,0.5,casas,0
+2026-12-23,nba,401910178,Total de puntos,Menos de 225.5,0.5223,casas,0
+2026-12-23,nba,401910178,Puntos (línea segura),Más de 211.5,0.7662,casas,1
+2026-12-23,nba,401910176,Ganador,San Antonio Spurs,0.8309,Kalshi + casas + modelo,1
+2026-12-23,nba,401910176,Hándicap,San Antonio Spurs gana por más de 11.5,0.5,casas,0
+2026-12-23,nba,401910176,Hándicap seguro,San Antonio Spurs gana por más de 3.5,0.7248,casas,1
+2026-12-23,nba,401910176,Total de puntos,Menos de 216.5,0.5223,casas,1
+2026-12-23,nba,401910176,Puntos (línea segura),Más de 202.5,0.7662,casas,0
+2026-12-23,nba,401910177,Ganador,Miami Heat,0.7564,Kalshi + casas + modelo,0
+2026-12-23,nba,401910177,Hándicap,Miami Heat gana por más de 8.5,0.5,casas,0
+2026-12-23,nba,401910177,Total de puntos,Más de 236.5,0.5,casas,1
+2026-12-23,nba,401910177,Puntos (línea segura),Más de 222.5,0.7829,casas,1
+2026-12-23,nba,401910179,Ganador,Houston Rockets,0.6733,Kalshi + casas + modelo,1
+2026-12-23,nba,401910179,Hándicap,Houston Rockets gana por más de 5.5,0.5,casas,1
+2026-12-23,nba,401910179,Total de puntos,Menos de 225.5,0.5223,casas,1
+2026-12-23,nba,401910179,Puntos (línea segura),Más de 211.5,0.7662,casas,1
+2026-12-23,nba,401910175,Ganador,Boston Celtics,0.8035,Kalshi + casas + modelo,1
+2026-12-23,nba,401910175,Hándicap,Boston Celtics gana por más de 10.5,0.5,casas,0
+2026-12-23,nba,401910175,Hándicap seguro,Boston Celtics gana por más de 1.5,0.7491,casas,1
+2026-12-23,nba,401910175,Total de puntos,Menos de 216.5,0.5223,casas,1
+2026-12-23,nba,401910175,Puntos (línea segura),Más de 202.5,0.7662,casas,1
+2026-12-23,nba,401910181,Ganador,Minnesota Timberwolves,0.8212,Kalshi + casas + modelo,1
+2026-12-23,nba,401910181,Hándicap,Minnesota Timberwolves gana por más de 11.5,0.5,casas,0
+2026-12-23,nba,401910181,Hándicap seguro,Minnesota Timberwolves gana por más de 3.5,0.7248,casas,1
+2026-12-23,nba,401910181,Total de puntos,Más de 227.5,0.5,casas,0
+2026-12-23,nba,401910181,Puntos (línea segura),Más de 213.5,0.7829,casas,0
+2026-12-23,nba,401910182,Ganador,Oklahoma City Thunder,0.564,Kalshi + casas + modelo,1
+2026-12-23,nba,401910182,Hándicap,Oklahoma City Thunder gana por más de 2.5,0.5,casas,1
+2026-12-23,nba,401910182,Total de puntos,Menos de 227.5,0.5223,casas,1
+2026-12-23,nba,401910182,Puntos (línea segura),Más de 213.5,0.7662,casas,0
+2026-12-23,nba,401910180,Ganador,Memphis Grizzlies,0.6901,Kalshi + casas + modelo,1
+2026-12-23,nba,401910180,Hándicap,Memphis Grizzlies gana por más de 6.5,0.5,casas,1
+2026-12-23,nba,401910180,Total de puntos,Menos de 219.5,0.5223,casas,0
+2026-12-23,nba,401910180,Puntos (línea segura),Más de 205.5,0.7662,casas,1
+2026-12-23,nba,401910183,Ganador,Phoenix Suns,0.5268,Kalshi + casas + modelo,0
+2026-12-23,nba,401910183,Hándicap,Phoenix Suns gana por más de 1.5,0.5,casas,0
+2026-12-23,nba,401910183,Total de puntos,Más de 224.5,0.5,casas,0
+2026-12-23,nba,401910183,Puntos (línea segura),Más de 210.5,0.7829,casas,0
+2026-12-23,nba,401910184,Ganador,Los Angeles Lakers,0.5915,Kalshi + casas + modelo,0
+2026-12-23,nba,401910184,Hándicap,Los Angeles Lakers gana por más de 3.5,0.5,casas,0
+2026-12-23,nba,401910184,Total de puntos,Menos de 234.5,0.5223,casas,0
+2026-12-23,nba,401910184,Puntos (línea segura),Más de 220.5,0.7662,casas,1
+2026-12-23,nba,401910185,Ganador,Dallas Mavericks,0.7208,Kalshi + casas + modelo,1
+2026-12-23,nba,401910185,Hándicap,Dallas Mavericks gana por más de 7.5,0.5,casas,0
+2026-12-23,nba,401910185,Total de puntos,Menos de 227.5,0.5223,casas,0
+2026-12-23,nba,401910185,Puntos (línea segura),Más de 213.5,0.7662,casas,1
+2026-12-23,nba,401910186,Ganador,Golden State Warriors,0.6392,Kalshi + casas + modelo,0
+2026-12-23,nba,401910186,Hándicap,Golden State Warriors gana por más de 4.5,0.5,casas,0
+2026-12-23,nba,401910186,Total de puntos,Menos de 229.5,0.5223,casas,1
+2026-12-23,nba,401910186,Puntos (línea segura),Más de 215.5,0.7662,casas,1
