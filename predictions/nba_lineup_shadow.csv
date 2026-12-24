@@ -2674,3 +2674,8 @@ snapshot_utc,event_id,kickoff_utc,home,away,p_base,p_lineup,lineup_gs,abs_gs,out
 2026-12-24T01:58:04.097231+00:00,401910186,2026-12-24T03:30Z,LA Clippers,Golden State Warriors,0.48024,0.37591,-4.206,-12.744,Keaton Wagler; Isaiah Jackson,Draymond Green; De'Anthony Melton,5,92.0
 2026-12-24T09:28:14.718707+00:00,401909097,2026-12-25T17:00Z,New York Knicks,San Antonio Spurs,0.39105,0.40544,2.108,-4.273,Landry Shamet; Miles McBride; Mohamed Diawara,De'Aaron Fox; Keldon Johnson,2,1892.0
 2026-12-24T09:28:14.718707+00:00,401909098,2026-12-25T19:30Z,Boston Celtics,Miami Heat,0.77025,0.71019,0.432,-4.527,Amari Williams,,0,2042.0
+2026-12-24T20:53:30.339979+00:00,401909097,2026-12-25T17:00Z,New York Knicks,San Antonio Spurs,0.39105,0.40544,2.108,-4.273,Mohamed Diawara; Landry Shamet; Miles McBride,De'Aaron Fox; Keldon Johnson,2,1206.0
+2026-12-24T20:53:30.339979+00:00,401909098,2026-12-25T19:30Z,Boston Celtics,Miami Heat,0.77025,0.71019,0.432,-4.527,Amari Williams,,0,1356.0
+2026-12-24T20:53:30.339979+00:00,401909099,2026-12-25T22:00Z,Los Angeles Lakers,Philadelphia 76ers,0.71231,0.73517,3.238,5.527,,Joel Embiid,1,1506.0
+2026-12-24T20:53:30.339979+00:00,401909100,2026-12-26T01:00Z,Minnesota Timberwolves,Oklahoma City Thunder,0.59104,0.58351,1.792,-1.966,Joan Beringer,Jaylin Williams; Ajay Mitchell; Alex Caruso,5,1686.0
+2026-12-24T20:53:30.339979+00:00,401909101,2026-12-26T03:30Z,Golden State Warriors,Denver Nuggets,0.41101,0.45166,4.008,-1.324,De'Anthony Melton,Trevon Brazile,3,1836.0
