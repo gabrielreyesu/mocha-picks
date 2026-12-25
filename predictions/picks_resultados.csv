@@ -6936,3 +6936,7 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-24,nfl,401873140,Hándicap,Philadelphia Eagles +6.5 (gana o pierde por menos de 6.5),0.5157,casas,1
 2026-12-24,nfl,401873140,Total de puntos,Más de 35.5,0.5,casas,0
 2026-12-24,nfl,401873140,Puntos (línea segura),Más de 26.5,0.7556,casas,1
+2026-12-25,nba,401909097,Ganador,San Antonio Spurs,0.6445,Kalshi + casas + modelo,1
+2026-12-25,nba,401909097,Hándicap,San Antonio Spurs gana por más de 4.5,0.5,casas,0
+2026-12-25,nba,401909097,Total de puntos,Menos de 212.5,0.5223,casas,1
+2026-12-25,nba,401909097,Puntos (línea segura),Menos de 224.5,0.7662,casas,1
