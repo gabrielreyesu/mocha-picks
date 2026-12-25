@@ -1,4 +1,4 @@
-# Mocha Picks — predicciones actualizadas 25 dic 2026 14:23 (hora Chicago)
+# Mocha Picks — predicciones actualizadas 25 dic 2026 15:34 (hora Chicago)
 
 📱 **Versión para el teléfono:** https://gabrielreyesu.github.io/mocha-picks/ (tarjetas, filtros por deporte y día, buscador).
 
@@ -17,11 +17,11 @@
 ## NBA
 | Fecha (hora Chicago) | Partido | Favorito del modelo | Modelo | Kalshi | Polymarket | Casas | Diferencia esperada | Total esperado | Bajas: local / visita |
 |---|---|---|---|---|---|---|---|---|---|
-| vie 25 dic 16:00 | Philadelphia 76ers en Los Angeles Lakers | Los Angeles Lakers | 70% | 52% | 52% | 52% | 6.4 pts | 227 pts | 0 / 2 |
+| vie 25 dic 16:00 | Philadelphia 76ers en Los Angeles Lakers | Los Angeles Lakers | 70% | 55% | 55% | 53% | 6.4 pts | 227 pts | 0 / 2 |
 | vie 25 dic 19:00 | Oklahoma City Thunder en Minnesota Timberwolves | Minnesota Timberwolves | 60% | 62% | 62% | 62% | 3.2 pts | 230 pts | 5 / 6 |
 | vie 25 dic 21:30 | Denver Nuggets en Golden State Warriors | Denver Nuggets | 51% | 62% | 62% | 62% | 0.3 pts | 232 pts | 5 / 2 |
-| sáb 26 dic 12:00 | Portland Trail Blazers en Washington Wizards | Portland Trail Blazers | 68% | 66% | 64% | — | 5.4 pts | 223 pts | 4 / 4 |
-| sáb 26 dic 14:30 | Charlotte Hornets en Atlanta Hawks | Atlanta Hawks | 68% | 66% | 66% | — | 5.3 pts | 219 pts | 6 / 2 |
+| sáb 26 dic 12:00 | Portland Trail Blazers en Washington Wizards | Portland Trail Blazers | 68% | 66% | 66% | — | 5.4 pts | 223 pts | 4 / 4 |
+| sáb 26 dic 14:30 | Charlotte Hornets en Atlanta Hawks | Atlanta Hawks | 68% | 59% | 59% | — | 5.3 pts | 219 pts | 6 / 2 |
 | sáb 26 dic 16:00 | Indiana Pacers en Utah Jazz | Indiana Pacers | 59% | 58% | 60% | — | 2.8 pts | 233 pts | 2 / 4 |
 | sáb 26 dic 17:00 | New Orleans Pelicans en Brooklyn Nets | Brooklyn Nets | 60% | 57% | 57% | — | 2.8 pts | 230 pts | 1 / 3 |
 | sáb 26 dic 18:00 | Toronto Raptors en Orlando Magic | Orlando Magic | 63% | 58% | 60% | — | 3.9 pts | 219 pts | 7 / 5 |
@@ -72,7 +72,6 @@
 ## NFL
 | Fecha (hora Chicago) | Partido | Favorito del modelo | Modelo | Kalshi | Polymarket | Casas | Diferencia esperada | Total esperado | Bajas: local / visita |
 |---|---|---|---|---|---|---|---|---|---|
-| vie 25 dic 15:30 | Buffalo Bills en Denver Broncos | Buffalo Bills | 56% | 62% | 62% | 60% | 1.4 pts | 47 pts | 2 / 6 |
 | vie 25 dic 19:15 | Los Angeles Rams en Seattle Seahawks | Seattle Seahawks | 63% | — | 64% | — | 4.2 pts | 43 pts | 4 / 4 |
 | sáb 26 dic 15:30 | Cincinnati Bengals en Indianapolis Colts | Cincinnati Bengals | 69% | 78% | 78% | 77% | 5.8 pts | 44 pts | 6 / 4 |
 | sáb 26 dic 19:00 | Washington Commanders en Minnesota Vikings | Minnesota Vikings | 72% | 76% | 76% | 74% | 6.8 pts | 41 pts | 3 / 4 |
@@ -191,24 +190,20 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 
 | Hora (Chicago) | Competición | Partido | Mercado | Pick | Probabilidad | Confianza | Fuente | Kalshi |
 |---|---|---|---|---|---|---|---|---|
-| vie 25 dic 15:30 | NFL | Buffalo Bills en Denver Broncos | Ganador | Buffalo Bills | 65% | Media | Kalshi + casas + modelo | 62¢ |
-| vie 25 dic 15:30 | NFL | Buffalo Bills en Denver Broncos | Hándicap | Denver Broncos +3.5 (gana o pierde por menos de 3.5) | 52% | Baja | casas | 55¢ |
-| vie 25 dic 15:30 | NFL | Buffalo Bills en Denver Broncos | Total de puntos | Más de 53.5 | 50% | Baja | casas | 48¢ |
-| vie 25 dic 15:30 | NFL | Buffalo Bills en Denver Broncos | Puntos (línea segura) | Más de 44.5 | 76% | Alta | casas | 74¢ |
-| vie 25 dic 16:00 | NBA | Philadelphia 76ers en Los Angeles Lakers | Ganador | Los Angeles Lakers | 51% | Baja | Kalshi + casas + modelo | 52¢ |
-| vie 25 dic 16:00 | NBA | Philadelphia 76ers en Los Angeles Lakers | Hándicap | Los Angeles Lakers gana por más de 1.5 | 50% | Baja | casas | 50¢ |
-| vie 25 dic 16:00 | NBA | Philadelphia 76ers en Los Angeles Lakers | Total de puntos | Más de 219.5 | 50% | Baja | casas | 50¢ |
-| vie 25 dic 16:00 | NBA | Philadelphia 76ers en Los Angeles Lakers | Puntos (línea segura) | Menos de 233.5 | 78% | Alta | casas | 78¢ |
+| vie 25 dic 16:00 | NBA | Philadelphia 76ers en Los Angeles Lakers | Ganador | Los Angeles Lakers | 52% | Baja | Kalshi + casas + modelo | 55¢ |
+| vie 25 dic 16:00 | NBA | Philadelphia 76ers en Los Angeles Lakers | Hándicap | Los Angeles Lakers gana por más de 1.5 | 50% | Baja | casas | 52¢ |
+| vie 25 dic 16:00 | NBA | Philadelphia 76ers en Los Angeles Lakers | Total de puntos | Menos de 219.5 | 52% | Baja | casas | 52¢ |
+| vie 25 dic 16:00 | NBA | Philadelphia 76ers en Los Angeles Lakers | Puntos (línea segura) | Menos de 231.5 | 77% | Alta | casas | 76¢ |
 | vie 25 dic 19:00 | NBA | Oklahoma City Thunder en Minnesota Timberwolves | Ganador | Minnesota Timberwolves | 62% | Media | Kalshi + casas + modelo | 62¢ |
 | vie 25 dic 19:00 | NBA | Oklahoma City Thunder en Minnesota Timberwolves | Hándicap | Oklahoma City Thunder +5.5 (gana o pierde por menos de 5.5) | 53% | Baja | casas | 55¢ |
 | vie 25 dic 19:00 | NBA | Oklahoma City Thunder en Minnesota Timberwolves | Total de puntos | Más de 223.5 | 50% | Baja | casas | 50¢ |
 | vie 25 dic 19:00 | NBA | Oklahoma City Thunder en Minnesota Timberwolves | Puntos (línea segura) | Más de 209.5 | 78% | Alta | casas | 80¢ |
 | vie 25 dic 19:15 | NFL | Los Angeles Rams en Seattle Seahawks | Ganador | Seattle Seahawks | 63% | Media | modelo | — |
-| vie 25 dic 21:30 | NBA | Denver Nuggets en Golden State Warriors | Ganador | Denver Nuggets | 64% | Media | Kalshi + casas + modelo | 64¢ |
+| vie 25 dic 21:30 | NBA | Denver Nuggets en Golden State Warriors | Ganador | Denver Nuggets | 64% | Media | Kalshi + casas + modelo | 62¢ |
 | vie 25 dic 21:30 | NBA | Denver Nuggets en Golden State Warriors | Hándicap | Denver Nuggets gana por más de 4.5 | 50% | Baja | casas | 50¢ |
-| vie 25 dic 21:30 | NBA | Denver Nuggets en Golden State Warriors | Total de puntos | Más de 235.5 | 50% | Baja | casas | 52¢ |
+| vie 25 dic 21:30 | NBA | Denver Nuggets en Golden State Warriors | Total de puntos | Más de 235.5 | 50% | Baja | casas | 50¢ |
 | vie 25 dic 21:30 | NBA | Denver Nuggets en Golden State Warriors | Puntos (línea segura) | Más de 221.5 | 78% | Alta | casas | 80¢ |
-| sáb 26 dic 06:30 | Premier League | Aston Villa vs Leeds | Ganador | Aston Villa | 44% | Baja | Kalshi + casas + modelo | 44¢ |
+| sáb 26 dic 06:30 | Premier League | Aston Villa vs Leeds | Ganador | Aston Villa | 45% | Baja | Kalshi + casas + modelo | 44¢ |
 | sáb 26 dic 06:30 | Premier League | Aston Villa vs Leeds | Doble oportunidad | Aston Villa o Leeds (no empate) | 73% | Alta | Kalshi + casas + modelo | — |
 | sáb 26 dic 06:30 | Premier League | Aston Villa vs Leeds | Goles | Más de 2.5 | 53% | Baja | casas + modelo | — |
 | sáb 26 dic 06:30 | Premier League | Aston Villa vs Leeds | Goles (línea segura) | Más de 1.5 | 78% | Alta | modelo | — |
@@ -248,6 +243,11 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | sáb 26 dic 09:00 | Premier League | Ipswich vs Brentford | Goles | Más de 2.5 | 61% | Media | casas + modelo | — |
 | sáb 26 dic 09:00 | Premier League | Ipswich vs Brentford | Goles (línea segura) | Más de 1.5 | 79% | Alta | modelo | — |
 | sáb 26 dic 09:00 | Premier League | Ipswich vs Brentford | Ambos anotan | Sí | 53% | Baja | modelo | — |
+| sáb 26 dic 09:00 | Championship | Lincoln City vs West Bromwich Albion | Ganador | West Bromwich Albion | 51% | Baja | casas + modelo | — |
+| sáb 26 dic 09:00 | Championship | Lincoln City vs West Bromwich Albion | Doble oportunidad | West Bromwich Albion o empate | 78% | Alta | casas + modelo | — |
+| sáb 26 dic 09:00 | Championship | Lincoln City vs West Bromwich Albion | Goles | Menos de 2.5 | 57% | Media | casas + modelo | — |
+| sáb 26 dic 09:00 | Championship | Lincoln City vs West Bromwich Albion | Goles (línea segura) | Más de 1.5 | 76% | Alta | modelo | — |
+| sáb 26 dic 09:00 | Championship | Lincoln City vs West Bromwich Albion | Ambos anotan | Sí | 56% | Media | modelo | — |
 | sáb 26 dic 09:00 | Premiership de Escocia | Dundee vs St Mirren | Ganador | Dundee | 37% | Baja | casas + modelo | — |
 | sáb 26 dic 09:00 | Premiership de Escocia | Dundee vs St Mirren | Doble oportunidad | Dundee o St Mirren (no empate) | 74% | Alta | casas + modelo | — |
 | sáb 26 dic 09:00 | Premiership de Escocia | Dundee vs St Mirren | Goles | Más de 2.5 | 54% | Baja | casas + modelo | — |
@@ -283,16 +283,16 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | sáb 26 dic 09:00 | Championship | Stoke City vs Wrexham | Goles | Menos de 2.5 | 61% | Media | casas + modelo | — |
 | sáb 26 dic 09:00 | Championship | Stoke City vs Wrexham | Goles (línea segura) | Más de 1.5 | 68% | Media | modelo | — |
 | sáb 26 dic 09:00 | Championship | Stoke City vs Wrexham | Ambos anotan | No | 53% | Baja | modelo | — |
-| sáb 26 dic 09:00 | Championship | Wolverhampton Wanderers vs Swansea City | Ganador | Wolverhampton Wanderers | 64% | Media | casas + modelo | — |
-| sáb 26 dic 09:00 | Championship | Wolverhampton Wanderers vs Swansea City | Doble oportunidad | Wolverhampton Wanderers o empate | 84% | Alta | casas + modelo | — |
-| sáb 26 dic 09:00 | Championship | Wolverhampton Wanderers vs Swansea City | Goles | Más de 2.5 | 58% | Media | casas + modelo | — |
-| sáb 26 dic 09:00 | Championship | Wolverhampton Wanderers vs Swansea City | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
-| sáb 26 dic 09:00 | Championship | Wolverhampton Wanderers vs Swansea City | Ambos anotan | Sí | 54% | Baja | modelo | — |
 | sáb 26 dic 09:00 | Premiership de Escocia | Falkirk vs Dundee United | Ganador | Falkirk | 39% | Baja | casas + modelo | — |
 | sáb 26 dic 09:00 | Premiership de Escocia | Falkirk vs Dundee United | Doble oportunidad | Falkirk o Dundee United (no empate) | 75% | Alta | casas + modelo | — |
 | sáb 26 dic 09:00 | Premiership de Escocia | Falkirk vs Dundee United | Goles | Más de 2.5 | 53% | Baja | modelo | — |
 | sáb 26 dic 09:00 | Premiership de Escocia | Falkirk vs Dundee United | Goles (línea segura) | Más de 1.5 | 78% | Alta | modelo | — |
 | sáb 26 dic 09:00 | Premiership de Escocia | Falkirk vs Dundee United | Ambos anotan | Sí | 55% | Media | modelo | — |
+| sáb 26 dic 09:00 | Championship | Preston North End vs Derby County | Ganador | Preston North End | 37% | Baja | casas + modelo | — |
+| sáb 26 dic 09:00 | Championship | Preston North End vs Derby County | Doble oportunidad | Preston North End o Derby County (no empate) | 72% | Alta | casas + modelo | — |
+| sáb 26 dic 09:00 | Championship | Preston North End vs Derby County | Goles | Más de 2.5 | 51% | Baja | casas + modelo | — |
+| sáb 26 dic 09:00 | Championship | Preston North End vs Derby County | Goles (línea segura) | Más de 1.5 | 72% | Alta | modelo | — |
+| sáb 26 dic 09:00 | Championship | Preston North End vs Derby County | Ambos anotan | Sí | 53% | Baja | modelo | — |
 | sáb 26 dic 09:00 | Championship | Portsmouth vs Watford | Ganador | Portsmouth | 53% | Baja | casas + modelo | — |
 | sáb 26 dic 09:00 | Championship | Portsmouth vs Watford | Doble oportunidad | Portsmouth o empate | 79% | Alta | casas + modelo | — |
 | sáb 26 dic 09:00 | Championship | Portsmouth vs Watford | Goles | Menos de 2.5 | 53% | Baja | casas + modelo | — |
@@ -313,16 +313,11 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | sáb 26 dic 09:00 | Championship | Charlton Athletic vs Southampton | Goles | Más de 2.5 | 59% | Media | casas + modelo | — |
 | sáb 26 dic 09:00 | Championship | Charlton Athletic vs Southampton | Goles (línea segura) | Más de 1.5 | 75% | Alta | modelo | — |
 | sáb 26 dic 09:00 | Championship | Charlton Athletic vs Southampton | Ambos anotan | Sí | 53% | Baja | modelo | — |
-| sáb 26 dic 09:00 | Championship | Lincoln City vs West Bromwich Albion | Ganador | West Bromwich Albion | 51% | Baja | casas + modelo | — |
-| sáb 26 dic 09:00 | Championship | Lincoln City vs West Bromwich Albion | Doble oportunidad | West Bromwich Albion o empate | 78% | Alta | casas + modelo | — |
-| sáb 26 dic 09:00 | Championship | Lincoln City vs West Bromwich Albion | Goles | Menos de 2.5 | 57% | Media | casas + modelo | — |
-| sáb 26 dic 09:00 | Championship | Lincoln City vs West Bromwich Albion | Goles (línea segura) | Más de 1.5 | 76% | Alta | modelo | — |
-| sáb 26 dic 09:00 | Championship | Lincoln City vs West Bromwich Albion | Ambos anotan | Sí | 56% | Media | modelo | — |
-| sáb 26 dic 09:00 | Championship | Preston North End vs Derby County | Ganador | Preston North End | 37% | Baja | casas + modelo | — |
-| sáb 26 dic 09:00 | Championship | Preston North End vs Derby County | Doble oportunidad | Preston North End o Derby County (no empate) | 72% | Alta | casas + modelo | — |
-| sáb 26 dic 09:00 | Championship | Preston North End vs Derby County | Goles | Más de 2.5 | 51% | Baja | casas + modelo | — |
-| sáb 26 dic 09:00 | Championship | Preston North End vs Derby County | Goles (línea segura) | Más de 1.5 | 72% | Alta | modelo | — |
-| sáb 26 dic 09:00 | Championship | Preston North End vs Derby County | Ambos anotan | Sí | 53% | Baja | modelo | — |
+| sáb 26 dic 09:00 | Championship | Wolverhampton Wanderers vs Swansea City | Ganador | Wolverhampton Wanderers | 64% | Media | casas + modelo | — |
+| sáb 26 dic 09:00 | Championship | Wolverhampton Wanderers vs Swansea City | Doble oportunidad | Wolverhampton Wanderers o empate | 84% | Alta | casas + modelo | — |
+| sáb 26 dic 09:00 | Championship | Wolverhampton Wanderers vs Swansea City | Goles | Más de 2.5 | 58% | Media | casas + modelo | — |
+| sáb 26 dic 09:00 | Championship | Wolverhampton Wanderers vs Swansea City | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
+| sáb 26 dic 09:00 | Championship | Wolverhampton Wanderers vs Swansea City | Ambos anotan | Sí | 54% | Baja | modelo | — |
 | sáb 26 dic 10:15 | Serie B | US Avellino vs Juve Stabia | Ganador | US Avellino | 52% | Baja | casas + modelo | — |
 | sáb 26 dic 10:15 | Serie B | US Avellino vs Juve Stabia | Doble oportunidad | US Avellino o empate | 77% | Alta | casas + modelo | — |
 | sáb 26 dic 10:15 | Serie B | US Avellino vs Juve Stabia | Goles | Más de 2.5 | 56% | Media | casas + modelo | — |
@@ -355,11 +350,11 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | sáb 26 dic 13:45 | Liga de Bélgica | Standard Liege vs Union St.-Gilloise | Goles (línea segura) | Más de 1.5 | 82% | Alta | modelo | — |
 | sáb 26 dic 13:45 | Liga de Bélgica | Standard Liege vs Union St.-Gilloise | Ambos anotan | Sí | 56% | Media | modelo | — |
 | sáb 26 dic 14:00 | Premier League | Newcastle vs Man City | Ganador | Man City | 57% | Media | Kalshi + casas + modelo | 52¢ |
-| sáb 26 dic 14:00 | Premier League | Newcastle vs Man City | Doble oportunidad | Man City o empate | 79% | Alta | Kalshi + casas + modelo | — |
+| sáb 26 dic 14:00 | Premier League | Newcastle vs Man City | Doble oportunidad | Man City o empate | 78% | Alta | Kalshi + casas + modelo | — |
 | sáb 26 dic 14:00 | Premier League | Newcastle vs Man City | Goles | Más de 2.5 | 60% | Media | modelo | — |
 | sáb 26 dic 14:00 | Premier League | Newcastle vs Man City | Goles (línea segura) | Más de 1.5 | 81% | Alta | modelo | — |
 | sáb 26 dic 14:00 | Premier League | Newcastle vs Man City | Ambos anotan | Sí | 57% | Media | modelo | — |
-| sáb 26 dic 14:30 | NBA | Charlotte Hornets en Atlanta Hawks | Ganador | Atlanta Hawks | 65% | Media | Kalshi + modelo | 66¢ |
+| sáb 26 dic 14:30 | NBA | Charlotte Hornets en Atlanta Hawks | Ganador | Atlanta Hawks | 58% | Media | Kalshi + modelo | 59¢ |
 | sáb 26 dic 15:30 | NFL | Cincinnati Bengals en Indianapolis Colts | Ganador | Cincinnati Bengals | 79% | Alta | Kalshi + casas + modelo | 78¢ |
 | sáb 26 dic 15:30 | NFL | Cincinnati Bengals en Indianapolis Colts | Hándicap | Cincinnati Bengals gana por más de 7.5 | 53% | Baja | casas | 50¢ |
 | sáb 26 dic 15:30 | NFL | Cincinnati Bengals en Indianapolis Colts | Hándicap seguro | Cincinnati Bengals gana por más de 1.5 | 71% | Alta | casas | 76¢ |
