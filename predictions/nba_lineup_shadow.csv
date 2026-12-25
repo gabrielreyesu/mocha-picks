@@ -2691,3 +2691,14 @@ snapshot_utc,event_id,kickoff_utc,home,away,p_base,p_lineup,lineup_gs,abs_gs,out
 2026-12-25T09:33:01.568702+00:00,401909101,2026-12-26T03:30Z,Golden State Warriors,Denver Nuggets,0.41101,0.46836,5.172,-0.163,Draymond Green; De'Anthony Melton,Spencer Jones; DeMar DeRozan; Trevon Brazile,3,1077.0
 2026-12-25T09:33:01.568702+00:00,401910187,2026-12-26T18:00Z,Washington Wizards,Portland Trail Blazers,0.35271,0.34282,-4.0,-3.119,Anthony Davis,Damian Lillard; Ja Morant,5,1947.0
 2026-12-25T09:33:01.568702+00:00,401910188,2026-12-26T20:30Z,Atlanta Hawks,Charlotte Hornets,0.65659,0.6621,-0.084,2.768,Jalen Johnson; Aaron Wiggins,Moussa Diabate,5,2097.0
+2026-12-25T20:54:29.334010+00:00,401909099,2026-12-25T22:00Z,Los Angeles Lakers,Philadelphia 76ers,0.71242,0.63504,-4.845,-2.562,Luka Doncic,Joel Embiid,1,66.0
+2026-12-25T20:54:29.334010+00:00,401909100,2026-12-26T01:00Z,Minnesota Timberwolves,Oklahoma City Thunder,0.59092,0.57783,1.397,-2.359,Terrence Shannon Jr.; Joan Beringer; Jonathan Kuminga; Bones Hyland,Ajay Mitchell; Jaylin Williams,6,246.0
+2026-12-25T20:54:29.334010+00:00,401909101,2026-12-26T03:30Z,Golden State Warriors,Denver Nuggets,0.41101,0.44703,3.687,-1.648,De'Anthony Melton; Draymond Green,Rui Hachimura; DeMar DeRozan; Spencer Jones; Trevon Brazile,3,396.0
+2026-12-25T20:54:29.334010+00:00,401910187,2026-12-26T18:00Z,Washington Wizards,Portland Trail Blazers,0.35266,0.40745,0.779,1.66,,Damian Lillard,5,1266.0
+2026-12-25T20:54:29.334010+00:00,401910188,2026-12-26T20:30Z,Atlanta Hawks,Charlotte Hornets,0.65654,0.64717,-1.221,1.63,Jalen Johnson; Aaron Wiggins,,5,1416.0
+2026-12-25T20:54:29.334010+00:00,401910189,2026-12-26T22:00Z,Utah Jazz,Indiana Pacers,0.3822,0.45459,3.439,1.514,Darryn Peterson; Josh Green,Quenton Jackson; Tyrese Haliburton,1,1506.0
+2026-12-25T20:54:29.334010+00:00,401910190,2026-12-26T23:00Z,Brooklyn Nets,New Orleans Pelicans,0.66992,0.61868,0.23,-4.185,,Karlo Matkovic,2,1566.0
+2026-12-25T20:54:29.334010+00:00,401910191,2026-12-27T00:00Z,Orlando Magic,Toronto Raptors,0.66408,0.67497,0.93,3.511,Goga Bitadze; Franz Wagner,Trayce Jackson-Davis; Jakob Poeltl; Scottie Barnes,5,1626.0
+2026-12-25T20:54:29.334010+00:00,401910192,2026-12-27T01:00Z,Chicago Bulls,Detroit Pistons,0.45285,0.47542,-1.587,1.575,Jalen Smith,Jalen Duren,3,1686.0
+2026-12-25T20:54:29.334010+00:00,401910193,2026-12-27T01:00Z,Dallas Mavericks,Phoenix Suns,0.6158,0.63555,-0.59,4.39,Kyrie Irving; Jett Howard; P.J. Washington,Dillon Brooks; Koa Peat; Collin Gillespie,3,1686.0
+2026-12-25T20:54:29.334010+00:00,401910194,2026-12-27T03:30Z,LA Clippers,Memphis Grizzlies,0.34779,0.34232,0.768,-6.79,,Quinten Post; Ty Jerome,5,1836.0
