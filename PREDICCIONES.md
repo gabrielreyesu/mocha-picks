@@ -1,4 +1,4 @@
-# Mocha Picks — predicciones actualizadas 25 dic 2026 08:40 (hora Chicago)
+# Mocha Picks — predicciones actualizadas 25 dic 2026 10:30 (hora Chicago)
 
 📱 **Versión para el teléfono:** https://gabrielreyesu.github.io/mocha-picks/ (tarjetas, filtros por deporte y día, buscador).
 
@@ -17,11 +17,11 @@
 ## NBA
 | Fecha (hora Chicago) | Partido | Favorito del modelo | Modelo | Kalshi | Polymarket | Casas | Diferencia esperada | Total esperado | Bajas: local / visita |
 |---|---|---|---|---|---|---|---|---|---|
-| vie 25 dic 11:00 | San Antonio Spurs en New York Knicks | San Antonio Spurs | 57% | 66% | 64% | 66% | 2.2 pts | 220 pts | 4 / 3 |
+| vie 25 dic 11:00 | San Antonio Spurs en New York Knicks | San Antonio Spurs | 57% | 64% | 64% | 62% | 2.2 pts | 220 pts | 4 / 3 |
 | vie 25 dic 13:30 | Miami Heat en Boston Celtics | Boston Celtics | 71% | 68% | 68% | 67% | 6.3 pts | 225 pts | 1 / 0 |
-| vie 25 dic 16:00 | Philadelphia 76ers en Los Angeles Lakers | Los Angeles Lakers | 70% | 50% | 48% | 49% | 6.4 pts | 227 pts | 0 / 2 |
-| vie 25 dic 19:00 | Oklahoma City Thunder en Minnesota Timberwolves | Minnesota Timberwolves | 60% | 64% | 64% | 65% | 3.2 pts | 230 pts | 5 / 6 |
-| vie 25 dic 21:30 | Denver Nuggets en Golden State Warriors | Denver Nuggets | 51% | 64% | 64% | 63% | 0.3 pts | 232 pts | 5 / 2 |
+| vie 25 dic 16:00 | Philadelphia 76ers en Los Angeles Lakers | Los Angeles Lakers | 70% | 50% | 52% | 50% | 6.4 pts | 227 pts | 0 / 2 |
+| vie 25 dic 19:00 | Oklahoma City Thunder en Minnesota Timberwolves | Minnesota Timberwolves | 60% | 62% | 62% | 62% | 3.2 pts | 230 pts | 5 / 6 |
+| vie 25 dic 21:30 | Denver Nuggets en Golden State Warriors | Denver Nuggets | 51% | 62% | 64% | 63% | 0.3 pts | 232 pts | 5 / 2 |
 | sáb 26 dic 12:00 | Portland Trail Blazers en Washington Wizards | Portland Trail Blazers | 68% | 60% | 61% | — | 5.4 pts | 223 pts | 4 / 4 |
 | sáb 26 dic 14:30 | Charlotte Hornets en Atlanta Hawks | Atlanta Hawks | 68% | 65% | 66% | — | 5.3 pts | 219 pts | 6 / 2 |
 | sáb 26 dic 16:00 | Indiana Pacers en Utah Jazz | Indiana Pacers | 59% | 60% | 60% | — | 2.8 pts | 233 pts | 2 / 4 |
@@ -74,7 +74,7 @@
 ## NFL
 | Fecha (hora Chicago) | Partido | Favorito del modelo | Modelo | Kalshi | Polymarket | Casas | Diferencia esperada | Total esperado | Bajas: local / visita |
 |---|---|---|---|---|---|---|---|---|---|
-| vie 25 dic 12:00 | Green Bay Packers en Chicago Bears | Chicago Bears | 73% | 62% | 62% | 61% | 7.5 pts | 50 pts | 6 / 6 |
+| vie 25 dic 12:00 | Green Bay Packers en Chicago Bears | Chicago Bears | 73% | 62% | 62% | 62% | 7.5 pts | 50 pts | 6 / 6 |
 | vie 25 dic 15:30 | Buffalo Bills en Denver Broncos | Buffalo Bills | 56% | 62% | 62% | 61% | 1.4 pts | 47 pts | 2 / 6 |
 | vie 25 dic 19:15 | Los Angeles Rams en Seattle Seahawks | Seattle Seahawks | 63% | — | 64% | — | 4.2 pts | 43 pts | 4 / 4 |
 | sáb 26 dic 15:30 | Cincinnati Bengals en Indianapolis Colts | Cincinnati Bengals | 69% | 78% | 78% | 76% | 5.8 pts | 44 pts | 6 / 4 |
@@ -194,35 +194,35 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 
 | Hora (Chicago) | Competición | Partido | Mercado | Pick | Probabilidad | Confianza | Fuente | Kalshi |
 |---|---|---|---|---|---|---|---|---|
-| vie 25 dic 11:00 | NBA | San Antonio Spurs en New York Knicks | Ganador | San Antonio Spurs | 67% | Media | Kalshi + casas + modelo | 66¢ |
-| vie 25 dic 11:00 | NBA | San Antonio Spurs en New York Knicks | Hándicap | San Antonio Spurs gana por más de 5.5 | 50% | Baja | casas | 48¢ |
-| vie 25 dic 11:00 | NBA | San Antonio Spurs en New York Knicks | Total de puntos | Menos de 214.5 | 52% | Baja | casas | 54¢ |
-| vie 25 dic 11:00 | NBA | San Antonio Spurs en New York Knicks | Puntos (línea segura) | Más de 200.5 | 77% | Alta | casas | 80¢ |
+| vie 25 dic 11:00 | NBA | San Antonio Spurs en New York Knicks | Ganador | San Antonio Spurs | 64% | Media | Kalshi + casas + modelo | 64¢ |
+| vie 25 dic 11:00 | NBA | San Antonio Spurs en New York Knicks | Hándicap | San Antonio Spurs gana por más de 4.5 | 50% | Baja | casas | 50¢ |
+| vie 25 dic 11:00 | NBA | San Antonio Spurs en New York Knicks | Total de puntos | Menos de 212.5 | 52% | Baja | casas | 52¢ |
+| vie 25 dic 11:00 | NBA | San Antonio Spurs en New York Knicks | Puntos (línea segura) | Menos de 224.5 | 77% | Alta | casas | 76¢ |
 | vie 25 dic 12:00 | NFL | Green Bay Packers en Chicago Bears | Ganador | Chicago Bears | 62% | Media | Kalshi + casas + modelo | 62¢ |
-| vie 25 dic 12:00 | NFL | Green Bay Packers en Chicago Bears | Hándicap | Chicago Bears gana por más de 3.5 | 50% | Baja | casas | 48¢ |
-| vie 25 dic 12:00 | NFL | Green Bay Packers en Chicago Bears | Total de puntos | Más de 47.5 | 50% | Baja | casas | 52¢ |
-| vie 25 dic 12:00 | NFL | Green Bay Packers en Chicago Bears | Puntos (línea segura) | Más de 37.5 | 78% | Alta | casas | 80¢ |
+| vie 25 dic 12:00 | NFL | Green Bay Packers en Chicago Bears | Hándicap | Chicago Bears gana por más de 3.5 | 50% | Baja | casas | 46¢ |
+| vie 25 dic 12:00 | NFL | Green Bay Packers en Chicago Bears | Total de puntos | Más de 47.5 | 50% | Baja | casas | 50¢ |
+| vie 25 dic 12:00 | NFL | Green Bay Packers en Chicago Bears | Puntos (línea segura) | Más de 37.5 | 78% | Alta | casas | 79¢ |
 | vie 25 dic 13:30 | NBA | Miami Heat en Boston Celtics | Ganador | Boston Celtics | 67% | Media | Kalshi + casas + modelo | 68¢ |
 | vie 25 dic 13:30 | NBA | Miami Heat en Boston Celtics | Hándicap | Boston Celtics gana por más de 6.5 | 50% | Baja | casas | 50¢ |
-| vie 25 dic 13:30 | NBA | Miami Heat en Boston Celtics | Total de puntos | Más de 226.5 | 50% | Baja | casas | 51¢ |
+| vie 25 dic 13:30 | NBA | Miami Heat en Boston Celtics | Total de puntos | Más de 226.5 | 50% | Baja | casas | 50¢ |
 | vie 25 dic 13:30 | NBA | Miami Heat en Boston Celtics | Puntos (línea segura) | Más de 212.5 | 78% | Alta | casas | 80¢ |
 | vie 25 dic 15:30 | NFL | Buffalo Bills en Denver Broncos | Ganador | Buffalo Bills | 65% | Media | Kalshi + casas + modelo | 62¢ |
-| vie 25 dic 15:30 | NFL | Buffalo Bills en Denver Broncos | Hándicap | Denver Broncos +3.5 (gana o pierde por menos de 3.5) | 52% | Baja | casas | 54¢ |
-| vie 25 dic 15:30 | NFL | Buffalo Bills en Denver Broncos | Total de puntos | Menos de 53.5 | 53% | Baja | casas | 54¢ |
+| vie 25 dic 15:30 | NFL | Buffalo Bills en Denver Broncos | Hándicap | Denver Broncos +3.5 (gana o pierde por menos de 3.5) | 52% | Baja | casas | 55¢ |
+| vie 25 dic 15:30 | NFL | Buffalo Bills en Denver Broncos | Total de puntos | Menos de 53.5 | 53% | Baja | casas | 52¢ |
 | vie 25 dic 15:30 | NFL | Buffalo Bills en Denver Broncos | Puntos (línea segura) | Menos de 62.5 | 78% | Alta | casas | 78¢ |
-| vie 25 dic 16:00 | NBA | Philadelphia 76ers en Los Angeles Lakers | Ganador | Philadelphia 76ers | 53% | Baja | Kalshi + casas + modelo | 52¢ |
-| vie 25 dic 16:00 | NBA | Philadelphia 76ers en Los Angeles Lakers | Hándicap | Philadelphia 76ers gana por más de 1.5 | 50% | Baja | casas | 48¢ |
-| vie 25 dic 16:00 | NBA | Philadelphia 76ers en Los Angeles Lakers | Total de puntos | Más de 219.5 | 50% | Baja | casas | 50¢ |
-| vie 25 dic 16:00 | NBA | Philadelphia 76ers en Los Angeles Lakers | Puntos (línea segura) | Menos de 233.5 | 78% | Alta | casas | 76¢ |
-| vie 25 dic 19:00 | NBA | Oklahoma City Thunder en Minnesota Timberwolves | Ganador | Minnesota Timberwolves | 65% | Media | Kalshi + casas + modelo | 64¢ |
-| vie 25 dic 19:00 | NBA | Oklahoma City Thunder en Minnesota Timberwolves | Hándicap | Minnesota Timberwolves gana por más de 5.5 | 50% | Baja | casas | 50¢ |
-| vie 25 dic 19:00 | NBA | Oklahoma City Thunder en Minnesota Timberwolves | Total de puntos | Más de 223.5 | 50% | Baja | casas | 49¢ |
-| vie 25 dic 19:00 | NBA | Oklahoma City Thunder en Minnesota Timberwolves | Puntos (línea segura) | Más de 209.5 | 78% | Alta | casas | 78¢ |
+| vie 25 dic 16:00 | NBA | Philadelphia 76ers en Los Angeles Lakers | Ganador | Philadelphia 76ers | 52% | Baja | Kalshi + casas + modelo | 50¢ |
+| vie 25 dic 16:00 | NBA | Philadelphia 76ers en Los Angeles Lakers | Hándicap | Los Angeles Lakers gana por más de 1.5 | 50% | Baja | casas | 49¢ |
+| vie 25 dic 16:00 | NBA | Philadelphia 76ers en Los Angeles Lakers | Total de puntos | Más de 219.5 | 50% | Baja | casas | 52¢ |
+| vie 25 dic 16:00 | NBA | Philadelphia 76ers en Los Angeles Lakers | Puntos (línea segura) | Menos de 233.5 | 78% | Alta | casas | 78¢ |
+| vie 25 dic 19:00 | NBA | Oklahoma City Thunder en Minnesota Timberwolves | Ganador | Minnesota Timberwolves | 63% | Media | Kalshi + casas + modelo | 62¢ |
+| vie 25 dic 19:00 | NBA | Oklahoma City Thunder en Minnesota Timberwolves | Hándicap | Oklahoma City Thunder +5.5 (gana o pierde por menos de 5.5) | 53% | Baja | casas | 55¢ |
+| vie 25 dic 19:00 | NBA | Oklahoma City Thunder en Minnesota Timberwolves | Total de puntos | Más de 223.5 | 50% | Baja | casas | 50¢ |
+| vie 25 dic 19:00 | NBA | Oklahoma City Thunder en Minnesota Timberwolves | Puntos (línea segura) | Más de 209.5 | 78% | Alta | casas | 80¢ |
 | vie 25 dic 19:15 | NFL | Los Angeles Rams en Seattle Seahawks | Ganador | Seattle Seahawks | 63% | Media | modelo | — |
-| vie 25 dic 21:30 | NBA | Denver Nuggets en Golden State Warriors | Ganador | Denver Nuggets | 65% | Media | Kalshi + casas + modelo | 64¢ |
+| vie 25 dic 21:30 | NBA | Denver Nuggets en Golden State Warriors | Ganador | Denver Nuggets | 64% | Media | Kalshi + casas + modelo | 64¢ |
 | vie 25 dic 21:30 | NBA | Denver Nuggets en Golden State Warriors | Hándicap | Denver Nuggets gana por más de 4.5 | 50% | Baja | casas | 52¢ |
-| vie 25 dic 21:30 | NBA | Denver Nuggets en Golden State Warriors | Total de puntos | Más de 233.5 | 50% | Baja | casas | 50¢ |
-| vie 25 dic 21:30 | NBA | Denver Nuggets en Golden State Warriors | Puntos (línea segura) | Más de 219.5 | 78% | Alta | casas | 79¢ |
+| vie 25 dic 21:30 | NBA | Denver Nuggets en Golden State Warriors | Total de puntos | Menos de 237.5 | 52% | Baja | casas | 52¢ |
+| vie 25 dic 21:30 | NBA | Denver Nuggets en Golden State Warriors | Puntos (línea segura) | Más de 223.5 | 77% | Alta | casas | 76¢ |
 | sáb 26 dic 06:30 | Premier League | Aston Villa vs Leeds | Ganador | Aston Villa | 44% | Baja | Kalshi + casas + modelo | 44¢ |
 | sáb 26 dic 06:30 | Premier League | Aston Villa vs Leeds | Doble oportunidad | Aston Villa o Leeds (no empate) | 73% | Alta | Kalshi + casas + modelo | — |
 | sáb 26 dic 06:30 | Premier League | Aston Villa vs Leeds | Goles | Más de 2.5 | 52% | Baja | casas + modelo | — |
@@ -389,4 +389,5 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | sáb 26 dic 19:00 | NFL | Washington Commanders en Minnesota Vikings | Hándicap | Washington Commanders +7.5 (gana o pierde por menos de 7.5) | 52% | Baja | casas | 54¢ |
 | sáb 26 dic 19:00 | NFL | Washington Commanders en Minnesota Vikings | Total de puntos | Más de 42.5 | 50% | Baja | casas | 52¢ |
 | sáb 26 dic 19:00 | NFL | Washington Commanders en Minnesota Vikings | Puntos (línea segura) | Menos de 52.5 | 78% | Alta | casas | 78¢ |
+| sáb 26 dic 21:30 | NBA | Memphis Grizzlies en LA Clippers | Ganador | Memphis Grizzlies | 69% | Media | Kalshi + modelo | 69¢ |
 
