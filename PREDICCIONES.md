@@ -1,4 +1,4 @@
-# Mocha Picks — predicciones actualizadas 25 dic 2026 03:44 (hora Chicago)
+# Mocha Picks — predicciones actualizadas 25 dic 2026 08:40 (hora Chicago)
 
 📱 **Versión para el teléfono:** https://gabrielreyesu.github.io/mocha-picks/ (tarjetas, filtros por deporte y día, buscador).
 
@@ -132,10 +132,10 @@
 | sáb 2 ene 11:30 | Premier League | Bournemouth vs Aston Villa | 41% / 27% / 32% | 42% / 26% / 32% | 79% / 55% / 33% | 56% | 20% / 16% | Sin datos de bajas |
 | sáb 2 ene 13:45 | Serie A | Monza vs Milan | 13% / 20% / 68% | 20% / 24% / 55% | 72% / 48% / 25% | 51% | 6% / 31% | Sin datos de bajas |
 | sáb 2 ene 14:00 | Ligue 1 | Lorient vs Auxerre | 55% / 25% / 19% | 56% / 25% / 19% | 77% / 52% / 30% | 53% | 29% / 8% | Sin datos de bajas |
-| sáb 2 ene 14:00 | Ligue 1 | Monaco vs Nice | 56% / 26% / 19% | 50% / 25% / 24% | 76% / 51% / 29% | 53% | 28% / 8% | Sin datos de bajas |
 | sáb 2 ene 14:00 | Ligue 1 | Toulouse vs Angers | 58% / 26% / 17% | 64% / 21% / 15% | 74% / 48% / 27% | 51% | 26% / 8% | Sin datos de bajas |
-| sáb 2 ene 14:00 | Ligue 1 | Troyes vs Rennes | 21% / 24% / 55% | 26% / 24% / 48% | 80% / 60% / 37% | 58% | 11% / 25% | Sin datos de bajas |
+| sáb 2 ene 14:00 | Ligue 1 | Monaco vs Nice | 56% / 26% / 19% | 50% / 25% / 24% | 76% / 51% / 29% | 53% | 28% / 8% | Sin datos de bajas |
 | sáb 2 ene 14:00 | La Liga | Espanol vs Barcelona | 10% / 17% / 73% | 8% / 12% / 76% | 75% / 52% / 29% | 50% | 3% / 41% | Sin datos de bajas |
+| sáb 2 ene 14:00 | Ligue 1 | Troyes vs Rennes | 21% / 24% / 55% | 26% / 24% / 48% | 80% / 60% / 37% | 58% | 11% / 25% | Sin datos de bajas |
 | dom 3 ene 05:30 | Serie A | Inter vs Sassuolo | 81% / 13% / 6% | 80% / 12% / 8% | 85% / 65% / 42% | 53% | 52% / 3% | Sin datos de bajas |
 | dom 3 ene 07:00 | La Liga | Villarreal vs Sevilla | 58% / 24% / 18% | 50% / 25% / 26% | 81% / 59% / 36% | 57% | 34% / 6% | Sin datos de bajas |
 | dom 3 ene 08:00 | Ligue 1 | Le Mans vs Lyon | 32% / 27% / 40% | 23% / 26% / 50% | 75% / 50% / 28% | 54% | 14% / 19% | Sin datos de bajas |
@@ -149,16 +149,16 @@
 | dom 3 ene 11:00 | Serie A | Parma vs Napoli | 21% / 24% / 55% | 11% / 18% / 71% | 70% / 46% / 23% | 49% | 6% / 27% | Sin datos de bajas |
 | dom 3 ene 11:30 | La Liga | Malaga vs Elche | 28% / 27% / 45% | 37% / 28% / 36% | 73% / 48% / 25% | 52% | 8% / 25% | Sin datos de bajas |
 | dom 3 ene 11:30 | La Liga | Santander vs Ath Bilbao | 43% / 28% / 29% | 22% / 22% / 56% | 81% / 60% / 37% | 60% | 19% / 14% | Sin datos de bajas |
-| dom 3 ene 13:45 | Serie A | Bologna vs Juventus | 33% / 27% / 39% | 26% / 29% / 45% | 72% / 47% / 24% | 51% | 7% / 27% | Sin datos de bajas |
 | dom 3 ene 13:45 | Ligue 1 | Lens vs Paris SG | 24% / 25% / 51% | 20% / 20% / 60% | 77% / 53% / 31% | 56% | 15% / 19% | Sin datos de bajas |
+| dom 3 ene 13:45 | Serie A | Bologna vs Juventus | 33% / 27% / 39% | 26% / 29% / 45% | 72% / 47% / 24% | 51% | 7% / 27% | Sin datos de bajas |
 | dom 3 ene 14:00 | La Liga | Celta vs La Coruna | 54% / 25% / 20% | 53% / 28% / 20% | 77% / 52% / 29% | 53% | 32% / 6% | Sin datos de bajas |
 | lun 4 ene 14:00 | La Liga | Betis vs Alaves | 61% / 24% / 15% | 57% / 24% / 20% | 79% / 55% / 32% | 55% | 29% / 7% | Sin datos de bajas |
 | mar 5 ene 11:30 | Serie A | Genoa vs Monza | 52% / 25% / 23% | 41% / 29% / 30% | 81% / 58% / 35% | 56% | 33% / 7% | Sin datos de bajas |
 | mar 5 ene 11:30 | Serie A | Venezia vs Roma | 12% / 19% / 68% | 18% / 22% / 62% | 74% / 49% / 26% | 52% | 6% / 31% | Sin datos de bajas |
-| mar 5 ene 13:30 | Premier League | Everton vs Aston Villa | 29% / 26% / 45% | 38% / 26% / 36% | 81% / 59% / 36% | 57% | 15% / 22% | Sin datos de bajas |
-| mar 5 ene 13:30 | Premier League | Arsenal vs Brentford | 64% / 22% / 13% | 64% / 22% / 16% | 79% / 54% / 32% | 53% | 33% / 8% | Sin datos de bajas |
 | mar 5 ene 13:30 | Premier League | Brighton vs Bournemouth | 51% / 25% / 24% | 50% / 24% / 26% | 79% / 55% / 32% | 53% | 34% / 7% | Sin datos de bajas |
+| mar 5 ene 13:30 | Premier League | Arsenal vs Brentford | 64% / 22% / 13% | 64% / 22% / 16% | 79% / 54% / 32% | 53% | 33% / 8% | Sin datos de bajas |
 | mar 5 ene 13:30 | Premier League | Nott'm Forest vs Hull | 45% / 28% / 26% | 62% / 22% / 15% | 72% / 46% / 24% | 46% | 29% / 7% | Sin datos de bajas |
+| mar 5 ene 13:30 | Premier League | Everton vs Aston Villa | 29% / 26% / 45% | 38% / 26% / 36% | 81% / 59% / 36% | 57% | 15% / 22% | Sin datos de bajas |
 | mar 5 ene 13:45 | Serie A | Milan vs Fiorentina | 68% / 22% / 11% | 54% / 24% / 22% | 80% / 58% / 34% | 57% | 28% / 8% | Sin datos de bajas |
 | mar 5 ene 14:15 | Premier League | Sunderland vs Liverpool | 24% / 25% / 51% | 22% / 24% / 54% | 74% / 49% / 27% | 51% | 11% / 25% | Sin datos de bajas |
 | mié 6 ene 05:30 | Serie A | Juventus vs Torino | 62% / 23% / 15% | 65% / 20% / 13% | 79% / 55% / 31% | 53% | 37% / 5% | Sin datos de bajas |
@@ -173,6 +173,8 @@
 | jue 7 ene 11:30 | Serie A | Sassuolo vs Udinese | 40% / 28% / 32% | 42% / 27% / 30% | 80% / 59% / 35% | 59% | 15% / 19% | Sin datos de bajas |
 | jue 7 ene 13:45 | Serie A | Napoli vs Cagliari | 61% / 24% / 15% | 69% / 18% / 12% | 76% / 51% / 28% | 52% | 31% / 6% | Sin datos de bajas |
 | jue 7 ene 14:00 | Premier League | Man United vs Newcastle | 38% / 27% / 36% | 51% / 24% / 26% | 81% / 59% / 36% | 57% | 22% / 16% | Sin datos de bajas |
+| vie 8 ene 13:30 | Bundesliga | Dortmund vs Mainz | 66% / 22% / 13% | 58% / 21% / 20% | 85% / 64% / 43% | 61% | 33% / 10% | Sin datos de bajas |
+| vie 8 ene 14:00 | La Liga | Elche vs Getafe | 42% / 31% / 27% | 38% / 29% / 30% | 69% / 43% / 21% | 48% | 22% / 7% | Sin datos de bajas |
 
 ## Fútbol: copas europeas (Champions, Europa League, Conference)
 _No hay partidos próximos registrados._
@@ -232,12 +234,12 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | sáb 26 dic 06:30 | Championship | Sheffield United vs Middlesbrough | Goles (línea segura) | Más de 1.5 | 74% | Alta | modelo | — |
 | sáb 26 dic 06:30 | Championship | Sheffield United vs Middlesbrough | Ambos anotan | Sí | 57% | Media | modelo | — |
 | sáb 26 dic 06:30 | Championship | Bolton Wanderers vs Burnley | Ganador | Bolton Wanderers | 45% | Baja | casas + modelo | — |
-| sáb 26 dic 06:30 | Championship | Bolton Wanderers vs Burnley | Doble oportunidad | Bolton Wanderers o Burnley (no empate) | 75% | Alta | casas + modelo | — |
+| sáb 26 dic 06:30 | Championship | Bolton Wanderers vs Burnley | Doble oportunidad | Bolton Wanderers o Burnley (no empate) | 76% | Alta | casas + modelo | — |
 | sáb 26 dic 06:30 | Championship | Bolton Wanderers vs Burnley | Goles | Más de 2.5 | 59% | Media | casas + modelo | — |
 | sáb 26 dic 06:30 | Championship | Bolton Wanderers vs Burnley | Goles (línea segura) | Más de 1.5 | 81% | Alta | modelo | — |
 | sáb 26 dic 06:30 | Championship | Bolton Wanderers vs Burnley | Ambos anotan | Sí | 56% | Media | modelo | — |
-| sáb 26 dic 06:30 | Liga de Bélgica | Club Brugge vs Royal Charleroi SC | Ganador | Club Brugge | 73% | Alta | casas + modelo | — |
-| sáb 26 dic 06:30 | Liga de Bélgica | Club Brugge vs Royal Charleroi SC | Doble oportunidad | Club Brugge o empate | 88% | Alta | casas + modelo | — |
+| sáb 26 dic 06:30 | Liga de Bélgica | Club Brugge vs Royal Charleroi SC | Ganador | Club Brugge | 75% | Alta | casas + modelo | — |
+| sáb 26 dic 06:30 | Liga de Bélgica | Club Brugge vs Royal Charleroi SC | Doble oportunidad | Club Brugge o empate | 89% | Alta | casas + modelo | — |
 | sáb 26 dic 06:30 | Liga de Bélgica | Club Brugge vs Royal Charleroi SC | Goles | Más de 2.5 | 69% | Media | modelo | — |
 | sáb 26 dic 06:30 | Liga de Bélgica | Club Brugge vs Royal Charleroi SC | Goles (línea segura) | Más de 1.5 | 88% | Alta | modelo | — |
 | sáb 26 dic 06:30 | Liga de Bélgica | Club Brugge vs Royal Charleroi SC | Ambos anotan | Sí | 60% | Media | modelo | — |
@@ -246,17 +248,17 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | sáb 26 dic 09:00 | Premier League | Everton vs Sunderland | Goles | Menos de 2.5 | 57% | Media | casas + modelo | — |
 | sáb 26 dic 09:00 | Premier League | Everton vs Sunderland | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |
 | sáb 26 dic 09:00 | Premier League | Everton vs Sunderland | Ambos anotan | Sí | 55% | Media | modelo | — |
-| sáb 26 dic 09:00 | Premier League | Fulham vs Brighton | Ganador | Brighton | 54% | Baja | Kalshi + casas + modelo | 52¢ |
+| sáb 26 dic 09:00 | Premier League | Fulham vs Brighton | Ganador | Brighton | 55% | Baja | Kalshi + casas + modelo | 52¢ |
 | sáb 26 dic 09:00 | Premier League | Fulham vs Brighton | Doble oportunidad | Brighton o empate | 79% | Alta | Kalshi + casas + modelo | — |
 | sáb 26 dic 09:00 | Premier League | Fulham vs Brighton | Goles | Más de 2.5 | 53% | Baja | casas + modelo | — |
 | sáb 26 dic 09:00 | Premier League | Fulham vs Brighton | Goles (línea segura) | Más de 1.5 | 76% | Alta | modelo | — |
 | sáb 26 dic 09:00 | Premier League | Fulham vs Brighton | Ambos anotan | Sí | 53% | Baja | modelo | — |
 | sáb 26 dic 09:00 | Premier League | Tottenham vs Bournemouth | Ganador | Tottenham | 41% | Baja | Kalshi + casas + modelo | 42¢ |
-| sáb 26 dic 09:00 | Premier League | Tottenham vs Bournemouth | Doble oportunidad | Tottenham o Bournemouth (no empate) | 74% | Alta | Kalshi + casas + modelo | — |
+| sáb 26 dic 09:00 | Premier League | Tottenham vs Bournemouth | Doble oportunidad | Tottenham o Bournemouth (no empate) | 73% | Alta | Kalshi + casas + modelo | — |
 | sáb 26 dic 09:00 | Premier League | Tottenham vs Bournemouth | Goles | Más de 2.5 | 54% | Baja | casas + modelo | — |
 | sáb 26 dic 09:00 | Premier League | Tottenham vs Bournemouth | Goles (línea segura) | Más de 1.5 | 79% | Alta | modelo | — |
 | sáb 26 dic 09:00 | Premier League | Tottenham vs Bournemouth | Ambos anotan | Sí | 56% | Media | modelo | — |
-| sáb 26 dic 09:00 | Premier League | Ipswich vs Brentford | Ganador | Brentford | 64% | Media | Kalshi + casas + modelo | 57¢ |
+| sáb 26 dic 09:00 | Premier League | Ipswich vs Brentford | Ganador | Brentford | 64% | Media | Kalshi + casas + modelo | 58¢ |
 | sáb 26 dic 09:00 | Premier League | Ipswich vs Brentford | Doble oportunidad | Brentford o empate | 84% | Alta | Kalshi + casas + modelo | — |
 | sáb 26 dic 09:00 | Premier League | Ipswich vs Brentford | Goles | Más de 2.5 | 61% | Media | casas + modelo | — |
 | sáb 26 dic 09:00 | Premier League | Ipswich vs Brentford | Goles (línea segura) | Más de 1.5 | 79% | Alta | modelo | — |
@@ -268,10 +270,10 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | sáb 26 dic 09:00 | Premiership de Escocia | Dundee vs St Mirren | Ambos anotan | Sí | 60% | Media | modelo | — |
 | sáb 26 dic 09:00 | Championship | West Ham United vs Norwich City | Ganador | West Ham United | 55% | Media | casas + modelo | — |
 | sáb 26 dic 09:00 | Championship | West Ham United vs Norwich City | Doble oportunidad | West Ham United o empate | 78% | Alta | casas + modelo | — |
-| sáb 26 dic 09:00 | Championship | West Ham United vs Norwich City | Goles | Más de 2.5 | 62% | Media | casas + modelo | — |
+| sáb 26 dic 09:00 | Championship | West Ham United vs Norwich City | Goles | Más de 2.5 | 61% | Media | casas + modelo | — |
 | sáb 26 dic 09:00 | Championship | West Ham United vs Norwich City | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
 | sáb 26 dic 09:00 | Championship | West Ham United vs Norwich City | Ambos anotan | Sí | 57% | Media | modelo | — |
-| sáb 26 dic 09:00 | Liga de Bélgica | KV Kortrijk vs Cercle Brugge KSV | Ganador | Cercle Brugge KSV | 39% | Baja | casas + modelo | — |
+| sáb 26 dic 09:00 | Liga de Bélgica | KV Kortrijk vs Cercle Brugge KSV | Ganador | Cercle Brugge KSV | 40% | Baja | casas + modelo | — |
 | sáb 26 dic 09:00 | Liga de Bélgica | KV Kortrijk vs Cercle Brugge KSV | Doble oportunidad | KV Kortrijk o Cercle Brugge KSV (no empate) | 74% | Alta | casas + modelo | — |
 | sáb 26 dic 09:00 | Liga de Bélgica | KV Kortrijk vs Cercle Brugge KSV | Goles | Más de 2.5 | 59% | Media | casas + modelo | — |
 | sáb 26 dic 09:00 | Liga de Bélgica | KV Kortrijk vs Cercle Brugge KSV | Goles (línea segura) | Más de 1.5 | 75% | Alta | modelo | — |
@@ -281,13 +283,13 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | sáb 26 dic 09:00 | Premiership de Escocia | Celtic vs Motherwell | Goles | Más de 2.5 | 66% | Media | modelo | — |
 | sáb 26 dic 09:00 | Premiership de Escocia | Celtic vs Motherwell | Goles (línea segura) | Más de 1.5 | 83% | Alta | modelo | — |
 | sáb 26 dic 09:00 | Premiership de Escocia | Celtic vs Motherwell | Ambos anotan | Sí | 51% | Baja | modelo | — |
-| sáb 26 dic 09:00 | Premiership de Escocia | Falkirk vs Dundee United | Ganador | Falkirk | 39% | Baja | casas + modelo | — |
-| sáb 26 dic 09:00 | Premiership de Escocia | Falkirk vs Dundee United | Doble oportunidad | Falkirk o Dundee United (no empate) | 75% | Alta | casas + modelo | — |
-| sáb 26 dic 09:00 | Premiership de Escocia | Falkirk vs Dundee United | Goles | Más de 2.5 | 53% | Baja | modelo | — |
-| sáb 26 dic 09:00 | Premiership de Escocia | Falkirk vs Dundee United | Goles (línea segura) | Más de 1.5 | 78% | Alta | modelo | — |
-| sáb 26 dic 09:00 | Premiership de Escocia | Falkirk vs Dundee United | Ambos anotan | Sí | 55% | Media | modelo | — |
+| sáb 26 dic 09:00 | Premiership de Escocia | St Johnstone vs Aberdeen | Ganador | St Johnstone | 43% | Baja | casas + modelo | — |
+| sáb 26 dic 09:00 | Premiership de Escocia | St Johnstone vs Aberdeen | Doble oportunidad | St Johnstone o Aberdeen (no empate) | 74% | Alta | casas + modelo | — |
+| sáb 26 dic 09:00 | Premiership de Escocia | St Johnstone vs Aberdeen | Goles | Más de 2.5 | 55% | Baja | casas + modelo | — |
+| sáb 26 dic 09:00 | Premiership de Escocia | St Johnstone vs Aberdeen | Goles (línea segura) | Más de 1.5 | 83% | Alta | modelo | — |
+| sáb 26 dic 09:00 | Premiership de Escocia | St Johnstone vs Aberdeen | Ambos anotan | Sí | 59% | Media | modelo | — |
 | sáb 26 dic 09:00 | Championship | Queens Park Rangers vs Bristol City | Ganador | Queens Park Rangers | 61% | Media | casas + modelo | — |
-| sáb 26 dic 09:00 | Championship | Queens Park Rangers vs Bristol City | Doble oportunidad | Queens Park Rangers o empate | 82% | Alta | casas + modelo | — |
+| sáb 26 dic 09:00 | Championship | Queens Park Rangers vs Bristol City | Doble oportunidad | Queens Park Rangers o empate | 83% | Alta | casas + modelo | — |
 | sáb 26 dic 09:00 | Championship | Queens Park Rangers vs Bristol City | Goles | Más de 2.5 | 57% | Media | casas + modelo | — |
 | sáb 26 dic 09:00 | Championship | Queens Park Rangers vs Bristol City | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
 | sáb 26 dic 09:00 | Championship | Queens Park Rangers vs Bristol City | Ambos anotan | Sí | 51% | Baja | modelo | — |
@@ -298,47 +300,47 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | sáb 26 dic 09:00 | Championship | Stoke City vs Wrexham | Ambos anotan | No | 53% | Baja | modelo | — |
 | sáb 26 dic 09:00 | Championship | Wolverhampton Wanderers vs Swansea City | Ganador | Wolverhampton Wanderers | 64% | Media | casas + modelo | — |
 | sáb 26 dic 09:00 | Championship | Wolverhampton Wanderers vs Swansea City | Doble oportunidad | Wolverhampton Wanderers o empate | 84% | Alta | casas + modelo | — |
-| sáb 26 dic 09:00 | Championship | Wolverhampton Wanderers vs Swansea City | Goles | Más de 2.5 | 57% | Media | casas + modelo | — |
+| sáb 26 dic 09:00 | Championship | Wolverhampton Wanderers vs Swansea City | Goles | Más de 2.5 | 58% | Media | casas + modelo | — |
 | sáb 26 dic 09:00 | Championship | Wolverhampton Wanderers vs Swansea City | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
 | sáb 26 dic 09:00 | Championship | Wolverhampton Wanderers vs Swansea City | Ambos anotan | Sí | 54% | Baja | modelo | — |
-| sáb 26 dic 09:00 | Premiership de Escocia | St Johnstone vs Aberdeen | Ganador | St Johnstone | 43% | Baja | casas + modelo | — |
-| sáb 26 dic 09:00 | Premiership de Escocia | St Johnstone vs Aberdeen | Doble oportunidad | St Johnstone o Aberdeen (no empate) | 74% | Alta | casas + modelo | — |
-| sáb 26 dic 09:00 | Premiership de Escocia | St Johnstone vs Aberdeen | Goles | Más de 2.5 | 55% | Baja | casas + modelo | — |
-| sáb 26 dic 09:00 | Premiership de Escocia | St Johnstone vs Aberdeen | Goles (línea segura) | Más de 1.5 | 83% | Alta | modelo | — |
-| sáb 26 dic 09:00 | Premiership de Escocia | St Johnstone vs Aberdeen | Ambos anotan | Sí | 59% | Media | modelo | — |
-| sáb 26 dic 09:00 | Championship | Portsmouth vs Watford | Ganador | Portsmouth | 52% | Baja | casas + modelo | — |
-| sáb 26 dic 09:00 | Championship | Portsmouth vs Watford | Doble oportunidad | Portsmouth o empate | 78% | Alta | casas + modelo | — |
-| sáb 26 dic 09:00 | Championship | Portsmouth vs Watford | Goles | Menos de 2.5 | 53% | Baja | casas + modelo | — |
-| sáb 26 dic 09:00 | Championship | Portsmouth vs Watford | Goles (línea segura) | Más de 1.5 | 72% | Alta | modelo | — |
-| sáb 26 dic 09:00 | Championship | Portsmouth vs Watford | Ambos anotan | No | 53% | Baja | modelo | — |
-| sáb 26 dic 09:00 | Championship | Blackburn Rovers vs Birmingham City | Ganador | Birmingham City | 49% | Baja | casas + modelo | — |
-| sáb 26 dic 09:00 | Championship | Blackburn Rovers vs Birmingham City | Doble oportunidad | Blackburn Rovers o Birmingham City (no empate) | 75% | Alta | casas + modelo | — |
-| sáb 26 dic 09:00 | Championship | Blackburn Rovers vs Birmingham City | Goles | Más de 2.5 | 54% | Baja | casas + modelo | — |
-| sáb 26 dic 09:00 | Championship | Blackburn Rovers vs Birmingham City | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
-| sáb 26 dic 09:00 | Championship | Blackburn Rovers vs Birmingham City | Ambos anotan | Sí | 56% | Media | modelo | — |
-| sáb 26 dic 09:00 | Championship | Cardiff City vs Millwall | Ganador | Cardiff City | 48% | Baja | casas + modelo | — |
+| sáb 26 dic 09:00 | Premiership de Escocia | Falkirk vs Dundee United | Ganador | Falkirk | 39% | Baja | casas + modelo | — |
+| sáb 26 dic 09:00 | Premiership de Escocia | Falkirk vs Dundee United | Doble oportunidad | Falkirk o Dundee United (no empate) | 75% | Alta | casas + modelo | — |
+| sáb 26 dic 09:00 | Premiership de Escocia | Falkirk vs Dundee United | Goles | Más de 2.5 | 53% | Baja | modelo | — |
+| sáb 26 dic 09:00 | Premiership de Escocia | Falkirk vs Dundee United | Goles (línea segura) | Más de 1.5 | 78% | Alta | modelo | — |
+| sáb 26 dic 09:00 | Premiership de Escocia | Falkirk vs Dundee United | Ambos anotan | Sí | 55% | Media | modelo | — |
+| sáb 26 dic 09:00 | Championship | Cardiff City vs Millwall | Ganador | Cardiff City | 47% | Baja | casas + modelo | — |
 | sáb 26 dic 09:00 | Championship | Cardiff City vs Millwall | Doble oportunidad | Cardiff City o Millwall (no empate) | 77% | Alta | casas + modelo | — |
 | sáb 26 dic 09:00 | Championship | Cardiff City vs Millwall | Goles | Más de 2.5 | 59% | Media | modelo | — |
 | sáb 26 dic 09:00 | Championship | Cardiff City vs Millwall | Goles (línea segura) | Más de 1.5 | 82% | Alta | modelo | — |
 | sáb 26 dic 09:00 | Championship | Cardiff City vs Millwall | Ambos anotan | Sí | 61% | Media | modelo | — |
-| sáb 26 dic 09:00 | Championship | Charlton Athletic vs Southampton | Ganador | Southampton | 55% | Media | casas + modelo | — |
-| sáb 26 dic 09:00 | Championship | Charlton Athletic vs Southampton | Doble oportunidad | Southampton o empate | 78% | Alta | casas + modelo | — |
-| sáb 26 dic 09:00 | Championship | Charlton Athletic vs Southampton | Goles | Más de 2.5 | 59% | Media | casas + modelo | — |
-| sáb 26 dic 09:00 | Championship | Charlton Athletic vs Southampton | Goles (línea segura) | Más de 1.5 | 75% | Alta | modelo | — |
-| sáb 26 dic 09:00 | Championship | Charlton Athletic vs Southampton | Ambos anotan | Sí | 53% | Baja | modelo | — |
+| sáb 26 dic 09:00 | Championship | Portsmouth vs Watford | Ganador | Portsmouth | 53% | Baja | casas + modelo | — |
+| sáb 26 dic 09:00 | Championship | Portsmouth vs Watford | Doble oportunidad | Portsmouth o empate | 79% | Alta | casas + modelo | — |
+| sáb 26 dic 09:00 | Championship | Portsmouth vs Watford | Goles | Menos de 2.5 | 53% | Baja | casas + modelo | — |
+| sáb 26 dic 09:00 | Championship | Portsmouth vs Watford | Goles (línea segura) | Más de 1.5 | 72% | Alta | modelo | — |
+| sáb 26 dic 09:00 | Championship | Portsmouth vs Watford | Ambos anotan | No | 53% | Baja | modelo | — |
+| sáb 26 dic 09:00 | Championship | Preston North End vs Derby County | Ganador | Preston North End | 37% | Baja | casas + modelo | — |
+| sáb 26 dic 09:00 | Championship | Preston North End vs Derby County | Doble oportunidad | Preston North End o Derby County (no empate) | 72% | Alta | casas + modelo | — |
+| sáb 26 dic 09:00 | Championship | Preston North End vs Derby County | Goles | Más de 2.5 | 51% | Baja | casas + modelo | — |
+| sáb 26 dic 09:00 | Championship | Preston North End vs Derby County | Goles (línea segura) | Más de 1.5 | 72% | Alta | modelo | — |
+| sáb 26 dic 09:00 | Championship | Preston North End vs Derby County | Ambos anotan | Sí | 53% | Baja | modelo | — |
 | sáb 26 dic 09:00 | Championship | Lincoln City vs West Bromwich Albion | Ganador | West Bromwich Albion | 51% | Baja | casas + modelo | — |
 | sáb 26 dic 09:00 | Championship | Lincoln City vs West Bromwich Albion | Doble oportunidad | West Bromwich Albion o empate | 78% | Alta | casas + modelo | — |
 | sáb 26 dic 09:00 | Championship | Lincoln City vs West Bromwich Albion | Goles | Menos de 2.5 | 57% | Media | casas + modelo | — |
 | sáb 26 dic 09:00 | Championship | Lincoln City vs West Bromwich Albion | Goles (línea segura) | Más de 1.5 | 76% | Alta | modelo | — |
 | sáb 26 dic 09:00 | Championship | Lincoln City vs West Bromwich Albion | Ambos anotan | Sí | 56% | Media | modelo | — |
-| sáb 26 dic 09:00 | Championship | Preston North End vs Derby County | Ganador | Preston North End | 38% | Baja | casas + modelo | — |
-| sáb 26 dic 09:00 | Championship | Preston North End vs Derby County | Doble oportunidad | Preston North End o Derby County (no empate) | 72% | Alta | casas + modelo | — |
-| sáb 26 dic 09:00 | Championship | Preston North End vs Derby County | Goles | Menos de 2.5 | 52% | Baja | casas + modelo | — |
-| sáb 26 dic 09:00 | Championship | Preston North End vs Derby County | Goles (línea segura) | Más de 1.5 | 72% | Alta | modelo | — |
-| sáb 26 dic 09:00 | Championship | Preston North End vs Derby County | Ambos anotan | Sí | 53% | Baja | modelo | — |
+| sáb 26 dic 09:00 | Championship | Charlton Athletic vs Southampton | Ganador | Southampton | 55% | Media | casas + modelo | — |
+| sáb 26 dic 09:00 | Championship | Charlton Athletic vs Southampton | Doble oportunidad | Southampton o empate | 78% | Alta | casas + modelo | — |
+| sáb 26 dic 09:00 | Championship | Charlton Athletic vs Southampton | Goles | Más de 2.5 | 59% | Media | casas + modelo | — |
+| sáb 26 dic 09:00 | Championship | Charlton Athletic vs Southampton | Goles (línea segura) | Más de 1.5 | 75% | Alta | modelo | — |
+| sáb 26 dic 09:00 | Championship | Charlton Athletic vs Southampton | Ambos anotan | Sí | 53% | Baja | modelo | — |
+| sáb 26 dic 09:00 | Championship | Blackburn Rovers vs Birmingham City | Ganador | Birmingham City | 49% | Baja | casas + modelo | — |
+| sáb 26 dic 09:00 | Championship | Blackburn Rovers vs Birmingham City | Doble oportunidad | Blackburn Rovers o Birmingham City (no empate) | 75% | Alta | casas + modelo | — |
+| sáb 26 dic 09:00 | Championship | Blackburn Rovers vs Birmingham City | Goles | Más de 2.5 | 53% | Baja | casas + modelo | — |
+| sáb 26 dic 09:00 | Championship | Blackburn Rovers vs Birmingham City | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
+| sáb 26 dic 09:00 | Championship | Blackburn Rovers vs Birmingham City | Ambos anotan | Sí | 56% | Media | modelo | — |
 | sáb 26 dic 10:15 | Serie B | US Avellino vs Juve Stabia | Ganador | US Avellino | 52% | Baja | casas + modelo | — |
 | sáb 26 dic 10:15 | Serie B | US Avellino vs Juve Stabia | Doble oportunidad | US Avellino o empate | 77% | Alta | casas + modelo | — |
-| sáb 26 dic 10:15 | Serie B | US Avellino vs Juve Stabia | Goles | Más de 2.5 | 54% | Baja | casas + modelo | — |
+| sáb 26 dic 10:15 | Serie B | US Avellino vs Juve Stabia | Goles | Más de 2.5 | 56% | Media | casas + modelo | — |
 | sáb 26 dic 10:15 | Serie B | US Avellino vs Juve Stabia | Goles (línea segura) | Más de 1.5 | 75% | Alta | modelo | — |
 | sáb 26 dic 10:15 | Serie B | US Avellino vs Juve Stabia | Ambos anotan | Sí | 53% | Baja | modelo | — |
 | sáb 26 dic 11:15 | Liga de Bélgica | OH Leuven vs KVC Westerlo | Ganador | OH Leuven | 49% | Baja | casas + modelo | — |
@@ -346,7 +348,7 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | sáb 26 dic 11:15 | Liga de Bélgica | OH Leuven vs KVC Westerlo | Goles | Más de 2.5 | 57% | Media | modelo | — |
 | sáb 26 dic 11:15 | Liga de Bélgica | OH Leuven vs KVC Westerlo | Goles (línea segura) | Más de 1.5 | 79% | Alta | modelo | — |
 | sáb 26 dic 11:15 | Liga de Bélgica | OH Leuven vs KVC Westerlo | Ambos anotan | Sí | 60% | Media | modelo | — |
-| sáb 26 dic 11:30 | Premier League | Hull vs Liverpool | Ganador | Liverpool | 64% | Media | Kalshi + modelo | 62¢ |
+| sáb 26 dic 11:30 | Premier League | Hull vs Liverpool | Ganador | Liverpool | 65% | Media | Kalshi + modelo | 64¢ |
 | sáb 26 dic 11:30 | Premier League | Hull vs Liverpool | Doble oportunidad | Liverpool o empate | 85% | Alta | Kalshi + modelo | — |
 | sáb 26 dic 11:30 | Premier League | Hull vs Liverpool | Goles | Más de 2.5 | 59% | Media | modelo | — |
 | sáb 26 dic 11:30 | Premier League | Hull vs Liverpool | Goles (línea segura) | Más de 1.5 | 81% | Alta | modelo | — |
@@ -357,16 +359,16 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | sáb 26 dic 11:45 | Premiership de Escocia | Kilmarnock vs Rangers | Goles (línea segura) | Más de 1.5 | 84% | Alta | modelo | — |
 | sáb 26 dic 11:45 | Premiership de Escocia | Kilmarnock vs Rangers | Ambos anotan | Sí | 57% | Media | modelo | — |
 | sáb 26 dic 12:00 | NBA | Portland Trail Blazers en Washington Wizards | Ganador | Portland Trail Blazers | 61% | Media | Kalshi + modelo | 61¢ |
-| sáb 26 dic 13:45 | Liga de Bélgica | RAAL La Louvière vs Waasland-Beveren | Ganador | Waasland-Beveren | 39% | Baja | casas + modelo | — |
-| sáb 26 dic 13:45 | Liga de Bélgica | RAAL La Louvière vs Waasland-Beveren | Doble oportunidad | RAAL La Louvière o Waasland-Beveren (no empate) | 73% | Alta | casas + modelo | — |
-| sáb 26 dic 13:45 | Liga de Bélgica | RAAL La Louvière vs Waasland-Beveren | Goles | Más de 2.5 | 53% | Baja | casas + modelo | — |
-| sáb 26 dic 13:45 | Liga de Bélgica | RAAL La Louvière vs Waasland-Beveren | Goles (línea segura) | Más de 1.5 | 79% | Alta | modelo | — |
-| sáb 26 dic 13:45 | Liga de Bélgica | RAAL La Louvière vs Waasland-Beveren | Ambos anotan | Sí | 57% | Media | modelo | — |
 | sáb 26 dic 13:45 | Liga de Bélgica | Standard Liege vs Union St.-Gilloise | Ganador | Union St.-Gilloise | 69% | Media | casas + modelo | — |
 | sáb 26 dic 13:45 | Liga de Bélgica | Standard Liege vs Union St.-Gilloise | Doble oportunidad | Union St.-Gilloise o empate | 87% | Alta | casas + modelo | — |
 | sáb 26 dic 13:45 | Liga de Bélgica | Standard Liege vs Union St.-Gilloise | Goles | Más de 2.5 | 58% | Media | casas + modelo | — |
 | sáb 26 dic 13:45 | Liga de Bélgica | Standard Liege vs Union St.-Gilloise | Goles (línea segura) | Más de 1.5 | 82% | Alta | modelo | — |
 | sáb 26 dic 13:45 | Liga de Bélgica | Standard Liege vs Union St.-Gilloise | Ambos anotan | Sí | 56% | Media | modelo | — |
+| sáb 26 dic 13:45 | Liga de Bélgica | RAAL La Louvière vs Waasland-Beveren | Ganador | Waasland-Beveren | 39% | Baja | casas + modelo | — |
+| sáb 26 dic 13:45 | Liga de Bélgica | RAAL La Louvière vs Waasland-Beveren | Doble oportunidad | RAAL La Louvière o Waasland-Beveren (no empate) | 73% | Alta | casas + modelo | — |
+| sáb 26 dic 13:45 | Liga de Bélgica | RAAL La Louvière vs Waasland-Beveren | Goles | Más de 2.5 | 53% | Baja | casas + modelo | — |
+| sáb 26 dic 13:45 | Liga de Bélgica | RAAL La Louvière vs Waasland-Beveren | Goles (línea segura) | Más de 1.5 | 79% | Alta | modelo | — |
+| sáb 26 dic 13:45 | Liga de Bélgica | RAAL La Louvière vs Waasland-Beveren | Ambos anotan | Sí | 57% | Media | modelo | — |
 | sáb 26 dic 14:00 | Premier League | Newcastle vs Man City | Ganador | Man City | 57% | Media | Kalshi + casas + modelo | 52¢ |
 | sáb 26 dic 14:00 | Premier League | Newcastle vs Man City | Doble oportunidad | Man City o empate | 79% | Alta | Kalshi + casas + modelo | — |
 | sáb 26 dic 14:00 | Premier League | Newcastle vs Man City | Goles | Más de 2.5 | 60% | Media | modelo | — |
@@ -378,4 +380,13 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | sáb 26 dic 15:30 | NFL | Cincinnati Bengals en Indianapolis Colts | Hándicap seguro | Cincinnati Bengals gana por más de 1.5 | 71% | Alta | casas | 76¢ |
 | sáb 26 dic 15:30 | NFL | Cincinnati Bengals en Indianapolis Colts | Total de puntos | Más de 53.5 | 50% | Baja | casas | 50¢ |
 | sáb 26 dic 15:30 | NFL | Cincinnati Bengals en Indianapolis Colts | Puntos (línea segura) | Menos de 63.5 | 78% | Alta | casas | 76¢ |
+| sáb 26 dic 16:00 | NBA | Indiana Pacers en Utah Jazz | Ganador | Indiana Pacers | 60% | Media | Kalshi + modelo | 62¢ |
+| sáb 26 dic 17:00 | NBA | New Orleans Pelicans en Brooklyn Nets | Ganador | Brooklyn Nets | 58% | Media | Kalshi + modelo | 58¢ |
+| sáb 26 dic 18:00 | NBA | Toronto Raptors en Orlando Magic | Ganador | Orlando Magic | 54% | Baja | Kalshi + modelo | 56¢ |
+| sáb 26 dic 19:00 | NBA | Phoenix Suns en Dallas Mavericks | Ganador | Dallas Mavericks | 63% | Media | Kalshi + modelo | 63¢ |
+| sáb 26 dic 19:00 | NBA | Detroit Pistons en Chicago Bulls | Ganador | Detroit Pistons | 58% | Media | Kalshi + modelo | 58¢ |
+| sáb 26 dic 19:00 | NFL | Washington Commanders en Minnesota Vikings | Ganador | Minnesota Vikings | 73% | Alta | Kalshi + casas + modelo | 76¢ |
+| sáb 26 dic 19:00 | NFL | Washington Commanders en Minnesota Vikings | Hándicap | Washington Commanders +7.5 (gana o pierde por menos de 7.5) | 52% | Baja | casas | 54¢ |
+| sáb 26 dic 19:00 | NFL | Washington Commanders en Minnesota Vikings | Total de puntos | Más de 42.5 | 50% | Baja | casas | 52¢ |
+| sáb 26 dic 19:00 | NFL | Washington Commanders en Minnesota Vikings | Puntos (línea segura) | Menos de 52.5 | 78% | Alta | casas | 78¢ |
 
