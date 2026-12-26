@@ -1,8 +1,7 @@
 liga,kickoff_utc,partido,resultado,p_modelo,ask,ventaja_bruta,volumen_evento
-Premier League,2026-12-27T14:00:00+00:00,Coventry - Chelsea,Coventry,0.3477,0.2,0.1477,36884.36
-Premier League,2026-12-26T17:30:00+00:00,Hull - Liverpool,Hull,0.3038,0.16,0.1438,339902.2
-Premier League,2026-12-26T17:30:00+00:00,Hull - Liverpool,Empate,0.2587,0.2,0.0587,339902.2
-Premier League,2026-12-27T14:00:00+00:00,Coventry - Chelsea,Empate,0.2634,0.22,0.0434,36884.36
-Premier League,2026-12-27T16:30:00+00:00,Man United - Nott'm Forest,Nott'm Forest,0.3089,0.29,0.0189,118625.16
-Premier League,2026-12-27T19:00:00+00:00,Crystal Palace - Arsenal,Arsenal,0.7108,0.7,0.0108,65739.86
-Premier League,2026-12-27T16:30:00+00:00,Man United - Nott'm Forest,Empate,0.2612,0.26,0.0012,118625.16
+Premier League,2026-12-27T14:00:00+00:00,Coventry - Chelsea,Coventry,0.3477,0.2,0.1477,46504.549999999996
+Premier League,2026-12-27T14:00:00+00:00,Coventry - Chelsea,Empate,0.2634,0.23,0.0334,46504.549999999996
+Premier League,2026-12-27T16:30:00+00:00,Man United - Nott'm Forest,Nott'm Forest,0.3089,0.29,0.0189,133494.82
+Premier League,2026-12-27T19:00:00+00:00,Crystal Palace - Arsenal,Arsenal,0.7108,0.7,0.0108,73754.58
+Premier League,2026-12-26T20:00:00+00:00,Newcastle - Man City,Newcastle,0.2638,0.26,0.0038,1457673.31
+Premier League,2026-12-27T16:30:00+00:00,Man United - Nott'm Forest,Empate,0.2612,0.26,0.0012,133494.82

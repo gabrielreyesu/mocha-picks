@@ -7090,3 +7090,13 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-26,liga,401878902,Goles,Más de 2.5,0.5689,modelo,0
 2026-12-26,liga,401878902,Goles (línea segura),Más de 1.5,0.7948,modelo,0
 2026-12-26,liga,401878902,Ambos anotan,Sí,0.6008,modelo,0
+2026-12-26,liga,560710,Ganador,Liverpool,0.6642,Kalshi + modelo,0
+2026-12-26,liga,560710,Doble oportunidad,Liverpool o empate,0.8535,Kalshi + modelo,1
+2026-12-26,liga,560710,Goles,Más de 2.5,0.5911,modelo,0
+2026-12-26,liga,560710,Goles (línea segura),Más de 1.5,0.8093,modelo,1
+2026-12-26,liga,560710,Ambos anotan,Sí,0.5754,modelo,1
+2026-12-26,liga,401878298,Ganador,Rangers,0.7909,casas + modelo,1
+2026-12-26,liga,401878298,Doble oportunidad,Rangers o empate,0.9238,casas + modelo,1
+2026-12-26,liga,401878298,Goles,Más de 2.5,0.6065,modelo,1
+2026-12-26,liga,401878298,Goles (línea segura),Más de 1.5,0.8438,modelo,1
+2026-12-26,liga,401878298,Ambos anotan,Sí,0.5726,modelo,1
