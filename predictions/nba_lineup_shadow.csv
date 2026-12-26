@@ -2711,3 +2711,11 @@ snapshot_utc,event_id,kickoff_utc,home,away,p_base,p_lineup,lineup_gs,abs_gs,out
 2026-12-26T01:49:50.986576+00:00,401910192,2026-12-27T01:00Z,Chicago Bulls,Detroit Pistons,0.45268,0.47516,-1.586,1.568,Jalen Smith,Jalen Duren,3,1390.0
 2026-12-26T01:49:50.986576+00:00,401910193,2026-12-27T01:00Z,Dallas Mavericks,Phoenix Suns,0.61572,0.63542,-0.588,4.382,Kyrie Irving; Jett Howard; P.J. Washington,Koa Peat; Dillon Brooks; Collin Gillespie,3,1390.0
 2026-12-26T01:49:50.986576+00:00,401910194,2026-12-27T03:30Z,LA Clippers,Memphis Grizzlies,0.34785,0.30864,-1.894,-9.44,Isaiah Jackson; Darius Garland,Ty Jerome; Quinten Post,5,1540.0
+2026-12-26T07:51:45.419692+00:00,401910187,2026-12-26T18:00Z,Washington Wizards,Portland Trail Blazers,0.35238,0.40718,0.778,1.657,,Damian Lillard,5,608.0
+2026-12-26T07:51:45.419692+00:00,401910188,2026-12-26T20:30Z,Atlanta Hawks,Charlotte Hornets,0.65645,0.68842,2.002,4.85,Jalen Johnson; Aaron Wiggins,Coby White; Moussa Diabate,5,758.0
+2026-12-26T07:51:45.419692+00:00,401910189,2026-12-26T22:00Z,Utah Jazz,Indiana Pacers,0.38236,0.45468,3.43,1.507,Darryn Peterson; Josh Green,Quenton Jackson; Tyrese Haliburton,1,848.0
+2026-12-26T07:51:45.419692+00:00,401910190,2026-12-26T23:00Z,Brooklyn Nets,New Orleans Pelicans,0.66973,0.61849,0.229,-4.182,,Karlo Matkovic,2,908.0
+2026-12-26T07:51:45.419692+00:00,401910191,2026-12-27T00:00Z,Orlando Magic,Toronto Raptors,0.66383,0.67474,0.929,3.506,Goga Bitadze; Franz Wagner,Scottie Barnes; Trayce Jackson-Davis; Jakob Poeltl,5,968.0
+2026-12-26T07:51:45.419692+00:00,401910192,2026-12-27T01:00Z,Chicago Bulls,Detroit Pistons,0.4525,0.47505,-1.586,1.569,Jalen Smith,Jalen Duren,3,1028.0
+2026-12-26T07:51:45.419692+00:00,401910193,2026-12-27T01:00Z,Dallas Mavericks,Phoenix Suns,0.61545,0.63519,-0.588,4.382,P.J. Washington; Jett Howard; Kyrie Irving,Collin Gillespie; Dillon Brooks; Koa Peat,3,1028.0
+2026-12-26T07:51:45.419692+00:00,401910194,2026-12-27T03:30Z,LA Clippers,Memphis Grizzlies,0.34777,0.30893,-1.825,-9.44,Darius Garland; Isaiah Jackson,Ty Jerome; Quinten Post,5,1178.0
