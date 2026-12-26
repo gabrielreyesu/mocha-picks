@@ -2702,3 +2702,12 @@ snapshot_utc,event_id,kickoff_utc,home,away,p_base,p_lineup,lineup_gs,abs_gs,out
 2026-12-25T20:54:29.334010+00:00,401910192,2026-12-27T01:00Z,Chicago Bulls,Detroit Pistons,0.45285,0.47542,-1.587,1.575,Jalen Smith,Jalen Duren,3,1686.0
 2026-12-25T20:54:29.334010+00:00,401910193,2026-12-27T01:00Z,Dallas Mavericks,Phoenix Suns,0.6158,0.63555,-0.59,4.39,Kyrie Irving; Jett Howard; P.J. Washington,Dillon Brooks; Koa Peat; Collin Gillespie,3,1686.0
 2026-12-25T20:54:29.334010+00:00,401910194,2026-12-27T03:30Z,LA Clippers,Memphis Grizzlies,0.34779,0.34232,0.768,-6.79,,Quinten Post; Ty Jerome,5,1836.0
+2026-12-26T01:49:50.986576+00:00,401909101,2026-12-26T03:30Z,Golden State Warriors,Denver Nuggets,0.41069,0.44666,3.68,-1.659,De'Anthony Melton; Draymond Green,Rui Hachimura; Spencer Jones; Trevon Brazile; DeMar DeRozan,3,100.0
+2026-12-26T01:49:50.986576+00:00,401910187,2026-12-26T18:00Z,Washington Wizards,Portland Trail Blazers,0.35248,0.40723,0.778,1.657,,Damian Lillard,5,970.0
+2026-12-26T01:49:50.986576+00:00,401910188,2026-12-26T20:30Z,Atlanta Hawks,Charlotte Hornets,0.65661,0.68857,2.002,4.85,Aaron Wiggins; Jalen Johnson,Moussa Diabate; Coby White,5,1120.0
+2026-12-26T01:49:50.986576+00:00,401910189,2026-12-26T22:00Z,Utah Jazz,Indiana Pacers,0.38257,0.45488,3.43,1.507,Josh Green; Darryn Peterson,Quenton Jackson; Tyrese Haliburton,1,1210.0
+2026-12-26T01:49:50.986576+00:00,401910190,2026-12-26T23:00Z,Brooklyn Nets,New Orleans Pelicans,0.66976,0.61859,0.228,-4.183,,Karlo Matkovic,2,1270.0
+2026-12-26T01:49:50.986576+00:00,401910191,2026-12-27T00:00Z,Orlando Magic,Toronto Raptors,0.66386,0.67478,0.93,3.506,Goga Bitadze; Franz Wagner,Scottie Barnes; Jakob Poeltl; Trayce Jackson-Davis,5,1330.0
+2026-12-26T01:49:50.986576+00:00,401910192,2026-12-27T01:00Z,Chicago Bulls,Detroit Pistons,0.45268,0.47516,-1.586,1.568,Jalen Smith,Jalen Duren,3,1390.0
+2026-12-26T01:49:50.986576+00:00,401910193,2026-12-27T01:00Z,Dallas Mavericks,Phoenix Suns,0.61572,0.63542,-0.588,4.382,Kyrie Irving; Jett Howard; P.J. Washington,Koa Peat; Dillon Brooks; Collin Gillespie,3,1390.0
+2026-12-26T01:49:50.986576+00:00,401910194,2026-12-27T03:30Z,LA Clippers,Memphis Grizzlies,0.34785,0.30864,-1.894,-9.44,Isaiah Jackson; Darius Garland,Ty Jerome; Quinten Post,5,1540.0
