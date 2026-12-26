@@ -6944,3 +6944,11 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-25,nfl,401873141,Hándicap,Chicago Bears gana por más de 3.5,0.5,casas,0
 2026-12-25,nfl,401873141,Total de puntos,Más de 47.5,0.5,casas,0
 2026-12-25,nfl,401873141,Puntos (línea segura),Más de 37.5,0.7791,casas,1
+2026-12-25,nba,401909098,Ganador,Boston Celtics,0.6705,Kalshi + casas + modelo,1
+2026-12-25,nba,401909098,Hándicap,Boston Celtics gana por más de 6.5,0.5,casas,1
+2026-12-25,nba,401909098,Total de puntos,Más de 226.5,0.5,casas,0
+2026-12-25,nba,401909098,Puntos (línea segura),Más de 212.5,0.7829,casas,1
+2026-12-25,nba,401909099,Ganador,Los Angeles Lakers,0.5228,Kalshi + casas + modelo,0
+2026-12-25,nba,401909099,Hándicap,Los Angeles Lakers gana por más de 1.5,0.5,casas,0
+2026-12-25,nba,401909099,Total de puntos,Menos de 219.5,0.5223,casas,0
+2026-12-25,nba,401909099,Puntos (línea segura),Menos de 231.5,0.7662,casas,1
