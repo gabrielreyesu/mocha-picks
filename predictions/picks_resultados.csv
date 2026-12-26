@@ -6956,3 +6956,12 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-25,nfl,401873142,Hándicap,Denver Broncos +3.5 (gana o pierde por menos de 3.5),0.5157,casas,0
 2026-12-25,nfl,401873142,Total de puntos,Más de 53.5,0.5,casas,0
 2026-12-25,nfl,401873142,Puntos (línea segura),Más de 44.5,0.7556,casas,0
+2026-12-25,nba,401909100,Ganador,Minnesota Timberwolves,0.6102,Kalshi + casas + modelo,0
+2026-12-25,nba,401909100,Hándicap,Oklahoma City Thunder +5.5 (gana o pierde por menos de 5.5),0.5297,casas,1
+2026-12-25,nba,401909100,Total de puntos,Más de 223.5,0.5,casas,0
+2026-12-25,nba,401909100,Puntos (línea segura),Más de 209.5,0.7829,casas,1
+2026-12-25,nfl,401873143,Ganador,Seattle Seahawks,0.6344,modelo,1
+2026-12-25,nba,401909101,Ganador,Denver Nuggets,0.6398,Kalshi + casas + modelo,1
+2026-12-25,nba,401909101,Hándicap,Denver Nuggets gana por más de 4.5,0.5,casas,1
+2026-12-25,nba,401909101,Total de puntos,Más de 235.5,0.5,casas,0
+2026-12-25,nba,401909101,Puntos (línea segura),Más de 221.5,0.7829,casas,1
