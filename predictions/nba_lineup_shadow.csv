@@ -2719,3 +2719,22 @@ snapshot_utc,event_id,kickoff_utc,home,away,p_base,p_lineup,lineup_gs,abs_gs,out
 2026-12-26T07:51:45.419692+00:00,401910192,2026-12-27T01:00Z,Chicago Bulls,Detroit Pistons,0.4525,0.47505,-1.586,1.569,Jalen Smith,Jalen Duren,3,1028.0
 2026-12-26T07:51:45.419692+00:00,401910193,2026-12-27T01:00Z,Dallas Mavericks,Phoenix Suns,0.61545,0.63519,-0.588,4.382,P.J. Washington; Jett Howard; Kyrie Irving,Collin Gillespie; Dillon Brooks; Koa Peat,3,1028.0
 2026-12-26T07:51:45.419692+00:00,401910194,2026-12-27T03:30Z,LA Clippers,Memphis Grizzlies,0.34777,0.30893,-1.825,-9.44,Darius Garland; Isaiah Jackson,Ty Jerome; Quinten Post,5,1178.0
+2026-12-26T19:44:56.894152+00:00,401910188,2026-12-26T20:30Z,Atlanta Hawks,Charlotte Hornets,0.65645,0.70424,3.294,6.143,Jalen Johnson; Aaron Wiggins,Coby White; Moussa Diabate; Grayson Allen,5,45.0
+2026-12-26T19:44:56.894152+00:00,401910189,2026-12-26T22:00Z,Utah Jazz,Indiana Pacers,0.38236,0.45468,3.43,1.507,Darryn Peterson; Josh Green,Tyrese Haliburton; Quenton Jackson,1,135.0
+2026-12-26T19:44:56.894152+00:00,401910190,2026-12-26T23:00Z,Brooklyn Nets,New Orleans Pelicans,0.66973,0.62477,0.69,-3.721,,,1,195.0
+2026-12-26T19:44:56.894152+00:00,401910191,2026-12-27T00:00Z,Orlando Magic,Toronto Raptors,0.66383,0.68163,1.475,4.051,Goga Bitadze; Jase Richardson; Franz Wagner,Trayce Jackson-Davis; Scottie Barnes; Jakob Poeltl,5,255.0
+2026-12-26T19:44:56.894152+00:00,401910192,2026-12-27T01:00Z,Chicago Bulls,Detroit Pistons,0.4525,0.49729,-0.048,3.107,Jalen Smith; Patrick Williams,Jalen Duren,3,315.0
+2026-12-26T19:44:56.894152+00:00,401910193,2026-12-27T01:00Z,Dallas Mavericks,Phoenix Suns,0.61545,0.63519,-0.588,4.382,Kyrie Irving; P.J. Washington; Jett Howard,Dillon Brooks; Koa Peat; Collin Gillespie,3,315.0
+2026-12-26T19:44:56.894152+00:00,401910194,2026-12-27T03:30Z,LA Clippers,Memphis Grizzlies,0.34777,0.30893,-1.825,-9.44,Darius Garland; Isaiah Jackson,Ty Jerome; Quinten Post,5,465.0
+2026-12-26T19:44:56.894152+00:00,401910195,2026-12-27T20:30Z,Houston Rockets,Oklahoma City Thunder,0.68117,0.68211,0.892,2.089,,Ajay Mitchell; Jaylin Williams,4,1485.0
+2026-12-26T19:44:56.894152+00:00,401910196,2026-12-27T23:00Z,Cleveland Cavaliers,Washington Wizards,0.74604,0.82099,6.383,13.128,Jaylon Tyson,Kyshawn George; Anthony Davis,4,1635.0
+2026-12-26T19:44:56.894152+00:00,401910197,2026-12-27T23:00Z,Miami Heat,Charlotte Hornets,0.55641,0.68667,4.564,13.298,,Coby White; Moussa Diabate; Grayson Allen,1,1635.0
+2026-12-26T19:44:56.894152+00:00,401910198,2026-12-27T23:00Z,New York Knicks,Brooklyn Nets,0.73038,0.75754,2.124,6.377,Mohamed Diawara; Landry Shamet; Miles McBride,,1,1635.0
+2026-12-26T19:44:56.894152+00:00,401910199,2026-12-27T23:00Z,Orlando Magic,Milwaukee Bucks,0.83217,0.82925,1.581,6.001,Goga Bitadze; Jase Richardson; Franz Wagner,Caris LeVert; Tyler Herro; Jaime Jaquez Jr.,5,1635.0
+2026-12-26T19:44:56.894152+00:00,401910200,2026-12-27T23:00Z,Sacramento Kings,Utah Jazz,0.42396,0.39964,0.606,-6.65,Keegan Murray,Darryn Peterson; Josh Green,1,1635.0
+2026-12-26T19:44:56.894152+00:00,401910201,2026-12-28T00:00Z,Detroit Pistons,Portland Trail Blazers,0.62712,0.60671,0.024,-0.897,Jalen Duren,Damian Lillard,4,1695.0
+2026-12-26T19:44:56.894152+00:00,401910202,2026-12-28T00:00Z,San Antonio Spurs,Atlanta Hawks,0.69585,0.74953,1.968,10.242,Keldon Johnson; De'Aaron Fox,Jalen Johnson; Aaron Wiggins,5,1695.0
+2026-12-26T19:44:56.894152+00:00,401910203,2026-12-28T01:00Z,Denver Nuggets,Indiana Pacers,0.63901,0.67446,0.659,5.544,Trevon Brazile; Spencer Jones; DeMar DeRozan,Tyrese Haliburton; Quenton Jackson,1,1755.0
+2026-12-26T19:44:56.894152+00:00,401910204,2026-12-28T01:30Z,Golden State Warriors,Minnesota Timberwolves,0.40422,0.45624,0.172,2.875,De'Anthony Melton,Joan Beringer,4,1785.0
+2026-12-26T19:44:56.894152+00:00,401910205,2026-12-28T02:00Z,LA Clippers,Philadelphia 76ers,0.37945,0.33675,-0.094,-9.691,Darius Garland; Isaiah Jackson,Joel Embiid,3,1815.0
+2026-12-26T19:44:56.894152+00:00,401910206,2026-12-28T02:00Z,Los Angeles Lakers,Memphis Grizzlies,0.6196,0.66447,3.17,4.448,,Ty Jerome; Quinten Post,3,1815.0
