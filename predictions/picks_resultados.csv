@@ -7100,3 +7100,21 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-26,liga,401878298,Goles,Más de 2.5,0.6065,modelo,1
 2026-12-26,liga,401878298,Goles (línea segura),Más de 1.5,0.8438,modelo,1
 2026-12-26,liga,401878298,Ambos anotan,Sí,0.5726,modelo,1
+2026-12-26,nba,401910187,Ganador,Portland Trail Blazers,0.6864,Kalshi + casas + modelo,0
+2026-12-26,nba,401910187,Hándicap,Portland Trail Blazers gana por más de 5.5,0.5,casas,0
+2026-12-26,nba,401910187,Total de puntos,Más de 223.5,0.5,casas,1
+2026-12-26,nba,401910187,Puntos (línea segura),Más de 209.5,0.7829,casas,1
+2026-12-26,liga,401878899,Ganador,Waasland-Beveren,0.3995,casas + modelo,1
+2026-12-26,liga,401878899,Doble oportunidad,RAAL La Louvière o Waasland-Beveren (no empate),0.7312,casas + modelo,1
+2026-12-26,liga,401878899,Goles,Más de 2.5,0.5546,casas + modelo,0
+2026-12-26,liga,401878899,Goles (línea segura),Más de 1.5,0.7906,modelo,0
+2026-12-26,liga,401878899,Ambos anotan,Sí,0.5739,modelo,0
+2026-12-26,liga,401878898,Ganador,Union St.-Gilloise,0.7183,casas + modelo,1
+2026-12-26,liga,401878898,Doble oportunidad,Union St.-Gilloise o empate,0.8934,casas + modelo,1
+2026-12-26,liga,401878898,Goles,Más de 2.5,0.5819,casas + modelo,1
+2026-12-26,liga,401878898,Goles (línea segura),Más de 1.5,0.8241,modelo,1
+2026-12-26,liga,401878898,Ambos anotan,Sí,0.5627,modelo,0
+2026-12-26,nba,401910188,Ganador,Atlanta Hawks,0.663,Kalshi + casas + modelo,0
+2026-12-26,nba,401910188,Hándicap,Atlanta Hawks gana por más de 5.5,0.5,casas,0
+2026-12-26,nba,401910188,Total de puntos,Menos de 212.5,0.5223,casas,0
+2026-12-26,nba,401910188,Puntos (línea segura),Más de 198.5,0.7662,casas,1
