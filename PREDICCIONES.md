@@ -1,4 +1,4 @@
-# Mocha Picks — predicciones actualizadas 25 dic 2026 18:48 (hora Chicago)
+# Mocha Picks — predicciones actualizadas 25 dic 2026 19:44 (hora Chicago)
 
 📱 **Versión para el teléfono:** https://gabrielreyesu.github.io/mocha-picks/ (tarjetas, filtros por deporte y día, buscador).
 
@@ -17,15 +17,14 @@
 ## NBA
 | Fecha (hora Chicago) | Partido | Favorito del modelo | Modelo | Kalshi | Polymarket | Casas | Diferencia esperada | Total esperado | Bajas: local / visita |
 |---|---|---|---|---|---|---|---|---|---|
-| vie 25 dic 19:00 | Oklahoma City Thunder en Minnesota Timberwolves | Minnesota Timberwolves | 60% | 60% | 62% | 62% | 3.2 pts | 230 pts | 5 / 6 |
 | vie 25 dic 21:30 | Denver Nuggets en Golden State Warriors | Denver Nuggets | 51% | 62% | 62% | 62% | 0.3 pts | 232 pts | 5 / 4 |
-| sáb 26 dic 12:00 | Portland Trail Blazers en Washington Wizards | Portland Trail Blazers | 68% | 70% | 70% | — | 5.4 pts | 223 pts | 3 / 3 |
+| sáb 26 dic 12:00 | Portland Trail Blazers en Washington Wizards | Portland Trail Blazers | 68% | 68% | 69% | — | 5.4 pts | 223 pts | 3 / 3 |
 | sáb 26 dic 14:30 | Charlotte Hornets en Atlanta Hawks | Atlanta Hawks | 68% | 64% | 64% | — | 5.3 pts | 219 pts | 6 / 3 |
-| sáb 26 dic 16:00 | Indiana Pacers en Utah Jazz | Indiana Pacers | 59% | 60% | 60% | — | 2.8 pts | 233 pts | 2 / 3 |
-| sáb 26 dic 17:00 | New Orleans Pelicans en Brooklyn Nets | Brooklyn Nets | 60% | 58% | 57% | — | 2.8 pts | 230 pts | 1 / 2 |
-| sáb 26 dic 18:00 | Toronto Raptors en Orlando Magic | Orlando Magic | 63% | 58% | 60% | — | 3.9 pts | 219 pts | 6 / 4 |
-| sáb 26 dic 19:00 | Detroit Pistons en Chicago Bulls | Detroit Pistons | 60% | 56% | 57% | — | 2.9 pts | 221 pts | 2 / 3 |
-| sáb 26 dic 19:00 | Phoenix Suns en Dallas Mavericks | Dallas Mavericks | 56% | 64% | 64% | — | 1.8 pts | 228 pts | 5 / 4 |
+| sáb 26 dic 16:00 | Indiana Pacers en Utah Jazz | Indiana Pacers | 59% | 60% | 58% | — | 2.8 pts | 233 pts | 2 / 3 |
+| sáb 26 dic 17:00 | New Orleans Pelicans en Brooklyn Nets | Brooklyn Nets | 60% | 56% | 57% | — | 2.8 pts | 230 pts | 1 / 2 |
+| sáb 26 dic 18:00 | Toronto Raptors en Orlando Magic | Orlando Magic | 63% | 60% | 60% | — | 3.9 pts | 219 pts | 6 / 4 |
+| sáb 26 dic 19:00 | Detroit Pistons en Chicago Bulls | Detroit Pistons | 60% | 61% | 62% | — | 2.9 pts | 221 pts | 2 / 3 |
+| sáb 26 dic 19:00 | Phoenix Suns en Dallas Mavericks | Dallas Mavericks | 56% | 60% | 60% | — | 1.8 pts | 228 pts | 5 / 4 |
 | sáb 26 dic 21:30 | Memphis Grizzlies en LA Clippers | Memphis Grizzlies | 59% | 76% | 76% | — | 2.8 pts | 220 pts | 2 / 5 |
 | dom 27 dic 14:30 | Oklahoma City Thunder en Houston Rockets | Houston Rockets | 65% | 72% | 72% | — | 4.7 pts | 231 pts | 1 / 6 |
 | dom 27 dic 17:00 | Utah Jazz en Sacramento Kings | Utah Jazz | 51% | 58% | 59% | — | 0.6 pts | 229 pts | 3 / 2 |
@@ -74,7 +73,6 @@
 ## NFL
 | Fecha (hora Chicago) | Partido | Favorito del modelo | Modelo | Kalshi | Polymarket | Casas | Diferencia esperada | Total esperado | Bajas: local / visita |
 |---|---|---|---|---|---|---|---|---|---|
-| vie 25 dic 19:15 | Los Angeles Rams en Seattle Seahawks | Seattle Seahawks | 63% | — | 66% | — | 4.2 pts | 43 pts | 9 / 9 |
 | sáb 26 dic 15:30 | Cincinnati Bengals en Indianapolis Colts | Cincinnati Bengals | 69% | 78% | 78% | 78% | 5.8 pts | 44 pts | 5 / 3 |
 | sáb 26 dic 19:00 | Washington Commanders en Minnesota Vikings | Minnesota Vikings | 72% | 76% | 76% | 74% | 6.8 pts | 41 pts | 3 / 4 |
 | dom 27 dic 12:00 | Tampa Bay Buccaneers en Atlanta Falcons | Tampa Bay Buccaneers | 61% | 60% | 60% | 61% | 3.2 pts | 42 pts | 3 / 5 |
@@ -192,14 +190,9 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 
 | Hora (Chicago) | Competición | Partido | Mercado | Pick | Probabilidad | Confianza | Fuente | Kalshi |
 |---|---|---|---|---|---|---|---|---|
-| vie 25 dic 19:00 | NBA | Oklahoma City Thunder en Minnesota Timberwolves | Ganador | Minnesota Timberwolves | 61% | Media | Kalshi + casas + modelo | 60¢ |
-| vie 25 dic 19:00 | NBA | Oklahoma City Thunder en Minnesota Timberwolves | Hándicap | Oklahoma City Thunder +5.5 (gana o pierde por menos de 5.5) | 53% | Baja | casas | 56¢ |
-| vie 25 dic 19:00 | NBA | Oklahoma City Thunder en Minnesota Timberwolves | Total de puntos | Más de 223.5 | 50% | Baja | casas | 50¢ |
-| vie 25 dic 19:00 | NBA | Oklahoma City Thunder en Minnesota Timberwolves | Puntos (línea segura) | Más de 209.5 | 78% | Alta | casas | 80¢ |
-| vie 25 dic 19:15 | NFL | Los Angeles Rams en Seattle Seahawks | Ganador | Seattle Seahawks | 63% | Media | modelo | — |
-| vie 25 dic 21:30 | NBA | Denver Nuggets en Golden State Warriors | Ganador | Denver Nuggets | 63% | Media | Kalshi + casas + modelo | 62¢ |
+| vie 25 dic 21:30 | NBA | Denver Nuggets en Golden State Warriors | Ganador | Denver Nuggets | 64% | Media | Kalshi + casas + modelo | 62¢ |
 | vie 25 dic 21:30 | NBA | Denver Nuggets en Golden State Warriors | Hándicap | Denver Nuggets gana por más de 4.5 | 50% | Baja | casas | 50¢ |
-| vie 25 dic 21:30 | NBA | Denver Nuggets en Golden State Warriors | Total de puntos | Más de 235.5 | 50% | Baja | casas | 50¢ |
+| vie 25 dic 21:30 | NBA | Denver Nuggets en Golden State Warriors | Total de puntos | Más de 235.5 | 50% | Baja | casas | 52¢ |
 | vie 25 dic 21:30 | NBA | Denver Nuggets en Golden State Warriors | Puntos (línea segura) | Más de 221.5 | 78% | Alta | casas | 80¢ |
 | sáb 26 dic 06:30 | Premier League | Aston Villa vs Leeds | Ganador | Aston Villa | 45% | Baja | Kalshi + casas + modelo | 44¢ |
 | sáb 26 dic 06:30 | Premier League | Aston Villa vs Leeds | Doble oportunidad | Aston Villa o Leeds (no empate) | 73% | Alta | Kalshi + casas + modelo | — |
@@ -336,7 +329,7 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | sáb 26 dic 11:45 | Premiership de Escocia | Kilmarnock vs Rangers | Goles | Más de 2.5 | 61% | Media | modelo | — |
 | sáb 26 dic 11:45 | Premiership de Escocia | Kilmarnock vs Rangers | Goles (línea segura) | Más de 1.5 | 84% | Alta | modelo | — |
 | sáb 26 dic 11:45 | Premiership de Escocia | Kilmarnock vs Rangers | Ambos anotan | Sí | 57% | Media | modelo | — |
-| sáb 26 dic 12:00 | NBA | Portland Trail Blazers en Washington Wizards | Ganador | Portland Trail Blazers | 72% | Alta | Kalshi + modelo | 70¢ |
+| sáb 26 dic 12:00 | NBA | Portland Trail Blazers en Washington Wizards | Ganador | Portland Trail Blazers | 70% | Media | Kalshi + modelo | 68¢ |
 | sáb 26 dic 13:45 | Liga de Bélgica | RAAL La Louvière vs Waasland-Beveren | Ganador | Waasland-Beveren | 39% | Baja | casas + modelo | — |
 | sáb 26 dic 13:45 | Liga de Bélgica | RAAL La Louvière vs Waasland-Beveren | Doble oportunidad | RAAL La Louvière o Waasland-Beveren (no empate) | 73% | Alta | casas + modelo | — |
 | sáb 26 dic 13:45 | Liga de Bélgica | RAAL La Louvière vs Waasland-Beveren | Goles | Más de 2.5 | 53% | Baja | casas + modelo | — |
@@ -359,10 +352,10 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | sáb 26 dic 15:30 | NFL | Cincinnati Bengals en Indianapolis Colts | Total de puntos | Más de 53.5 | 50% | Baja | casas | 50¢ |
 | sáb 26 dic 15:30 | NFL | Cincinnati Bengals en Indianapolis Colts | Puntos (línea segura) | Menos de 63.5 | 78% | Alta | casas | 76¢ |
 | sáb 26 dic 16:00 | NBA | Indiana Pacers en Utah Jazz | Ganador | Indiana Pacers | 60% | Media | Kalshi + modelo | 60¢ |
-| sáb 26 dic 17:00 | NBA | New Orleans Pelicans en Brooklyn Nets | Ganador | Brooklyn Nets | 58% | Media | Kalshi + modelo | 58¢ |
-| sáb 26 dic 18:00 | NBA | Toronto Raptors en Orlando Magic | Ganador | Orlando Magic | 58% | Media | Kalshi + modelo | 58¢ |
-| sáb 26 dic 19:00 | NBA | Detroit Pistons en Chicago Bulls | Ganador | Detroit Pistons | 58% | Media | Kalshi + modelo | 58¢ |
-| sáb 26 dic 19:00 | NBA | Phoenix Suns en Dallas Mavericks | Ganador | Dallas Mavericks | 64% | Media | Kalshi + modelo | 64¢ |
+| sáb 26 dic 17:00 | NBA | New Orleans Pelicans en Brooklyn Nets | Ganador | Brooklyn Nets | 54% | Baja | Kalshi + modelo | 56¢ |
+| sáb 26 dic 18:00 | NBA | Toronto Raptors en Orlando Magic | Ganador | Orlando Magic | 59% | Media | Kalshi + modelo | 60¢ |
+| sáb 26 dic 19:00 | NBA | Detroit Pistons en Chicago Bulls | Ganador | Detroit Pistons | 62% | Media | Kalshi + modelo | 61¢ |
+| sáb 26 dic 19:00 | NBA | Phoenix Suns en Dallas Mavericks | Ganador | Dallas Mavericks | 60% | Media | Kalshi + modelo | 60¢ |
 | sáb 26 dic 19:00 | NFL | Washington Commanders en Minnesota Vikings | Ganador | Minnesota Vikings | 73% | Alta | Kalshi + casas + modelo | 76¢ |
 | sáb 26 dic 19:00 | NFL | Washington Commanders en Minnesota Vikings | Hándicap | Washington Commanders +7.5 (gana o pierde por menos de 7.5) | 52% | Baja | casas | 54¢ |
 | sáb 26 dic 19:00 | NFL | Washington Commanders en Minnesota Vikings | Total de puntos | Más de 42.5 | 50% | Baja | casas | 52¢ |
