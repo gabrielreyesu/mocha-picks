@@ -1,4 +1,4 @@
-# Mocha Picks — predicciones actualizadas 26 dic 2026 13:17 (hora Chicago)
+# Mocha Picks — predicciones actualizadas 26 dic 2026 13:43 (hora Chicago)
 
 📱 **Versión para el teléfono:** https://gabrielreyesu.github.io/mocha-picks/ (tarjetas, filtros por deporte y día, buscador).
 
@@ -18,8 +18,8 @@
 | Fecha (hora Chicago) | Partido | Favorito del modelo | Modelo | Kalshi | Polymarket | Casas | Diferencia esperada | Total esperado | Bajas: local / visita |
 |---|---|---|---|---|---|---|---|---|---|
 | sáb 26 dic 14:30 | Charlotte Hornets en Atlanta Hawks | Atlanta Hawks | 68% | 66% | 66% | 66% | 5.3 pts | 219 pts | 6 / 3 |
-| sáb 26 dic 16:00 | Indiana Pacers en Utah Jazz | Indiana Pacers | 59% | 56% | 57% | 57% | 2.8 pts | 233 pts | 2 / 3 |
-| sáb 26 dic 17:00 | New Orleans Pelicans en Brooklyn Nets | Brooklyn Nets | 60% | 56% | 56% | 55% | 2.8 pts | 230 pts | 1 / 2 |
+| sáb 26 dic 16:00 | Indiana Pacers en Utah Jazz | Indiana Pacers | 59% | 57% | 57% | 57% | 2.8 pts | 233 pts | 2 / 3 |
+| sáb 26 dic 17:00 | New Orleans Pelicans en Brooklyn Nets | Brooklyn Nets | 60% | 56% | 56% | 54% | 2.8 pts | 230 pts | 1 / 2 |
 | sáb 26 dic 18:00 | Toronto Raptors en Orlando Magic | Orlando Magic | 63% | 60% | 60% | 59% | 3.9 pts | 219 pts | 6 / 4 |
 | sáb 26 dic 19:00 | Detroit Pistons en Chicago Bulls | Detroit Pistons | 60% | 62% | 62% | 62% | 2.9 pts | 221 pts | 2 / 3 |
 | sáb 26 dic 19:00 | Phoenix Suns en Dallas Mavericks | Dallas Mavericks | 56% | 56% | 57% | 56% | 1.8 pts | 228 pts | 5 / 4 |
@@ -77,10 +77,10 @@
 |---|---|---|---|---|---|---|---|---|---|
 | sáb 26 dic 15:30 | Cincinnati Bengals en Indianapolis Colts | Cincinnati Bengals | 69% | 80% | 80% | 79% | 5.8 pts | 44 pts | 5 / 3 |
 | sáb 26 dic 19:00 | Washington Commanders en Minnesota Vikings | Minnesota Vikings | 72% | 76% | 76% | 74% | 6.8 pts | 41 pts | 3 / 4 |
-| dom 27 dic 12:00 | Tampa Bay Buccaneers en Atlanta Falcons | Tampa Bay Buccaneers | 61% | 61% | 60% | 61% | 3.2 pts | 42 pts | 3 / 5 |
-| dom 27 dic 12:00 | Cleveland Browns en Baltimore Ravens | Cleveland Browns | 58% | 40% | 38% | 41% | 2.2 pts | 43 pts | 5 / 2 |
+| dom 27 dic 12:00 | Tampa Bay Buccaneers en Atlanta Falcons | Tampa Bay Buccaneers | 61% | 60% | 60% | 61% | 3.2 pts | 42 pts | 3 / 5 |
+| dom 27 dic 12:00 | Cleveland Browns en Baltimore Ravens | Cleveland Browns | 58% | 40% | 40% | 41% | 2.2 pts | 43 pts | 5 / 2 |
 | dom 27 dic 12:00 | Los Angeles Chargers en Miami Dolphins | Los Angeles Chargers | 51% | 68% | 68% | 65% | 0.4 pts | 43 pts | 4 / 3 |
-| dom 27 dic 12:00 | Arizona Cardinals en New Orleans Saints | New Orleans Saints | 57% | 72% | 72% | 70% | 2.6 pts | 44 pts | 4 / 7 |
+| dom 27 dic 12:00 | Arizona Cardinals en New Orleans Saints | New Orleans Saints | 57% | 72% | 72% | 71% | 2.6 pts | 44 pts | 4 / 7 |
 | dom 27 dic 12:00 | New England Patriots en New York Jets | New England Patriots | 67% | 43% | 42% | 44% | 4.7 pts | 45 pts | 1 / 4 |
 | dom 27 dic 12:00 | Carolina Panthers en Pittsburgh Steelers | Pittsburgh Steelers | 59% | 40% | 40% | 42% | 3.2 pts | 45 pts | 5 / 6 |
 | dom 27 dic 15:05 | Tennessee Titans en Las Vegas Raiders | Las Vegas Raiders | 64% | 60% | 60% | 59% | 4.1 pts | 50 pts | 2 / 7 |
@@ -208,9 +208,9 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | sáb 26 dic 13:45 | Liga de Bélgica | Standard Liege vs Union St.-Gilloise | Goles | Más de 2.5 | 58% | Media | casas + modelo | — |
 | sáb 26 dic 13:45 | Liga de Bélgica | Standard Liege vs Union St.-Gilloise | Goles (línea segura) | Más de 1.5 | 82% | Alta | modelo | — |
 | sáb 26 dic 13:45 | Liga de Bélgica | Standard Liege vs Union St.-Gilloise | Ambos anotan | Sí | 56% | Media | modelo | — |
-| sáb 26 dic 14:00 | Premier League | Newcastle vs Man City | Ganador | Man City | 54% | Baja | Kalshi + casas + modelo | 48¢ |
-| sáb 26 dic 14:00 | Premier League | Newcastle vs Man City | Doble oportunidad | Man City o empate | 77% | Alta | Kalshi + casas + modelo | — |
-| sáb 26 dic 14:00 | Premier League | Newcastle vs Man City | Goles | Más de 2.5 | 60% | Media | casas + modelo | — |
+| sáb 26 dic 14:00 | Premier League | Newcastle vs Man City | Ganador | Man City | 55% | Baja | Kalshi + casas + modelo | 50¢ |
+| sáb 26 dic 14:00 | Premier League | Newcastle vs Man City | Doble oportunidad | Man City o empate | 78% | Alta | Kalshi + casas + modelo | — |
+| sáb 26 dic 14:00 | Premier League | Newcastle vs Man City | Goles | Más de 2.5 | 61% | Media | casas + modelo | — |
 | sáb 26 dic 14:00 | Premier League | Newcastle vs Man City | Goles (línea segura) | Más de 1.5 | 81% | Alta | modelo | — |
 | sáb 26 dic 14:00 | Premier League | Newcastle vs Man City | Ambos anotan | Sí | 57% | Media | modelo | — |
 | sáb 26 dic 14:30 | NBA | Charlotte Hornets en Atlanta Hawks | Ganador | Atlanta Hawks | 66% | Media | Kalshi + casas + modelo | 66¢ |
@@ -247,7 +247,7 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | sáb 26 dic 19:00 | NFL | Washington Commanders en Minnesota Vikings | Total de puntos | Más de 41.5 | 50% | Baja | casas | 54¢ |
 | sáb 26 dic 19:00 | NFL | Washington Commanders en Minnesota Vikings | Puntos (línea segura) | Más de 31.5 | 78% | Alta | casas | 82¢ |
 | sáb 26 dic 21:30 | NBA | Memphis Grizzlies en LA Clippers | Ganador | Memphis Grizzlies | 78% | Alta | Kalshi + casas + modelo | 78¢ |
-| sáb 26 dic 21:30 | NBA | Memphis Grizzlies en LA Clippers | Hándicap | Memphis Grizzlies gana por más de 9.5 | 50% | Baja | casas | 49¢ |
+| sáb 26 dic 21:30 | NBA | Memphis Grizzlies en LA Clippers | Hándicap | Memphis Grizzlies gana por más de 9.5 | 50% | Baja | casas | 48¢ |
 | sáb 26 dic 21:30 | NBA | Memphis Grizzlies en LA Clippers | Hándicap seguro | Memphis Grizzlies gana por más de 1.5 | 72% | Alta | casas | 74¢ |
 | sáb 26 dic 21:30 | NBA | Memphis Grizzlies en LA Clippers | Total de puntos | Menos de 222.5 | 52% | Baja | casas | 52¢ |
 | sáb 26 dic 21:30 | NBA | Memphis Grizzlies en LA Clippers | Puntos (línea segura) | Más de 208.5 | 77% | Alta | casas | 78¢ |
@@ -266,7 +266,7 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | dom 27 dic 06:30 | Liga de Bélgica | Anderlecht vs Sint-Truidense | Goles | Más de 2.5 | 56% | Media | modelo | — |
 | dom 27 dic 06:30 | Liga de Bélgica | Anderlecht vs Sint-Truidense | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |
 | dom 27 dic 06:30 | Liga de Bélgica | Anderlecht vs Sint-Truidense | Ambos anotan | Sí | 59% | Media | modelo | — |
-| dom 27 dic 08:00 | Premier League | Coventry vs Chelsea | Ganador | Chelsea | 62% | Media | Kalshi + casas + modelo | 58¢ |
+| dom 27 dic 08:00 | Premier League | Coventry vs Chelsea | Ganador | Chelsea | 61% | Media | Kalshi + casas + modelo | 58¢ |
 | dom 27 dic 08:00 | Premier League | Coventry vs Chelsea | Doble oportunidad | Chelsea o empate | 82% | Alta | Kalshi + casas + modelo | — |
 | dom 27 dic 08:00 | Premier League | Coventry vs Chelsea | Goles | Más de 2.5 | 61% | Media | casas + modelo | — |
 | dom 27 dic 08:00 | Premier League | Coventry vs Chelsea | Goles (línea segura) | Más de 1.5 | 81% | Alta | modelo | — |
@@ -316,7 +316,7 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | dom 27 dic 10:15 | Serie B | Cesena vs Pisa | Goles | Más de 2.5 | 56% | Media | casas + modelo | — |
 | dom 27 dic 10:15 | Serie B | Cesena vs Pisa | Goles (línea segura) | Más de 1.5 | 73% | Alta | modelo | — |
 | dom 27 dic 10:15 | Serie B | Cesena vs Pisa | Ambos anotan | Sí | 52% | Baja | modelo | — |
-| dom 27 dic 10:30 | Premier League | Man United vs Nott'm Forest | Ganador | Man United | 47% | Baja | Kalshi + casas + modelo | 46¢ |
+| dom 27 dic 10:30 | Premier League | Man United vs Nott'm Forest | Ganador | Man United | 46% | Baja | Kalshi + casas + modelo | 46¢ |
 | dom 27 dic 10:30 | Premier League | Man United vs Nott'm Forest | Doble oportunidad | Man United o Nott'm Forest (no empate) | 75% | Alta | Kalshi + casas + modelo | — |
 | dom 27 dic 10:30 | Premier League | Man United vs Nott'm Forest | Goles | Más de 2.5 | 58% | Media | casas + modelo | — |
 | dom 27 dic 10:30 | Premier League | Man United vs Nott'm Forest | Goles (línea segura) | Más de 1.5 | 84% | Alta | modelo | — |
@@ -334,7 +334,7 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | dom 27 dic 12:00 | NFL | New England Patriots en New York Jets | Hándicap | New York Jets gana por más de 2.5 | 50% | Baja | casas | 52¢ |
 | dom 27 dic 12:00 | NFL | New England Patriots en New York Jets | Total de puntos | Más de 40.5 | 50% | Baja | casas | 52¢ |
 | dom 27 dic 12:00 | NFL | New England Patriots en New York Jets | Puntos (línea segura) | Más de 31.5 | 76% | Alta | casas | 79¢ |
-| dom 27 dic 12:00 | NFL | Arizona Cardinals en New Orleans Saints | Ganador | New Orleans Saints | 69% | Media | Kalshi + casas + modelo | 72¢ |
+| dom 27 dic 12:00 | NFL | Arizona Cardinals en New Orleans Saints | Ganador | New Orleans Saints | 70% | Media | Kalshi + casas + modelo | 72¢ |
 | dom 27 dic 12:00 | NFL | Arizona Cardinals en New Orleans Saints | Hándicap | New Orleans Saints gana por más de 6.5 | 50% | Baja | casas | 50¢ |
 | dom 27 dic 12:00 | NFL | Arizona Cardinals en New Orleans Saints | Total de puntos | Más de 45.5 | 50% | Baja | casas | 48¢ |
 | dom 27 dic 12:00 | NFL | Arizona Cardinals en New Orleans Saints | Puntos (línea segura) | Más de 35.5 | 78% | Alta | casas | 78¢ |
@@ -346,8 +346,8 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | dom 27 dic 12:00 | NFL | Cleveland Browns en Baltimore Ravens | Hándicap | Cleveland Browns +3.5 (gana o pierde por menos de 3.5) | 52% | Baja | casas | 55¢ |
 | dom 27 dic 12:00 | NFL | Cleveland Browns en Baltimore Ravens | Total de puntos | Más de 41.5 | 50% | Baja | casas | 50¢ |
 | dom 27 dic 12:00 | NFL | Cleveland Browns en Baltimore Ravens | Puntos (línea segura) | Más de 31.5 | 78% | Alta | casas | 80¢ |
-| dom 27 dic 12:00 | NFL | Tampa Bay Buccaneers en Atlanta Falcons | Ganador | Tampa Bay Buccaneers | 63% | Media | Kalshi + casas + modelo | 61¢ |
-| dom 27 dic 12:00 | NFL | Tampa Bay Buccaneers en Atlanta Falcons | Hándicap | Atlanta Falcons +3.5 (gana o pierde por menos de 3.5) | 52% | Baja | casas | 54¢ |
+| dom 27 dic 12:00 | NFL | Tampa Bay Buccaneers en Atlanta Falcons | Ganador | Tampa Bay Buccaneers | 62% | Media | Kalshi + casas + modelo | 61¢ |
+| dom 27 dic 12:00 | NFL | Tampa Bay Buccaneers en Atlanta Falcons | Hándicap | Tampa Bay Buccaneers gana por más de 3.5 | 50% | Baja | casas | 46¢ |
 | dom 27 dic 12:00 | NFL | Tampa Bay Buccaneers en Atlanta Falcons | Total de puntos | Más de 41.5 | 50% | Baja | casas | 48¢ |
 | dom 27 dic 12:00 | NFL | Tampa Bay Buccaneers en Atlanta Falcons | Puntos (línea segura) | Menos de 51.5 | 78% | Alta | casas | 78¢ |
 | dom 27 dic 12:15 | Liga de Bélgica | KV Mechelen vs Zulte-Waregem | Ganador | Zulte-Waregem | 42% | Baja | casas + modelo | — |
