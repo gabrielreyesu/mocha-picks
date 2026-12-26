@@ -6965,3 +6965,23 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-25,nba,401909101,Hándicap,Denver Nuggets gana por más de 4.5,0.5,casas,1
 2026-12-25,nba,401909101,Total de puntos,Más de 235.5,0.5,casas,0
 2026-12-25,nba,401909101,Puntos (línea segura),Más de 221.5,0.7829,casas,1
+2026-12-26,liga,560702,Ganador,Aston Villa,0.4565,Kalshi + casas + modelo,1
+2026-12-26,liga,560702,Doble oportunidad,Aston Villa o Leeds (no empate),0.731,Kalshi + casas + modelo,1
+2026-12-26,liga,560702,Goles,Más de 2.5,0.5447,casas + modelo,0
+2026-12-26,liga,560702,Goles (línea segura),Más de 1.5,0.7783,modelo,1
+2026-12-26,liga,560702,Ambos anotan,Sí,0.546,modelo,0
+2026-12-26,liga,401880075,Ganador,Bolton Wanderers,0.4521,casas + modelo,1
+2026-12-26,liga,401880075,Doble oportunidad,Bolton Wanderers o Burnley (no empate),0.7571,casas + modelo,1
+2026-12-26,liga,401880075,Goles,Más de 2.5,0.5943,casas + modelo,1
+2026-12-26,liga,401880075,Goles (línea segura),Más de 1.5,0.8113,modelo,1
+2026-12-26,liga,401880075,Ambos anotan,Sí,0.561,modelo,1
+2026-12-26,liga,401878906,Ganador,Club Brugge,0.7495,casas + modelo,0
+2026-12-26,liga,401878906,Doble oportunidad,Club Brugge o empate,0.8935,casas + modelo,1
+2026-12-26,liga,401878906,Goles,Más de 2.5,0.6949,modelo,1
+2026-12-26,liga,401878906,Goles (línea segura),Más de 1.5,0.8797,modelo,1
+2026-12-26,liga,401878906,Ambos anotan,Sí,0.603,modelo,1
+2026-12-26,liga,401879681,Ganador,Middlesbrough,0.4592,casas + modelo,0
+2026-12-26,liga,401879681,Doble oportunidad,Sheffield United o Middlesbrough (no empate),0.7366,casas + modelo,1
+2026-12-26,liga,401879681,Goles,Más de 2.5,0.5112,casas + modelo,0
+2026-12-26,liga,401879681,Goles (línea segura),Más de 1.5,0.742,modelo,0
+2026-12-26,liga,401879681,Ambos anotan,Sí,0.5671,modelo,0
