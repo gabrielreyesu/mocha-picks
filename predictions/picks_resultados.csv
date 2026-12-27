@@ -7118,3 +7118,20 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-26,nba,401910188,Hándicap,Atlanta Hawks gana por más de 5.5,0.5,casas,0
 2026-12-26,nba,401910188,Total de puntos,Menos de 212.5,0.5223,casas,0
 2026-12-26,nba,401910188,Puntos (línea segura),Más de 198.5,0.7662,casas,1
+2026-12-26,nfl,401873145,Ganador,Cincinnati Bengals,0.8047,Kalshi + casas + modelo,1
+2026-12-26,nfl,401873145,Hándicap,Cincinnati Bengals gana por más de 9.5,0.5,casas,1
+2026-12-26,nfl,401873145,Hándicap seguro,Cincinnati Bengals gana por más de 2.5,0.7092,casas,1
+2026-12-26,nfl,401873145,Total de puntos,Más de 53.5,0.5,casas,1
+2026-12-26,nfl,401873145,Puntos (línea segura),Menos de 63.5,0.7791,casas,0
+2026-12-26,nba,401910189,Ganador,Indiana Pacers,0.5814,Kalshi + casas + modelo,1
+2026-12-26,nba,401910189,Hándicap,Indiana Pacers gana por más de 2.5,0.5,casas,1
+2026-12-26,nba,401910189,Total de puntos,Menos de 233.5,0.5223,casas,1
+2026-12-26,nba,401910189,Puntos (línea segura),Más de 219.5,0.7662,casas,1
+2026-12-26,nba,401910190,Ganador,Brooklyn Nets,0.5389,Kalshi + casas + modelo,1
+2026-12-26,nba,401910190,Hándicap,Brooklyn Nets gana por más de 2.5,0.5,casas,1
+2026-12-26,nba,401910190,Total de puntos,Más de 223.5,0.5,casas,0
+2026-12-26,nba,401910190,Puntos (línea segura),Más de 209.5,0.7829,casas,1
+2026-12-26,nba,401910191,Ganador,Orlando Magic,0.618,Kalshi + casas + modelo,1
+2026-12-26,nba,401910191,Hándicap,Orlando Magic gana por más de 4.5,0.5,casas,1
+2026-12-26,nba,401910191,Total de puntos,Más de 215.5,0.5,casas,0
+2026-12-26,nba,401910191,Puntos (línea segura),Más de 201.5,0.7829,casas,0
