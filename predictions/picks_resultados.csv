@@ -7162,3 +7162,48 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-27,liga,401878299,Goles,Más de 2.5,0.5902,casas + modelo,0
 2026-12-27,liga,401878299,Goles (línea segura),Más de 1.5,0.8644,modelo,0
 2026-12-27,liga,401878299,Ambos anotan,Sí,0.5788,modelo,0
+2026-12-27,liga,401878901,Ganador,Anderlecht,0.5286,casas + modelo,0
+2026-12-27,liga,401878901,Doble oportunidad,Anderlecht o Sint-Truidense (no empate),0.7667,casas + modelo,0
+2026-12-27,liga,401878901,Goles,Más de 2.5,0.5628,modelo,1
+2026-12-27,liga,401878901,Goles (línea segura),Más de 1.5,0.7975,modelo,1
+2026-12-27,liga,401878901,Ambos anotan,Sí,0.5913,modelo,1
+2026-12-27,liga,560706,Ganador,Chelsea,0.6156,Kalshi + casas + modelo,1
+2026-12-27,liga,560706,Doble oportunidad,Chelsea o empate,0.8243,Kalshi + casas + modelo,1
+2026-12-27,liga,560706,Goles,Más de 2.5,0.5815,casas + modelo,1
+2026-12-27,liga,560706,Goles (línea segura),Más de 1.5,0.8104,modelo,1
+2026-12-27,liga,560706,Ambos anotan,Sí,0.5737,modelo,1
+2026-12-27,liga,401899479,Ganador,Arezzo,0.4528,casas + modelo,0
+2026-12-27,liga,401899479,Doble oportunidad,Arezzo o empate,0.7525,casas + modelo,1
+2026-12-27,liga,401899479,Goles,Menos de 2.5,0.5683,casas + modelo,1
+2026-12-27,liga,401899479,Goles (línea segura),Más de 1.5,0.7302,modelo,1
+2026-12-27,liga,401899479,Ambos anotan,Sí,0.5009,modelo,1
+2026-12-27,liga,401899470,Ganador,Benevento,0.4646,casas + modelo,0
+2026-12-27,liga,401899470,Doble oportunidad,Benevento o empate,0.7541,casas + modelo,0
+2026-12-27,liga,401899470,Goles,Menos de 2.5,0.5348,casas + modelo,1
+2026-12-27,liga,401899470,Goles (línea segura),Más de 1.5,0.7462,modelo,0
+2026-12-27,liga,401899470,Ambos anotan,Sí,0.518,modelo,0
+2026-12-27,liga,401899471,Ganador,Carrarese,0.3511,casas + modelo,1
+2026-12-27,liga,401899471,Doble oportunidad,Carrarese o empate,0.6829,casas + modelo,1
+2026-12-27,liga,401899471,Goles,Menos de 2.5,0.576,casas + modelo,0
+2026-12-27,liga,401899471,Goles (línea segura),Más de 1.5,0.7087,modelo,1
+2026-12-27,liga,401899471,Ambos anotan,No,0.5004,modelo,1
+2026-12-27,liga,401899474,Ganador,Mantova,0.6769,casas + modelo,1
+2026-12-27,liga,401899474,Doble oportunidad,Mantova o empate,0.8733,casas + modelo,1
+2026-12-27,liga,401899474,Goles,Más de 2.5,0.591,casas + modelo,0
+2026-12-27,liga,401899474,Goles (línea segura),Más de 1.5,0.7575,modelo,0
+2026-12-27,liga,401899474,Ambos anotan,Sí,0.5077,modelo,0
+2026-12-27,liga,401899475,Ganador,Cremonese,0.5059,casas + modelo,0
+2026-12-27,liga,401899475,Doble oportunidad,Cremonese o empate,0.7592,casas + modelo,1
+2026-12-27,liga,401899475,Goles,Más de 2.5,0.5578,casas + modelo,0
+2026-12-27,liga,401899475,Goles (línea segura),Más de 1.5,0.7773,modelo,1
+2026-12-27,liga,401899475,Ambos anotan,Sí,0.5509,modelo,1
+2026-12-27,liga,401899477,Ganador,Catanzaro,0.5615,casas + modelo,0
+2026-12-27,liga,401899477,Doble oportunidad,Catanzaro o empate,0.7924,casas + modelo,1
+2026-12-27,liga,401899477,Goles,Más de 2.5,0.5549,casas + modelo,0
+2026-12-27,liga,401899477,Goles (línea segura),Más de 1.5,0.7922,modelo,0
+2026-12-27,liga,401899477,Ambos anotan,Sí,0.5667,modelo,0
+2026-12-27,liga,401878905,Ganador,Racing Genk,0.7281,casas + modelo,0
+2026-12-27,liga,401878905,Doble oportunidad,Racing Genk o empate,0.8879,casas + modelo,0
+2026-12-27,liga,401878905,Goles,Más de 2.5,0.5175,modelo,0
+2026-12-27,liga,401878905,Goles (línea segura),Más de 1.5,0.7668,modelo,0
+2026-12-27,liga,401878905,Ambos anotan,Sí,0.5403,modelo,0
