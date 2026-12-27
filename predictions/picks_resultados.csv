@@ -7135,3 +7135,20 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-26,nba,401910191,Hándicap,Orlando Magic gana por más de 4.5,0.5,casas,1
 2026-12-26,nba,401910191,Total de puntos,Más de 215.5,0.5,casas,0
 2026-12-26,nba,401910191,Puntos (línea segura),Más de 201.5,0.7829,casas,0
+2026-12-26,nba,401910192,Ganador,Detroit Pistons,0.6471,Kalshi + casas + modelo,1
+2026-12-26,nba,401910192,Hándicap,Detroit Pistons gana por más de 4.5,0.5,casas,1
+2026-12-26,nba,401910192,Total de puntos,Menos de 226.5,0.5223,casas,1
+2026-12-26,nba,401910192,Puntos (línea segura),Más de 212.5,0.7662,casas,1
+2026-12-26,nba,401910193,Ganador,Dallas Mavericks,0.5616,Kalshi + casas + modelo,1
+2026-12-26,nba,401910193,Hándicap,Dallas Mavericks gana por más de 2.5,0.5,casas,1
+2026-12-26,nba,401910193,Total de puntos,Más de 220.5,0.5,casas,1
+2026-12-26,nba,401910193,Puntos (línea segura),Más de 206.5,0.7829,casas,1
+2026-12-26,nfl,401873147,Ganador,Minnesota Vikings,0.7267,Kalshi + casas + modelo,0
+2026-12-26,nfl,401873147,Hándicap,Washington Commanders +7.5 (gana o pierde por menos de 7.5),0.5157,casas,1
+2026-12-26,nfl,401873147,Total de puntos,Más de 41.5,0.5,casas,0
+2026-12-26,nfl,401873147,Puntos (línea segura),Más de 31.5,0.7791,casas,0
+2026-12-26,nba,401910194,Ganador,Memphis Grizzlies,0.7949,Kalshi + casas + modelo,1
+2026-12-26,nba,401910194,Hándicap,Memphis Grizzlies gana por más de 9.5,0.5,casas,1
+2026-12-26,nba,401910194,Hándicap seguro,Memphis Grizzlies gana por más de 1.5,0.7248,casas,1
+2026-12-26,nba,401910194,Total de puntos,Más de 222.5,0.5,casas,0
+2026-12-26,nba,401910194,Puntos (línea segura),Más de 208.5,0.7829,casas,1
