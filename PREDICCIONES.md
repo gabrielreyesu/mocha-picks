@@ -1,4 +1,4 @@
-# Mocha Picks — predicciones actualizadas 27 dic 2026 03:42 (hora Chicago)
+# Mocha Picks — predicciones actualizadas 27 dic 2026 04:06 (hora Chicago)
 
 📱 **Versión para el teléfono:** https://gabrielreyesu.github.io/mocha-picks/ (tarjetas, filtros por deporte y día, buscador).
 
@@ -199,18 +199,18 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 
 | Hora (Chicago) | Competición | Partido | Mercado | Pick | Probabilidad | Confianza | Fuente | Kalshi |
 |---|---|---|---|---|---|---|---|---|
-| dom 27 dic 05:30 | Serie B | Modena vs Palermo | Ganador | Modena | 40% | Baja | casas + modelo | — |
+| dom 27 dic 05:30 | Serie B | Modena vs Palermo | Ganador | Modena | 39% | Baja | casas + modelo | — |
 | dom 27 dic 05:30 | Serie B | Modena vs Palermo | Doble oportunidad | Modena o Palermo (no empate) | 70% | Alta | casas + modelo | — |
 | dom 27 dic 05:30 | Serie B | Modena vs Palermo | Goles | Más de 2.5 | 51% | Baja | casas + modelo | — |
 | dom 27 dic 05:30 | Serie B | Modena vs Palermo | Goles (línea segura) | Más de 1.5 | 78% | Alta | modelo | — |
 | dom 27 dic 05:30 | Serie B | Modena vs Palermo | Ambos anotan | Sí | 59% | Media | modelo | — |
 | dom 27 dic 06:00 | Premiership de Escocia | Heart of Midlothian vs Hibernian | Ganador | Heart of Midlothian | 65% | Media | casas + modelo | — |
 | dom 27 dic 06:00 | Premiership de Escocia | Heart of Midlothian vs Hibernian | Doble oportunidad | Heart of Midlothian o empate | 84% | Alta | casas + modelo | — |
-| dom 27 dic 06:00 | Premiership de Escocia | Heart of Midlothian vs Hibernian | Goles | Más de 2.5 | 58% | Media | casas + modelo | — |
+| dom 27 dic 06:00 | Premiership de Escocia | Heart of Midlothian vs Hibernian | Goles | Más de 2.5 | 59% | Media | casas + modelo | — |
 | dom 27 dic 06:00 | Premiership de Escocia | Heart of Midlothian vs Hibernian | Goles (línea segura) | Más de 1.5 | 86% | Alta | modelo | — |
 | dom 27 dic 06:00 | Premiership de Escocia | Heart of Midlothian vs Hibernian | Ambos anotan | Sí | 58% | Media | modelo | — |
 | dom 27 dic 06:30 | Liga de Bélgica | Anderlecht vs Sint-Truidense | Ganador | Anderlecht | 53% | Baja | casas + modelo | — |
-| dom 27 dic 06:30 | Liga de Bélgica | Anderlecht vs Sint-Truidense | Doble oportunidad | Anderlecht o Sint-Truidense (no empate) | 78% | Alta | casas + modelo | — |
+| dom 27 dic 06:30 | Liga de Bélgica | Anderlecht vs Sint-Truidense | Doble oportunidad | Anderlecht o Sint-Truidense (no empate) | 77% | Alta | casas + modelo | — |
 | dom 27 dic 06:30 | Liga de Bélgica | Anderlecht vs Sint-Truidense | Goles | Más de 2.5 | 56% | Media | modelo | — |
 | dom 27 dic 06:30 | Liga de Bélgica | Anderlecht vs Sint-Truidense | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |
 | dom 27 dic 06:30 | Liga de Bélgica | Anderlecht vs Sint-Truidense | Ambos anotan | Sí | 59% | Media | modelo | — |
@@ -219,18 +219,18 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | dom 27 dic 08:00 | Premier League | Coventry vs Chelsea | Goles | Más de 2.5 | 58% | Media | casas + modelo | — |
 | dom 27 dic 08:00 | Premier League | Coventry vs Chelsea | Goles (línea segura) | Más de 1.5 | 81% | Alta | modelo | — |
 | dom 27 dic 08:00 | Premier League | Coventry vs Chelsea | Ambos anotan | Sí | 57% | Media | modelo | — |
-| dom 27 dic 08:00 | Serie B | Arezzo vs Vicenza | Ganador | Arezzo | 44% | Baja | casas + modelo | — |
-| dom 27 dic 08:00 | Serie B | Arezzo vs Vicenza | Doble oportunidad | Arezzo o empate | 74% | Alta | casas + modelo | — |
-| dom 27 dic 08:00 | Serie B | Arezzo vs Vicenza | Goles | Menos de 2.5 | 56% | Media | casas + modelo | — |
+| dom 27 dic 08:00 | Serie B | Arezzo vs Vicenza | Ganador | Arezzo | 45% | Baja | casas + modelo | — |
+| dom 27 dic 08:00 | Serie B | Arezzo vs Vicenza | Doble oportunidad | Arezzo o empate | 75% | Alta | casas + modelo | — |
+| dom 27 dic 08:00 | Serie B | Arezzo vs Vicenza | Goles | Menos de 2.5 | 57% | Media | casas + modelo | — |
 | dom 27 dic 08:00 | Serie B | Arezzo vs Vicenza | Goles (línea segura) | Más de 1.5 | 73% | Alta | modelo | — |
 | dom 27 dic 08:00 | Serie B | Arezzo vs Vicenza | Ambos anotan | Sí | 50% | Baja | modelo | — |
-| dom 27 dic 08:00 | Serie B | Sudtirol vs Carrarese | Ganador | Carrarese | 36% | Baja | casas + modelo | — |
+| dom 27 dic 08:00 | Serie B | Sudtirol vs Carrarese | Ganador | Carrarese | 35% | Baja | casas + modelo | — |
 | dom 27 dic 08:00 | Serie B | Sudtirol vs Carrarese | Doble oportunidad | Carrarese o empate | 68% | Media | casas + modelo | — |
-| dom 27 dic 08:00 | Serie B | Sudtirol vs Carrarese | Goles | Menos de 2.5 | 56% | Media | casas + modelo | — |
+| dom 27 dic 08:00 | Serie B | Sudtirol vs Carrarese | Goles | Menos de 2.5 | 58% | Media | casas + modelo | — |
 | dom 27 dic 08:00 | Serie B | Sudtirol vs Carrarese | Goles (línea segura) | Más de 1.5 | 71% | Alta | modelo | — |
 | dom 27 dic 08:00 | Serie B | Sudtirol vs Carrarese | Ambos anotan | No | 50% | Baja | modelo | — |
-| dom 27 dic 08:00 | Serie B | Mantova vs Padova | Ganador | Mantova | 66% | Media | casas + modelo | — |
-| dom 27 dic 08:00 | Serie B | Mantova vs Padova | Doble oportunidad | Mantova o empate | 86% | Alta | casas + modelo | — |
+| dom 27 dic 08:00 | Serie B | Mantova vs Padova | Ganador | Mantova | 68% | Media | casas + modelo | — |
+| dom 27 dic 08:00 | Serie B | Mantova vs Padova | Doble oportunidad | Mantova o empate | 87% | Alta | casas + modelo | — |
 | dom 27 dic 08:00 | Serie B | Mantova vs Padova | Goles | Más de 2.5 | 59% | Media | casas + modelo | — |
 | dom 27 dic 08:00 | Serie B | Mantova vs Padova | Goles (línea segura) | Más de 1.5 | 76% | Alta | modelo | — |
 | dom 27 dic 08:00 | Serie B | Mantova vs Padova | Ambos anotan | Sí | 51% | Baja | modelo | — |
@@ -239,14 +239,14 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | dom 27 dic 08:00 | Serie B | Catanzaro vs Empoli | Goles | Más de 2.5 | 55% | Media | casas + modelo | — |
 | dom 27 dic 08:00 | Serie B | Catanzaro vs Empoli | Goles (línea segura) | Más de 1.5 | 79% | Alta | modelo | — |
 | dom 27 dic 08:00 | Serie B | Catanzaro vs Empoli | Ambos anotan | Sí | 57% | Media | modelo | — |
-| dom 27 dic 08:00 | Serie B | Cremonese vs Ascoli | Ganador | Cremonese | 48% | Baja | casas + modelo | — |
-| dom 27 dic 08:00 | Serie B | Cremonese vs Ascoli | Doble oportunidad | Cremonese o Ascoli (no empate) | 75% | Alta | casas + modelo | — |
-| dom 27 dic 08:00 | Serie B | Cremonese vs Ascoli | Goles | Más de 2.5 | 57% | Media | casas + modelo | — |
+| dom 27 dic 08:00 | Serie B | Cremonese vs Ascoli | Ganador | Cremonese | 51% | Baja | casas + modelo | — |
+| dom 27 dic 08:00 | Serie B | Cremonese vs Ascoli | Doble oportunidad | Cremonese o empate | 76% | Alta | casas + modelo | — |
+| dom 27 dic 08:00 | Serie B | Cremonese vs Ascoli | Goles | Más de 2.5 | 56% | Media | casas + modelo | — |
 | dom 27 dic 08:00 | Serie B | Cremonese vs Ascoli | Goles (línea segura) | Más de 1.5 | 78% | Alta | modelo | — |
 | dom 27 dic 08:00 | Serie B | Cremonese vs Ascoli | Ambos anotan | Sí | 55% | Media | modelo | — |
-| dom 27 dic 08:00 | Serie B | Virtus Entella vs Benevento | Ganador | Benevento | 48% | Baja | casas + modelo | — |
+| dom 27 dic 08:00 | Serie B | Virtus Entella vs Benevento | Ganador | Benevento | 46% | Baja | casas + modelo | — |
 | dom 27 dic 08:00 | Serie B | Virtus Entella vs Benevento | Doble oportunidad | Benevento o empate | 75% | Alta | casas + modelo | — |
-| dom 27 dic 08:00 | Serie B | Virtus Entella vs Benevento | Goles | Menos de 2.5 | 55% | Baja | casas + modelo | — |
+| dom 27 dic 08:00 | Serie B | Virtus Entella vs Benevento | Goles | Menos de 2.5 | 53% | Baja | casas + modelo | — |
 | dom 27 dic 08:00 | Serie B | Virtus Entella vs Benevento | Goles (línea segura) | Más de 1.5 | 75% | Alta | modelo | — |
 | dom 27 dic 08:00 | Serie B | Virtus Entella vs Benevento | Ambos anotan | Sí | 52% | Baja | modelo | — |
 | dom 27 dic 09:00 | Liga de Bélgica | Racing Genk vs Lommel SK | Ganador | Racing Genk | 71% | Alta | casas + modelo | — |
@@ -255,13 +255,13 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | dom 27 dic 09:00 | Liga de Bélgica | Racing Genk vs Lommel SK | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
 | dom 27 dic 09:00 | Liga de Bélgica | Racing Genk vs Lommel SK | Ambos anotan | Sí | 54% | Baja | modelo | — |
 | dom 27 dic 09:30 | Liga Portugal | Santa Clara vs Estrela | Ganador | Santa Clara | 52% | Baja | casas + modelo | — |
-| dom 27 dic 09:30 | Liga Portugal | Santa Clara vs Estrela | Doble oportunidad | Santa Clara o empate | 78% | Alta | casas + modelo | — |
-| dom 27 dic 09:30 | Liga Portugal | Santa Clara vs Estrela | Goles | Menos de 2.5 | 53% | Baja | casas + modelo | — |
+| dom 27 dic 09:30 | Liga Portugal | Santa Clara vs Estrela | Doble oportunidad | Santa Clara o empate | 79% | Alta | casas + modelo | — |
+| dom 27 dic 09:30 | Liga Portugal | Santa Clara vs Estrela | Goles | Menos de 2.5 | 56% | Media | casas + modelo | — |
 | dom 27 dic 09:30 | Liga Portugal | Santa Clara vs Estrela | Goles (línea segura) | Más de 1.5 | 76% | Alta | modelo | — |
 | dom 27 dic 09:30 | Liga Portugal | Santa Clara vs Estrela | Ambos anotan | Sí | 52% | Baja | modelo | — |
-| dom 27 dic 10:15 | Serie B | Cesena vs Pisa | Ganador | Pisa | 45% | Baja | casas + modelo | — |
-| dom 27 dic 10:15 | Serie B | Cesena vs Pisa | Doble oportunidad | Cesena o Pisa (no empate) | 74% | Alta | casas + modelo | — |
-| dom 27 dic 10:15 | Serie B | Cesena vs Pisa | Goles | Más de 2.5 | 56% | Media | casas + modelo | — |
+| dom 27 dic 10:15 | Serie B | Cesena vs Pisa | Ganador | Pisa | 43% | Baja | casas + modelo | — |
+| dom 27 dic 10:15 | Serie B | Cesena vs Pisa | Doble oportunidad | Cesena o Pisa (no empate) | 72% | Alta | casas + modelo | — |
+| dom 27 dic 10:15 | Serie B | Cesena vs Pisa | Goles | Más de 2.5 | 55% | Media | casas + modelo | — |
 | dom 27 dic 10:15 | Serie B | Cesena vs Pisa | Goles (línea segura) | Más de 1.5 | 73% | Alta | modelo | — |
 | dom 27 dic 10:15 | Serie B | Cesena vs Pisa | Ambos anotan | Sí | 52% | Baja | modelo | — |
 | dom 27 dic 10:30 | Premier League | Man United vs Nott'm Forest | Ganador | Man United | 47% | Baja | Kalshi + casas + modelo | 46¢ |
@@ -271,7 +271,7 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | dom 27 dic 10:30 | Premier League | Man United vs Nott'm Forest | Ambos anotan | Sí | 60% | Media | modelo | — |
 | dom 27 dic 11:30 | Liga de Bélgica | KAA Gent vs Antwerp | Ganador | KAA Gent | 61% | Media | casas + modelo | — |
 | dom 27 dic 11:30 | Liga de Bélgica | KAA Gent vs Antwerp | Doble oportunidad | KAA Gent o empate | 83% | Alta | casas + modelo | — |
-| dom 27 dic 11:30 | Liga de Bélgica | KAA Gent vs Antwerp | Goles | Más de 2.5 | 57% | Media | casas + modelo | — |
+| dom 27 dic 11:30 | Liga de Bélgica | KAA Gent vs Antwerp | Goles | Más de 2.5 | 56% | Media | casas + modelo | — |
 | dom 27 dic 11:30 | Liga de Bélgica | KAA Gent vs Antwerp | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
 | dom 27 dic 11:30 | Liga de Bélgica | KAA Gent vs Antwerp | Ambos anotan | Sí | 54% | Baja | modelo | — |
 | dom 27 dic 12:00 | NFL | Carolina Panthers en Pittsburgh Steelers | Ganador | Carolina Panthers | 60% | Media | Kalshi + casas + modelo | 60¢ |
@@ -300,12 +300,12 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | dom 27 dic 12:00 | NFL | Los Angeles Chargers en Miami Dolphins | Puntos (línea segura) | Más de 32.5 | 78% | Alta | casas | 78¢ |
 | dom 27 dic 12:15 | Liga de Bélgica | KV Mechelen vs Zulte-Waregem | Ganador | Zulte-Waregem | 42% | Baja | casas + modelo | — |
 | dom 27 dic 12:15 | Liga de Bélgica | KV Mechelen vs Zulte-Waregem | Doble oportunidad | KV Mechelen o Zulte-Waregem (no empate) | 73% | Alta | casas + modelo | — |
-| dom 27 dic 12:15 | Liga de Bélgica | KV Mechelen vs Zulte-Waregem | Goles | Más de 2.5 | 53% | Baja | casas + modelo | — |
+| dom 27 dic 12:15 | Liga de Bélgica | KV Mechelen vs Zulte-Waregem | Goles | Más de 2.5 | 51% | Baja | casas + modelo | — |
 | dom 27 dic 12:15 | Liga de Bélgica | KV Mechelen vs Zulte-Waregem | Goles (línea segura) | Más de 1.5 | 79% | Alta | modelo | — |
 | dom 27 dic 12:15 | Liga de Bélgica | KV Mechelen vs Zulte-Waregem | Ambos anotan | Sí | 59% | Media | modelo | — |
-| dom 27 dic 12:30 | Serie B | Sampdoria vs Hellas Verona | Ganador | Hellas Verona | 38% | Baja | casas + modelo | — |
-| dom 27 dic 12:30 | Serie B | Sampdoria vs Hellas Verona | Doble oportunidad | Sampdoria o Hellas Verona (no empate) | 70% | Alta | casas + modelo | — |
-| dom 27 dic 12:30 | Serie B | Sampdoria vs Hellas Verona | Goles | Menos de 2.5 | 53% | Baja | casas + modelo | — |
+| dom 27 dic 12:30 | Serie B | Sampdoria vs Hellas Verona | Ganador | Hellas Verona | 37% | Baja | casas + modelo | — |
+| dom 27 dic 12:30 | Serie B | Sampdoria vs Hellas Verona | Doble oportunidad | Sampdoria o Hellas Verona (no empate) | 69% | Media | casas + modelo | — |
+| dom 27 dic 12:30 | Serie B | Sampdoria vs Hellas Verona | Goles | Menos de 2.5 | 54% | Baja | casas + modelo | — |
 | dom 27 dic 12:30 | Serie B | Sampdoria vs Hellas Verona | Goles (línea segura) | Más de 1.5 | 71% | Alta | modelo | — |
 | dom 27 dic 12:30 | Serie B | Sampdoria vs Hellas Verona | Ambos anotan | Sí | 52% | Baja | modelo | — |
 | dom 27 dic 13:00 | Premier League | Crystal Palace vs Arsenal | Ganador | Arsenal | 77% | Alta | Kalshi + casas + modelo | 70¢ |
