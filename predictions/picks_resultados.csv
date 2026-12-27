@@ -7152,3 +7152,13 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-26,nba,401910194,Hándicap seguro,Memphis Grizzlies gana por más de 1.5,0.7248,casas,1
 2026-12-26,nba,401910194,Total de puntos,Más de 222.5,0.5,casas,0
 2026-12-26,nba,401910194,Puntos (línea segura),Más de 208.5,0.7829,casas,1
+2026-12-27,liga,401899473,Ganador,Modena,0.3927,casas + modelo,0
+2026-12-27,liga,401899473,Doble oportunidad,Modena o Palermo (no empate),0.7003,casas + modelo,0
+2026-12-27,liga,401899473,Goles,Más de 2.5,0.511,casas + modelo,0
+2026-12-27,liga,401899473,Goles (línea segura),Más de 1.5,0.7757,modelo,1
+2026-12-27,liga,401899473,Ambos anotan,Sí,0.5893,modelo,1
+2026-12-27,liga,401878299,Ganador,Heart of Midlothian,0.6517,casas + modelo,1
+2026-12-27,liga,401878299,Doble oportunidad,Heart of Midlothian o empate,0.8442,casas + modelo,1
+2026-12-27,liga,401878299,Goles,Más de 2.5,0.5902,casas + modelo,0
+2026-12-27,liga,401878299,Goles (línea segura),Más de 1.5,0.8644,modelo,0
+2026-12-27,liga,401878299,Ambos anotan,Sí,0.5788,modelo,0
