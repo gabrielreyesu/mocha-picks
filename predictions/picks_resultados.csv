@@ -7217,3 +7217,43 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-27,liga,401899476,Goles,Más de 2.5,0.5525,casas + modelo,0
 2026-12-27,liga,401899476,Goles (línea segura),Más de 1.5,0.7307,modelo,1
 2026-12-27,liga,401899476,Ambos anotan,Sí,0.5194,modelo,0
+2026-12-27,liga,401878904,Ganador,KAA Gent,0.6203,casas + modelo,1
+2026-12-27,liga,401878904,Doble oportunidad,KAA Gent o empate,0.8376,casas + modelo,1
+2026-12-27,liga,401878904,Goles,Más de 2.5,0.5629,casas + modelo,1
+2026-12-27,liga,401878904,Goles (línea segura),Más de 1.5,0.7746,modelo,1
+2026-12-27,liga,401878904,Ambos anotan,Sí,0.5444,modelo,0
+2026-12-27,nfl,401873144,Ganador,Carolina Panthers,0.6261,Kalshi + casas + modelo,1
+2026-12-27,nfl,401873144,Hándicap,Pittsburgh Steelers +3.5 (gana o pierde por menos de 3.5),0.5157,casas,0
+2026-12-27,nfl,401873144,Total de puntos,Más de 42.5,0.5,casas,0
+2026-12-27,nfl,401873144,Puntos (línea segura),Menos de 52.5,0.7791,casas,1
+2026-12-27,nfl,401873151,Ganador,New England Patriots,0.5264,Kalshi + casas + modelo,0
+2026-12-27,nfl,401873151,Hándicap,New York Jets gana por más de 2.5,0.5,casas,1
+2026-12-27,nfl,401873151,Total de puntos,Más de 41.5,0.5,casas,0
+2026-12-27,nfl,401873151,Puntos (línea segura),Más de 31.5,0.7791,casas,1
+2026-12-27,nfl,401873148,Ganador,New Orleans Saints,0.7258,Kalshi + casas + modelo,1
+2026-12-27,nfl,401873148,Hándicap,New Orleans Saints gana por más de 7.5,0.5,casas,1
+2026-12-27,nfl,401873148,Total de puntos,Más de 44.5,0.5,casas,1
+2026-12-27,nfl,401873148,Puntos (línea segura),Más de 35.5,0.7556,casas,1
+2026-12-27,nfl,401873146,Ganador,Tampa Bay Buccaneers,0.6364,Kalshi + casas + modelo,1
+2026-12-27,nfl,401873146,Hándicap,Atlanta Falcons +3.5 (gana o pierde por menos de 3.5),0.5157,casas,0
+2026-12-27,nfl,401873146,Total de puntos,Más de 40.5,0.5,casas,0
+2026-12-27,nfl,401873146,Puntos (línea segura),Más de 30.5,0.7791,casas,1
+2026-12-27,nfl,401873150,Ganador,Los Angeles Chargers,0.6893,Kalshi + casas + modelo,1
+2026-12-27,nfl,401873150,Hándicap,Los Angeles Chargers gana por más de 4.5,0.5,casas,0
+2026-12-27,nfl,401873150,Total de puntos,Más de 42.5,0.5,casas,0
+2026-12-27,nfl,401873150,Puntos (línea segura),Más de 32.5,0.7791,casas,1
+2026-12-27,liga,401878900,Ganador,Zulte-Waregem,0.4211,casas + modelo,0
+2026-12-27,liga,401878900,Doble oportunidad,KV Mechelen o Zulte-Waregem (no empate),0.7272,casas + modelo,1
+2026-12-27,liga,401878900,Goles,Más de 2.5,0.5113,casas + modelo,1
+2026-12-27,liga,401878900,Goles (línea segura),Más de 1.5,0.7943,modelo,1
+2026-12-27,liga,401878900,Ambos anotan,Sí,0.5881,modelo,1
+2026-12-27,liga,401899472,Ganador,Hellas Verona,0.3678,casas + modelo,1
+2026-12-27,liga,401899472,Doble oportunidad,Sampdoria o Hellas Verona (no empate),0.6864,casas + modelo,1
+2026-12-27,liga,401899472,Goles,Menos de 2.5,0.5369,casas + modelo,0
+2026-12-27,liga,401899472,Goles (línea segura),Más de 1.5,0.7141,modelo,1
+2026-12-27,liga,401899472,Ambos anotan,Sí,0.521,modelo,1
+2026-12-27,liga,560704,Ganador,Arsenal,0.7749,Kalshi + casas + modelo,0
+2026-12-27,liga,560704,Doble oportunidad,Arsenal o empate,0.9259,Kalshi + casas + modelo,1
+2026-12-27,liga,560704,Goles,Más de 2.5,0.6201,casas + modelo,0
+2026-12-27,liga,560704,Goles (línea segura),Más de 1.5,0.7484,modelo,1
+2026-12-27,liga,560704,Ambos anotan,No,0.5061,modelo,0
