@@ -7207,3 +7207,13 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-27,liga,401878905,Goles,Más de 2.5,0.5175,modelo,0
 2026-12-27,liga,401878905,Goles (línea segura),Más de 1.5,0.7668,modelo,0
 2026-12-27,liga,401878905,Ambos anotan,Sí,0.5403,modelo,0
+2026-12-27,liga,401885351,Ganador,Santa Clara,0.5358,casas + modelo,1
+2026-12-27,liga,401885351,Doble oportunidad,Santa Clara o empate,0.8004,casas + modelo,1
+2026-12-27,liga,401885351,Goles,Menos de 2.5,0.5488,casas + modelo,0
+2026-12-27,liga,401885351,Goles (línea segura),Más de 1.5,0.765,modelo,1
+2026-12-27,liga,401885351,Ambos anotan,Sí,0.5206,modelo,0
+2026-12-27,liga,401899476,Ganador,Pisa,0.4333,casas + modelo,0
+2026-12-27,liga,401899476,Doble oportunidad,Cesena o Pisa (no empate),0.722,casas + modelo,1
+2026-12-27,liga,401899476,Goles,Más de 2.5,0.5525,casas + modelo,0
+2026-12-27,liga,401899476,Goles (línea segura),Más de 1.5,0.7307,modelo,1
+2026-12-27,liga,401899476,Ambos anotan,Sí,0.5194,modelo,0
