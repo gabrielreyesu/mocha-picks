@@ -2789,3 +2789,7 @@ snapshot_utc,event_id,kickoff_utc,home,away,p_base,p_lineup,lineup_gs,abs_gs,out
 2026-12-28T01:43:57.863790+00:00,401910208,2026-12-29T01:00Z,Boston Celtics,Cleveland Cavaliers,0.85329,0.78801,0.107,-5.535,,Jaylon Tyson,1,1396.0
 2026-12-28T01:43:57.863790+00:00,401910209,2026-12-29T02:00Z,Phoenix Suns,Golden State Warriors,0.59628,0.5495,-0.823,-4.678,Dillon Brooks; Koa Peat,De'Anthony Melton,4,1456.0
 2026-12-28T01:43:57.863790+00:00,401910210,2026-12-29T03:30Z,Denver Nuggets,Minnesota Timberwolves,0.58275,0.63564,-0.623,7.656,Rui Hachimura; Spencer Jones; DeMar DeRozan; Trevon Brazile,Joan Beringer; Donte DiVincenzo; Terrence Shannon Jr.; Bones Hyland; Jaylen Clark,1,1546.0
+2026-12-28T08:52:45.184129+00:00,401910207,2026-12-29T00:30Z,Toronto Raptors,New Orleans Pelicans,0.70992,0.63457,-1.707,-5.706,Scottie Barnes,,2,937.0
+2026-12-28T08:52:45.184129+00:00,401910208,2026-12-29T01:00Z,Boston Celtics,Cleveland Cavaliers,0.85352,0.78818,0.108,-5.535,,Jaylon Tyson,1,967.0
+2026-12-28T08:52:45.184129+00:00,401910209,2026-12-29T02:00Z,Phoenix Suns,Golden State Warriors,0.67185,0.66151,2.436,-1.745,Koa Peat; Dillon Brooks,Al Horford; De'Anthony Melton; Draymond Green; Stephen Curry,4,1027.0
+2026-12-28T08:52:45.184129+00:00,401910210,2026-12-29T03:30Z,Denver Nuggets,Minnesota Timberwolves,0.634,0.68989,-0.25,9.278,DeMar DeRozan; Spencer Jones; Trevon Brazile; Rui Hachimura,Bones Hyland; Donte DiVincenzo; Joan Beringer; Terrence Shannon Jr.; Jaylen Clark,1,1117.0
