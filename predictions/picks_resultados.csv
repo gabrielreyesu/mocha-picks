@@ -7292,3 +7292,38 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-27,nba,401910199,Hándicap,Orlando Magic gana por más de 8.5,0.5,casas,1
 2026-12-27,nba,401910199,Total de puntos,Menos de 222.5,0.5223,casas,1
 2026-12-27,nba,401910199,Puntos (línea segura),Más de 208.5,0.7662,casas,0
+2026-12-27,nba,401910197,Ganador,Miami Heat,0.7884,Kalshi + casas + modelo,0
+2026-12-27,nba,401910197,Hándicap,Miami Heat gana por más de 10.5,0.5,casas,0
+2026-12-27,nba,401910197,Hándicap seguro,Miami Heat gana por más de 1.5,0.7491,casas,0
+2026-12-27,nba,401910197,Total de puntos,Menos de 217.5,0.5223,casas,0
+2026-12-27,nba,401910197,Puntos (línea segura),Más de 203.5,0.7662,casas,1
+2026-12-27,nba,401910201,Ganador,Detroit Pistons,0.5057,Kalshi + casas + modelo,1
+2026-12-27,nba,401910201,Hándicap,Detroit Pistons gana por más de 1.5,0.5,casas,1
+2026-12-27,nba,401910201,Total de puntos,Más de 218.5,0.5,casas,0
+2026-12-27,nba,401910201,Puntos (línea segura),Más de 204.5,0.7829,casas,0
+2026-12-27,nba,401910202,Ganador,San Antonio Spurs,0.5901,Kalshi + casas + modelo,1
+2026-12-27,nba,401910202,Hándicap,San Antonio Spurs gana por más de 3.5,0.5,casas,1
+2026-12-27,nba,401910202,Total de puntos,Más de 218.5,0.5,casas,1
+2026-12-27,nba,401910202,Puntos (línea segura),Más de 204.5,0.7829,casas,1
+2026-12-27,nba,401910203,Ganador,Denver Nuggets,0.8223,Kalshi + casas + modelo,1
+2026-12-27,nba,401910203,Hándicap,Denver Nuggets gana por más de 12.5,0.5,casas,1
+2026-12-27,nba,401910203,Hándicap seguro,Denver Nuggets gana por más de 4.5,0.7248,casas,1
+2026-12-27,nba,401910203,Total de puntos,Menos de 232.5,0.5223,casas,1
+2026-12-27,nba,401910203,Puntos (línea segura),Más de 218.5,0.7662,casas,1
+2026-12-27,nfl,401873154,Ganador,Jacksonville Jaguars,0.679,Kalshi + casas + modelo,1
+2026-12-27,nfl,401873154,Hándicap,Dallas Cowboys +3.5 (gana o pierde por menos de 3.5),0.5157,casas,0
+2026-12-27,nfl,401873154,Total de puntos,Más de 56.5,0.5,casas,0
+2026-12-27,nfl,401873154,Puntos (línea segura),Más de 47.5,0.7556,casas,1
+2026-12-27,nba,401910204,Ganador,Minnesota Timberwolves,0.5016,Kalshi + casas + modelo,0
+2026-12-27,nba,401910204,Hándicap,Golden State Warriors gana por más de 1.5,0.5,casas,0
+2026-12-27,nba,401910204,Total de puntos,Menos de 231.5,0.5223,casas,1
+2026-12-27,nba,401910204,Puntos (línea segura),Más de 217.5,0.7662,casas,0
+2026-12-27,nba,401910205,Ganador,Philadelphia 76ers,0.8235,Kalshi + casas + modelo,1
+2026-12-27,nba,401910205,Hándicap,Philadelphia 76ers gana por más de 11.5,0.5,casas,0
+2026-12-27,nba,401910205,Hándicap seguro,Philadelphia 76ers gana por más de 3.5,0.7248,casas,0
+2026-12-27,nba,401910205,Total de puntos,Menos de 223.5,0.5223,casas,0
+2026-12-27,nba,401910205,Puntos (línea segura),Más de 209.5,0.7662,casas,1
+2026-12-27,nba,401910206,Ganador,Los Angeles Lakers,0.5216,Kalshi + casas + modelo,1
+2026-12-27,nba,401910206,Hándicap,Los Angeles Lakers gana por más de 1.5,0.5,casas,1
+2026-12-27,nba,401910206,Total de puntos,Menos de 224.5,0.5223,casas,1
+2026-12-27,nba,401910206,Puntos (línea segura),Más de 210.5,0.7662,casas,0
