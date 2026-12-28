@@ -7274,3 +7274,21 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-27,nfl,401873153,Hándicap,San Francisco 49ers gana por más de 2.5,0.5,casas,0
 2026-12-27,nfl,401873153,Total de puntos,Más de 47.5,0.5,casas,0
 2026-12-27,nfl,401873153,Puntos (línea segura),Menos de 57.5,0.7791,casas,1
+2026-12-27,nba,401910196,Ganador,Cleveland Cavaliers,0.7776,Kalshi + casas + modelo,1
+2026-12-27,nba,401910196,Hándicap,Cleveland Cavaliers gana por más de 10.5,0.5,casas,1
+2026-12-27,nba,401910196,Hándicap seguro,Cleveland Cavaliers gana por más de 2.5,0.7248,casas,1
+2026-12-27,nba,401910196,Total de puntos,Menos de 229.5,0.5223,casas,1
+2026-12-27,nba,401910196,Puntos (línea segura),Más de 215.5,0.7662,casas,1
+2026-12-27,nba,401910198,Ganador,New York Knicks,0.7888,Kalshi + casas + modelo,1
+2026-12-27,nba,401910198,Hándicap,New York Knicks gana por más de 10.5,0.5,casas,0
+2026-12-27,nba,401910198,Hándicap seguro,New York Knicks gana por más de 2.5,0.7248,casas,1
+2026-12-27,nba,401910198,Total de puntos,Más de 212.5,0.5,casas,1
+2026-12-27,nba,401910198,Puntos (línea segura),Más de 198.5,0.7829,casas,1
+2026-12-27,nba,401910200,Ganador,Utah Jazz,0.5831,Kalshi + casas + modelo,1
+2026-12-27,nba,401910200,Hándicap,Utah Jazz gana por más de 2.5,0.5,casas,1
+2026-12-27,nba,401910200,Total de puntos,Menos de 235.5,0.5223,casas,0
+2026-12-27,nba,401910200,Puntos (línea segura),Más de 221.5,0.7662,casas,1
+2026-12-27,nba,401910199,Ganador,Orlando Magic,0.7431,Kalshi + casas + modelo,1
+2026-12-27,nba,401910199,Hándicap,Orlando Magic gana por más de 8.5,0.5,casas,1
+2026-12-27,nba,401910199,Total de puntos,Menos de 222.5,0.5223,casas,1
+2026-12-27,nba,401910199,Puntos (línea segura),Más de 208.5,0.7662,casas,0

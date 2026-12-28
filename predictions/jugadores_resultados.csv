@@ -10259,3 +10259,167 @@ fecha,sport,gid,player,stat,line,p,p_modelo,valor,acierto
 2026-12-27,nba,401910195,Amen Thompson,Rebotes,6,0.635,0.5728,10.0,1
 2026-12-27,nba,401910195,Alperen Sengun,Rebotes,8,0.625,0.5232,18.0,1
 2026-12-27,nba,401910195,Fred VanVleet,Puntos,10,0.62,0.6002,8.0,0
+2026-12-27,nba,401910196,AJ Dybantsa,Rebotes,4,0.92,0.8261,4.0,1
+2026-12-27,nba,401910198,Danny Wolf,Rebotes,8,0.91,0.1961,7.0,0
+2026-12-27,nba,401910199,Anthony Black,Asistencias,4,0.9,0.6288,5.0,1
+2026-12-27,nba,401910200,Keyonte George,Puntos,15,0.87,0.6935,21.0,1
+2026-12-27,nba,401910200,De'Andre Hunter,Puntos,10,0.87,0.784,9.0,0
+2026-12-27,nba,401910198,OG Anunoby,Rebotes,2,0.87,0.9391,2.0,1
+2026-12-27,nba,401910200,Jaxson Hayes,Puntos,10,0.865,0.5339,10.0,1
+2026-12-27,nba,401910199,Desmond Bane,Puntos,15,0.865,0.7198,19.0,1
+2026-12-27,nba,401910198,Josh Hart,Rebotes,8,0.865,0.3522,11.0,1
+2026-12-27,nba,401910198,Karl-Anthony Towns,Asistencias,4,0.865,0.5195,4.0,1
+2026-12-27,nba,401910196,James Harden,Rebotes,6,0.86,0.395,5.0,0
+2026-12-27,nba,401910200,Ace Bailey,Puntos,15,0.85,0.5493,19.0,1
+2026-12-27,nba,401910198,Julius Randle,Rebotes,8,0.85,0.3859,7.0,0
+2026-12-27,nba,401910198,Julius Randle,Asistencias,2,0.85,0.8446,2.0,1
+2026-12-27,nba,401910198,Mikel Brown Jr.,Asistencias,6,0.845,0.1943,5.0,0
+2026-12-27,nba,401910198,Karl-Anthony Towns,Puntos,25,0.84,0.2585,24.0,0
+2026-12-27,nba,401910200,Darius Acuff Jr.,Asistencias,6,0.84,0.6475,5.0,0
+2026-12-27,nba,401910196,AJ Dybantsa,Puntos,10,0.835,0.847,12.0,1
+2026-12-27,nba,401910198,Trey Murphy III,Rebotes,4,0.83,0.6593,3.0,0
+2026-12-27,nba,401910196,Will Riley,Rebotes,2,0.81,0.769,2.0,1
+2026-12-27,nba,401910200,Jaxson Hayes,Rebotes,4,0.81,0.7167,4.0,1
+2026-12-27,nba,401910200,Keyonte George,Rebotes,2,0.81,0.8763,1.0,0
+2026-12-27,nba,401910200,Lauri Markkanen,Puntos,25,0.8,0.2775,25.0,1
+2026-12-27,nba,401910200,Domantas Sabonis,Rebotes,10,0.8,0.5215,12.0,1
+2026-12-27,nba,401910196,James Harden,Asistencias,6,0.795,0.6265,7.0,1
+2026-12-27,nba,401910196,Peyton Watson,Rebotes,2,0.79,0.8953,3.0,1
+2026-12-27,nba,401910200,Domantas Sabonis,Asistencias,6,0.785,0.1943,7.0,1
+2026-12-27,nba,401910199,Anthony Black,Puntos,15,0.78,0.4048,20.0,1
+2026-12-27,nba,401910198,Mikel Brown Jr.,Puntos,15,0.77,0.5093,10.0,0
+2026-12-27,nba,401910196,Bilal Coulibaly,Rebotes,2,0.77,0.794,1.0,0
+2026-12-27,nba,401910196,AJ Dybantsa,Asistencias,2,0.77,0.8536,3.0,1
+2026-12-27,nba,401910200,Malik Monk,Puntos,5,0.76,0.8046,7.0,1
+2026-12-27,nba,401910200,Darius Acuff Jr.,Puntos,30,0.76,0.256,37.0,1
+2026-12-27,nba,401910200,De'Andre Hunter,Rebotes,2,0.76,0.9159,7.0,1
+2026-12-27,nba,401910196,Trae Young,Puntos,10,0.755,0.8267,24.0,1
+2026-12-27,nba,401910200,Maxime Raynaud,Puntos,5,0.75,0.899,6.0,1
+2026-12-27,nba,401910200,Lauri Markkanen,Rebotes,6,0.75,0.5614,4.0,0
+2026-12-27,nba,401910199,Ryan Rollins,Rebotes,4,0.75,0.5621,3.0,0
+2026-12-27,nba,401910199,Tyler Herro,Rebotes,6,0.75,0.2396,7.0,1
+2026-12-27,nba,401910198,Day'Ron Sharpe,Asistencias,2,0.75,0.8139,6.0,1
+2026-12-27,nba,401910198,Josh Hart,Asistencias,6,0.745,0.3234,6.0,1
+2026-12-27,nba,401910196,Tre Johnson,Puntos,5,0.74,0.8098,7.0,1
+2026-12-27,nba,401910199,Brayden Burries,Asistencias,2,0.74,0.7771,1.0,0
+2026-12-27,nba,401910196,Donovan Mitchell,Puntos,25,0.735,0.4275,34.0,1
+2026-12-27,nba,401910196,Jarrett Allen,Puntos,15,0.73,0.3932,16.0,1
+2026-12-27,nba,401910200,Zach LaVine,Rebotes,2,0.73,0.8536,5.0,1
+2026-12-27,nba,401910198,Day'Ron Sharpe,Rebotes,6,0.73,0.6557,8.0,1
+2026-12-27,nba,401910196,Evan Mobley,Puntos,10,0.715,0.8155,17.0,1
+2026-12-27,nba,401910196,Anthony Davis,Puntos,25,0.705,0.3612,22.0,0
+2026-12-27,nba,401910200,Precious Achiuwa,Rebotes,4,0.7,0.782,5.0,1
+2026-12-27,nba,401910196,Anthony Davis,Rebotes,12,0.7,0.3741,10.0,0
+2026-12-27,nba,401910196,Jarrett Allen,Rebotes,8,0.69,0.5033,10.0,1
+2026-12-27,nba,401910199,Tristan da Silva,Puntos,15,0.685,0.4614,16.0,1
+2026-12-27,nba,401910196,James Harden,Puntos,25,0.675,0.2661,29.0,1
+2026-12-27,nba,401910196,Trae Young,Rebotes,4,0.67,0.4449,5.0,1
+2026-12-27,nba,401910198,Karl-Anthony Towns,Rebotes,10,0.67,0.592,13.0,1
+2026-12-27,nba,401910199,Brayden Burries,Rebotes,2,0.66,0.9391,2.0,1
+2026-12-27,nba,401910196,Sam Merrill,Asistencias,2,0.655,0.7331,2.0,1
+2026-12-27,nba,401910199,Anthony Black,Rebotes,4,0.65,0.706,7.0,1
+2026-12-27,nba,401910196,Anthony Davis,Asistencias,2,0.65,0.7771,1.0,0
+2026-12-27,nba,401910196,Donovan Mitchell,Asistencias,4,0.65,0.717,5.0,1
+2026-12-27,nba,401910199,Jalen Suggs,Puntos,15,0.64,0.4723,9.0,0
+2026-12-27,nba,401910200,Domantas Sabonis,Puntos,25,0.625,0.0922,25.0,1
+2026-12-27,nba,401910198,Day'Ron Sharpe,Puntos,10,0.625,0.4596,11.0,1
+2026-12-27,nba,401910196,Will Riley,Puntos,10,0.62,0.5051,6.0,0
+2026-12-27,nba,401910200,Maxime Raynaud,Rebotes,4,0.6,0.6949,5.0,1
+2026-12-27,nba,401910196,Alex Sarr,Rebotes,4,0.595,0.756,4.0,1
+2026-12-27,nba,401910200,Zach LaVine,Puntos,10,0.585,0.8562,19.0,1
+2026-12-27,nba,401910199,Kel'el Ware,Rebotes,10,0.58,0.3225,11.0,1
+2026-12-27,nba,401910199,Wendell Carter Jr.,Asistencias,4,0.58,0.2129,6.0,1
+2026-12-27,nba,401910198,Julius Randle,Puntos,25,0.565,0.2699,23.0,0
+2026-12-27,nba,401910199,Ryan Rollins,Asistencias,6,0.565,0.2649,5.0,0
+2026-12-27,nba,401910196,Evan Mobley,Rebotes,8,0.56,0.533,6.0,0
+2026-12-27,nba,401910196,Trae Young,Asistencias,10,0.56,0.3198,13.0,1
+2026-12-27,nba,401910198,Mikal Bridges,Puntos,25,0.55,0.0922,27.0,1
+2026-12-27,nba,401910199,Kevin Porter Jr.,Rebotes,6,0.55,0.1852,8.0,1
+2026-12-27,nba,401910196,Donovan Mitchell,Rebotes,2,0.55,0.9112,4.0,1
+2026-12-27,nba,401910200,Domantas Sabonis,Asistencias,2,0.875,0.8446,7.0,1
+2026-12-27,nba,401910199,Tyler Herro,Rebotes,2,0.865,0.8616,7.0,1
+2026-12-27,nba,401910198,Karl-Anthony Towns,Asistencias,2,0.865,0.8621,4.0,1
+2026-12-27,nba,401910198,OG Anunoby,Puntos,10,0.845,0.7874,14.0,1
+2026-12-27,nba,401910198,Mikal Bridges,Rebotes,2,0.845,0.8893,0.0,0
+2026-12-27,nba,401910198,Jalen Brunson,Asistencias,4,0.845,0.7586,7.0,1
+2026-12-27,nba,401910196,Sam Merrill,Puntos,5,0.84,0.9041,10.0,1
+2026-12-27,nba,401910198,Mikel Brown Jr.,Puntos,10,0.835,0.7874,10.0,1
+2026-12-27,nba,401910200,Darius Acuff Jr.,Rebotes,2,0.835,0.8763,0.0,0
+2026-12-27,nba,401910199,Ryan Rollins,Puntos,10,0.825,0.7388,6.0,0
+2026-12-27,nba,401910200,Brice Sensabaugh,Rebotes,2,0.825,0.8616,2.0,1
+2026-12-27,nba,401910196,Evan Mobley,Asistencias,2,0.825,0.8446,4.0,1
+2026-12-27,nba,401910198,Mikal Bridges,Asistencias,2,0.825,0.835,2.0,1
+2026-12-27,nba,401910198,Josh Hart,Puntos,5,0.815,0.9041,3.0,0
+2026-12-27,nba,401910200,Jaxson Hayes,Puntos,5,0.805,0.8937,10.0,1
+2026-12-27,nba,401910200,Domantas Sabonis,Puntos,10,0.805,0.7469,25.0,1
+2026-12-27,nba,401910196,Jarrett Allen,Rebotes,6,0.795,0.7167,10.0,1
+2026-12-27,nba,401910198,Karl-Anthony Towns,Puntos,15,0.79,0.6759,24.0,1
+2026-12-27,nba,401910199,Anthony Black,Puntos,10,0.785,0.7127,20.0,1
+2026-12-27,nba,401910196,Donovan Mitchell,Puntos,20,0.775,0.6167,34.0,1
+2026-12-27,nba,401910198,Julius Randle,Puntos,15,0.775,0.6866,23.0,1
+2026-12-27,nba,401910199,Tristan da Silva,Puntos,10,0.775,0.7549,16.0,1
+2026-12-27,nba,401910198,Jalen Brunson,Rebotes,2,0.775,0.836,3.0,1
+2026-12-27,nba,401910199,Kel'el Ware,Puntos,10,0.765,0.689,16.0,1
+2026-12-27,nba,401910198,Day'Ron Sharpe,Puntos,5,0.765,0.8621,11.0,1
+2026-12-27,nba,401910200,Darius Acuff Jr.,Puntos,20,0.76,0.6001,37.0,1
+2026-12-27,nba,401910200,Lauri Markkanen,Puntos,15,0.755,0.6935,25.0,1
+2026-12-27,nba,401910200,Ace Bailey,Puntos,10,0.755,0.8126,19.0,1
+2026-12-27,nba,401910199,Tyler Herro,Puntos,15,0.755,0.6087,13.0,0
+2026-12-27,nba,401910198,Jalen Brunson,Puntos,20,0.755,0.6232,27.0,1
+2026-12-27,nba,401910200,Keyonte George,Asistencias,6,0.755,0.6044,14.0,1
+2026-12-27,nba,401910196,Sam Merrill,Rebotes,2,0.75,0.8055,8.0,1
+2026-12-27,nba,401910198,Danny Wolf,Puntos,5,0.745,0.8246,8.0,1
+2026-12-27,nba,401910198,Mikal Bridges,Puntos,10,0.745,0.7469,27.0,1
+2026-12-27,nba,401910199,Jalen Suggs,Rebotes,4,0.745,0.756,2.0,0
+2026-12-27,nba,401910200,Jaren Jackson Jr.,Puntos,10,0.735,0.7469,7.0,0
+2026-12-27,nba,401910196,AJ Dybantsa,Puntos,15,0.735,0.6087,12.0,0
+2026-12-27,nba,401910200,Ace Bailey,Rebotes,4,0.735,0.6834,6.0,1
+2026-12-27,nba,401910198,Danny Wolf,Rebotes,4,0.735,0.6949,7.0,1
+2026-12-27,nba,401910199,Kel'el Ware,Rebotes,8,0.73,0.5133,11.0,1
+2026-12-27,nba,401910196,James Harden,Puntos,15,0.725,0.6831,29.0,1
+2026-12-27,nba,401910196,Jarrett Allen,Puntos,10,0.725,0.7034,16.0,1
+2026-12-27,nba,401910198,Mikel Brown Jr.,Rebotes,2,0.725,0.8264,2.0,1
+2026-12-27,nba,401910198,OG Anunoby,Rebotes,4,0.725,0.7271,2.0,0
+2026-12-27,nba,401910199,Brayden Burries,Rebotes,4,0.72,0.7271,2.0,0
+2026-12-27,nba,401910196,Bilal Coulibaly,Puntos,5,0.715,0.7761,2.0,0
+2026-12-27,nba,401910199,Brayden Burries,Puntos,10,0.715,0.6939,16.0,1
+2026-12-27,nba,401910196,Trae Young,Rebotes,2,0.715,0.8163,5.0,1
+2026-12-27,nba,401910198,Trey Murphy III,Asistencias,2,0.715,0.7331,0.0,0
+2026-12-27,nba,401910199,Wendell Carter Jr.,Puntos,10,0.705,0.6416,13.0,1
+2026-12-27,nba,401910200,Precious Achiuwa,Rebotes,6,0.705,0.5259,5.0,0
+2026-12-27,nba,401910200,Zach LaVine,Puntos,15,0.7,0.6256,19.0,1
+2026-12-27,nba,401910199,Ryan Rollins,Asistencias,4,0.695,0.5689,5.0,1
+2026-12-27,nba,401910200,Zach LaVine,Asistencias,2,0.685,0.7166,4.0,1
+2026-12-27,nba,401910200,Precious Achiuwa,Puntos,10,0.675,0.6471,8.0,0
+2026-12-27,nba,401910196,Trae Young,Asistencias,8,0.675,0.5202,13.0,1
+2026-12-27,nba,401910196,Anthony Davis,Puntos,20,0.665,0.5539,22.0,1
+2026-12-27,nba,401910199,Wendell Carter Jr.,Rebotes,8,0.665,0.5133,8.0,1
+2026-12-27,nba,401910198,Josh Hart,Asistencias,4,0.665,0.6288,6.0,1
+2026-12-27,nba,401910198,Josh Hart,Rebotes,6,0.66,0.5839,11.0,1
+2026-12-27,nba,401910196,Trae Young,Puntos,15,0.65,0.573,24.0,1
+2026-12-27,nba,401910196,Anthony Davis,Rebotes,10,0.645,0.5378,10.0,1
+2026-12-27,nba,401910196,Evan Mobley,Puntos,15,0.635,0.5541,17.0,1
+2026-12-27,nba,401910200,De'Andre Hunter,Rebotes,4,0.635,0.6593,7.0,1
+2026-12-27,nba,401910196,James Harden,Rebotes,4,0.635,0.6834,5.0,1
+2026-12-27,nba,401910196,AJ Dybantsa,Rebotes,6,0.635,0.5949,4.0,0
+2026-12-27,nba,401910199,Tristan da Silva,Rebotes,4,0.635,0.6336,3.0,0
+2026-12-27,nba,401910199,Tristan da Silva,Asistencias,2,0.635,0.6404,2.0,1
+2026-12-27,nba,401910199,Desmond Bane,Asistencias,4,0.635,0.5022,3.0,0
+2026-12-27,nba,401910198,Julius Randle,Rebotes,6,0.63,0.6161,7.0,1
+2026-12-27,nba,401910200,Brice Sensabaugh,Puntos,10,0.625,0.6987,0.0,0
+2026-12-27,nba,401910199,Tyler Herro,Asistencias,4,0.625,0.5689,4.0,1
+2026-12-27,nba,401910199,Jalen Suggs,Asistencias,6,0.62,0.425,3.0,0
+2026-12-27,nba,401910199,Wendell Carter Jr.,Asistencias,2,0.615,0.6404,6.0,1
+2026-12-27,nba,401910196,Alex Sarr,Puntos,10,0.61,0.6471,6.0,0
+2026-12-27,nba,401910199,Desmond Bane,Puntos,20,0.605,0.4996,19.0,0
+2026-12-27,nba,401910200,Brice Sensabaugh,Asistencias,2,0.605,0.5955,0.0,0
+2026-12-27,nba,401910198,OG Anunoby,Asistencias,2,0.605,0.6806,1.0,0
+2026-12-27,nba,401910198,Trey Murphy III,Puntos,15,0.595,0.5636,9.0,0
+2026-12-27,nba,401910200,Jaren Jackson Jr.,Rebotes,4,0.595,0.592,7.0,1
+2026-12-27,nba,401910198,Mikel Brown Jr.,Asistencias,4,0.595,0.4845,5.0,1
+2026-12-27,nba,401910196,Donovan Mitchell,Rebotes,4,0.59,0.6467,4.0,1
+2026-12-27,nba,401910198,Julius Randle,Asistencias,4,0.59,0.4845,2.0,0
+2026-12-27,nba,401910196,Peyton Watson,Puntos,10,0.585,0.6416,3.0,0
+2026-12-27,nba,401910199,Desmond Bane,Rebotes,4,0.585,0.5621,3.0,0
+2026-12-27,nba,401910200,Lauri Markkanen,Asistencias,2,0.585,0.6404,3.0,1
+2026-12-27,nba,401910200,Ace Bailey,Asistencias,2,0.585,0.6404,0.0,0
