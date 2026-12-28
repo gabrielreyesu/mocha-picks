@@ -1,4 +1,4 @@
-# Mocha Picks — predicciones actualizadas 27 dic 2026 19:40 (hora Chicago)
+# Mocha Picks — predicciones actualizadas 28 dic 2026 04:40 (hora Chicago)
 
 📱 **Versión para el teléfono:** https://gabrielreyesu.github.io/mocha-picks/ (tarjetas, filtros por deporte y día, buscador).
 
@@ -17,78 +17,78 @@
 ## NBA
 | Fecha (hora Chicago) | Partido | Favorito del modelo | Modelo | Kalshi | Polymarket | Casas | Diferencia esperada | Total esperado | Bajas: local / visita |
 |---|---|---|---|---|---|---|---|---|---|
-| dom 27 dic 20:00 | Philadelphia 76ers en LA Clippers | Philadelphia 76ers | 60% | 80% | 80% | 80% | 3.1 pts | 226 pts | 6 / 3 |
-| dom 27 dic 20:00 | Memphis Grizzlies en Los Angeles Lakers | Los Angeles Lakers | 75% | 54% | 54% | 53% | 7.9 pts | 221 pts | 2 / 5 |
-| lun 28 dic 18:30 | New Orleans Pelicans en Toronto Raptors | Toronto Raptors | 76% | 66% | 63% | — | 8.3 pts | 225 pts | 3 / 0 |
-| lun 28 dic 19:00 | Cleveland Cavaliers en Boston Celtics | Boston Celtics | 82% | 80% | 80% | — | 11.4 pts | 225 pts | 0 / 2 |
-| lun 28 dic 20:00 | Golden State Warriors en Phoenix Suns | Phoenix Suns | 61% | 71% | 72% | — | 3.4 pts | 226 pts | 3 / 4 |
-| lun 28 dic 21:30 | Minnesota Timberwolves en Denver Nuggets | Minnesota Timberwolves | 52% | 42% | 41% | — | 0.6 pts | 234 pts | 4 / 6 |
-| mar 29 dic 18:00 | Chicago Bulls en Atlanta Hawks | Atlanta Hawks | 71% | 68% | 68% | — | 6.6 pts | 225 pts | 7 / 1 |
-| mar 29 dic 18:00 | Orlando Magic en Charlotte Hornets | Orlando Magic | 55% | 48% | 50% | — | 1.3 pts | 217 pts | 4 / 7 |
-| mar 29 dic 18:00 | LA Clippers en Indiana Pacers | Indiana Pacers | 73% | 74% | 74% | — | 7.4 pts | 226 pts | 6 / 6 |
-| mar 29 dic 19:00 | Miami Heat en Dallas Mavericks | Miami Heat | 53% | 46% | 47% | — | 0.8 pts | 232 pts | 4 / 0 |
-| mar 29 dic 19:00 | San Antonio Spurs en Memphis Grizzlies | San Antonio Spurs | 68% | 57% | 62% | — | 5.4 pts | 217 pts | 5 / 5 |
-| mar 29 dic 19:00 | Milwaukee Bucks en Oklahoma City Thunder | Oklahoma City Thunder | 83% | 78% | 76% | — | 11.6 pts | 233 pts | 6 / 4 |
-| mar 29 dic 21:00 | Philadelphia 76ers en Sacramento Kings | Philadelphia 76ers | 69% | 74% | 74% | — | 5.8 pts | 224 pts | 3 / 3 |
-| mar 29 dic 21:00 | Brooklyn Nets en Portland Trail Blazers | Portland Trail Blazers | 68% | 70% | 69% | — | 5.3 pts | 222 pts | 4 / 1 |
-| mar 29 dic 21:30 | Houston Rockets en Los Angeles Lakers | Los Angeles Lakers | 55% | 38% | 40% | — | 1.4 pts | 228 pts | 2 / 0 |
+| lun 28 dic 18:30 | New Orleans Pelicans en Toronto Raptors | Toronto Raptors | 76% | 62% | 62% | 62% | 8.3 pts | 225 pts | 3 / 0 |
+| lun 28 dic 19:00 | Cleveland Cavaliers en Boston Celtics | Boston Celtics | 82% | 78% | 78% | 77% | 11.4 pts | 225 pts | 0 / 2 |
+| lun 28 dic 20:00 | Golden State Warriors en Phoenix Suns | Phoenix Suns | 61% | 76% | 76% | 77% | 3.4 pts | 226 pts | 3 / 4 |
+| lun 28 dic 21:30 | Minnesota Timberwolves en Denver Nuggets | Minnesota Timberwolves | 52% | 34% | 34% | 34% | 0.6 pts | 234 pts | 4 / 6 |
+| mar 29 dic 18:00 | Chicago Bulls en Atlanta Hawks | Atlanta Hawks | 71% | 64% | 64% | — | 6.6 pts | 225 pts | 7 / 1 |
+| mar 29 dic 18:00 | Orlando Magic en Charlotte Hornets | Orlando Magic | 55% | 48% | 48% | — | 1.3 pts | 217 pts | 4 / 7 |
+| mar 29 dic 18:00 | LA Clippers en Indiana Pacers | Indiana Pacers | 73% | 76% | 76% | — | 7.4 pts | 226 pts | 6 / 6 |
+| mar 29 dic 19:00 | Miami Heat en Dallas Mavericks | Miami Heat | 53% | 48% | 50% | — | 0.8 pts | 232 pts | 4 / 0 |
+| mar 29 dic 19:00 | San Antonio Spurs en Memphis Grizzlies | San Antonio Spurs | 68% | 57% | 57% | — | 5.4 pts | 217 pts | 5 / 5 |
+| mar 29 dic 19:00 | Milwaukee Bucks en Oklahoma City Thunder | Oklahoma City Thunder | 83% | 78% | 78% | — | 11.6 pts | 233 pts | 6 / 4 |
+| mar 29 dic 21:00 | Brooklyn Nets en Portland Trail Blazers | Portland Trail Blazers | 68% | 70% | 68% | — | 5.3 pts | 222 pts | 4 / 1 |
+| mar 29 dic 21:00 | Philadelphia 76ers en Sacramento Kings | Philadelphia 76ers | 69% | 76% | 76% | — | 5.8 pts | 224 pts | 3 / 3 |
+| mar 29 dic 21:30 | Houston Rockets en Los Angeles Lakers | Los Angeles Lakers | 55% | 50% | 48% | — | 1.4 pts | 228 pts | 2 / 0 |
 | mié 30 dic 18:00 | New Orleans Pelicans en Detroit Pistons | Detroit Pistons | 83% | 72% | 72% | — | 11.5 pts | 221 pts | 5 / 0 |
-| mié 30 dic 18:30 | Washington Wizards en Toronto Raptors | Toronto Raptors | 72% | 62% | 63% | — | 6.8 pts | 220 pts | 3 / 4 |
-| mié 30 dic 19:00 | Boston Celtics en Chicago Bulls | Boston Celtics | 77% | 76% | 76% | — | 8.5 pts | 225 pts | 1 / 0 |
-| mié 30 dic 20:00 | Philadelphia 76ers en Phoenix Suns | Phoenix Suns | 61% | 42% | 44% | — | 3.6 pts | 223 pts | 3 / 3 |
-| mié 30 dic 20:00 | New York Knicks en Utah Jazz | New York Knicks | 66% | 58% | 59% | — | 4.6 pts | 229 pts | 3 / 2 |
+| mié 30 dic 18:30 | Washington Wizards en Toronto Raptors | Toronto Raptors | 72% | 64% | 64% | — | 6.8 pts | 220 pts | 3 / 4 |
+| mié 30 dic 19:00 | Boston Celtics en Chicago Bulls | Boston Celtics | 77% | 76% | 78% | — | 8.5 pts | 225 pts | 1 / 0 |
+| mié 30 dic 20:00 | Philadelphia 76ers en Phoenix Suns | Phoenix Suns | 61% | 60% | 60% | — | 3.6 pts | 223 pts | 3 / 3 |
+| mié 30 dic 20:00 | New York Knicks en Utah Jazz | New York Knicks | 66% | 63% | 66% | — | 4.6 pts | 229 pts | 3 / 2 |
 | mié 30 dic 21:00 | Houston Rockets en Golden State Warriors | Houston Rockets | 68% | 64% | 62% | — | 5.8 pts | 231 pts | 4 / 0 |
-| jue 31 dic 12:00 | San Antonio Spurs en Charlotte Hornets | San Antonio Spurs | 69% | 70% | 70% | — | 5.5 pts | 218 pts | 4 / 5 |
-| jue 31 dic 14:00 | Milwaukee Bucks en Atlanta Hawks | Atlanta Hawks | 85% | 70% | 72% | — | 12.7 pts | 224 pts | 7 / 4 |
-| jue 31 dic 14:00 | LA Clippers en Cleveland Cavaliers | Cleveland Cavaliers | 72% | 76% | 77% | — | 7.0 pts | 226 pts | 2 / 6 |
-| jue 31 dic 14:00 | Orlando Magic en Indiana Pacers | Indiana Pacers | 56% | 51% | 52% | — | 1.8 pts | 223 pts | 6 / 7 |
-| jue 31 dic 15:00 | Denver Nuggets en Minnesota Timberwolves | Minnesota Timberwolves | 58% | 53% | 55% | — | 2.5 pts | 235 pts | 6 / 4 |
-| jue 31 dic 17:00 | Brooklyn Nets en Sacramento Kings | Brooklyn Nets | 61% | 53% | 50% | — | 3.3 pts | 222 pts | 3 / 1 |
-| jue 31 dic 19:00 | Los Angeles Lakers en New Orleans Pelicans | Los Angeles Lakers | 77% | — | 74% | — | 8.4 pts | 224 pts | 0 / 2 |
-| jue 31 dic 19:00 | Miami Heat en Oklahoma City Thunder | Oklahoma City Thunder | 62% | — | 56% | — | 3.4 pts | 233 pts | 6 / 0 |
-| jue 31 dic 20:00 | New York Knicks en Phoenix Suns | New York Knicks | 51% | — | 54% | — | 0.2 pts | 223 pts | 3 / 2 |
+| jue 31 dic 12:00 | San Antonio Spurs en Charlotte Hornets | San Antonio Spurs | 69% | 72% | 72% | — | 5.5 pts | 218 pts | 4 / 5 |
+| jue 31 dic 14:00 | Milwaukee Bucks en Atlanta Hawks | Atlanta Hawks | 85% | 72% | 72% | — | 12.7 pts | 224 pts | 7 / 4 |
+| jue 31 dic 14:00 | LA Clippers en Cleveland Cavaliers | Cleveland Cavaliers | 72% | 74% | 78% | — | 7.0 pts | 226 pts | 2 / 6 |
+| jue 31 dic 14:00 | Orlando Magic en Indiana Pacers | Indiana Pacers | 56% | 50% | 51% | — | 1.8 pts | 223 pts | 6 / 7 |
+| jue 31 dic 15:00 | Denver Nuggets en Minnesota Timberwolves | Minnesota Timberwolves | 58% | 48% | 46% | — | 2.5 pts | 235 pts | 6 / 4 |
+| jue 31 dic 17:00 | Brooklyn Nets en Sacramento Kings | Brooklyn Nets | 61% | 56% | 53% | — | 3.3 pts | 222 pts | 3 / 1 |
+| jue 31 dic 19:00 | Miami Heat en Oklahoma City Thunder | Oklahoma City Thunder | 62% | 49% | 50% | — | 3.4 pts | 233 pts | 6 / 0 |
+| jue 31 dic 19:00 | Los Angeles Lakers en New Orleans Pelicans | Los Angeles Lakers | 77% | 72% | 70% | — | 8.4 pts | 224 pts | 0 / 2 |
+| jue 31 dic 20:00 | New York Knicks en Phoenix Suns | New York Knicks | 51% | 52% | 54% | — | 0.2 pts | 223 pts | 3 / 2 |
 | vie 1 ene 16:00 | San Antonio Spurs en Washington Wizards | San Antonio Spurs | 83% | — | 70% | — | 11.2 pts | 218 pts | 4 / 5 |
 | vie 1 ene 18:30 | Orlando Magic en Detroit Pistons | Detroit Pistons | 60% | — | 66% | — | 2.8 pts | 217 pts | 5 / 7 |
 | vie 1 ene 18:30 | LA Clippers en Toronto Raptors | Toronto Raptors | 68% | — | 70% | — | 5.5 pts | 223 pts | 3 / 6 |
 | vie 1 ene 19:00 | Philadelphia 76ers en Milwaukee Bucks | Philadelphia 76ers | 69% | — | 82% | — | 5.4 pts | 225 pts | 4 / 3 |
-| vie 1 ene 19:30 | Dallas Mavericks en Houston Rockets | Houston Rockets | 72% | — | 68% | — | 6.7 pts | 230 pts | 0 / 4 |
+| vie 1 ene 19:30 | Dallas Mavericks en Houston Rockets | Houston Rockets | 72% | 65% | 66% | — | 6.7 pts | 230 pts | 0 / 4 |
 | vie 1 ene 20:30 | Boston Celtics en Utah Jazz | Boston Celtics | 82% | — | 72% | — | 10.9 pts | 230 pts | 3 / 0 |
 | sáb 2 ene 12:00 | Cleveland Cavaliers en Charlotte Hornets | Charlotte Hornets | 57% | — | 46% | — | 2.3 pts | 225 pts | 4 / 2 |
 | sáb 2 ene 16:00 | New York Knicks en Denver Nuggets | Denver Nuggets | 61% | — | 56% | — | 3.4 pts | 229 pts | 4 / 2 |
-| sáb 2 ene 18:00 | Miami Heat en New Orleans Pelicans | Miami Heat | 67% | — | 68% | — | 5.0 pts | 228 pts | 0 / 0 |
 | sáb 2 ene 18:00 | Minnesota Timberwolves en Indiana Pacers | Indiana Pacers | 51% | — | 48% | — | 0.6 pts | 231 pts | 6 / 6 |
+| sáb 2 ene 18:00 | Miami Heat en New Orleans Pelicans | Miami Heat | 67% | — | 68% | — | 5.0 pts | 228 pts | 0 / 0 |
 | sáb 2 ene 18:30 | Dallas Mavericks en Atlanta Hawks | Atlanta Hawks | 58% | — | 64% | — | 2.3 pts | 225 pts | 7 / 4 |
-| sáb 2 ene 19:00 | Los Angeles Lakers en Chicago Bulls | Los Angeles Lakers | 58% | — | 65% | — | 2.1 pts | 228 pts | 1 / 2 |
 | sáb 2 ene 19:00 | Utah Jazz en Oklahoma City Thunder | Oklahoma City Thunder | 81% | — | 76% | — | 10.5 pts | 234 pts | 6 / 3 |
+| sáb 2 ene 19:00 | Los Angeles Lakers en Chicago Bulls | Los Angeles Lakers | 58% | — | 65% | — | 2.1 pts | 228 pts | 1 / 2 |
 | sáb 2 ene 19:30 | Brooklyn Nets en Golden State Warriors | Golden State Warriors | 63% | — | 71% | — | 3.9 pts | 224 pts | 4 / 1 |
 | sáb 2 ene 20:00 | Sacramento Kings en Phoenix Suns | Phoenix Suns | 78% | — | 76% | — | 9.0 pts | 223 pts | 3 / 3 |
-| sáb 2 ene 21:00 | Boston Celtics en Portland Trail Blazers | Boston Celtics | 74% | — | 54% | — | 7.8 pts | 223 pts | 4 / 0 |
+| sáb 2 ene 21:00 | Boston Celtics en Portland Trail Blazers | Boston Celtics | 74% | 54% | 54% | — | 7.8 pts | 223 pts | 4 / 0 |
 | dom 3 ene 16:00 | Detroit Pistons en Denver Nuggets | Denver Nuggets | 58% | — | 55% | — | 2.3 pts | 228 pts | 4 / 5 |
 | dom 3 ene 16:30 | Charlotte Hornets en Milwaukee Bucks | Charlotte Hornets | 71% | — | 54% | — | 6.7 pts | 224 pts | 4 / 4 |
-| dom 3 ene 17:00 | Memphis Grizzlies en Orlando Magic | Orlando Magic | 55% | — | 52% | — | 1.5 pts | 215 pts | 7 / 5 |
-| dom 3 ene 18:00 | Los Angeles Lakers en Toronto Raptors | Los Angeles Lakers | 59% | — | 51% | — | 2.7 pts | 225 pts | 3 / 2 |
+| dom 3 ene 17:00 | Memphis Grizzlies en Orlando Magic | Orlando Magic | 55% | 50% | 52% | — | 1.5 pts | 215 pts | 7 / 5 |
 | dom 3 ene 18:00 | Cleveland Cavaliers en Houston Rockets | Houston Rockets | 72% | — | 70% | — | 7.0 pts | 231 pts | 0 / 2 |
 | dom 3 ene 18:00 | San Antonio Spurs en Minnesota Timberwolves | San Antonio Spurs | 61% | — | 55% | — | 3.0 pts | 223 pts | 6 / 5 |
+| dom 3 ene 18:00 | Los Angeles Lakers en Toronto Raptors | Los Angeles Lakers | 59% | — | 51% | — | 2.7 pts | 225 pts | 3 / 2 |
 | dom 3 ene 18:00 | LA Clippers en Washington Wizards | Washington Wizards | 58% | — | 58% | — | 2.7 pts | 222 pts | 4 / 6 |
+| dom 3 ene 19:00 | Sacramento Kings en Oklahoma City Thunder | Oklahoma City Thunder | 88% | — | 77% | — | 14.8 pts | 227 pts | 6 / 3 |
 
 ## NFL
 | Fecha (hora Chicago) | Partido | Favorito del modelo | Modelo | Kalshi | Polymarket | Casas | Diferencia esperada | Total esperado | Bajas: local / visita |
 |---|---|---|---|---|---|---|---|---|---|
-| lun 28 dic 19:15 | New York Giants en Detroit Lions | Detroit Lions | 75% | 72% | 72% | 72% | 8.3 pts | 47 pts | 6 / 5 |
-| jue 31 dic 19:15 | Baltimore Ravens en Cincinnati Bengals | Cincinnati Bengals | 69% | 76% | 78% | 76% | 6.2 pts | 48 pts | 10 / 9 |
-| sáb 2 ene 15:30 | Washington Commanders en Jacksonville Jaguars | Jacksonville Jaguars | 75% | 76% | 76% | 76% | 8.2 pts | 46 pts | 9 / 7 |
-| sáb 2 ene 19:00 | Kansas City Chiefs en Los Angeles Chargers | Kansas City Chiefs | 68% | 79% | 80% | 77% | 5.4 pts | 44 pts | 8 / 8 |
-| dom 3 ene 12:00 | New Orleans Saints en Atlanta Falcons | Atlanta Falcons | 52% | 44% | 44% | 45% | 0.7 pts | 41 pts | 7 / 7 |
-| dom 3 ene 12:00 | Seattle Seahawks en Carolina Panthers | Seattle Seahawks | 56% | 66% | 67% | 63% | 1.9 pts | 49 pts | 9 / 9 |
-| dom 3 ene 12:00 | Indianapolis Colts en Cleveland Browns | Cleveland Browns | 77% | 71% | 71% | 70% | 8.1 pts | 44 pts | 7 / 8 |
-| dom 3 ene 12:00 | New York Giants en Dallas Cowboys | New York Giants | 51% | 44% | 45% | 44% | 0.2 pts | 51 pts | 8 / 5 |
-| dom 3 ene 12:00 | Buffalo Bills en Miami Dolphins | Buffalo Bills | 85% | 90% | 90% | 90% | 13.1 pts | 43 pts | 7 / 10 |
-| dom 3 ene 12:00 | Minnesota Vikings en New York Jets | Minnesota Vikings | 54% | 66% | 66% | 66% | 1.5 pts | 45 pts | 8 / 8 |
-| dom 3 ene 12:00 | Los Angeles Rams en Tampa Bay Buccaneers | Los Angeles Rams | 59% | — | 64% | — | 2.9 pts | 45 pts | 8 / 9 |
-| dom 3 ene 12:00 | Pittsburgh Steelers en Tennessee Titans | Pittsburgh Steelers | 71% | 53% | 54% | 56% | 5.9 pts | 45 pts | 11 / 10 |
-| dom 3 ene 15:05 | Las Vegas Raiders en Arizona Cardinals | Las Vegas Raiders | 60% | 69% | 69% | 70% | 2.7 pts | 45 pts | 10 / 7 |
-| dom 3 ene 15:25 | Detroit Lions en Chicago Bears | Detroit Lions | 52% | 36% | 37% | 38% | 0.4 pts | 48 pts | 10 / 6 |
-| dom 3 ene 15:25 | Philadelphia Eagles en San Francisco 49ers | San Francisco 49ers | 88% | 90% | 91% | 92% | 14.0 pts | 47 pts | 8 / 6 |
+| lun 28 dic 19:15 | New York Giants en Detroit Lions | Detroit Lions | 75% | 74% | 74% | 74% | 8.3 pts | 47 pts | 6 / 5 |
+| jue 31 dic 19:15 | Baltimore Ravens en Cincinnati Bengals | Cincinnati Bengals | 69% | 78% | 78% | 79% | 6.2 pts | 48 pts | 10 / 9 |
+| sáb 2 ene 15:30 | Washington Commanders en Jacksonville Jaguars | Jacksonville Jaguars | 75% | 74% | 74% | 75% | 8.2 pts | 46 pts | 9 / 7 |
+| sáb 2 ene 19:00 | Kansas City Chiefs en Los Angeles Chargers | Kansas City Chiefs | 68% | 78% | 78% | 76% | 5.4 pts | 44 pts | 8 / 8 |
+| dom 3 ene 12:00 | New Orleans Saints en Atlanta Falcons | Atlanta Falcons | 52% | 40% | 40% | 41% | 0.7 pts | 41 pts | 7 / 7 |
+| dom 3 ene 12:00 | Seattle Seahawks en Carolina Panthers | Seattle Seahawks | 56% | 63% | 63% | 62% | 1.9 pts | 49 pts | 9 / 9 |
+| dom 3 ene 12:00 | Indianapolis Colts en Cleveland Browns | Cleveland Browns | 77% | 70% | 70% | 66% | 8.1 pts | 44 pts | 7 / 8 |
+| dom 3 ene 12:00 | New York Giants en Dallas Cowboys | New York Giants | 51% | 47% | 46% | 44% | 0.2 pts | 51 pts | 8 / 5 |
+| dom 3 ene 12:00 | Buffalo Bills en Miami Dolphins | Buffalo Bills | 85% | 90% | 91% | 90% | 13.1 pts | 43 pts | 7 / 10 |
+| dom 3 ene 12:00 | Minnesota Vikings en New York Jets | Minnesota Vikings | 54% | 64% | 65% | 63% | 1.5 pts | 45 pts | 8 / 8 |
+| dom 3 ene 12:00 | Los Angeles Rams en Tampa Bay Buccaneers | Los Angeles Rams | 59% | — | 65% | — | 2.9 pts | 45 pts | 8 / 9 |
+| dom 3 ene 12:00 | Pittsburgh Steelers en Tennessee Titans | Pittsburgh Steelers | 71% | 55% | 55% | 54% | 5.9 pts | 45 pts | 11 / 10 |
+| dom 3 ene 15:05 | Las Vegas Raiders en Arizona Cardinals | Las Vegas Raiders | 60% | 71% | 71% | 71% | 2.7 pts | 45 pts | 10 / 7 |
+| dom 3 ene 15:25 | Detroit Lions en Chicago Bears | Detroit Lions | 52% | 36% | 37% | 37% | 0.4 pts | 48 pts | 10 / 6 |
+| dom 3 ene 15:25 | Philadelphia Eagles en San Francisco 49ers | San Francisco 49ers | 88% | 92% | 92% | 91% | 14.0 pts | 47 pts | 8 / 6 |
+| dom 3 ene 19:20 | Denver Broncos en New England Patriots | Denver Broncos | 57% | 61% | 61% | 58% | 2.3 pts | 45 pts | 7 / 7 |
 
 ## Fútbol: ligas (Premier, La Liga, Serie A, Bundesliga, Ligue 1)
 | Fecha (hora Chicago) | Liga | Partido | Modelo: local / empate / visita | Kalshi: local / empate / visita | Goles: +1.5 / +2.5 / +3.5 | Ambos anotan | Gana por 2+: local / visita | Bajas: local / visita |
@@ -208,15 +208,6 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 
 | Hora (Chicago) | Competición | Partido | Mercado | Pick | Probabilidad | Confianza | Fuente | Kalshi |
 |---|---|---|---|---|---|---|---|---|
-| dom 27 dic 20:00 | NBA | Philadelphia 76ers en LA Clippers | Ganador | Philadelphia 76ers | 82% | Alta | Kalshi + casas + modelo | 80¢ |
-| dom 27 dic 20:00 | NBA | Philadelphia 76ers en LA Clippers | Hándicap | Philadelphia 76ers gana por más de 11.5 | 50% | Baja | casas | 48¢ |
-| dom 27 dic 20:00 | NBA | Philadelphia 76ers en LA Clippers | Hándicap seguro | Philadelphia 76ers gana por más de 3.5 | 72% | Alta | casas | 76¢ |
-| dom 27 dic 20:00 | NBA | Philadelphia 76ers en LA Clippers | Total de puntos | Menos de 223.5 | 52% | Baja | casas | 55¢ |
-| dom 27 dic 20:00 | NBA | Philadelphia 76ers en LA Clippers | Puntos (línea segura) | Más de 209.5 | 77% | Alta | casas | 77¢ |
-| dom 27 dic 20:00 | NBA | Memphis Grizzlies en Los Angeles Lakers | Ganador | Los Angeles Lakers | 52% | Baja | Kalshi + casas + modelo | 54¢ |
-| dom 27 dic 20:00 | NBA | Memphis Grizzlies en Los Angeles Lakers | Hándicap | Los Angeles Lakers gana por más de 1.5 | 50% | Baja | casas | 50¢ |
-| dom 27 dic 20:00 | NBA | Memphis Grizzlies en Los Angeles Lakers | Total de puntos | Menos de 224.5 | 52% | Baja | casas | 52¢ |
-| dom 27 dic 20:00 | NBA | Memphis Grizzlies en Los Angeles Lakers | Puntos (línea segura) | Más de 210.5 | 77% | Alta | casas | 78¢ |
 | lun 28 dic 12:00 | Liga Portugal | Maritimo vs Braga | Ganador | Braga | 65% | Media | casas + modelo | — |
 | lun 28 dic 12:00 | Liga Portugal | Maritimo vs Braga | Doble oportunidad | Braga o empate | 86% | Alta | casas + modelo | — |
 | lun 28 dic 12:00 | Liga Portugal | Maritimo vs Braga | Goles | Más de 2.5 | 51% | Baja | casas + modelo | — |
@@ -232,12 +223,111 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | lun 28 dic 14:45 | Liga Portugal | FC Porto vs C.D. Nacional | Goles | Más de 2.5 | 70% | Media | modelo | — |
 | lun 28 dic 14:45 | Liga Portugal | FC Porto vs C.D. Nacional | Goles (línea segura) | Más de 1.5 | 89% | Alta | modelo | — |
 | lun 28 dic 14:45 | Liga Portugal | FC Porto vs C.D. Nacional | Ambos anotan | No | 56% | Media | modelo | — |
-| lun 28 dic 18:30 | NBA | New Orleans Pelicans en Toronto Raptors | Ganador | Toronto Raptors | 66% | Media | Kalshi + modelo | 66¢ |
-| lun 28 dic 19:00 | NBA | Cleveland Cavaliers en Boston Celtics | Ganador | Boston Celtics | 80% | Alta | Kalshi + modelo | 80¢ |
-| lun 28 dic 19:15 | NFL | New York Giants en Detroit Lions | Ganador | Detroit Lions | 72% | Alta | Kalshi + casas + modelo | 72¢ |
-| lun 28 dic 19:15 | NFL | New York Giants en Detroit Lions | Hándicap | New York Giants +6.5 (gana o pierde por menos de 6.5) | 52% | Baja | casas | 50¢ |
-| lun 28 dic 19:15 | NFL | New York Giants en Detroit Lions | Total de puntos | Más de 50.5 | 50% | Baja | casas | 48¢ |
+| lun 28 dic 18:30 | NBA | New Orleans Pelicans en Toronto Raptors | Ganador | Toronto Raptors | 62% | Media | Kalshi + casas + modelo | 62¢ |
+| lun 28 dic 18:30 | NBA | New Orleans Pelicans en Toronto Raptors | Hándicap | Toronto Raptors gana por más de 4.5 | 50% | Baja | casas | 50¢ |
+| lun 28 dic 18:30 | NBA | New Orleans Pelicans en Toronto Raptors | Total de puntos | Más de 223.5 | 50% | Baja | casas | 48¢ |
+| lun 28 dic 18:30 | NBA | New Orleans Pelicans en Toronto Raptors | Puntos (línea segura) | Más de 209.5 | 78% | Alta | casas | 78¢ |
+| lun 28 dic 19:00 | NBA | Cleveland Cavaliers en Boston Celtics | Ganador | Boston Celtics | 77% | Alta | Kalshi + casas + modelo | 78¢ |
+| lun 28 dic 19:00 | NBA | Cleveland Cavaliers en Boston Celtics | Hándicap | Boston Celtics gana por más de 10.5 | 50% | Baja | casas | 48¢ |
+| lun 28 dic 19:00 | NBA | Cleveland Cavaliers en Boston Celtics | Hándicap seguro | Boston Celtics gana por más de 1.5 | 75% | Alta | casas | 76¢ |
+| lun 28 dic 19:00 | NBA | Cleveland Cavaliers en Boston Celtics | Total de puntos | Menos de 223.5 | 52% | Baja | casas | 52¢ |
+| lun 28 dic 19:00 | NBA | Cleveland Cavaliers en Boston Celtics | Puntos (línea segura) | Más de 209.5 | 77% | Alta | casas | 78¢ |
+| lun 28 dic 19:15 | NFL | New York Giants en Detroit Lions | Ganador | Detroit Lions | 73% | Alta | Kalshi + casas + modelo | 74¢ |
+| lun 28 dic 19:15 | NFL | New York Giants en Detroit Lions | Hándicap | Detroit Lions gana por más de 6.5 | 50% | Baja | casas | 52¢ |
+| lun 28 dic 19:15 | NFL | New York Giants en Detroit Lions | Total de puntos | Más de 50.5 | 50% | Baja | casas | 49¢ |
 | lun 28 dic 19:15 | NFL | New York Giants en Detroit Lions | Puntos (línea segura) | Más de 40.5 | 78% | Alta | casas | 77¢ |
-| lun 28 dic 20:00 | NBA | Golden State Warriors en Phoenix Suns | Ganador | Phoenix Suns | 71% | Alta | Kalshi + modelo | 71¢ |
-| lun 28 dic 21:30 | NBA | Minnesota Timberwolves en Denver Nuggets | Ganador | Denver Nuggets | 58% | Media | Kalshi + modelo | 58¢ |
+| lun 28 dic 20:00 | NBA | Golden State Warriors en Phoenix Suns | Ganador | Phoenix Suns | 78% | Alta | Kalshi + casas + modelo | 76¢ |
+| lun 28 dic 20:00 | NBA | Golden State Warriors en Phoenix Suns | Hándicap | Phoenix Suns gana por más de 9.5 | 50% | Baja | casas | 50¢ |
+| lun 28 dic 20:00 | NBA | Golden State Warriors en Phoenix Suns | Hándicap seguro | Phoenix Suns gana por más de 1.5 | 72% | Alta | casas | 76¢ |
+| lun 28 dic 20:00 | NBA | Golden State Warriors en Phoenix Suns | Total de puntos | Menos de 219.5 | 52% | Baja | casas | 50¢ |
+| lun 28 dic 20:00 | NBA | Golden State Warriors en Phoenix Suns | Puntos (línea segura) | Más de 205.5 | 77% | Alta | casas | 80¢ |
+| lun 28 dic 21:30 | NBA | Minnesota Timberwolves en Denver Nuggets | Ganador | Denver Nuggets | 66% | Media | Kalshi + casas + modelo | 66¢ |
+| lun 28 dic 21:30 | NBA | Minnesota Timberwolves en Denver Nuggets | Hándicap | Denver Nuggets gana por más de 5.5 | 50% | Baja | casas | 50¢ |
+| lun 28 dic 21:30 | NBA | Minnesota Timberwolves en Denver Nuggets | Total de puntos | Más de 229.5 | 50% | Baja | casas | 50¢ |
+| lun 28 dic 21:30 | NBA | Minnesota Timberwolves en Denver Nuggets | Puntos (línea segura) | Más de 215.5 | 78% | Alta | casas | 79¢ |
+| mar 29 dic 12:00 | Championship | Wrexham vs Blackburn Rovers | Ganador | Wrexham | 57% | Media | casas + modelo | — |
+| mar 29 dic 12:00 | Championship | Wrexham vs Blackburn Rovers | Doble oportunidad | Wrexham o empate | 82% | Alta | casas + modelo | — |
+| mar 29 dic 12:00 | Championship | Wrexham vs Blackburn Rovers | Goles | Menos de 2.5 | 51% | Baja | casas + modelo | — |
+| mar 29 dic 12:00 | Championship | Wrexham vs Blackburn Rovers | Goles (línea segura) | Más de 1.5 | 73% | Alta | modelo | — |
+| mar 29 dic 12:00 | Championship | Wrexham vs Blackburn Rovers | Ambos anotan | No | 50% | Baja | modelo | — |
+| mar 29 dic 12:45 | Liga Portugal | Casa Pia vs FC Famalicao | Ganador | FC Famalicao | 45% | Baja | casas + modelo | — |
+| mar 29 dic 12:45 | Liga Portugal | Casa Pia vs FC Famalicao | Doble oportunidad | Casa Pia o FC Famalicao (no empate) | 73% | Alta | casas + modelo | — |
+| mar 29 dic 12:45 | Liga Portugal | Casa Pia vs FC Famalicao | Goles | Menos de 2.5 | 53% | Baja | casas + modelo | — |
+| mar 29 dic 12:45 | Liga Portugal | Casa Pia vs FC Famalicao | Goles (línea segura) | Más de 1.5 | 75% | Alta | modelo | — |
+| mar 29 dic 12:45 | Liga Portugal | Casa Pia vs FC Famalicao | Ambos anotan | Sí | 51% | Baja | modelo | — |
+| mar 29 dic 13:30 | Premier League | Hull vs Leeds | Ganador | Leeds | 55% | Media | Kalshi + modelo | 55¢ |
+| mar 29 dic 13:30 | Premier League | Hull vs Leeds | Doble oportunidad | Leeds o empate | 81% | Alta | Kalshi + modelo | — |
+| mar 29 dic 13:30 | Premier League | Hull vs Leeds | Goles | Más de 2.5 | 52% | Baja | modelo | — |
+| mar 29 dic 13:30 | Premier League | Hull vs Leeds | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
+| mar 29 dic 13:30 | Premier League | Hull vs Leeds | Ambos anotan | Sí | 54% | Baja | modelo | — |
+| mar 29 dic 13:30 | Premier League | Tottenham vs Brighton | Ganador | Brighton | 42% | Baja | Kalshi + casas + modelo | 38¢ |
+| mar 29 dic 13:30 | Premier League | Tottenham vs Brighton | Doble oportunidad | Tottenham o Brighton (no empate) | 73% | Alta | Kalshi + casas + modelo | — |
+| mar 29 dic 13:30 | Premier League | Tottenham vs Brighton | Goles | Más de 2.5 | 54% | Baja | casas + modelo | — |
+| mar 29 dic 13:30 | Premier League | Tottenham vs Brighton | Goles (línea segura) | Más de 1.5 | 75% | Alta | modelo | — |
+| mar 29 dic 13:30 | Premier League | Tottenham vs Brighton | Ambos anotan | Sí | 53% | Baja | modelo | — |
+| mar 29 dic 13:45 | Championship | Norwich City vs Charlton Athletic | Ganador | Norwich City | 68% | Media | casas + modelo | — |
+| mar 29 dic 13:45 | Championship | Norwich City vs Charlton Athletic | Doble oportunidad | Norwich City o empate | 87% | Alta | casas + modelo | — |
+| mar 29 dic 13:45 | Championship | Norwich City vs Charlton Athletic | Goles | Más de 2.5 | 61% | Media | casas + modelo | — |
+| mar 29 dic 13:45 | Championship | Norwich City vs Charlton Athletic | Goles (línea segura) | Más de 1.5 | 81% | Alta | modelo | — |
+| mar 29 dic 13:45 | Championship | Norwich City vs Charlton Athletic | Ambos anotan | Sí | 53% | Baja | modelo | — |
+| mar 29 dic 13:45 | Championship | Millwall vs Portsmouth | Ganador | Millwall | 46% | Baja | casas + modelo | — |
+| mar 29 dic 13:45 | Championship | Millwall vs Portsmouth | Doble oportunidad | Millwall o empate | 74% | Alta | casas + modelo | — |
+| mar 29 dic 13:45 | Championship | Millwall vs Portsmouth | Goles | Menos de 2.5 | 51% | Baja | casas + modelo | — |
+| mar 29 dic 13:45 | Championship | Millwall vs Portsmouth | Goles (línea segura) | Más de 1.5 | 72% | Alta | modelo | — |
+| mar 29 dic 13:45 | Championship | Millwall vs Portsmouth | Ambos anotan | No | 51% | Baja | modelo | — |
+| mar 29 dic 13:45 | Championship | West Bromwich Albion vs Preston North End | Ganador | West Bromwich Albion | 74% | Alta | casas + modelo | — |
+| mar 29 dic 13:45 | Championship | West Bromwich Albion vs Preston North End | Doble oportunidad | West Bromwich Albion o empate | 91% | Alta | casas + modelo | — |
+| mar 29 dic 13:45 | Championship | West Bromwich Albion vs Preston North End | Goles | Más de 2.5 | 54% | Baja | casas + modelo | — |
+| mar 29 dic 13:45 | Championship | West Bromwich Albion vs Preston North End | Goles (línea segura) | Más de 1.5 | 76% | Alta | modelo | — |
+| mar 29 dic 13:45 | Championship | West Bromwich Albion vs Preston North End | Ambos anotan | Sí | 51% | Baja | modelo | — |
+| mar 29 dic 13:45 | Championship | Swansea City vs Queens Park Rangers | Ganador | Swansea City | 44% | Baja | casas + modelo | — |
+| mar 29 dic 13:45 | Championship | Swansea City vs Queens Park Rangers | Doble oportunidad | Swansea City o Queens Park Rangers (no empate) | 74% | Alta | casas + modelo | — |
+| mar 29 dic 13:45 | Championship | Swansea City vs Queens Park Rangers | Goles | Más de 2.5 | 56% | Media | casas + modelo | — |
+| mar 29 dic 13:45 | Championship | Swansea City vs Queens Park Rangers | Goles (línea segura) | Más de 1.5 | 79% | Alta | modelo | — |
+| mar 29 dic 13:45 | Championship | Swansea City vs Queens Park Rangers | Ambos anotan | Sí | 57% | Media | modelo | — |
+| mar 29 dic 13:45 | Championship | Watford vs Wolverhampton Wanderers | Ganador | Wolverhampton Wanderers | 68% | Media | casas + modelo | — |
+| mar 29 dic 13:45 | Championship | Watford vs Wolverhampton Wanderers | Doble oportunidad | Wolverhampton Wanderers o empate | 87% | Alta | casas + modelo | — |
+| mar 29 dic 13:45 | Championship | Watford vs Wolverhampton Wanderers | Goles | Más de 2.5 | 58% | Media | casas + modelo | — |
+| mar 29 dic 13:45 | Championship | Watford vs Wolverhampton Wanderers | Goles (línea segura) | Más de 1.5 | 78% | Alta | modelo | — |
+| mar 29 dic 13:45 | Championship | Watford vs Wolverhampton Wanderers | Ambos anotan | Sí | 51% | Baja | modelo | — |
+| mar 29 dic 13:45 | Championship | Bristol City vs Stoke City | Ganador | Stoke City | 46% | Baja | casas + modelo | — |
+| mar 29 dic 13:45 | Championship | Bristol City vs Stoke City | Doble oportunidad | Stoke City o empate | 73% | Alta | casas + modelo | — |
+| mar 29 dic 13:45 | Championship | Bristol City vs Stoke City | Goles | Menos de 2.5 | 53% | Baja | casas + modelo | — |
+| mar 29 dic 13:45 | Championship | Bristol City vs Stoke City | Goles (línea segura) | Más de 1.5 | 73% | Alta | modelo | — |
+| mar 29 dic 13:45 | Championship | Bristol City vs Stoke City | Ambos anotan | No | 51% | Baja | modelo | — |
+| mar 29 dic 13:45 | Championship | Derby County vs Sheffield United | Ganador | Sheffield United | 46% | Baja | casas + modelo | — |
+| mar 29 dic 13:45 | Championship | Derby County vs Sheffield United | Doble oportunidad | Sheffield United o empate | 73% | Alta | casas + modelo | — |
+| mar 29 dic 13:45 | Championship | Derby County vs Sheffield United | Goles | Menos de 2.5 | 52% | Baja | casas + modelo | — |
+| mar 29 dic 13:45 | Championship | Derby County vs Sheffield United | Goles (línea segura) | Más de 1.5 | 73% | Alta | modelo | — |
+| mar 29 dic 13:45 | Championship | Derby County vs Sheffield United | Ambos anotan | Sí | 54% | Baja | modelo | — |
+| mar 29 dic 13:45 | Championship | Burnley vs Lincoln City | Ganador | Burnley | 39% | Baja | casas + modelo | — |
+| mar 29 dic 13:45 | Championship | Burnley vs Lincoln City | Doble oportunidad | Burnley o Lincoln City (no empate) | 73% | Alta | casas + modelo | — |
+| mar 29 dic 13:45 | Championship | Burnley vs Lincoln City | Goles | Más de 2.5 | 51% | Baja | casas + modelo | — |
+| mar 29 dic 13:45 | Championship | Burnley vs Lincoln City | Goles (línea segura) | Más de 1.5 | 76% | Alta | modelo | — |
+| mar 29 dic 13:45 | Championship | Burnley vs Lincoln City | Ambos anotan | Sí | 57% | Media | modelo | — |
+| mar 29 dic 13:45 | Championship | Middlesbrough vs Bolton Wanderers | Ganador | Middlesbrough | 72% | Alta | casas + modelo | — |
+| mar 29 dic 13:45 | Championship | Middlesbrough vs Bolton Wanderers | Doble oportunidad | Middlesbrough o empate | 88% | Alta | casas + modelo | — |
+| mar 29 dic 13:45 | Championship | Middlesbrough vs Bolton Wanderers | Goles | Más de 2.5 | 57% | Media | modelo | — |
+| mar 29 dic 13:45 | Championship | Middlesbrough vs Bolton Wanderers | Goles (línea segura) | Más de 1.5 | 79% | Alta | modelo | — |
+| mar 29 dic 13:45 | Championship | Middlesbrough vs Bolton Wanderers | Ambos anotan | Sí | 57% | Media | modelo | — |
+| mar 29 dic 14:00 | Championship | Birmingham City vs Cardiff City | Ganador | Birmingham City | 53% | Baja | casas + modelo | — |
+| mar 29 dic 14:00 | Championship | Birmingham City vs Cardiff City | Doble oportunidad | Birmingham City o Cardiff City (no empate) | 78% | Alta | casas + modelo | — |
+| mar 29 dic 14:00 | Championship | Birmingham City vs Cardiff City | Goles | Más de 2.5 | 62% | Media | modelo | — |
+| mar 29 dic 14:00 | Championship | Birmingham City vs Cardiff City | Goles (línea segura) | Más de 1.5 | 81% | Alta | modelo | — |
+| mar 29 dic 14:00 | Championship | Birmingham City vs Cardiff City | Ambos anotan | Sí | 63% | Media | modelo | — |
+| mar 29 dic 14:15 | Premier League | Everton vs Man City | Ganador | Man City | 64% | Media | Kalshi + casas + modelo | 58¢ |
+| mar 29 dic 14:15 | Premier League | Everton vs Man City | Doble oportunidad | Man City o empate | 84% | Alta | Kalshi + casas + modelo | — |
+| mar 29 dic 14:15 | Premier League | Everton vs Man City | Goles | Más de 2.5 | 58% | Media | casas + modelo | — |
+| mar 29 dic 14:15 | Premier League | Everton vs Man City | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |
+| mar 29 dic 14:15 | Premier League | Everton vs Man City | Ambos anotan | Sí | 56% | Media | modelo | — |
+| mar 29 dic 14:15 | Championship | Southampton vs West Ham United | Ganador | West Ham United | 39% | Baja | casas + modelo | — |
+| mar 29 dic 14:15 | Championship | Southampton vs West Ham United | Doble oportunidad | Southampton o West Ham United (no empate) | 76% | Alta | casas + modelo | — |
+| mar 29 dic 14:15 | Championship | Southampton vs West Ham United | Goles | Más de 2.5 | 51% | Baja | modelo | — |
+| mar 29 dic 14:15 | Championship | Southampton vs West Ham United | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
+| mar 29 dic 14:15 | Championship | Southampton vs West Ham United | Ambos anotan | Sí | 54% | Baja | modelo | — |
+| mar 29 dic 14:45 | Liga Portugal | Benfica vs Sporting CP | Ganador | Benfica | 59% | Media | casas + modelo | — |
+| mar 29 dic 14:45 | Liga Portugal | Benfica vs Sporting CP | Doble oportunidad | Benfica o Sporting CP (no empate) | 80% | Alta | casas + modelo | — |
+| mar 29 dic 14:45 | Liga Portugal | Benfica vs Sporting CP | Goles | Más de 2.5 | 61% | Media | modelo | — |
+| mar 29 dic 14:45 | Liga Portugal | Benfica vs Sporting CP | Goles (línea segura) | Más de 1.5 | 85% | Alta | modelo | — |
+| mar 29 dic 14:45 | Liga Portugal | Benfica vs Sporting CP | Ambos anotan | Sí | 62% | Media | modelo | — |
 
