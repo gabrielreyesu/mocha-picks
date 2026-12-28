@@ -2783,3 +2783,9 @@ snapshot_utc,event_id,kickoff_utc,home,away,p_base,p_lineup,lineup_gs,abs_gs,out
 2026-12-27T20:07:42.014537+00:00,401910208,2026-12-29T01:00Z,Boston Celtics,Cleveland Cavaliers,0.81388,0.74472,-0.237,-4.742,,Jaylon Tyson,1,1732.0
 2026-12-27T20:07:42.014537+00:00,401910209,2026-12-29T02:00Z,Phoenix Suns,Golden State Warriors,0.59592,0.54883,-0.824,-4.692,Koa Peat; Dillon Brooks,De'Anthony Melton,4,1792.0
 2026-12-27T20:07:42.014537+00:00,401910210,2026-12-29T03:30Z,Denver Nuggets,Minnesota Timberwolves,0.58256,0.61544,-2.111,6.175,Trevon Brazile; Spencer Jones; DeMar DeRozan,Terrence Shannon Jr.; Joan Beringer; Bones Hyland; Jaylen Clark; Donte DiVincenzo,1,1882.0
+2026-12-28T01:43:57.863790+00:00,401910205,2026-12-28T02:00Z,LA Clippers,Philadelphia 76ers,0.30053,0.29225,1.834,-8.181,Darius Garland; Baba Miller; Isaiah Jackson; Brandon Ingram,Joel Embiid; LeBron James,3,16.0
+2026-12-28T01:43:57.863790+00:00,401910206,2026-12-28T02:00Z,Los Angeles Lakers,Memphis Grizzlies,0.67033,0.57849,-6.663,-5.743,Luka Doncic; Cameron Carr,Quinten Post; Kris Murray; Ty Jerome,3,16.0
+2026-12-28T01:43:57.863790+00:00,401910207,2026-12-29T00:30Z,Toronto Raptors,New Orleans Pelicans,0.70971,0.63442,-1.707,-5.705,Scottie Barnes,,2,1366.0
+2026-12-28T01:43:57.863790+00:00,401910208,2026-12-29T01:00Z,Boston Celtics,Cleveland Cavaliers,0.85329,0.78801,0.107,-5.535,,Jaylon Tyson,1,1396.0
+2026-12-28T01:43:57.863790+00:00,401910209,2026-12-29T02:00Z,Phoenix Suns,Golden State Warriors,0.59628,0.5495,-0.823,-4.678,Dillon Brooks; Koa Peat,De'Anthony Melton,4,1456.0
+2026-12-28T01:43:57.863790+00:00,401910210,2026-12-29T03:30Z,Denver Nuggets,Minnesota Timberwolves,0.58275,0.63564,-0.623,7.656,Rui Hachimura; Spencer Jones; DeMar DeRozan; Trevon Brazile,Joan Beringer; Donte DiVincenzo; Terrence Shannon Jr.; Bones Hyland; Jaylen Clark,1,1546.0
