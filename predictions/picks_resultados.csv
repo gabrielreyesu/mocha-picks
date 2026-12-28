@@ -7257,3 +7257,20 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-27,liga,560704,Goles,Más de 2.5,0.6201,casas + modelo,0
 2026-12-27,liga,560704,Goles (línea segura),Más de 1.5,0.7484,modelo,1
 2026-12-27,liga,560704,Ambos anotan,No,0.5061,modelo,0
+2026-12-27,nfl,401873149,Ganador,Baltimore Ravens,0.5325,Kalshi + casas + modelo,1
+2026-12-27,nfl,401873149,Hándicap,Cleveland Browns +3.5 (gana o pierde por menos de 3.5),0.5157,casas,1
+2026-12-27,nfl,401873149,Total de puntos,Más de 42.5,0.5,casas,1
+2026-12-27,nfl,401873149,Puntos (línea segura),Menos de 52.5,0.7791,casas,1
+2026-12-27,nba,401910195,Ganador,Houston Rockets,0.9148,Kalshi + casas + modelo,0
+2026-12-27,nba,401910195,Hándicap,Houston Rockets gana por más de 17.5,0.5,casas,0
+2026-12-27,nba,401910195,Hándicap seguro,Houston Rockets gana por más de 9.5,0.7248,casas,0
+2026-12-27,nba,401910195,Total de puntos,Más de 218.5,0.5,casas,1
+2026-12-27,nba,401910195,Puntos (línea segura),Más de 204.5,0.7829,casas,1
+2026-12-27,nfl,401873152,Ganador,Las Vegas Raiders,0.5616,Kalshi + casas + modelo,1
+2026-12-27,nfl,401873152,Hándicap,Tennessee Titans +3.5 (gana o pierde por menos de 3.5),0.5157,casas,0
+2026-12-27,nfl,401873152,Total de puntos,Más de 52.5,0.5,casas,0
+2026-12-27,nfl,401873152,Puntos (línea segura),Más de 42.5,0.7791,casas,0
+2026-12-27,nfl,401873153,Ganador,San Francisco 49ers,0.6295,Kalshi + casas + modelo,0
+2026-12-27,nfl,401873153,Hándicap,San Francisco 49ers gana por más de 2.5,0.5,casas,0
+2026-12-27,nfl,401873153,Total de puntos,Más de 47.5,0.5,casas,0
+2026-12-27,nfl,401873153,Puntos (línea segura),Menos de 57.5,0.7791,casas,1
