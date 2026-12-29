@@ -7364,3 +7364,8 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-28,nba,401910210,Hándicap,Denver Nuggets gana por más de 6.5,0.5,casas,0
 2026-12-28,nba,401910210,Total de puntos,Menos de 231.5,0.5223,casas,1
 2026-12-28,nba,401910210,Puntos (línea segura),Más de 217.5,0.7662,casas,0
+2026-12-29,liga,401879666,Ganador,Wrexham,0.5546,casas + modelo,0
+2026-12-29,liga,401879666,Doble oportunidad,Wrexham o empate,0.8199,casas + modelo,0
+2026-12-29,liga,401879666,Goles,Menos de 2.5,0.5882,casas + modelo,1
+2026-12-29,liga,401879666,Goles (línea segura),Más de 1.5,0.7304,modelo,0
+2026-12-29,liga,401879666,Ambos anotan,No,0.505,modelo,1
