@@ -7419,3 +7419,13 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-29,liga,401879667,Goles,Más de 2.5,0.5552,casas + modelo,1
 2026-12-29,liga,401879667,Goles (línea segura),Más de 1.5,0.7632,modelo,1
 2026-12-29,liga,401879667,Ambos anotan,Sí,0.5088,modelo,0
+2026-12-29,liga,401879676,Ganador,Stoke City,0.4411,casas + modelo,1
+2026-12-29,liga,401879676,Doble oportunidad,Stoke City o empate,0.7234,casas + modelo,1
+2026-12-29,liga,401879676,Goles,Menos de 2.5,0.5241,casas + modelo,0
+2026-12-29,liga,401879676,Goles (línea segura),Más de 1.5,0.73,modelo,1
+2026-12-29,liga,401879676,Ambos anotan,No,0.5148,modelo,1
+2026-12-29,liga,401879672,Ganador,Millwall,0.517,casas + modelo,1
+2026-12-29,liga,401879672,Doble oportunidad,Millwall o empate,0.7823,casas + modelo,1
+2026-12-29,liga,401879672,Goles,Menos de 2.5,0.5319,casas + modelo,0
+2026-12-29,liga,401879672,Goles (línea segura),Más de 1.5,0.7182,modelo,1
+2026-12-29,liga,401879672,Ambos anotan,No,0.5072,modelo,0
