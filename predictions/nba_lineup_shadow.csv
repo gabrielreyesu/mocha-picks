@@ -2806,3 +2806,12 @@ snapshot_utc,event_id,kickoff_utc,home,away,p_base,p_lineup,lineup_gs,abs_gs,out
 2026-12-29T00:18:56.083810+00:00,401910217,2026-12-30T03:00Z,Portland Trail Blazers,Brooklyn Nets,0.66072,0.65869,-0.401,1.914,Damian Lillard,,3,1601.0
 2026-12-29T00:18:56.083810+00:00,401910218,2026-12-30T03:00Z,Sacramento Kings,Philadelphia 76ers,0.29681,0.29037,-0.255,-7.277,Keegan Murray,,2,1601.0
 2026-12-29T00:18:56.083810+00:00,401910219,2026-12-30T03:30Z,Los Angeles Lakers,Houston Rockets,0.47211,0.49449,3.71,-2.109,,,0,1631.0
+2026-12-29T07:43:04.489477+00:00,401910211,2026-12-30T00:00Z,Atlanta Hawks,Chicago Bulls,0.64192,0.60921,0.741,-3.051,Jalen Johnson; Aaron Wiggins,Jalen Smith,4,977.0
+2026-12-29T07:43:04.489477+00:00,401910212,2026-12-30T00:00Z,Charlotte Hornets,Orlando Magic,0.53307,0.4895,-2.061,-4.584,Moussa Diabate; Coby White,Jase Richardson; Goga Bitadze; Franz Wagner,5,977.0
+2026-12-29T07:43:04.489477+00:00,401910213,2026-12-30T00:00Z,Indiana Pacers,LA Clippers,0.76697,0.76627,-2.49,7.524,Tyrese Haliburton,Isaiah Jackson,4,977.0
+2026-12-29T07:43:04.489477+00:00,401910214,2026-12-30T01:00Z,Dallas Mavericks,Miami Heat,0.61049,0.5901,0.495,-1.545,P.J. Washington; Kyrie Irving; Jett Howard; Tobi Lawal,,1,1037.0
+2026-12-29T07:43:04.489477+00:00,401910215,2026-12-30T01:00Z,Memphis Grizzlies,San Antonio Spurs,0.33946,0.32002,-1.735,-6.645,Quinten Post,De'Aaron Fox,6,1037.0
+2026-12-29T07:43:04.489477+00:00,401910216,2026-12-30T01:00Z,Oklahoma City Thunder,Milwaukee Bucks,0.86977,0.86109,-0.6,8.327,Ajay Mitchell; Jaylin Williams,Kyle Kuzma; Jaime Jaquez Jr.,5,1037.0
+2026-12-29T07:43:04.489477+00:00,401910217,2026-12-30T03:00Z,Portland Trail Blazers,Brooklyn Nets,0.66106,0.65897,-0.415,1.914,Damian Lillard,,3,1157.0
+2026-12-29T07:43:04.489477+00:00,401910218,2026-12-30T03:00Z,Sacramento Kings,Philadelphia 76ers,0.29672,0.30253,0.772,-6.25,Keegan Murray; Leaky Black,,2,1157.0
+2026-12-29T07:43:04.489477+00:00,401910219,2026-12-30T03:30Z,Los Angeles Lakers,Houston Rockets,0.47215,0.50327,4.306,-1.513,Cameron Carr,,0,1187.0
