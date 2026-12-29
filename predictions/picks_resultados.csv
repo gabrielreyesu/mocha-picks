@@ -7327,3 +7327,18 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-27,nba,401910206,Hándicap,Los Angeles Lakers gana por más de 1.5,0.5,casas,1
 2026-12-27,nba,401910206,Total de puntos,Menos de 224.5,0.5223,casas,1
 2026-12-27,nba,401910206,Puntos (línea segura),Más de 210.5,0.7662,casas,0
+2026-12-28,liga,401885354,Ganador,Braga,0.6476,casas + modelo,1
+2026-12-28,liga,401885354,Doble oportunidad,Braga o empate,0.8615,casas + modelo,1
+2026-12-28,liga,401885354,Goles,Más de 2.5,0.5294,casas + modelo,0
+2026-12-28,liga,401885354,Goles (línea segura),Más de 1.5,0.8056,modelo,1
+2026-12-28,liga,401885354,Ambos anotan,Sí,0.5259,modelo,0
+2026-12-28,liga,401885355,Ganador,Gil Vicente,0.4411,casas + modelo,0
+2026-12-28,liga,401885355,Doble oportunidad,Gil Vicente o empate,0.7454,casas + modelo,1
+2026-12-28,liga,401885355,Goles,Menos de 2.5,0.5382,casas + modelo,1
+2026-12-28,liga,401885355,Goles (línea segura),Más de 1.5,0.6835,modelo,1
+2026-12-28,liga,401885355,Ambos anotan,No,0.5315,modelo,0
+2026-12-28,liga,401885352,Ganador,FC Porto,0.9051,casas + modelo,1
+2026-12-28,liga,401885352,Doble oportunidad,FC Porto o empate,0.9729,casas + modelo,1
+2026-12-28,liga,401885352,Goles,Más de 2.5,0.6956,modelo,1
+2026-12-28,liga,401885352,Goles (línea segura),Más de 1.5,0.8925,modelo,1
+2026-12-28,liga,401885352,Ambos anotan,No,0.5578,modelo,0
