@@ -7342,3 +7342,25 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-28,liga,401885352,Goles,Más de 2.5,0.6956,modelo,1
 2026-12-28,liga,401885352,Goles (línea segura),Más de 1.5,0.8925,modelo,1
 2026-12-28,liga,401885352,Ambos anotan,No,0.5578,modelo,0
+2026-12-28,nba,401910207,Ganador,Toronto Raptors,0.6162,Kalshi + casas + modelo,1
+2026-12-28,nba,401910207,Hándicap,Toronto Raptors gana por más de 4.5,0.5,casas,1
+2026-12-28,nba,401910207,Total de puntos,Más de 223.5,0.5,casas,0
+2026-12-28,nba,401910207,Puntos (línea segura),Más de 209.5,0.7829,casas,0
+2026-12-28,nba,401910208,Ganador,Boston Celtics,0.7708,Kalshi + casas + modelo,1
+2026-12-28,nba,401910208,Hándicap,Boston Celtics gana por más de 9.5,0.5,casas,1
+2026-12-28,nba,401910208,Hándicap seguro,Boston Celtics gana por más de 1.5,0.7248,casas,1
+2026-12-28,nba,401910208,Total de puntos,Más de 221.5,0.5,casas,1
+2026-12-28,nba,401910208,Puntos (línea segura),Más de 207.5,0.7829,casas,1
+2026-12-28,nfl,401873155,Ganador,Detroit Lions,0.734,Kalshi + casas + modelo,1
+2026-12-28,nfl,401873155,Hándicap,New York Giants +7.5 (gana o pierde por menos de 7.5),0.5157,casas,1
+2026-12-28,nfl,401873155,Total de puntos,Más de 50.5,0.5,casas,0
+2026-12-28,nfl,401873155,Puntos (línea segura),Más de 40.5,0.7791,casas,0
+2026-12-28,nba,401910209,Ganador,Phoenix Suns,0.768,Kalshi + casas + modelo,1
+2026-12-28,nba,401910209,Hándicap,Phoenix Suns gana por más de 9.5,0.5,casas,0
+2026-12-28,nba,401910209,Hándicap seguro,Phoenix Suns gana por más de 1.5,0.7248,casas,1
+2026-12-28,nba,401910209,Total de puntos,Menos de 221.5,0.5223,casas,1
+2026-12-28,nba,401910209,Puntos (línea segura),Más de 207.5,0.7662,casas,1
+2026-12-28,nba,401910210,Ganador,Denver Nuggets,0.6862,Kalshi + casas + modelo,0
+2026-12-28,nba,401910210,Hándicap,Denver Nuggets gana por más de 6.5,0.5,casas,0
+2026-12-28,nba,401910210,Total de puntos,Menos de 231.5,0.5223,casas,1
+2026-12-28,nba,401910210,Puntos (línea segura),Más de 217.5,0.7662,casas,0
