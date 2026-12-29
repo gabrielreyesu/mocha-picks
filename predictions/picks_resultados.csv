@@ -7369,3 +7369,53 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-29,liga,401879666,Goles,Menos de 2.5,0.5882,casas + modelo,1
 2026-12-29,liga,401879666,Goles (línea segura),Más de 1.5,0.7304,modelo,0
 2026-12-29,liga,401879666,Ambos anotan,No,0.505,modelo,1
+2026-12-29,liga,401885357,Ganador,FC Famalicao,0.4165,casas + modelo,0
+2026-12-29,liga,401885357,Doble oportunidad,Casa Pia o FC Famalicao (no empate),0.7085,casas + modelo,0
+2026-12-29,liga,401885357,Goles,Menos de 2.5,0.5577,casas + modelo,0
+2026-12-29,liga,401885357,Goles (línea segura),Más de 1.5,0.7486,modelo,1
+2026-12-29,liga,401885357,Ambos anotan,Sí,0.5123,modelo,1
+2026-12-29,liga,560716,Ganador,Leeds,0.5295,Kalshi + modelo,1
+2026-12-29,liga,560716,Doble oportunidad,Leeds o empate,0.8015,Kalshi + modelo,1
+2026-12-29,liga,560716,Goles,Más de 2.5,0.5242,modelo,1
+2026-12-29,liga,560716,Goles (línea segura),Más de 1.5,0.7712,modelo,1
+2026-12-29,liga,560716,Ambos anotan,Sí,0.5395,modelo,0
+2026-12-29,liga,560719,Ganador,Brighton,0.4539,Kalshi + casas + modelo,0
+2026-12-29,liga,560719,Doble oportunidad,Tottenham o Brighton (no empate),0.7286,Kalshi + casas + modelo,0
+2026-12-29,liga,560719,Goles,Más de 2.5,0.5514,casas + modelo,0
+2026-12-29,liga,560719,Goles (línea segura),Más de 1.5,0.7517,modelo,1
+2026-12-29,liga,560719,Ambos anotan,Sí,0.5254,modelo,1
+2026-12-29,liga,401879669,Ganador,Swansea City,0.4842,casas + modelo,0
+2026-12-29,liga,401879669,Doble oportunidad,Swansea City o Queens Park Rangers (no empate),0.7527,casas + modelo,0
+2026-12-29,liga,401879669,Goles,Más de 2.5,0.5849,casas + modelo,1
+2026-12-29,liga,401879669,Goles (línea segura),Más de 1.5,0.7902,modelo,1
+2026-12-29,liga,401879669,Ambos anotan,Sí,0.5735,modelo,1
+2026-12-29,liga,401879675,Ganador,Burnley,0.3696,casas + modelo,1
+2026-12-29,liga,401879675,Doble oportunidad,Burnley o Lincoln City (no empate),0.7194,casas + modelo,1
+2026-12-29,liga,401879675,Goles,Menos de 2.5,0.5025,casas + modelo,1
+2026-12-29,liga,401879675,Goles (línea segura),Más de 1.5,0.7571,modelo,0
+2026-12-29,liga,401879675,Ambos anotan,Sí,0.5699,modelo,0
+2026-12-29,liga,401879674,Ganador,Sheffield United,0.4638,casas + modelo,0
+2026-12-29,liga,401879674,Doble oportunidad,Sheffield United o empate,0.7422,casas + modelo,1
+2026-12-29,liga,401879674,Goles,Menos de 2.5,0.5368,casas + modelo,0
+2026-12-29,liga,401879674,Goles (línea segura),Más de 1.5,0.7286,modelo,1
+2026-12-29,liga,401879674,Ambos anotan,Sí,0.5403,modelo,1
+2026-12-29,liga,401879673,Ganador,Middlesbrough,0.6913,casas + modelo,1
+2026-12-29,liga,401879673,Doble oportunidad,Middlesbrough o empate,0.8682,casas + modelo,1
+2026-12-29,liga,401879673,Goles,Más de 2.5,0.5658,modelo,1
+2026-12-29,liga,401879673,Goles (línea segura),Más de 1.5,0.7886,modelo,1
+2026-12-29,liga,401879673,Ambos anotan,Sí,0.571,modelo,1
+2026-12-29,liga,401879671,Ganador,Norwich City,0.6613,casas + modelo,1
+2026-12-29,liga,401879671,Doble oportunidad,Norwich City o empate,0.8588,casas + modelo,1
+2026-12-29,liga,401879671,Goles,Más de 2.5,0.5923,casas + modelo,0
+2026-12-29,liga,401879671,Goles (línea segura),Más de 1.5,0.808,modelo,0
+2026-12-29,liga,401879671,Ambos anotan,Sí,0.5327,modelo,0
+2026-12-29,liga,401879668,Ganador,Wolverhampton Wanderers,0.6269,casas + modelo,0
+2026-12-29,liga,401879668,Doble oportunidad,Wolverhampton Wanderers o empate,0.8401,casas + modelo,1
+2026-12-29,liga,401879668,Goles,Más de 2.5,0.5798,casas + modelo,0
+2026-12-29,liga,401879668,Goles (línea segura),Más de 1.5,0.7758,modelo,0
+2026-12-29,liga,401879668,Ambos anotan,Sí,0.5139,modelo,0
+2026-12-29,liga,401879667,Ganador,West Bromwich Albion,0.7245,casas + modelo,0
+2026-12-29,liga,401879667,Doble oportunidad,West Bromwich Albion o empate,0.8992,casas + modelo,0
+2026-12-29,liga,401879667,Goles,Más de 2.5,0.5552,casas + modelo,1
+2026-12-29,liga,401879667,Goles (línea segura),Más de 1.5,0.7632,modelo,1
+2026-12-29,liga,401879667,Ambos anotan,Sí,0.5088,modelo,0
