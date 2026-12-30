@@ -7429,3 +7429,18 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-29,liga,401879672,Goles,Menos de 2.5,0.5319,casas + modelo,0
 2026-12-29,liga,401879672,Goles (línea segura),Más de 1.5,0.7182,modelo,1
 2026-12-29,liga,401879672,Ambos anotan,No,0.5072,modelo,0
+2026-12-29,liga,401879677,Ganador,Birmingham City,0.5007,casas + modelo,0
+2026-12-29,liga,401879677,Doble oportunidad,Birmingham City o Cardiff City (no empate),0.7818,casas + modelo,1
+2026-12-29,liga,401879677,Goles,Más de 2.5,0.6239,modelo,1
+2026-12-29,liga,401879677,Goles (línea segura),Más de 1.5,0.8095,modelo,1
+2026-12-29,liga,401879677,Ambos anotan,Sí,0.6253,modelo,1
+2026-12-29,liga,401879670,Ganador,Southampton,0.3851,casas + modelo,0
+2026-12-29,liga,401879670,Doble oportunidad,Southampton o West Ham United (no empate),0.7439,casas + modelo,1
+2026-12-29,liga,401879670,Goles,Más de 2.5,0.5977,casas + modelo,1
+2026-12-29,liga,401879670,Goles (línea segura),Más de 1.5,0.7721,modelo,1
+2026-12-29,liga,401879670,Ambos anotan,Sí,0.5439,modelo,0
+2026-12-29,liga,401885350,Ganador,Benfica,0.5994,casas + modelo,1
+2026-12-29,liga,401885350,Doble oportunidad,Benfica o empate,0.8193,casas + modelo,1
+2026-12-29,liga,401885350,Goles,Más de 2.5,0.6132,modelo,1
+2026-12-29,liga,401885350,Goles (línea segura),Más de 1.5,0.8499,modelo,1
+2026-12-29,liga,401885350,Ambos anotan,Sí,0.622,modelo,1
