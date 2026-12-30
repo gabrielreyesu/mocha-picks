@@ -2830,3 +2830,10 @@ snapshot_utc,event_id,kickoff_utc,home,away,p_base,p_lineup,lineup_gs,abs_gs,out
 2026-12-29T21:56:23.020763+00:00,401910223,2026-12-31T02:00Z,Phoenix Suns,Philadelphia 76ers,0.55161,0.529,-0.034,-2.898,Koa Peat; Dillon Brooks,Jaylen Brown,2,1684.0
 2026-12-29T21:56:23.020763+00:00,401910224,2026-12-31T02:00Z,Utah Jazz,New York Knicks,0.33898,0.39657,0.972,1.618,Darryn Peterson,Miles McBride; Mohamed Diawara,1,1684.0
 2026-12-29T21:56:23.020763+00:00,401910225,2026-12-31T03:00Z,Golden State Warriors,Houston Rockets,0.30683,0.33382,1.582,-3.353,De'Anthony Melton,,1,1744.0
+2026-12-30T03:02:30.591501+00:00,401910219,2026-12-30T03:30Z,Los Angeles Lakers,Houston Rockets,0.47232,0.49543,3.741,-2.074,Cameron Carr,Tari Eason,0,27.0
+2026-12-30T03:02:30.591501+00:00,401910220,2026-12-31T00:00Z,Detroit Pistons,New Orleans Pelicans,0.83534,0.78873,0.246,-1.818,John Collins; Jalen Duren,,2,1257.0
+2026-12-30T03:02:30.591501+00:00,401910221,2026-12-31T00:30Z,Toronto Raptors,Washington Wizards,0.70138,0.62683,-3.282,-4.523,Scottie Barnes,,7,1287.0
+2026-12-30T03:02:30.591501+00:00,401910222,2026-12-31T01:00Z,Chicago Bulls,Boston Celtics,0.2219,0.24461,-2.213,-2.86,Jalen Smith,,0,1317.0
+2026-12-30T03:02:30.591501+00:00,401910223,2026-12-31T02:00Z,Phoenix Suns,Philadelphia 76ers,0.55175,0.5292,-0.033,-2.895,Dillon Brooks; Koa Peat,Jaylen Brown,2,1377.0
+2026-12-30T03:02:30.591501+00:00,401910224,2026-12-31T02:00Z,Utah Jazz,New York Knicks,0.33899,0.39459,0.838,1.469,Darryn Peterson; Jusuf Nurkic,Miles McBride; Mohamed Diawara,1,1377.0
+2026-12-30T03:02:30.591501+00:00,401910225,2026-12-31T03:00Z,Golden State Warriors,Houston Rockets,0.307,0.25087,-5.463,-10.401,De'Anthony Melton; Stephen Curry,Tari Eason,2,1437.0
