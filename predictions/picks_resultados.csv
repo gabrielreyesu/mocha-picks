@@ -7444,3 +7444,28 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-29,liga,401885350,Goles,Más de 2.5,0.6132,modelo,1
 2026-12-29,liga,401885350,Goles (línea segura),Más de 1.5,0.8499,modelo,1
 2026-12-29,liga,401885350,Ambos anotan,Sí,0.622,modelo,1
+2026-12-29,nba,401910211,Ganador,Atlanta Hawks,0.6581,Kalshi + casas + modelo,1
+2026-12-29,nba,401910211,Hándicap,Atlanta Hawks gana por más de 5.5,0.5,casas,0
+2026-12-29,nba,401910211,Total de puntos,Más de 233.5,0.5,casas,0
+2026-12-29,nba,401910211,Puntos (línea segura),Más de 219.5,0.7829,casas,1
+2026-12-29,nba,401910212,Ganador,Charlotte Hornets,0.5033,Kalshi + casas + modelo,1
+2026-12-29,nba,401910212,Hándicap,Charlotte Hornets gana por más de 1.5,0.5,casas,1
+2026-12-29,nba,401910212,Total de puntos,Menos de 205.5,0.5223,casas,1
+2026-12-29,nba,401910212,Puntos (línea segura),Más de 191.5,0.7662,casas,0
+2026-12-29,nba,401910213,Ganador,Indiana Pacers,0.7637,Kalshi + casas + modelo,1
+2026-12-29,nba,401910213,Hándicap,Indiana Pacers gana por más de 8.5,0.5,casas,0
+2026-12-29,nba,401910213,Total de puntos,Menos de 222.5,0.5223,casas,0
+2026-12-29,nba,401910213,Puntos (línea segura),Más de 208.5,0.7662,casas,1
+2026-12-29,nba,401910214,Ganador,Miami Heat,0.5493,Kalshi + casas + modelo,0
+2026-12-29,nba,401910214,Hándicap,Miami Heat gana por más de 1.5,0.5,casas,0
+2026-12-29,nba,401910214,Total de puntos,Menos de 231.5,0.5223,casas,1
+2026-12-29,nba,401910214,Puntos (línea segura),Más de 217.5,0.7662,casas,0
+2026-12-29,nba,401910215,Ganador,San Antonio Spurs,0.6288,Kalshi + casas + modelo,1
+2026-12-29,nba,401910215,Hándicap,San Antonio Spurs gana por más de 3.5,0.5,casas,1
+2026-12-29,nba,401910215,Total de puntos,Menos de 219.5,0.5223,casas,0
+2026-12-29,nba,401910215,Puntos (línea segura),Más de 205.5,0.7662,casas,1
+2026-12-29,nba,401910216,Ganador,Oklahoma City Thunder,0.8434,Kalshi + casas + modelo,1
+2026-12-29,nba,401910216,Hándicap,Oklahoma City Thunder gana por más de 12.5,0.5,casas,0
+2026-12-29,nba,401910216,Hándicap seguro,Oklahoma City Thunder gana por más de 4.5,0.7248,casas,1
+2026-12-29,nba,401910216,Total de puntos,Menos de 227.5,0.5223,casas,1
+2026-12-29,nba,401910216,Puntos (línea segura),Más de 213.5,0.7662,casas,1
