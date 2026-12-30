@@ -1,4 +1,4 @@
-# Mocha Picks — predicciones actualizadas 30 dic 2026 15:02 (hora Chicago)
+# Mocha Picks — predicciones actualizadas 30 dic 2026 16:27 (hora Chicago)
 
 📱 **Versión para el teléfono:** https://gabrielreyesu.github.io/mocha-picks/ (tarjetas, filtros por deporte y día, buscador).
 
@@ -17,17 +17,17 @@
 ## NBA
 | Fecha (hora Chicago) | Partido | Favorito del modelo | Modelo | Kalshi | Polymarket | Casas | Diferencia esperada | Total esperado | Bajas: local / visita |
 |---|---|---|---|---|---|---|---|---|---|
-| mié 30 dic 18:00 | New Orleans Pelicans en Detroit Pistons | Detroit Pistons | 83% | 78% | 78% | 77% | 11.5 pts | 221 pts | 4 / 0 |
+| mié 30 dic 18:00 | New Orleans Pelicans en Detroit Pistons | Detroit Pistons | 83% | 80% | 80% | 79% | 11.5 pts | 221 pts | 4 / 0 |
 | mié 30 dic 18:30 | Washington Wizards en Toronto Raptors | Toronto Raptors | 72% | 74% | 74% | 73% | 6.8 pts | 220 pts | 3 / 5 |
 | mié 30 dic 19:00 | Boston Celtics en Chicago Bulls | Boston Celtics | 77% | 84% | 84% | 82% | 8.5 pts | 225 pts | 1 / 0 |
-| mié 30 dic 20:00 | Philadelphia 76ers en Phoenix Suns | Phoenix Suns | 61% | 60% | 60% | 61% | 3.6 pts | 223 pts | 3 / 2 |
+| mié 30 dic 20:00 | Philadelphia 76ers en Phoenix Suns | Phoenix Suns | 61% | 60% | 62% | 61% | 3.6 pts | 223 pts | 3 / 2 |
 | mié 30 dic 20:00 | New York Knicks en Utah Jazz | New York Knicks | 66% | 66% | 66% | 64% | 4.6 pts | 229 pts | 3 / 2 |
-| mié 30 dic 21:00 | Houston Rockets en Golden State Warriors | Houston Rockets | 68% | 72% | 72% | 71% | 5.8 pts | 231 pts | 4 / 0 |
-| jue 31 dic 12:00 | San Antonio Spurs en Charlotte Hornets | San Antonio Spurs | 69% | 71% | 72% | — | 5.5 pts | 218 pts | 2 / 3 |
-| jue 31 dic 14:00 | Milwaukee Bucks en Atlanta Hawks | Atlanta Hawks | 85% | 82% | 82% | — | 12.7 pts | 224 pts | 5 / 4 |
-| jue 31 dic 14:00 | LA Clippers en Cleveland Cavaliers | Cleveland Cavaliers | 72% | 81% | 81% | — | 7.0 pts | 226 pts | 2 / 3 |
+| mié 30 dic 21:00 | Houston Rockets en Golden State Warriors | Houston Rockets | 68% | 62% | 62% | 61% | 5.8 pts | 231 pts | 4 / 0 |
+| jue 31 dic 12:00 | San Antonio Spurs en Charlotte Hornets | San Antonio Spurs | 69% | 74% | 74% | — | 5.5 pts | 218 pts | 2 / 3 |
+| jue 31 dic 14:00 | Milwaukee Bucks en Atlanta Hawks | Atlanta Hawks | 85% | 75% | 76% | — | 12.7 pts | 224 pts | 5 / 4 |
+| jue 31 dic 14:00 | LA Clippers en Cleveland Cavaliers | Cleveland Cavaliers | 72% | 82% | 82% | — | 7.0 pts | 226 pts | 2 / 3 |
 | jue 31 dic 14:00 | Orlando Magic en Indiana Pacers | Indiana Pacers | 56% | 56% | 56% | — | 1.8 pts | 223 pts | 3 / 6 |
-| jue 31 dic 15:00 | Denver Nuggets en Minnesota Timberwolves | Minnesota Timberwolves | 58% | 52% | 52% | — | 2.5 pts | 235 pts | 5 / 3 |
+| jue 31 dic 15:00 | Denver Nuggets en Minnesota Timberwolves | Minnesota Timberwolves | 58% | 52% | 51% | — | 2.5 pts | 235 pts | 5 / 3 |
 | jue 31 dic 17:00 | Brooklyn Nets en Sacramento Kings | Brooklyn Nets | 61% | 66% | 64% | — | 3.3 pts | 222 pts | 3 / 1 |
 | jue 31 dic 19:00 | Miami Heat en Oklahoma City Thunder | Oklahoma City Thunder | 62% | 58% | 58% | — | 3.4 pts | 233 pts | 6 / 0 |
 | jue 31 dic 19:00 | Los Angeles Lakers en New Orleans Pelicans | Los Angeles Lakers | 77% | 80% | 80% | — | 8.4 pts | 224 pts | 0 / 1 |
@@ -212,13 +212,13 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 
 | Hora (Chicago) | Competición | Partido | Mercado | Pick | Probabilidad | Confianza | Fuente | Kalshi |
 |---|---|---|---|---|---|---|---|---|
-| mié 30 dic 18:00 | NBA | New Orleans Pelicans en Detroit Pistons | Ganador | Detroit Pistons | 78% | Alta | Kalshi + casas + modelo | 78¢ |
-| mié 30 dic 18:00 | NBA | New Orleans Pelicans en Detroit Pistons | Hándicap | Detroit Pistons gana por más de 9.5 | 50% | Baja | casas | 50¢ |
-| mié 30 dic 18:00 | NBA | New Orleans Pelicans en Detroit Pistons | Hándicap seguro | Detroit Pistons gana por más de 1.5 | 72% | Alta | casas | 76¢ |
-| mié 30 dic 18:00 | NBA | New Orleans Pelicans en Detroit Pistons | Total de puntos | Menos de 218.5 | 52% | Baja | casas | 52¢ |
-| mié 30 dic 18:00 | NBA | New Orleans Pelicans en Detroit Pistons | Puntos (línea segura) | Más de 204.5 | 77% | Alta | casas | 80¢ |
+| mié 30 dic 18:00 | NBA | New Orleans Pelicans en Detroit Pistons | Ganador | Detroit Pistons | 80% | Alta | Kalshi + casas + modelo | 80¢ |
+| mié 30 dic 18:00 | NBA | New Orleans Pelicans en Detroit Pistons | Hándicap | Detroit Pistons gana por más de 10.5 | 50% | Baja | casas | 50¢ |
+| mié 30 dic 18:00 | NBA | New Orleans Pelicans en Detroit Pistons | Hándicap seguro | Detroit Pistons gana por más de 1.5 | 75% | Alta | casas | 78¢ |
+| mié 30 dic 18:00 | NBA | New Orleans Pelicans en Detroit Pistons | Total de puntos | Más de 216.5 | 50% | Baja | casas | 50¢ |
+| mié 30 dic 18:00 | NBA | New Orleans Pelicans en Detroit Pistons | Puntos (línea segura) | Más de 202.5 | 78% | Alta | casas | 81¢ |
 | mié 30 dic 18:30 | NBA | Washington Wizards en Toronto Raptors | Ganador | Toronto Raptors | 74% | Alta | Kalshi + casas + modelo | 74¢ |
-| mié 30 dic 18:30 | NBA | Washington Wizards en Toronto Raptors | Hándicap | Toronto Raptors gana por más de 8.5 | 50% | Baja | casas | 50¢ |
+| mié 30 dic 18:30 | NBA | Washington Wizards en Toronto Raptors | Hándicap | Toronto Raptors gana por más de 8.5 | 50% | Baja | casas | 49¢ |
 | mié 30 dic 18:30 | NBA | Washington Wizards en Toronto Raptors | Total de puntos | Más de 218.5 | 50% | Baja | casas | 48¢ |
 | mié 30 dic 18:30 | NBA | Washington Wizards en Toronto Raptors | Puntos (línea segura) | Más de 204.5 | 78% | Alta | casas | 80¢ |
 | mié 30 dic 19:00 | NBA | Boston Celtics en Chicago Bulls | Ganador | Boston Celtics | 85% | Alta | Kalshi + casas + modelo | 84¢ |
@@ -234,10 +234,10 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | mié 30 dic 20:00 | NBA | Philadelphia 76ers en Phoenix Suns | Hándicap | Phoenix Suns gana por más de 4.5 | 50% | Baja | casas | 48¢ |
 | mié 30 dic 20:00 | NBA | Philadelphia 76ers en Phoenix Suns | Total de puntos | Menos de 222.5 | 52% | Baja | casas | 52¢ |
 | mié 30 dic 20:00 | NBA | Philadelphia 76ers en Phoenix Suns | Puntos (línea segura) | Más de 208.5 | 77% | Alta | casas | 78¢ |
-| mié 30 dic 21:00 | NBA | Houston Rockets en Golden State Warriors | Ganador | Houston Rockets | 74% | Alta | Kalshi + casas + modelo | 72¢ |
-| mié 30 dic 21:00 | NBA | Houston Rockets en Golden State Warriors | Hándicap | Houston Rockets gana por más de 7.5 | 50% | Baja | casas | 52¢ |
-| mié 30 dic 21:00 | NBA | Houston Rockets en Golden State Warriors | Total de puntos | Más de 222.5 | 50% | Baja | casas | 48¢ |
-| mié 30 dic 21:00 | NBA | Houston Rockets en Golden State Warriors | Puntos (línea segura) | Más de 208.5 | 78% | Alta | casas | 80¢ |
+| mié 30 dic 21:00 | NBA | Houston Rockets en Golden State Warriors | Ganador | Houston Rockets | 63% | Media | Kalshi + casas + modelo | 62¢ |
+| mié 30 dic 21:00 | NBA | Houston Rockets en Golden State Warriors | Hándicap | Houston Rockets gana por más de 4.5 | 50% | Baja | casas | 51¢ |
+| mié 30 dic 21:00 | NBA | Houston Rockets en Golden State Warriors | Total de puntos | Menos de 220.5 | 52% | Baja | casas | 52¢ |
+| mié 30 dic 21:00 | NBA | Houston Rockets en Golden State Warriors | Puntos (línea segura) | Más de 206.5 | 77% | Alta | casas | 78¢ |
 | jue 31 dic 07:10 | Liga Saudí | Al Ettifaq vs Al Fayha | Ganador | Al Ettifaq | 52% | Baja | casas + modelo | — |
 | jue 31 dic 07:10 | Liga Saudí | Al Ettifaq vs Al Fayha | Doble oportunidad | Al Ettifaq o Al Fayha (no empate) | 76% | Alta | casas + modelo | — |
 | jue 31 dic 07:10 | Liga Saudí | Al Ettifaq vs Al Fayha | Goles | Más de 2.5 | 54% | Baja | casas + modelo | — |
@@ -253,9 +253,9 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | jue 31 dic 11:00 | Liga Saudí | Al Ittihad vs Al Taawoun | Goles | Más de 2.5 | 62% | Media | casas + modelo | — |
 | jue 31 dic 11:00 | Liga Saudí | Al Ittihad vs Al Taawoun | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |
 | jue 31 dic 11:00 | Liga Saudí | Al Ittihad vs Al Taawoun | Ambos anotan | No | 52% | Baja | modelo | — |
-| jue 31 dic 12:00 | NBA | San Antonio Spurs en Charlotte Hornets | Ganador | San Antonio Spurs | 72% | Alta | Kalshi + modelo | 70¢ |
-| jue 31 dic 14:00 | NBA | Milwaukee Bucks en Atlanta Hawks | Ganador | Atlanta Hawks | 82% | Alta | Kalshi + modelo | 82¢ |
-| jue 31 dic 14:00 | NBA | LA Clippers en Cleveland Cavaliers | Ganador | Cleveland Cavaliers | 81% | Alta | Kalshi + modelo | 81¢ |
+| jue 31 dic 12:00 | NBA | San Antonio Spurs en Charlotte Hornets | Ganador | San Antonio Spurs | 75% | Alta | Kalshi + modelo | 74¢ |
+| jue 31 dic 14:00 | NBA | Milwaukee Bucks en Atlanta Hawks | Ganador | Atlanta Hawks | 75% | Alta | Kalshi + modelo | 75¢ |
+| jue 31 dic 14:00 | NBA | LA Clippers en Cleveland Cavaliers | Ganador | Cleveland Cavaliers | 82% | Alta | Kalshi + modelo | 82¢ |
 | jue 31 dic 14:00 | NBA | Orlando Magic en Indiana Pacers | Ganador | Indiana Pacers | 56% | Media | Kalshi + modelo | 56¢ |
 | jue 31 dic 15:00 | NBA | Denver Nuggets en Minnesota Timberwolves | Ganador | Minnesota Timberwolves | 51% | Baja | Kalshi + modelo | 52¢ |
 | jue 31 dic 17:00 | NBA | Brooklyn Nets en Sacramento Kings | Ganador | Brooklyn Nets | 67% | Media | Kalshi + modelo | 64¢ |
