@@ -1,4 +1,4 @@
-# Mocha Picks — predicciones actualizadas 29 dic 2026 22:09 (hora Chicago)
+# Mocha Picks — predicciones actualizadas 30 dic 2026 09:00 (hora Chicago)
 
 📱 **Versión para el teléfono:** https://gabrielreyesu.github.io/mocha-picks/ (tarjetas, filtros por deporte y día, buscador).
 
@@ -143,18 +143,18 @@
 | lun 4 ene 14:00 | La Liga | Betis vs Alaves | 61% / 24% / 15% | 57% / 24% / 20% | 79% / 55% / 32% | 55% | 29% / 7% | Sin datos de bajas |
 | mar 5 ene 11:30 | Serie A | Venezia vs Roma | 12% / 19% / 68% | 18% / 22% / 62% | 74% / 49% / 26% | 52% | 6% / 31% | Sin datos de bajas |
 | mar 5 ene 11:30 | Serie A | Genoa vs Monza | 52% / 25% / 23% | 41% / 29% / 30% | 81% / 58% / 35% | 56% | 33% / 7% | Sin datos de bajas |
+| mar 5 ene 13:30 | Premier League | Nott'm Forest vs Hull | 45% / 28% / 26% | 62% / 22% / 15% | 72% / 46% / 24% | 46% | 29% / 7% | Sin datos de bajas |
 | mar 5 ene 13:30 | Premier League | Everton vs Aston Villa | 29% / 26% / 45% | 38% / 26% / 36% | 81% / 59% / 36% | 57% | 15% / 22% | Sin datos de bajas |
 | mar 5 ene 13:30 | Premier League | Brighton vs Bournemouth | 51% / 25% / 24% | 50% / 24% / 26% | 79% / 55% / 32% | 53% | 34% / 7% | Sin datos de bajas |
 | mar 5 ene 13:30 | Premier League | Arsenal vs Brentford | 64% / 22% / 13% | 64% / 22% / 16% | 79% / 54% / 32% | 53% | 33% / 8% | Sin datos de bajas |
-| mar 5 ene 13:30 | Premier League | Nott'm Forest vs Hull | 45% / 28% / 26% | 62% / 22% / 15% | 72% / 46% / 24% | 46% | 29% / 7% | Sin datos de bajas |
 | mar 5 ene 13:45 | Serie A | Milan vs Fiorentina | 68% / 22% / 11% | 54% / 24% / 22% | 80% / 58% / 34% | 57% | 28% / 8% | Sin datos de bajas |
 | mar 5 ene 14:15 | Premier League | Sunderland vs Liverpool | 24% / 25% / 51% | 22% / 24% / 54% | 74% / 49% / 27% | 51% | 11% / 25% | Sin datos de bajas |
 | mié 6 ene 05:30 | Serie A | Juventus vs Torino | 62% / 23% / 15% | 65% / 20% / 13% | 79% / 55% / 31% | 53% | 37% / 5% | Sin datos de bajas |
-| mié 6 ene 08:00 | Serie A | Lecce vs Parma | 36% / 30% / 34% | 48% / 28% / 24% | 70% / 45% / 23% | 51% | 12% / 17% | Sin datos de bajas |
 | mié 6 ene 08:00 | Serie A | Frosinone vs Bologna | 30% / 27% / 42% | 40% / 24% / 34% | 81% / 61% / 37% | 60% | 12% / 22% | Sin datos de bajas |
+| mié 6 ene 08:00 | Serie A | Lecce vs Parma | 36% / 30% / 34% | 48% / 28% / 24% | 70% / 45% / 23% | 51% | 12% / 17% | Sin datos de bajas |
 | mié 6 ene 11:00 | Serie A | Atalanta vs Como | 29% / 27% / 44% | 29% / 24% / 47% | 75% / 51% / 28% | 55% | 10% / 23% | Sin datos de bajas |
-| mié 6 ene 13:30 | Premier League | Fulham vs Tottenham | 42% / 28% / 30% | 34% / 29% / 38% | 75% / 49% / 27% | 52% | 21% / 13% | Sin datos de bajas |
 | mié 6 ene 13:30 | Premier League | Crystal Palace vs Chelsea | 30% / 26% / 44% | 28% / 24% / 48% | 80% / 58% / 35% | 56% | 13% / 25% | Sin datos de bajas |
+| mié 6 ene 13:30 | Premier League | Fulham vs Tottenham | 42% / 28% / 30% | 34% / 29% / 38% | 75% / 49% / 27% | 52% | 21% / 13% | Sin datos de bajas |
 | mié 6 ene 13:30 | Premier League | Ipswich vs Coventry | 30% / 26% / 44% | 44% / 26% / 30% | 77% / 53% / 31% | 54% | 14% / 22% | Sin datos de bajas |
 | mié 6 ene 13:45 | Serie A | Lazio vs Inter | 31% / 27% / 42% | 28% / 24% / 48% | 81% / 61% / 37% | 58% | 8% / 30% | Sin datos de bajas |
 | mié 6 ene 14:15 | Premier League | Leeds vs Man City | 31% / 27% / 43% | 24% / 24% / 51% | 77% / 53% / 30% | 54% | 19% / 16% | Sin datos de bajas |
@@ -165,11 +165,11 @@
 | vie 8 ene 14:00 | La Liga | Elche vs Getafe | 42% / 31% / 27% | 38% / 29% / 30% | 69% / 43% / 21% | 48% | 22% / 7% | Sin datos de bajas |
 | sáb 9 ene 07:00 | La Liga | Ath Madrid vs Santander | 71% / 18% / 11% | 80% / 12% / 8% | 83% / 63% / 40% | 55% | 44% / 4% | Sin datos de bajas |
 | sáb 9 ene 08:00 | Serie A | Monza vs Frosinone | 33% / 28% / 40% | 36% / 26% / 38% | 78% / 55% / 31% | 57% | 19% / 14% | Sin datos de bajas |
-| sáb 9 ene 08:30 | Bundesliga | Stuttgart vs Augsburg | 50% / 25% / 25% | 52% / 20% / 28% | 85% / 65% / 44% | 62% | 32% / 10% | Sin datos de bajas |
-| sáb 9 ene 08:30 | Bundesliga | FC Koln vs Freiburg | 29% / 26% / 45% | 31% / 27% / 42% | 83% / 61% / 40% | 61% | 25% / 14% | Sin datos de bajas |
+| sáb 9 ene 08:30 | Bundesliga | Paderborn vs RB Leipzig | 19% / 24% / 57% | 16% / 18% / 66% | 86% / 69% / 48% | 64% | 12% / 30% | Sin datos de bajas |
 | sáb 9 ene 08:30 | Bundesliga | Hoffenheim vs Elversberg | 52% / 24% / 24% | 58% / 20% / 22% | 86% / 66% / 45% | 61% | 40% / 7% | Sin datos de bajas |
 | sáb 9 ene 08:30 | Bundesliga | Ein Frankfurt vs Schalke 04 | 60% / 23% / 17% | 61% / 20% / 19% | 83% / 60% / 38% | 58% | 36% / 8% | Sin datos de bajas |
-| sáb 9 ene 08:30 | Bundesliga | Paderborn vs RB Leipzig | 19% / 24% / 57% | 16% / 18% / 66% | 86% / 69% / 48% | 64% | 12% / 30% | Sin datos de bajas |
+| sáb 9 ene 08:30 | Bundesliga | Stuttgart vs Augsburg | 50% / 25% / 25% | 52% / 20% / 28% | 85% / 65% / 44% | 62% | 32% / 10% | Sin datos de bajas |
+| sáb 9 ene 08:30 | Bundesliga | FC Koln vs Freiburg | 29% / 26% / 45% | 31% / 27% / 42% | 83% / 61% / 40% | 61% | 25% / 14% | Sin datos de bajas |
 | sáb 9 ene 09:15 | La Liga | La Coruna vs Vallecano | 37% / 29% / 34% | 40% / 28% / 32% | 72% / 47% / 25% | 53% | 17% / 12% | Sin datos de bajas |
 | sáb 9 ene 11:00 | Serie A | Roma vs Milan | 41% / 29% / 29% | 47% / 28% / 26% | 74% / 48% / 25% | 52% | 23% / 9% | Sin datos de bajas |
 | sáb 9 ene 11:30 | Bundesliga | M'gladbach vs Bayern Munich | 10% / 17% / 72% | 12% / 15% / 74% | 82% / 60% / 38% | 58% | 7% / 39% | Sin datos de bajas |
@@ -180,8 +180,8 @@
 | dom 10 ene 08:00 | Serie A | Fiorentina vs Lecce | 45% / 30% / 26% | 60% / 24% / 15% | 73% / 47% / 24% | 52% | 19% / 11% | Sin datos de bajas |
 | dom 10 ene 08:00 | Serie A | Parma vs Venezia | 44% / 30% / 25% | 29% / 30% / 42% | 70% / 45% / 22% | 50% | 17% / 11% | Sin datos de bajas |
 | dom 10 ene 08:30 | Bundesliga | Werder Bremen vs Union Berlin | 54% / 26% / 20% | 61% / 20% / 18% | 82% / 59% / 37% | 59% | 28% / 12% | Sin datos de bajas |
-| dom 10 ene 09:15 | La Liga | Valencia vs Malaga | 63% / 25% / 12% | 58% / 24% / 18% | 72% / 46% / 24% | 51% | 21% / 9% | Sin datos de bajas |
 | dom 10 ene 09:15 | La Liga | Espanol vs Betis | 29% / 28% / 42% | 32% / 27% / 42% | 72% / 47% / 25% | 53% | 13% / 17% | Sin datos de bajas |
+| dom 10 ene 09:15 | La Liga | Valencia vs Malaga | 63% / 25% / 12% | 58% / 24% / 18% | 72% / 46% / 24% | 51% | 21% / 9% | Sin datos de bajas |
 | dom 10 ene 10:30 | Bundesliga | Hamburg vs Leverkusen | 21% / 24% / 55% | 16% / 18% / 66% | 81% / 58% / 36% | 60% | 12% / 27% | Sin datos de bajas |
 | dom 10 ene 11:00 | Serie A | Torino vs Atalanta | 31% / 28% / 42% | 30% / 29% / 43% | 77% / 53% / 29% | 56% | 14% / 19% | Sin datos de bajas |
 | dom 10 ene 11:30 | La Liga | Ath Bilbao vs Villarreal | 38% / 29% / 32% | 50% / 24% / 26% | 73% / 47% / 25% | 53% | 19% / 11% | Sin datos de bajas |
@@ -191,9 +191,13 @@
 | lun 11 ene 13:45 | Serie A | Udinese vs Napoli | 22% / 25% / 53% | 21% / 28% / 53% | 71% / 46% / 23% | 51% | 8% / 24% | Sin datos de bajas |
 | lun 11 ene 14:00 | La Liga | Sevilla vs Celta | 50% / 30% / 21% | 50% / 27% / 22% | 69% / 43% / 21% | 49% | 18% / 10% | Sin datos de bajas |
 | mar 12 ene 11:30 | Bundesliga | RB Leipzig vs Stuttgart | 56% / 23% / 21% | 57% / 18% / 24% | 89% / 74% / 55% | 64% | 39% / 8% | Sin datos de bajas |
-| mar 12 ene 13:30 | Bundesliga | Augsburg vs M'gladbach | 63% / 21% / 15% | 55% / 21% / 22% | 83% / 61% / 39% | 57% | 42% / 6% | Sin datos de bajas |
 | mar 12 ene 13:30 | Bundesliga | Mainz vs Hoffenheim | 36% / 27% / 37% | 36% / 25% / 38% | 84% / 63% / 41% | 62% | 17% / 22% | Sin datos de bajas |
+| mar 12 ene 13:30 | Bundesliga | Augsburg vs M'gladbach | 63% / 21% / 15% | 55% / 21% / 22% | 83% / 61% / 39% | 57% | 42% / 6% | Sin datos de bajas |
 | mar 12 ene 13:30 | Bundesliga | FC Koln vs Dortmund | 18% / 23% / 58% | 29% / 24% / 47% | 80% / 56% / 34% | 58% | 12% / 27% | Sin datos de bajas |
+| mié 13 ene 11:30 | Bundesliga | Elversberg vs Ein Frankfurt | 47% / 24% / 29% | 38% / 24% / 38% | 89% / 74% / 55% | 65% | 37% / 9% | Sin datos de bajas |
+| mié 13 ene 13:30 | Bundesliga | Union Berlin vs Paderborn | 41% / 28% / 31% | 39% / 25% / 34% | 79% / 54% / 32% | 58% | 19% / 17% | Sin datos de bajas |
+| mié 13 ene 13:30 | Bundesliga | Freiburg vs Hamburg | 64% / 21% / 14% | 68% / 18% / 14% | 84% / 61% / 40% | 57% | 42% / 6% | Sin datos de bajas |
+| mié 13 ene 13:30 | Bundesliga | Bayern Munich vs Leverkusen | 60% / 21% / 19% | 57% / 18% / 24% | 89% / 73% / 54% | 63% | 45% / 6% | Sin datos de bajas |
 
 ## Fútbol: copas europeas (Champions, Europa League, Conference)
 _No hay partidos próximos registrados._
@@ -215,73 +219,73 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 
 | Hora (Chicago) | Competición | Partido | Mercado | Pick | Probabilidad | Confianza | Fuente | Kalshi |
 |---|---|---|---|---|---|---|---|---|
-| mié 30 dic 13:30 | Premier League | Crystal Palace vs Bournemouth | Ganador | Bournemouth | 54% | Baja | Kalshi + casas + modelo | 48¢ |
+| mié 30 dic 13:30 | Premier League | Crystal Palace vs Bournemouth | Ganador | Bournemouth | 53% | Baja | Kalshi + casas + modelo | 50¢ |
 | mié 30 dic 13:30 | Premier League | Crystal Palace vs Bournemouth | Doble oportunidad | Bournemouth o empate | 78% | Alta | Kalshi + casas + modelo | — |
-| mié 30 dic 13:30 | Premier League | Crystal Palace vs Bournemouth | Goles | Más de 2.5 | 57% | Media | casas + modelo | — |
+| mié 30 dic 13:30 | Premier League | Crystal Palace vs Bournemouth | Goles | Más de 2.5 | 52% | Baja | casas + modelo | — |
 | mié 30 dic 13:30 | Premier League | Crystal Palace vs Bournemouth | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |
 | mié 30 dic 13:30 | Premier League | Crystal Palace vs Bournemouth | Ambos anotan | Sí | 56% | Media | modelo | — |
-| mié 30 dic 13:30 | Premier League | Man United vs Sunderland | Ganador | Man United | 63% | Media | Kalshi + casas + modelo | 62¢ |
-| mié 30 dic 13:30 | Premier League | Man United vs Sunderland | Doble oportunidad | Man United o empate | 84% | Alta | Kalshi + casas + modelo | — |
-| mié 30 dic 13:30 | Premier League | Man United vs Sunderland | Goles | Más de 2.5 | 57% | Media | casas + modelo | — |
-| mié 30 dic 13:30 | Premier League | Man United vs Sunderland | Goles (línea segura) | Más de 1.5 | 83% | Alta | modelo | — |
-| mié 30 dic 13:30 | Premier League | Man United vs Sunderland | Ambos anotan | Sí | 57% | Media | modelo | — |
-| mié 30 dic 13:30 | Premier League | Newcastle vs Nott'm Forest | Ganador | Newcastle | 46% | Baja | Kalshi + casas + modelo | 46¢ |
+| mié 30 dic 13:30 | Premier League | Newcastle vs Nott'm Forest | Ganador | Newcastle | 48% | Baja | Kalshi + casas + modelo | 46¢ |
 | mié 30 dic 13:30 | Premier League | Newcastle vs Nott'm Forest | Doble oportunidad | Newcastle o Nott'm Forest (no empate) | 74% | Alta | Kalshi + casas + modelo | — |
 | mié 30 dic 13:30 | Premier League | Newcastle vs Nott'm Forest | Goles | Más de 2.5 | 51% | Baja | casas + modelo | — |
 | mié 30 dic 13:30 | Premier League | Newcastle vs Nott'm Forest | Goles (línea segura) | Más de 1.5 | 83% | Alta | modelo | — |
 | mié 30 dic 13:30 | Premier League | Newcastle vs Nott'm Forest | Ambos anotan | Sí | 59% | Media | modelo | — |
-| mié 30 dic 13:30 | Premier League | Coventry vs Brentford | Ganador | Brentford | 60% | Media | Kalshi + casas + modelo | 56¢ |
-| mié 30 dic 13:30 | Premier League | Coventry vs Brentford | Doble oportunidad | Brentford o empate | 81% | Alta | Kalshi + casas + modelo | — |
-| mié 30 dic 13:30 | Premier League | Coventry vs Brentford | Goles | Más de 2.5 | 61% | Media | casas + modelo | — |
-| mié 30 dic 13:30 | Premier League | Coventry vs Brentford | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |
-| mié 30 dic 13:30 | Premier League | Coventry vs Brentford | Ambos anotan | Sí | 57% | Media | modelo | — |
-| mié 30 dic 13:30 | Premier League | Fulham vs Arsenal | Ganador | Arsenal | 71% | Alta | Kalshi + casas + modelo | 66¢ |
+| mié 30 dic 13:30 | Premier League | Man United vs Sunderland | Ganador | Man United | 64% | Media | Kalshi + casas + modelo | 62¢ |
+| mié 30 dic 13:30 | Premier League | Man United vs Sunderland | Doble oportunidad | Man United o empate | 85% | Alta | Kalshi + casas + modelo | — |
+| mié 30 dic 13:30 | Premier League | Man United vs Sunderland | Goles | Más de 2.5 | 54% | Baja | casas + modelo | — |
+| mié 30 dic 13:30 | Premier League | Man United vs Sunderland | Goles (línea segura) | Más de 1.5 | 83% | Alta | modelo | — |
+| mié 30 dic 13:30 | Premier League | Man United vs Sunderland | Ambos anotan | Sí | 57% | Media | modelo | — |
+| mié 30 dic 13:30 | Premier League | Fulham vs Arsenal | Ganador | Arsenal | 70% | Alta | Kalshi + casas + modelo | 64¢ |
 | mié 30 dic 13:30 | Premier League | Fulham vs Arsenal | Doble oportunidad | Arsenal o empate | 89% | Alta | Kalshi + casas + modelo | — |
-| mié 30 dic 13:30 | Premier League | Fulham vs Arsenal | Goles | Más de 2.5 | 54% | Baja | casas + modelo | — |
+| mié 30 dic 13:30 | Premier League | Fulham vs Arsenal | Goles | Menos de 2.5 | 50% | Baja | casas + modelo | — |
 | mié 30 dic 13:30 | Premier League | Fulham vs Arsenal | Goles (línea segura) | Más de 1.5 | 76% | Alta | modelo | — |
 | mié 30 dic 13:30 | Premier League | Fulham vs Arsenal | Ambos anotan | Sí | 52% | Baja | modelo | — |
-| mié 30 dic 13:45 | Premiership de Escocia | Hibernian vs St Mirren | Ganador | Hibernian | 58% | Media | casas + modelo | — |
-| mié 30 dic 13:45 | Premiership de Escocia | Hibernian vs St Mirren | Doble oportunidad | Hibernian o empate | 80% | Alta | casas + modelo | — |
-| mié 30 dic 13:45 | Premiership de Escocia | Hibernian vs St Mirren | Goles | Más de 2.5 | 58% | Media | casas + modelo | — |
+| mié 30 dic 13:30 | Premier League | Coventry vs Brentford | Ganador | Brentford | 61% | Media | Kalshi + casas + modelo | 56¢ |
+| mié 30 dic 13:30 | Premier League | Coventry vs Brentford | Doble oportunidad | Brentford o empate | 82% | Alta | Kalshi + casas + modelo | — |
+| mié 30 dic 13:30 | Premier League | Coventry vs Brentford | Goles | Más de 2.5 | 60% | Media | casas + modelo | — |
+| mié 30 dic 13:30 | Premier League | Coventry vs Brentford | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |
+| mié 30 dic 13:30 | Premier League | Coventry vs Brentford | Ambos anotan | Sí | 57% | Media | modelo | — |
+| mié 30 dic 13:45 | Premiership de Escocia | Rangers vs Dundee | Ganador | Rangers | 90% | Alta | casas + modelo | — |
+| mié 30 dic 13:45 | Premiership de Escocia | Rangers vs Dundee | Doble oportunidad | Rangers o empate | 97% | Alta | casas + modelo | — |
+| mié 30 dic 13:45 | Premiership de Escocia | Rangers vs Dundee | Goles | Más de 2.5 | 68% | Media | modelo | — |
+| mié 30 dic 13:45 | Premiership de Escocia | Rangers vs Dundee | Goles (línea segura) | Más de 1.5 | 91% | Alta | modelo | — |
+| mié 30 dic 13:45 | Premiership de Escocia | Rangers vs Dundee | Ambos anotan | Sí | 51% | Baja | modelo | — |
+| mié 30 dic 13:45 | Premiership de Escocia | Hibernian vs St Mirren | Ganador | Hibernian | 55% | Media | casas + modelo | — |
+| mié 30 dic 13:45 | Premiership de Escocia | Hibernian vs St Mirren | Doble oportunidad | Hibernian o empate | 78% | Alta | casas + modelo | — |
+| mié 30 dic 13:45 | Premiership de Escocia | Hibernian vs St Mirren | Goles | Más de 2.5 | 57% | Media | casas + modelo | — |
 | mié 30 dic 13:45 | Premiership de Escocia | Hibernian vs St Mirren | Goles (línea segura) | Más de 1.5 | 79% | Alta | modelo | — |
 | mié 30 dic 13:45 | Premiership de Escocia | Hibernian vs St Mirren | Ambos anotan | Sí | 55% | Baja | modelo | — |
+| mié 30 dic 13:45 | Premiership de Escocia | Kilmarnock vs Falkirk | Ganador | Kilmarnock | 42% | Baja | casas + modelo | — |
+| mié 30 dic 13:45 | Premiership de Escocia | Kilmarnock vs Falkirk | Doble oportunidad | Kilmarnock o Falkirk (no empate) | 75% | Alta | casas + modelo | — |
+| mié 30 dic 13:45 | Premiership de Escocia | Kilmarnock vs Falkirk | Goles | Más de 2.5 | 59% | Media | casas + modelo | — |
+| mié 30 dic 13:45 | Premiership de Escocia | Kilmarnock vs Falkirk | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
+| mié 30 dic 13:45 | Premiership de Escocia | Kilmarnock vs Falkirk | Ambos anotan | Sí | 57% | Media | modelo | — |
 | mié 30 dic 13:45 | Premiership de Escocia | St Johnstone vs Heart of Midlothian | Ganador | Heart of Midlothian | 66% | Media | casas + modelo | — |
 | mié 30 dic 13:45 | Premiership de Escocia | St Johnstone vs Heart of Midlothian | Doble oportunidad | Heart of Midlothian o empate | 84% | Alta | casas + modelo | — |
 | mié 30 dic 13:45 | Premiership de Escocia | St Johnstone vs Heart of Midlothian | Goles | Más de 2.5 | 65% | Media | modelo | — |
 | mié 30 dic 13:45 | Premiership de Escocia | St Johnstone vs Heart of Midlothian | Goles (línea segura) | Más de 1.5 | 88% | Alta | modelo | — |
 | mié 30 dic 13:45 | Premiership de Escocia | St Johnstone vs Heart of Midlothian | Ambos anotan | Sí | 65% | Media | modelo | — |
-| mié 30 dic 13:45 | Premiership de Escocia | Kilmarnock vs Falkirk | Ganador | Kilmarnock | 41% | Baja | casas + modelo | — |
-| mié 30 dic 13:45 | Premiership de Escocia | Kilmarnock vs Falkirk | Doble oportunidad | Kilmarnock o Falkirk (no empate) | 75% | Alta | casas + modelo | — |
-| mié 30 dic 13:45 | Premiership de Escocia | Kilmarnock vs Falkirk | Goles | Más de 2.5 | 59% | Media | casas + modelo | — |
-| mié 30 dic 13:45 | Premiership de Escocia | Kilmarnock vs Falkirk | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
-| mié 30 dic 13:45 | Premiership de Escocia | Kilmarnock vs Falkirk | Ambos anotan | Sí | 57% | Media | modelo | — |
-| mié 30 dic 13:45 | Premiership de Escocia | Rangers vs Dundee | Ganador | Rangers | 88% | Alta | casas + modelo | — |
-| mié 30 dic 13:45 | Premiership de Escocia | Rangers vs Dundee | Doble oportunidad | Rangers o empate | 96% | Alta | casas + modelo | — |
-| mié 30 dic 13:45 | Premiership de Escocia | Rangers vs Dundee | Goles | Más de 2.5 | 68% | Media | modelo | — |
-| mié 30 dic 13:45 | Premiership de Escocia | Rangers vs Dundee | Goles (línea segura) | Más de 1.5 | 91% | Alta | modelo | — |
-| mié 30 dic 13:45 | Premiership de Escocia | Rangers vs Dundee | Ambos anotan | Sí | 51% | Baja | modelo | — |
-| mié 30 dic 13:45 | Premiership de Escocia | Dundee United vs Celtic | Ganador | Celtic | 69% | Media | casas + modelo | — |
+| mié 30 dic 13:45 | Premiership de Escocia | Dundee United vs Celtic | Ganador | Celtic | 68% | Media | casas + modelo | — |
 | mié 30 dic 13:45 | Premiership de Escocia | Dundee United vs Celtic | Doble oportunidad | Celtic o empate | 86% | Alta | casas + modelo | — |
 | mié 30 dic 13:45 | Premiership de Escocia | Dundee United vs Celtic | Goles | Más de 2.5 | 65% | Media | modelo | — |
 | mié 30 dic 13:45 | Premiership de Escocia | Dundee United vs Celtic | Goles (línea segura) | Más de 1.5 | 82% | Alta | modelo | — |
 | mié 30 dic 13:45 | Premiership de Escocia | Dundee United vs Celtic | Ambos anotan | Sí | 58% | Media | modelo | — |
 | mié 30 dic 13:45 | Premiership de Escocia | Aberdeen vs Motherwell | Ganador | Aberdeen | 41% | Baja | casas + modelo | — |
-| mié 30 dic 13:45 | Premiership de Escocia | Aberdeen vs Motherwell | Doble oportunidad | Aberdeen o Motherwell (no empate) | 74% | Alta | casas + modelo | — |
-| mié 30 dic 13:45 | Premiership de Escocia | Aberdeen vs Motherwell | Goles | Más de 2.5 | 58% | Media | casas + modelo | — |
+| mié 30 dic 13:45 | Premiership de Escocia | Aberdeen vs Motherwell | Doble oportunidad | Aberdeen o Motherwell (no empate) | 75% | Alta | casas + modelo | — |
+| mié 30 dic 13:45 | Premiership de Escocia | Aberdeen vs Motherwell | Goles | Más de 2.5 | 56% | Media | casas + modelo | — |
 | mié 30 dic 13:45 | Premiership de Escocia | Aberdeen vs Motherwell | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
 | mié 30 dic 13:45 | Premiership de Escocia | Aberdeen vs Motherwell | Ambos anotan | Sí | 55% | Baja | modelo | — |
-| mié 30 dic 14:15 | Premier League | Aston Villa vs Liverpool | Ganador | Liverpool | 39% | Baja | Kalshi + casas + modelo | 38¢ |
+| mié 30 dic 14:15 | Premier League | Aston Villa vs Liverpool | Ganador | Liverpool | 38% | Baja | Kalshi + casas + modelo | 36¢ |
 | mié 30 dic 14:15 | Premier League | Aston Villa vs Liverpool | Doble oportunidad | Aston Villa o Liverpool (no empate) | 76% | Alta | Kalshi + casas + modelo | — |
 | mié 30 dic 14:15 | Premier League | Aston Villa vs Liverpool | Goles | Más de 2.5 | 58% | Media | modelo | — |
 | mié 30 dic 14:15 | Premier League | Aston Villa vs Liverpool | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |
 | mié 30 dic 14:15 | Premier League | Aston Villa vs Liverpool | Ambos anotan | Sí | 57% | Media | modelo | — |
-| mié 30 dic 14:15 | Premier League | Ipswich vs Chelsea | Ganador | Chelsea | 65% | Media | Kalshi + casas + modelo | 60¢ |
-| mié 30 dic 14:15 | Premier League | Ipswich vs Chelsea | Doble oportunidad | Chelsea o empate | 84% | Alta | Kalshi + casas + modelo | — |
-| mié 30 dic 14:15 | Premier League | Ipswich vs Chelsea | Goles | Más de 2.5 | 58% | Media | casas + modelo | — |
+| mié 30 dic 14:15 | Premier League | Ipswich vs Chelsea | Ganador | Chelsea | 63% | Media | Kalshi + casas + modelo | 58¢ |
+| mié 30 dic 14:15 | Premier League | Ipswich vs Chelsea | Doble oportunidad | Chelsea o empate | 85% | Alta | Kalshi + casas + modelo | — |
+| mié 30 dic 14:15 | Premier League | Ipswich vs Chelsea | Goles | Más de 2.5 | 52% | Baja | casas + modelo | — |
 | mié 30 dic 14:15 | Premier League | Ipswich vs Chelsea | Goles (línea segura) | Más de 1.5 | 81% | Alta | modelo | — |
 | mié 30 dic 14:15 | Premier League | Ipswich vs Chelsea | Ambos anotan | Sí | 55% | Baja | modelo | — |
-| mié 30 dic 14:15 | Liga Portugal | Estoril vs Alverca | Ganador | Alverca | 38% | Baja | casas + modelo | — |
-| mié 30 dic 14:15 | Liga Portugal | Estoril vs Alverca | Doble oportunidad | Estoril o Alverca (no empate) | 72% | Alta | casas + modelo | — |
+| mié 30 dic 14:15 | Liga Portugal | Estoril vs Alverca | Ganador | Alverca | 39% | Baja | casas + modelo | — |
+| mié 30 dic 14:15 | Liga Portugal | Estoril vs Alverca | Doble oportunidad | Estoril o Alverca (no empate) | 73% | Alta | casas + modelo | — |
 | mié 30 dic 14:15 | Liga Portugal | Estoril vs Alverca | Goles | Más de 2.5 | 53% | Baja | casas + modelo | — |
 | mié 30 dic 14:15 | Liga Portugal | Estoril vs Alverca | Goles (línea segura) | Más de 1.5 | 73% | Alta | modelo | — |
 | mié 30 dic 14:15 | Liga Portugal | Estoril vs Alverca | Ambos anotan | Sí | 53% | Baja | modelo | — |
@@ -305,9 +309,9 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | mié 30 dic 20:00 | NBA | New York Knicks en Utah Jazz | Puntos (línea segura) | Más de 213.5 | 77% | Alta | casas | 75¢ |
 | mié 30 dic 20:00 | NBA | Philadelphia 76ers en Phoenix Suns | Ganador | Phoenix Suns | 61% | Media | Kalshi + modelo | 62¢ |
 | mié 30 dic 21:00 | NBA | Houston Rockets en Golden State Warriors | Ganador | Houston Rockets | 74% | Alta | Kalshi + modelo | 74¢ |
-| jue 31 dic 07:10 | Liga Saudí | Al Ettifaq vs Al Fayha | Ganador | Al Ettifaq | 51% | Baja | casas + modelo | — |
+| jue 31 dic 07:10 | Liga Saudí | Al Ettifaq vs Al Fayha | Ganador | Al Ettifaq | 52% | Baja | casas + modelo | — |
 | jue 31 dic 07:10 | Liga Saudí | Al Ettifaq vs Al Fayha | Doble oportunidad | Al Ettifaq o Al Fayha (no empate) | 76% | Alta | casas + modelo | — |
-| jue 31 dic 07:10 | Liga Saudí | Al Ettifaq vs Al Fayha | Goles | Más de 2.5 | 55% | Baja | casas + modelo | — |
+| jue 31 dic 07:10 | Liga Saudí | Al Ettifaq vs Al Fayha | Goles | Más de 2.5 | 54% | Baja | casas + modelo | — |
 | jue 31 dic 07:10 | Liga Saudí | Al Ettifaq vs Al Fayha | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
 | jue 31 dic 07:10 | Liga Saudí | Al Ettifaq vs Al Fayha | Ambos anotan | Sí | 55% | Media | modelo | — |
 | jue 31 dic 09:10 | Liga Saudí | Al Kholood vs Al Hazem | Ganador | Al Kholood | 47% | Baja | casas + modelo | — |
@@ -315,4 +319,23 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | jue 31 dic 09:10 | Liga Saudí | Al Kholood vs Al Hazem | Goles | Más de 2.5 | 56% | Media | casas + modelo | — |
 | jue 31 dic 09:10 | Liga Saudí | Al Kholood vs Al Hazem | Goles (línea segura) | Más de 1.5 | 83% | Alta | modelo | — |
 | jue 31 dic 09:10 | Liga Saudí | Al Kholood vs Al Hazem | Ambos anotan | Sí | 62% | Media | modelo | — |
+| jue 31 dic 11:00 | Liga Saudí | Al Ittihad vs Al Taawoun | Ganador | Al Ittihad | 67% | Media | casas + modelo | — |
+| jue 31 dic 11:00 | Liga Saudí | Al Ittihad vs Al Taawoun | Doble oportunidad | Al Ittihad o empate | 86% | Alta | casas + modelo | — |
+| jue 31 dic 11:00 | Liga Saudí | Al Ittihad vs Al Taawoun | Goles | Más de 2.5 | 62% | Media | casas + modelo | — |
+| jue 31 dic 11:00 | Liga Saudí | Al Ittihad vs Al Taawoun | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |
+| jue 31 dic 11:00 | Liga Saudí | Al Ittihad vs Al Taawoun | Ambos anotan | No | 52% | Baja | modelo | — |
+| jue 31 dic 12:00 | NBA | San Antonio Spurs en Charlotte Hornets | Ganador | San Antonio Spurs | 72% | Alta | Kalshi + modelo | 70¢ |
+| jue 31 dic 14:00 | NBA | Milwaukee Bucks en Atlanta Hawks | Ganador | Atlanta Hawks | 78% | Alta | Kalshi + modelo | 78¢ |
+| jue 31 dic 14:00 | NBA | LA Clippers en Cleveland Cavaliers | Ganador | Cleveland Cavaliers | 78% | Alta | Kalshi + modelo | 78¢ |
+| jue 31 dic 14:00 | NBA | Orlando Magic en Indiana Pacers | Ganador | Indiana Pacers | 53% | Baja | Kalshi + modelo | 54¢ |
+| jue 31 dic 15:00 | NBA | Denver Nuggets en Minnesota Timberwolves | Ganador | Denver Nuggets | 51% | Baja | Kalshi + modelo | 50¢ |
+| jue 31 dic 17:00 | NBA | Brooklyn Nets en Sacramento Kings | Ganador | Brooklyn Nets | 62% | Media | Kalshi + modelo | 61¢ |
+| jue 31 dic 19:00 | NBA | Los Angeles Lakers en New Orleans Pelicans | Ganador | Los Angeles Lakers | 77% | Alta | Kalshi + modelo | 76¢ |
+| jue 31 dic 19:00 | NBA | Miami Heat en Oklahoma City Thunder | Ganador | Oklahoma City Thunder | 56% | Media | Kalshi + modelo | 57¢ |
+| jue 31 dic 19:15 | NFL | Baltimore Ravens en Cincinnati Bengals | Ganador | Cincinnati Bengals | 79% | Alta | Kalshi + casas + modelo | 82¢ |
+| jue 31 dic 19:15 | NFL | Baltimore Ravens en Cincinnati Bengals | Hándicap | Cincinnati Bengals gana por más de 10.5 | 50% | Baja | casas | 50¢ |
+| jue 31 dic 19:15 | NFL | Baltimore Ravens en Cincinnati Bengals | Hándicap seguro | Cincinnati Bengals gana por más de 3.5 | 71% | Alta | casas | 72¢ |
+| jue 31 dic 19:15 | NFL | Baltimore Ravens en Cincinnati Bengals | Total de puntos | Más de 51.5 | 50% | Baja | casas | 51¢ |
+| jue 31 dic 19:15 | NFL | Baltimore Ravens en Cincinnati Bengals | Puntos (línea segura) | Más de 41.5 | 78% | Alta | casas | 78¢ |
+| jue 31 dic 20:00 | NBA | New York Knicks en Phoenix Suns | Ganador | New York Knicks | 57% | Media | Kalshi + modelo | 55¢ |
 
