@@ -1,4 +1,4 @@
-# Mocha Picks — predicciones actualizadas 31 dic 2026 04:03 (hora Chicago)
+# Mocha Picks — predicciones actualizadas 31 dic 2026 09:14 (hora Chicago)
 
 📱 **Versión para el teléfono:** https://gabrielreyesu.github.io/mocha-picks/ (tarjetas, filtros por deporte y día, buscador).
 
@@ -145,9 +145,9 @@
 | mié 6 ene 08:00 | Serie A | Frosinone vs Bologna | 30% / 27% / 42% | 40% / 24% / 34% | 81% / 61% / 37% | 60% | 12% / 22% | Sin datos de bajas |
 | mié 6 ene 08:00 | Serie A | Lecce vs Parma | 36% / 30% / 34% | 48% / 28% / 24% | 70% / 45% / 23% | 51% | 12% / 17% | Sin datos de bajas |
 | mié 6 ene 11:00 | Serie A | Atalanta vs Como | 29% / 27% / 44% | 29% / 24% / 47% | 75% / 51% / 28% | 55% | 10% / 23% | Sin datos de bajas |
-| mié 6 ene 13:30 | Premier League | Fulham vs Tottenham | 42% / 28% / 30% | 34% / 29% / 38% | 75% / 49% / 27% | 52% | 21% / 13% | Sin datos de bajas |
-| mié 6 ene 13:30 | Premier League | Ipswich vs Coventry | 30% / 26% / 44% | 44% / 26% / 30% | 77% / 53% / 31% | 54% | 14% / 22% | Sin datos de bajas |
 | mié 6 ene 13:30 | Premier League | Crystal Palace vs Chelsea | 30% / 26% / 44% | 28% / 24% / 48% | 80% / 58% / 35% | 56% | 13% / 25% | Sin datos de bajas |
+| mié 6 ene 13:30 | Premier League | Ipswich vs Coventry | 30% / 26% / 44% | 44% / 26% / 30% | 77% / 53% / 31% | 54% | 14% / 22% | Sin datos de bajas |
+| mié 6 ene 13:30 | Premier League | Fulham vs Tottenham | 42% / 28% / 30% | 34% / 29% / 38% | 75% / 49% / 27% | 52% | 21% / 13% | Sin datos de bajas |
 | mié 6 ene 13:45 | Serie A | Lazio vs Inter | 31% / 27% / 42% | 28% / 24% / 48% | 81% / 61% / 37% | 58% | 8% / 30% | Sin datos de bajas |
 | mié 6 ene 14:15 | Premier League | Leeds vs Man City | 31% / 27% / 43% | 24% / 24% / 51% | 77% / 53% / 30% | 54% | 19% / 16% | Sin datos de bajas |
 | jue 7 ene 11:30 | Serie A | Sassuolo vs Udinese | 40% / 28% / 32% | 42% / 27% / 30% | 80% / 59% / 35% | 59% | 15% / 19% | Sin datos de bajas |
@@ -172,8 +172,8 @@
 | dom 10 ene 08:00 | Serie A | Fiorentina vs Lecce | 45% / 30% / 26% | 60% / 24% / 15% | 73% / 47% / 24% | 52% | 19% / 11% | Sin datos de bajas |
 | dom 10 ene 08:00 | Serie A | Parma vs Venezia | 44% / 30% / 25% | 29% / 30% / 42% | 70% / 45% / 22% | 50% | 17% / 11% | Sin datos de bajas |
 | dom 10 ene 08:30 | Bundesliga | Werder Bremen vs Union Berlin | 54% / 26% / 20% | 61% / 20% / 18% | 82% / 59% / 37% | 59% | 28% / 12% | Sin datos de bajas |
-| dom 10 ene 09:15 | La Liga | Valencia vs Malaga | 63% / 25% / 12% | 58% / 24% / 18% | 72% / 46% / 24% | 51% | 21% / 9% | Sin datos de bajas |
 | dom 10 ene 09:15 | La Liga | Espanol vs Betis | 29% / 28% / 42% | 32% / 27% / 42% | 72% / 47% / 25% | 53% | 13% / 17% | Sin datos de bajas |
+| dom 10 ene 09:15 | La Liga | Valencia vs Malaga | 63% / 25% / 12% | 58% / 24% / 18% | 72% / 46% / 24% | 51% | 21% / 9% | Sin datos de bajas |
 | dom 10 ene 10:30 | Bundesliga | Hamburg vs Leverkusen | 21% / 24% / 55% | 16% / 18% / 66% | 81% / 58% / 36% | 60% | 12% / 27% | Sin datos de bajas |
 | dom 10 ene 11:00 | Serie A | Torino vs Atalanta | 31% / 28% / 42% | 30% / 29% / 43% | 77% / 53% / 29% | 56% | 14% / 19% | Sin datos de bajas |
 | dom 10 ene 11:30 | La Liga | Ath Bilbao vs Villarreal | 38% / 29% / 32% | 50% / 24% / 26% | 73% / 47% / 25% | 53% | 19% / 11% | Sin datos de bajas |
@@ -187,9 +187,10 @@
 | mar 12 ene 13:30 | Bundesliga | Augsburg vs M'gladbach | 63% / 21% / 15% | 55% / 21% / 22% | 83% / 61% / 39% | 57% | 42% / 6% | Sin datos de bajas |
 | mar 12 ene 13:30 | Bundesliga | FC Koln vs Dortmund | 18% / 23% / 58% | 29% / 24% / 47% | 80% / 56% / 34% | 58% | 12% / 27% | Sin datos de bajas |
 | mié 13 ene 11:30 | Bundesliga | Elversberg vs Ein Frankfurt | 47% / 24% / 29% | 38% / 24% / 38% | 89% / 74% / 55% | 65% | 37% / 9% | Sin datos de bajas |
+| mié 13 ene 13:30 | Bundesliga | Bayern Munich vs Leverkusen | 60% / 21% / 19% | 57% / 18% / 24% | 89% / 73% / 54% | 63% | 45% / 6% | Sin datos de bajas |
 | mié 13 ene 13:30 | Bundesliga | Freiburg vs Hamburg | 64% / 21% / 14% | 68% / 18% / 14% | 84% / 61% / 40% | 57% | 42% / 6% | Sin datos de bajas |
 | mié 13 ene 13:30 | Bundesliga | Union Berlin vs Paderborn | 41% / 28% / 31% | 39% / 25% / 34% | 79% / 54% / 32% | 58% | 19% / 17% | Sin datos de bajas |
-| mié 13 ene 13:30 | Bundesliga | Bayern Munich vs Leverkusen | 60% / 21% / 19% | 57% / 18% / 24% | 89% / 73% / 54% | 63% | 45% / 6% | Sin datos de bajas |
+| jue 14 ene 13:30 | Bundesliga | Schalke 04 vs Werder Bremen | 34% / 29% / 37% | 37% / 26% / 36% | 75% / 49% / 28% | 54% | 15% / 19% | Sin datos de bajas |
 
 ## Fútbol: copas europeas (Champions, Europa League, Conference)
 _No hay partidos próximos registrados._
@@ -211,19 +212,9 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 
 | Hora (Chicago) | Competición | Partido | Mercado | Pick | Probabilidad | Confianza | Fuente | Kalshi |
 |---|---|---|---|---|---|---|---|---|
-| jue 31 dic 07:10 | Liga Saudí | Al Ettifaq vs Al Fayha | Ganador | Al Ettifaq | 52% | Baja | casas + modelo | — |
-| jue 31 dic 07:10 | Liga Saudí | Al Ettifaq vs Al Fayha | Doble oportunidad | Al Ettifaq o Al Fayha (no empate) | 76% | Alta | casas + modelo | — |
-| jue 31 dic 07:10 | Liga Saudí | Al Ettifaq vs Al Fayha | Goles | Más de 2.5 | 54% | Baja | casas + modelo | — |
-| jue 31 dic 07:10 | Liga Saudí | Al Ettifaq vs Al Fayha | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
-| jue 31 dic 07:10 | Liga Saudí | Al Ettifaq vs Al Fayha | Ambos anotan | Sí | 55% | Media | modelo | — |
-| jue 31 dic 09:10 | Liga Saudí | Al Kholood vs Al Hazem | Ganador | Al Kholood | 47% | Baja | casas + modelo | — |
-| jue 31 dic 09:10 | Liga Saudí | Al Kholood vs Al Hazem | Doble oportunidad | Al Kholood o Al Hazem (no empate) | 76% | Alta | casas + modelo | — |
-| jue 31 dic 09:10 | Liga Saudí | Al Kholood vs Al Hazem | Goles | Más de 2.5 | 56% | Media | casas + modelo | — |
-| jue 31 dic 09:10 | Liga Saudí | Al Kholood vs Al Hazem | Goles (línea segura) | Más de 1.5 | 83% | Alta | modelo | — |
-| jue 31 dic 09:10 | Liga Saudí | Al Kholood vs Al Hazem | Ambos anotan | Sí | 62% | Media | modelo | — |
-| jue 31 dic 11:00 | Liga Saudí | Al Ittihad vs Al Taawoun | Ganador | Al Ittihad | 67% | Media | casas + modelo | — |
-| jue 31 dic 11:00 | Liga Saudí | Al Ittihad vs Al Taawoun | Doble oportunidad | Al Ittihad o empate | 86% | Alta | casas + modelo | — |
-| jue 31 dic 11:00 | Liga Saudí | Al Ittihad vs Al Taawoun | Goles | Más de 2.5 | 62% | Media | casas + modelo | — |
+| jue 31 dic 11:00 | Liga Saudí | Al Ittihad vs Al Taawoun | Ganador | Al Ittihad | 70% | Media | casas + modelo | — |
+| jue 31 dic 11:00 | Liga Saudí | Al Ittihad vs Al Taawoun | Doble oportunidad | Al Ittihad o empate | 87% | Alta | casas + modelo | — |
+| jue 31 dic 11:00 | Liga Saudí | Al Ittihad vs Al Taawoun | Goles | Más de 2.5 | 54% | Baja | modelo | — |
 | jue 31 dic 11:00 | Liga Saudí | Al Ittihad vs Al Taawoun | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |
 | jue 31 dic 11:00 | Liga Saudí | Al Ittihad vs Al Taawoun | Ambos anotan | No | 52% | Baja | modelo | — |
 | jue 31 dic 12:00 | NBA | San Antonio Spurs en Charlotte Hornets | Ganador | San Antonio Spurs | 79% | Alta | Kalshi + casas + modelo | 78¢ |
@@ -277,17 +268,17 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | vie 1 ene 06:30 | Championship | Millwall vs Wolverhampton Wanderers | Ambos anotan | Sí | 53% | Baja | modelo | — |
 | vie 1 ene 06:50 | Liga Saudí | Abha vs Al Fateh | Ganador | Abha | 37% | Baja | casas + modelo | — |
 | vie 1 ene 06:50 | Liga Saudí | Abha vs Al Fateh | Doble oportunidad | Abha o Al Fateh (no empate) | 73% | Alta | casas + modelo | — |
-| vie 1 ene 06:50 | Liga Saudí | Abha vs Al Fateh | Goles | Más de 2.5 | 53% | Baja | casas + modelo | — |
+| vie 1 ene 06:50 | Liga Saudí | Abha vs Al Fateh | Goles | Más de 2.5 | 52% | Baja | casas + modelo | — |
 | vie 1 ene 06:50 | Liga Saudí | Abha vs Al Fateh | Goles (línea segura) | Más de 1.5 | 70% | Alta | modelo | — |
 | vie 1 ene 06:50 | Liga Saudí | Abha vs Al Fateh | Ambos anotan | No | 50% | Baja | modelo | — |
-| vie 1 ene 08:00 | Liga Saudí | Neom SC vs Al Ahli | Ganador | Al Ahli | 53% | Baja | casas + modelo | — |
-| vie 1 ene 08:00 | Liga Saudí | Neom SC vs Al Ahli | Doble oportunidad | Neom SC o Al Ahli (no empate) | 77% | Alta | casas + modelo | — |
-| vie 1 ene 08:00 | Liga Saudí | Neom SC vs Al Ahli | Goles | Más de 2.5 | 59% | Media | casas + modelo | — |
+| vie 1 ene 08:00 | Liga Saudí | Neom SC vs Al Ahli | Ganador | Al Ahli | 52% | Baja | casas + modelo | — |
+| vie 1 ene 08:00 | Liga Saudí | Neom SC vs Al Ahli | Doble oportunidad | Neom SC o Al Ahli (no empate) | 76% | Alta | casas + modelo | — |
+| vie 1 ene 08:00 | Liga Saudí | Neom SC vs Al Ahli | Goles | Más de 2.5 | 55% | Media | casas + modelo | — |
 | vie 1 ene 08:00 | Liga Saudí | Neom SC vs Al Ahli | Goles (línea segura) | Más de 1.5 | 83% | Alta | modelo | — |
 | vie 1 ene 08:00 | Liga Saudí | Neom SC vs Al Ahli | Ambos anotan | Sí | 60% | Media | modelo | — |
-| vie 1 ene 09:00 | Championship | Bristol City vs West Ham United | Ganador | West Ham United | 66% | Media | casas + modelo | — |
-| vie 1 ene 09:00 | Championship | Bristol City vs West Ham United | Doble oportunidad | West Ham United o empate | 86% | Alta | casas + modelo | — |
-| vie 1 ene 09:00 | Championship | Bristol City vs West Ham United | Goles | Más de 2.5 | 55% | Media | casas + modelo | — |
+| vie 1 ene 09:00 | Championship | Bristol City vs West Ham United | Ganador | West Ham United | 64% | Media | casas + modelo | — |
+| vie 1 ene 09:00 | Championship | Bristol City vs West Ham United | Doble oportunidad | West Ham United o empate | 85% | Alta | casas + modelo | — |
+| vie 1 ene 09:00 | Championship | Bristol City vs West Ham United | Goles | Más de 2.5 | 54% | Baja | casas + modelo | — |
 | vie 1 ene 09:00 | Championship | Bristol City vs West Ham United | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
 | vie 1 ene 09:00 | Championship | Bristol City vs West Ham United | Ambos anotan | Sí | 52% | Baja | modelo | — |
 | vie 1 ene 09:00 | Championship | Swansea City vs Charlton Athletic | Ganador | Swansea City | 64% | Media | casas + modelo | — |
@@ -295,60 +286,65 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | vie 1 ene 09:00 | Championship | Swansea City vs Charlton Athletic | Goles | Más de 2.5 | 58% | Media | casas + modelo | — |
 | vie 1 ene 09:00 | Championship | Swansea City vs Charlton Athletic | Goles (línea segura) | Más de 1.5 | 78% | Alta | modelo | — |
 | vie 1 ene 09:00 | Championship | Swansea City vs Charlton Athletic | Ambos anotan | Sí | 55% | Baja | modelo | — |
-| vie 1 ene 09:00 | Championship | Southampton vs Cardiff City | Ganador | Southampton | 49% | Baja | casas + modelo | — |
+| vie 1 ene 09:00 | Championship | Southampton vs Cardiff City | Ganador | Southampton | 51% | Baja | casas + modelo | — |
 | vie 1 ene 09:00 | Championship | Southampton vs Cardiff City | Doble oportunidad | Southampton o Cardiff City (no empate) | 79% | Alta | casas + modelo | — |
 | vie 1 ene 09:00 | Championship | Southampton vs Cardiff City | Goles | Más de 2.5 | 59% | Media | modelo | — |
 | vie 1 ene 09:00 | Championship | Southampton vs Cardiff City | Goles (línea segura) | Más de 1.5 | 83% | Alta | modelo | — |
 | vie 1 ene 09:00 | Championship | Southampton vs Cardiff City | Ambos anotan | Sí | 60% | Media | modelo | — |
-| vie 1 ene 09:00 | Championship | Middlesbrough vs Preston North End | Ganador | Middlesbrough | 78% | Alta | casas + modelo | — |
-| vie 1 ene 09:00 | Championship | Middlesbrough vs Preston North End | Doble oportunidad | Middlesbrough o empate | 92% | Alta | casas + modelo | — |
+| vie 1 ene 09:00 | Championship | Middlesbrough vs Preston North End | Ganador | Middlesbrough | 77% | Alta | casas + modelo | — |
+| vie 1 ene 09:00 | Championship | Middlesbrough vs Preston North End | Doble oportunidad | Middlesbrough o empate | 91% | Alta | casas + modelo | — |
 | vie 1 ene 09:00 | Championship | Middlesbrough vs Preston North End | Goles | Más de 2.5 | 60% | Media | modelo | — |
 | vie 1 ene 09:00 | Championship | Middlesbrough vs Preston North End | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
 | vie 1 ene 09:00 | Championship | Middlesbrough vs Preston North End | Ambos anotan | Sí | 50% | Baja | modelo | — |
-| vie 1 ene 09:00 | Championship | Derby County vs Blackburn Rovers | Ganador | Derby County | 41% | Baja | casas + modelo | — |
-| vie 1 ene 09:00 | Championship | Derby County vs Blackburn Rovers | Doble oportunidad | Derby County o Blackburn Rovers (no empate) | 74% | Alta | casas + modelo | — |
+| vie 1 ene 09:00 | Championship | Derby County vs Blackburn Rovers | Ganador | Derby County | 40% | Baja | casas + modelo | — |
+| vie 1 ene 09:00 | Championship | Derby County vs Blackburn Rovers | Doble oportunidad | Derby County o Blackburn Rovers (no empate) | 73% | Alta | casas + modelo | — |
 | vie 1 ene 09:00 | Championship | Derby County vs Blackburn Rovers | Goles | Más de 2.5 | 52% | Baja | casas + modelo | — |
 | vie 1 ene 09:00 | Championship | Derby County vs Blackburn Rovers | Goles (línea segura) | Más de 1.5 | 74% | Alta | modelo | — |
 | vie 1 ene 09:00 | Championship | Derby County vs Blackburn Rovers | Ambos anotan | Sí | 53% | Baja | modelo | — |
-| vie 1 ene 09:00 | Championship | Norwich City vs Lincoln City | Ganador | Norwich City | 60% | Media | casas + modelo | — |
-| vie 1 ene 09:00 | Championship | Norwich City vs Lincoln City | Doble oportunidad | Norwich City o empate | 81% | Alta | casas + modelo | — |
-| vie 1 ene 09:00 | Championship | Norwich City vs Lincoln City | Goles | Más de 2.5 | 56% | Media | casas + modelo | — |
+| vie 1 ene 09:00 | Championship | Norwich City vs Lincoln City | Ganador | Norwich City | 61% | Media | casas + modelo | — |
+| vie 1 ene 09:00 | Championship | Norwich City vs Lincoln City | Doble oportunidad | Norwich City o empate | 82% | Alta | casas + modelo | — |
+| vie 1 ene 09:00 | Championship | Norwich City vs Lincoln City | Goles | Más de 2.5 | 55% | Baja | casas + modelo | — |
 | vie 1 ene 09:00 | Championship | Norwich City vs Lincoln City | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
 | vie 1 ene 09:00 | Championship | Norwich City vs Lincoln City | Ambos anotan | Sí | 57% | Media | modelo | — |
 | vie 1 ene 09:00 | Championship | West Bromwich Albion vs Stoke City | Ganador | West Bromwich Albion | 43% | Baja | casas + modelo | — |
 | vie 1 ene 09:00 | Championship | West Bromwich Albion vs Stoke City | Doble oportunidad | West Bromwich Albion o Stoke City (no empate) | 72% | Alta | casas + modelo | — |
-| vie 1 ene 09:00 | Championship | West Bromwich Albion vs Stoke City | Goles | Menos de 2.5 | 54% | Baja | casas + modelo | — |
+| vie 1 ene 09:00 | Championship | West Bromwich Albion vs Stoke City | Goles | Menos de 2.5 | 53% | Baja | casas + modelo | — |
 | vie 1 ene 09:00 | Championship | West Bromwich Albion vs Stoke City | Goles (línea segura) | Más de 1.5 | 74% | Alta | modelo | — |
 | vie 1 ene 09:00 | Championship | West Bromwich Albion vs Stoke City | Ambos anotan | Sí | 50% | Baja | modelo | — |
 | vie 1 ene 09:00 | Championship | Wrexham vs Bolton Wanderers | Ganador | Wrexham | 50% | Baja | casas + modelo | — |
 | vie 1 ene 09:00 | Championship | Wrexham vs Bolton Wanderers | Doble oportunidad | Wrexham o empate | 76% | Alta | casas + modelo | — |
-| vie 1 ene 09:00 | Championship | Wrexham vs Bolton Wanderers | Goles | Más de 2.5 | 51% | Baja | casas + modelo | — |
+| vie 1 ene 09:00 | Championship | Wrexham vs Bolton Wanderers | Goles | Menos de 2.5 | 51% | Baja | casas + modelo | — |
 | vie 1 ene 09:00 | Championship | Wrexham vs Bolton Wanderers | Goles (línea segura) | Más de 1.5 | 75% | Alta | modelo | — |
 | vie 1 ene 09:00 | Championship | Wrexham vs Bolton Wanderers | Ambos anotan | Sí | 53% | Baja | modelo | — |
-| vie 1 ene 09:00 | Championship | Watford vs Queens Park Rangers | Ganador | Queens Park Rangers | 44% | Baja | casas + modelo | — |
+| vie 1 ene 09:00 | Championship | Watford vs Queens Park Rangers | Ganador | Queens Park Rangers | 43% | Baja | casas + modelo | — |
 | vie 1 ene 09:00 | Championship | Watford vs Queens Park Rangers | Doble oportunidad | Watford o Queens Park Rangers (no empate) | 74% | Alta | casas + modelo | — |
 | vie 1 ene 09:00 | Championship | Watford vs Queens Park Rangers | Goles | Más de 2.5 | 54% | Baja | casas + modelo | — |
 | vie 1 ene 09:00 | Championship | Watford vs Queens Park Rangers | Goles (línea segura) | Más de 1.5 | 76% | Alta | modelo | — |
 | vie 1 ene 09:00 | Championship | Watford vs Queens Park Rangers | Ambos anotan | Sí | 55% | Baja | modelo | — |
-| vie 1 ene 09:00 | Championship | Birmingham City vs Portsmouth | Ganador | Birmingham City | 57% | Media | casas + modelo | — |
+| vie 1 ene 09:00 | Championship | Birmingham City vs Portsmouth | Ganador | Birmingham City | 56% | Media | casas + modelo | — |
 | vie 1 ene 09:00 | Championship | Birmingham City vs Portsmouth | Doble oportunidad | Birmingham City o empate | 81% | Alta | casas + modelo | — |
-| vie 1 ene 09:00 | Championship | Birmingham City vs Portsmouth | Goles | Más de 2.5 | 51% | Baja | casas + modelo | — |
+| vie 1 ene 09:00 | Championship | Birmingham City vs Portsmouth | Goles | Menos de 2.5 | 52% | Baja | casas + modelo | — |
 | vie 1 ene 09:00 | Championship | Birmingham City vs Portsmouth | Goles (línea segura) | Más de 1.5 | 78% | Alta | modelo | — |
 | vie 1 ene 09:00 | Championship | Birmingham City vs Portsmouth | Ambos anotan | Sí | 51% | Baja | modelo | — |
-| vie 1 ene 10:30 | Liga Saudí | Al Nassr vs Al Hilal | Ganador | Al Hilal | 48% | Baja | casas + modelo | — |
-| vie 1 ene 10:30 | Liga Saudí | Al Nassr vs Al Hilal | Doble oportunidad | Al Nassr o Al Hilal (no empate) | 75% | Alta | casas + modelo | — |
+| vie 1 ene 10:30 | Liga Saudí | Al Nassr vs Al Hilal | Ganador | Al Hilal | 51% | Baja | casas + modelo | — |
+| vie 1 ene 10:30 | Liga Saudí | Al Nassr vs Al Hilal | Doble oportunidad | Al Nassr o Al Hilal (no empate) | 76% | Alta | casas + modelo | — |
 | vie 1 ene 10:30 | Liga Saudí | Al Nassr vs Al Hilal | Goles | Más de 2.5 | 57% | Media | modelo | — |
 | vie 1 ene 10:30 | Liga Saudí | Al Nassr vs Al Hilal | Goles (línea segura) | Más de 1.5 | 81% | Alta | modelo | — |
 | vie 1 ene 10:30 | Liga Saudí | Al Nassr vs Al Hilal | Ambos anotan | Sí | 61% | Media | modelo | — |
 | vie 1 ene 11:30 | Championship | Burnley vs Sheffield United | Ganador | Sheffield United | 46% | Baja | casas + modelo | — |
 | vie 1 ene 11:30 | Championship | Burnley vs Sheffield United | Doble oportunidad | Burnley o Sheffield United (no empate) | 74% | Alta | casas + modelo | — |
-| vie 1 ene 11:30 | Championship | Burnley vs Sheffield United | Goles | Más de 2.5 | 53% | Baja | casas + modelo | — |
+| vie 1 ene 11:30 | Championship | Burnley vs Sheffield United | Goles | Más de 2.5 | 51% | Baja | casas + modelo | — |
 | vie 1 ene 11:30 | Championship | Burnley vs Sheffield United | Goles (línea segura) | Más de 1.5 | 76% | Alta | modelo | — |
 | vie 1 ene 11:30 | Championship | Burnley vs Sheffield United | Ambos anotan | Sí | 55% | Baja | modelo | — |
-| vie 1 ene 14:00 | Premier League | Leeds vs Everton | Ganador | Leeds | 56% | Media | Kalshi + modelo | 55¢ |
-| vie 1 ene 14:00 | Premier League | Leeds vs Everton | Doble oportunidad | Leeds o empate | 82% | Alta | Kalshi + modelo | — |
+| vie 1 ene 14:00 | Premier League | Leeds vs Everton | Ganador | Leeds | 54% | Baja | Kalshi + modelo | 52¢ |
+| vie 1 ene 14:00 | Premier League | Leeds vs Everton | Doble oportunidad | Leeds o empate | 81% | Alta | Kalshi + modelo | — |
 | vie 1 ene 14:00 | Premier League | Leeds vs Everton | Goles | Más de 2.5 | 50% | Baja | modelo | — |
 | vie 1 ene 14:00 | Premier League | Leeds vs Everton | Goles (línea segura) | Más de 1.5 | 76% | Alta | modelo | — |
 | vie 1 ene 14:00 | Premier League | Leeds vs Everton | Ambos anotan | Sí | 50% | Baja | modelo | — |
 | vie 1 ene 16:00 | NBA | San Antonio Spurs en Washington Wizards | Ganador | San Antonio Spurs | 85% | Alta | Kalshi + modelo | 86¢ |
+| vie 1 ene 18:30 | NBA | Orlando Magic en Detroit Pistons | Ganador | Detroit Pistons | 62% | Media | modelo | 70¢ |
+| vie 1 ene 18:30 | NBA | LA Clippers en Toronto Raptors | Ganador | Toronto Raptors | 75% | Alta | Kalshi + modelo | 75¢ |
+| vie 1 ene 19:00 | NBA | Philadelphia 76ers en Milwaukee Bucks | Ganador | Philadelphia 76ers | 84% | Alta | Kalshi + modelo | 82¢ |
+| vie 1 ene 19:30 | NBA | Dallas Mavericks en Houston Rockets | Ganador | Houston Rockets | 68% | Media | Kalshi + modelo | 68¢ |
+| vie 1 ene 20:30 | NBA | Boston Celtics en Utah Jazz | Ganador | Boston Celtics | 77% | Alta | Kalshi + modelo | 78¢ |
 
