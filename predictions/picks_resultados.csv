@@ -7578,3 +7578,12 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-31,liga,401900842,Goles,Más de 2.5,0.559,casas + modelo,1
 2026-12-31,liga,401900842,Goles (línea segura),Más de 1.5,0.8252,modelo,1
 2026-12-31,liga,401900842,Ambos anotan,Sí,0.6177,modelo,1
+2026-12-31,liga,401900843,Ganador,Al Ittihad,0.6955,casas + modelo,0
+2026-12-31,liga,401900843,Doble oportunidad,Al Ittihad o empate,0.8741,casas + modelo,1
+2026-12-31,liga,401900843,Goles,Más de 2.5,0.5371,modelo,1
+2026-12-31,liga,401900843,Goles (línea segura),Más de 1.5,0.802,modelo,1
+2026-12-31,liga,401900843,Ambos anotan,No,0.5209,modelo,0
+2026-12-31,nba,401910226,Ganador,San Antonio Spurs,0.7871,Kalshi + casas + modelo,1
+2026-12-31,nba,401910226,Hándicap,San Antonio Spurs gana por más de 8.5,0.5,casas,1
+2026-12-31,nba,401910226,Total de puntos,Menos de 207.5,0.5223,casas,0
+2026-12-31,nba,401910226,Puntos (línea segura),Más de 193.5,0.7662,casas,1
