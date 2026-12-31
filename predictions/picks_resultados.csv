@@ -7573,3 +7573,8 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-31,liga,401900844,Goles,Más de 2.5,0.5442,casas + modelo,1
 2026-12-31,liga,401900844,Goles (línea segura),Más de 1.5,0.7741,modelo,1
 2026-12-31,liga,401900844,Ambos anotan,Sí,0.55,modelo,1
+2026-12-31,liga,401900842,Ganador,Al Kholood,0.4727,casas + modelo,0
+2026-12-31,liga,401900842,Doble oportunidad,Al Kholood o Al Hazem (no empate),0.7595,casas + modelo,1
+2026-12-31,liga,401900842,Goles,Más de 2.5,0.559,casas + modelo,1
+2026-12-31,liga,401900842,Goles (línea segura),Más de 1.5,0.8252,modelo,1
+2026-12-31,liga,401900842,Ambos anotan,Sí,0.6177,modelo,1
