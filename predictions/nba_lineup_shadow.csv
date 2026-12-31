@@ -2864,3 +2864,12 @@ snapshot_utc,event_id,kickoff_utc,home,away,p_base,p_lineup,lineup_gs,abs_gs,out
 2026-12-31T01:59:24.154747+00:00,401910232,2027-01-01T01:00Z,New Orleans Pelicans,Los Angeles Lakers,0.2453,0.22087,-5.635,-8.051,Saddiq Bey; Michael Porter Jr.,,0,1381.0
 2026-12-31T01:59:24.154747+00:00,401910233,2027-01-01T01:00Z,Oklahoma City Thunder,Miami Heat,0.72848,0.66928,-0.294,-3.977,Ajay Mitchell,,4,1381.0
 2026-12-31T01:59:24.154747+00:00,401910234,2027-01-01T02:00Z,Phoenix Suns,New York Knicks,0.47879,0.47432,-0.151,-2.428,Koa Peat; Dillon Brooks,Miles McBride; Mohamed Diawara,1,1441.0
+2026-12-31T09:53:46.818759+00:00,401910226,2026-12-31T18:00Z,Charlotte Hornets,San Antonio Spurs,0.32856,0.25986,-2.607,-13.572,Coby White,,4,486.0
+2026-12-31T09:53:46.818759+00:00,401910227,2026-12-31T20:00Z,Atlanta Hawks,Milwaukee Bucks,0.83023,0.81384,0.591,4.0,Aaron Wiggins; Jalen Johnson,Ryan Rollins; Jaime Jaquez Jr.; Kyle Kuzma,4,606.0
+2026-12-31T09:53:46.818759+00:00,401910228,2026-12-31T20:00Z,Cleveland Cavaliers,LA Clippers,0.76051,0.81938,0.629,15.369,Jaylon Tyson,Darius Garland,3,606.0
+2026-12-31T09:53:46.818759+00:00,401910229,2026-12-31T20:00Z,Indiana Pacers,Orlando Magic,0.53738,0.57308,-1.266,4.657,Tyrese Haliburton,Franz Wagner; Goga Bitadze,6,606.0
+2026-12-31T09:53:46.818759+00:00,401910230,2026-12-31T21:00Z,Minnesota Timberwolves,Denver Nuggets,0.56276,0.46576,-1.521,-11.034,Joan Beringer; Bones Hyland; Jonathan Kuminga; Jaylen Clark; Terrence Shannon Jr.,Spencer Jones; Rui Hachimura; Derrick Jones Jr.; Trevon Brazile,1,666.0
+2026-12-31T09:53:46.818759+00:00,401910231,2026-12-31T23:00Z,Sacramento Kings,Brooklyn Nets,0.39657,0.45234,2.986,0.237,Leaky Black; Gabe Vincent; Keegan Murray,,2,786.0
+2026-12-31T09:53:46.818759+00:00,401910232,2027-01-01T01:00Z,New Orleans Pelicans,Los Angeles Lakers,0.19539,0.20024,-2.726,-6.135,,,0,906.0
+2026-12-31T09:53:46.818759+00:00,401910233,2027-01-01T01:00Z,Oklahoma City Thunder,Miami Heat,0.72861,0.66962,-0.294,-3.977,Ajay Mitchell,,4,906.0
+2026-12-31T09:53:46.818759+00:00,401910234,2027-01-01T02:00Z,Phoenix Suns,New York Knicks,0.50715,0.5011,0.169,-2.341,Dillon Brooks; Koa Peat,Mohamed Diawara; Miles McBride,1,966.0
