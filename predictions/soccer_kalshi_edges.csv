@@ -1,142 +1,136 @@
 liga,kickoff_utc,partido,resultado,p_modelo,ask,ventaja_bruta,volumen_evento
-La Liga,2027-01-03T17:30:00+00:00,Santander - Ath Bilbao,Santander,0.4027,0.22,0.1827,7237.04
-Serie A,2027-01-02T14:00:00+00:00,Fiorentina - Lazio,Lazio,0.6352,0.49,0.1452,35081.78
-Serie A,2027-01-02T14:00:00+00:00,Torino - Venezia,Torino,0.5692,0.43,0.1392,2719.33
-Serie A,2027-01-05T19:45:00+00:00,Milan - Fiorentina,Milan,0.6756,0.55,0.1256,387.63
-Serie A,2027-01-10T14:00:00+00:00,Parma - Venezia,Parma,0.4447,0.32,0.1247,0.0
-Serie A,2027-01-05T17:30:00+00:00,Genoa - Monza,Genoa,0.5186,0.41,0.1086,22.14
+La Liga,2027-01-03T17:30:00+00:00,Santander - Ath Bilbao,Santander,0.4024,0.22,0.1824,7381.82
+Serie A,2027-01-02T14:00:00+00:00,Torino - Venezia,Torino,0.5693,0.43,0.1393,4407.2
+Serie A,2027-01-02T14:00:00+00:00,Fiorentina - Lazio,Lazio,0.6352,0.5,0.1352,52519.270000000004
+Premier League,2027-01-06T19:30:00+00:00,Ipswich - Coventry,Coventry,0.4232,0.29,0.1332,0.0
+Serie A,2027-01-10T14:00:00+00:00,Parma - Venezia,Parma,0.4448,0.32,0.1248,0.0
+Serie A,2027-01-05T19:45:00+00:00,Milan - Fiorentina,Milan,0.6754,0.56,0.1154,398.05
+Serie A,2027-01-05T17:30:00+00:00,Genoa - Monza,Genoa,0.5188,0.41,0.1088,22.14
 Bundesliga,2027-01-12T19:30:00+00:00,FC Koln - Dortmund,Dortmund,0.5825,0.48,0.1025,0.0
-Serie A,2027-01-10T11:30:00+00:00,Como - Lazio,Lazio,0.3329,0.24,0.0929,235.0
-Premier League,2027-01-03T16:30:00+00:00,Man City - Tottenham,Man City,0.6723,0.58,0.0923,5291.639999999999
-Serie A,2027-01-06T14:00:00+00:00,Lecce - Parma,Parma,0.3418,0.25,0.0918,0.0
-Serie A,2027-01-02T19:45:00+00:00,Monza - Milan,Milan,0.6568,0.57,0.0868,1083.6399999999999
-Serie A,2027-01-03T19:45:00+00:00,Bologna - Juventus,Bologna,0.3247,0.24,0.0847,2033.3000000000002
-Premier League,2026-12-30T19:30:00+00:00,Man United - Sunderland,Sunderland,0.2513,0.17,0.0813,154931.21
-Ligue 1,2027-01-03T14:00:00+00:00,Le Mans - Lyon,Le Mans,0.3211,0.24,0.0811,75.11
-Serie A,2027-01-03T17:00:00+00:00,Parma - Napoli,Parma,0.2005,0.12,0.0805,723.04
-La Liga,2027-01-03T17:30:00+00:00,Malaga - Elche,Elche,0.4494,0.37,0.0794,2221.39
-Premier League,2027-01-06T19:30:00+00:00,Ipswich - Coventry,Coventry,0.418,0.34,0.078,0.0
-Premier League,2027-01-03T14:00:00+00:00,Chelsea - Newcastle,Newcastle,0.3173,0.24,0.0773,832.52
-Serie A,2027-01-10T14:00:00+00:00,Fiorentina - Lecce,Lecce,0.2567,0.18,0.0767,0.0
-La Liga,2027-01-02T13:00:00+00:00,Vallecano - Ath Madrid,Vallecano,0.2754,0.2,0.0754,52372.5
-Premier League,2027-01-05T19:30:00+00:00,Nott'm Forest - Hull,Hull,0.2745,0.2,0.0745,137.6
-Serie A,2027-01-06T14:00:00+00:00,Frosinone - Bologna,Bologna,0.4245,0.35,0.0745,0.14
-Premier League,2027-01-05T19:30:00+00:00,Everton - Aston Villa,Aston Villa,0.4795,0.41,0.0695,175.1
-La Liga,2027-01-03T13:00:00+00:00,Villarreal - Sevilla,Villarreal,0.5884,0.52,0.0684,5855.620000000001
-La Liga,2027-01-02T20:00:00+00:00,Espanol - Barcelona,Empate,0.177,0.11,0.067,577313.6
-Bundesliga,2027-01-13T17:30:00+00:00,Elversberg - Ein Frankfurt,Elversberg,0.4663,0.4,0.0663,0.0
-Bundesliga,2027-01-08T19:30:00+00:00,Dortmund - Mainz,Dortmund,0.6558,0.59,0.0658,449.61
-La Liga,2027-01-10T13:00:00+00:00,Alaves - Sociedad,Alaves,0.4853,0.42,0.0653,120.31
-Bundesliga,2027-01-12T19:30:00+00:00,Augsburg - M'gladbach,Augsburg,0.6332,0.57,0.0632,0.0
-Premier League,2027-01-02T15:00:00+00:00,Liverpool - Coventry,Empate,0.2023,0.14,0.0623,4783.6
-Bundesliga,2027-01-10T16:30:00+00:00,Hamburg - Leverkusen,Empate,0.2412,0.18,0.0612,0.14
-La Liga,2027-01-03T15:15:00+00:00,Real Madrid - Getafe,Empate,0.131,0.07,0.061,158674.52
-Serie A,2027-01-02T17:00:00+00:00,Roma - Frosinone,Roma,0.729,0.67,0.059,4403.12
-La Liga,2027-01-03T17:30:00+00:00,Santander - Ath Bilbao,Empate,0.2787,0.22,0.0587,7237.04
-Premier League,2026-12-30T19:30:00+00:00,Coventry - Brentford,Coventry,0.2675,0.21,0.0575,81262.26
-Ligue 1,2027-01-02T20:00:00+00:00,Monaco - Nice,Monaco,0.5573,0.5,0.0573,1301.49
-Bundesliga,2027-01-09T14:30:00+00:00,Paderborn - RB Leipzig,Empate,0.237,0.18,0.057,55.59
-Premier League,2027-01-02T15:00:00+00:00,Sunderland - Hull,Hull,0.3065,0.25,0.0565,3169.87
-La Liga,2027-01-10T17:30:00+00:00,Ath Bilbao - Villarreal,Empate,0.2943,0.24,0.0543,3.52
-Premier League,2027-01-02T15:00:00+00:00,Brentford - Crystal Palace,Brentford,0.6441,0.59,0.0541,216.5
-Bundesliga,2027-01-09T14:30:00+00:00,Stuttgart - Augsburg,Empate,0.2537,0.2,0.0537,0.0
-La Liga,2027-01-10T17:30:00+00:00,Ath Bilbao - Villarreal,Villarreal,0.3236,0.27,0.0536,3.52
-Ligue 1,2027-01-03T16:15:00+00:00,Paris FC - Le Havre,Empate,0.2234,0.17,0.0534,157.17000000000002
-La Liga,2027-01-09T20:00:00+00:00,Real Madrid - Levante,Empate,0.1129,0.06,0.0529,3587.65
-La Liga,2027-01-09T13:00:00+00:00,Ath Madrid - Santander,Empate,0.1809,0.13,0.0509,253.46999999999997
-Premier League,2027-01-02T17:30:00+00:00,Bournemouth - Aston Villa,Aston Villa,0.3699,0.32,0.0499,838.09
-Serie A,2027-01-10T19:45:00+00:00,Inter - Juventus,Inter,0.5886,0.54,0.0486,6.86
-Bundesliga,2027-01-10T16:30:00+00:00,Hamburg - Leverkusen,Hamburg,0.2083,0.16,0.0483,0.14
+Serie A,2027-01-02T19:45:00+00:00,Monza - Milan,Milan,0.6568,0.56,0.0968,1546.54
+Serie A,2027-01-03T19:45:00+00:00,Bologna - Juventus,Bologna,0.3244,0.23,0.0944,2412.9900000000002
+Serie A,2027-01-10T11:30:00+00:00,Como - Lazio,Lazio,0.3328,0.24,0.0928,963.29
+Premier League,2027-01-06T19:30:00+00:00,Fulham - Tottenham,Fulham,0.3719,0.28,0.0919,56.81
+Serie A,2027-01-06T14:00:00+00:00,Lecce - Parma,Parma,0.3417,0.25,0.0917,1.16
+Premier League,2027-01-03T16:30:00+00:00,Man City - Tottenham,Man City,0.6698,0.58,0.0898,10395.8
+La Liga,2027-01-03T17:30:00+00:00,Malaga - Elche,Elche,0.4495,0.36,0.0895,2424.63
+Premier League,2027-01-05T19:30:00+00:00,Nott'm Forest - Hull,Hull,0.2563,0.17,0.0863,209.87
+La Liga,2027-01-02T13:00:00+00:00,Vallecano - Ath Madrid,Vallecano,0.2754,0.19,0.0854,57416.71
+Serie A,2027-01-06T14:00:00+00:00,Frosinone - Bologna,Bologna,0.4247,0.35,0.0747,0.14
+Ligue 1,2027-01-03T14:00:00+00:00,Le Mans - Lyon,Le Mans,0.3211,0.25,0.0711,201.15999999999997
+Serie A,2027-01-03T17:00:00+00:00,Parma - Napoli,Parma,0.2004,0.13,0.0704,834.75
+Premier League,2027-01-03T14:00:00+00:00,Chelsea - Newcastle,Newcastle,0.3002,0.23,0.0702,7810.469999999999
+La Liga,2027-01-03T13:00:00+00:00,Villarreal - Sevilla,Villarreal,0.5883,0.52,0.0683,6392.1
+La Liga,2027-01-02T20:00:00+00:00,Espanol - Barcelona,Empate,0.177,0.11,0.067,683959.35
+Serie A,2027-01-10T14:00:00+00:00,Fiorentina - Lecce,Lecce,0.2566,0.19,0.0666,0.0
+Bundesliga,2027-01-13T17:30:00+00:00,Elversberg - Ein Frankfurt,Elversberg,0.4664,0.4,0.0664,0.0
+Bundesliga,2027-01-08T19:30:00+00:00,Dortmund - Mainz,Dortmund,0.6557,0.59,0.0657,597.14
+Bundesliga,2027-01-12T19:30:00+00:00,Augsburg - M'gladbach,Augsburg,0.6334,0.57,0.0634,0.0
+Premier League,2027-01-05T19:30:00+00:00,Everton - Aston Villa,Aston Villa,0.463,0.4,0.063,612.72
+Bundesliga,2027-01-10T16:30:00+00:00,Hamburg - Leverkusen,Empate,0.2412,0.18,0.0612,56.78
+Premier League,2027-01-02T15:00:00+00:00,Sunderland - Hull,Hull,0.3011,0.24,0.0611,6598.21
+La Liga,2027-01-03T15:15:00+00:00,Real Madrid - Getafe,Empate,0.131,0.07,0.061,166872.63
+Premier League,2027-01-02T15:00:00+00:00,Brentford - Crystal Palace,Brentford,0.669,0.61,0.059,1059.66
+La Liga,2027-01-03T17:30:00+00:00,Santander - Ath Bilbao,Empate,0.2789,0.22,0.0589,7381.82
+Ligue 1,2027-01-02T20:00:00+00:00,Troyes - Rennes,Rennes,0.5476,0.49,0.0576,93.82000000000001
+Ligue 1,2027-01-02T20:00:00+00:00,Monaco - Nice,Monaco,0.5574,0.5,0.0574,1493.51
+Bundesliga,2027-01-09T14:30:00+00:00,Paderborn - RB Leipzig,Empate,0.2371,0.18,0.0571,55.59
+La Liga,2027-01-10T13:00:00+00:00,Alaves - Sociedad,Alaves,0.4851,0.43,0.0551,139.99
+La Liga,2027-01-10T17:30:00+00:00,Ath Bilbao - Villarreal,Empate,0.2943,0.24,0.0543,12.719999999999999
+Premier League,2027-01-02T15:00:00+00:00,Liverpool - Coventry,Empate,0.1937,0.14,0.0537,9082.5
+Bundesliga,2027-01-09T14:30:00+00:00,Stuttgart - Augsburg,Empate,0.2537,0.2,0.0537,0.51
+Ligue 1,2027-01-03T16:15:00+00:00,Paris FC - Le Havre,Empate,0.2235,0.17,0.0535,215.73000000000002
+La Liga,2027-01-10T17:30:00+00:00,Ath Bilbao - Villarreal,Villarreal,0.3235,0.27,0.0535,12.719999999999999
+La Liga,2027-01-09T20:00:00+00:00,Real Madrid - Levante,Empate,0.1129,0.06,0.0529,4326.55
+Serie A,2027-01-03T14:00:00+00:00,Como - Lecce,Empate,0.2026,0.15,0.0526,1146.1599999999999
+Ligue 1,2027-01-03T16:15:00+00:00,Lille - Strasbourg,Lille,0.551,0.5,0.051,366.72
+La Liga,2027-01-09T13:00:00+00:00,Ath Madrid - Santander,Empate,0.1809,0.13,0.0509,296.86
+Serie A,2027-01-02T17:00:00+00:00,Roma - Frosinone,Roma,0.7293,0.68,0.0493,4610.47
+Serie A,2027-01-10T19:45:00+00:00,Inter - Juventus,Inter,0.5886,0.54,0.0486,17.86
+Bundesliga,2027-01-10T16:30:00+00:00,Hamburg - Leverkusen,Hamburg,0.2082,0.16,0.0482,56.78
 Bundesliga,2027-01-10T14:30:00+00:00,Werder Bremen - Union Berlin,Empate,0.2577,0.21,0.0477,0.0
-Ligue 1,2027-01-02T20:00:00+00:00,Troyes - Rennes,Rennes,0.5475,0.5,0.0475,64.24
-La Liga,2027-01-02T20:00:00+00:00,Espanol - Barcelona,Espanol,0.1073,0.06,0.0473,577313.6
-Ligue 1,2027-01-02T20:00:00+00:00,Toulouse - Angers,Empate,0.257,0.21,0.047,164.61
+La Liga,2027-01-02T20:00:00+00:00,Espanol - Barcelona,Espanol,0.107,0.06,0.047,683959.35
+Ligue 1,2027-01-02T20:00:00+00:00,Toulouse - Angers,Empate,0.2569,0.21,0.0469,192.39
+La Liga,2027-01-10T20:00:00+00:00,Osasuna - Barcelona,Empate,0.1758,0.13,0.0458,8813.99
 Serie A,2027-01-07T19:45:00+00:00,Napoli - Cagliari,Empate,0.2445,0.2,0.0445,177.0
-Ligue 1,2027-01-03T19:45:00+00:00,Lens - Paris SG,Empate,0.2534,0.21,0.0434,9235.08
-Serie A,2027-01-03T14:00:00+00:00,Como - Lecce,Empate,0.2026,0.16,0.0426,892.8399999999999
-Ligue 1,2027-01-03T16:15:00+00:00,Lille - Strasbourg,Lille,0.5511,0.51,0.0411,299.64
-La Liga,2027-01-10T15:15:00+00:00,Valencia - Malaga,Valencia,0.6309,0.59,0.0409,51.64
-La Liga,2027-01-03T20:00:00+00:00,Celta - La Coruna,Celta,0.5401,0.5,0.0401,2270.85
-Serie A,2027-01-03T17:00:00+00:00,Parma - Napoli,Empate,0.2397,0.2,0.0397,723.04
+Ligue 1,2027-01-03T19:45:00+00:00,Lens - Paris SG,Empate,0.2534,0.21,0.0434,10060.699999999999
+Premier League,2027-01-05T19:30:00+00:00,Nott'm Forest - Hull,Empate,0.2831,0.24,0.0431,209.87
+Premier League,2027-01-06T19:30:00+00:00,Crystal Palace - Chelsea,Crystal Palace,0.2615,0.22,0.0415,228.64
+La Liga,2027-01-10T15:15:00+00:00,Valencia - Malaga,Valencia,0.6307,0.59,0.0407,51.64
+La Liga,2027-01-03T20:00:00+00:00,Celta - La Coruna,Celta,0.5402,0.5,0.0402,2572.44
+Serie A,2027-01-03T17:00:00+00:00,Parma - Napoli,Empate,0.2397,0.2,0.0397,834.75
 Bundesliga,2027-01-12T17:30:00+00:00,RB Leipzig - Stuttgart,Empate,0.2289,0.19,0.0389,0.0
-Bundesliga,2027-01-09T14:30:00+00:00,Hoffenheim - Elversberg,Empate,0.2372,0.2,0.0372,0.0
-Ligue 1,2027-01-03T19:45:00+00:00,Lens - Paris SG,Lens,0.2365,0.2,0.0365,9235.08
-La Liga,2027-01-10T20:00:00+00:00,Osasuna - Barcelona,Empate,0.1757,0.14,0.0357,8713.77
-Bundesliga,2027-01-09T14:30:00+00:00,Ein Frankfurt - Schalke 04,Empate,0.234,0.2,0.034,35.57
-Premier League,2027-01-02T15:00:00+00:00,Liverpool - Coventry,Coventry,0.123,0.09,0.033,4783.6
-La Liga,2027-01-02T13:00:00+00:00,Vallecano - Ath Madrid,Empate,0.2729,0.24,0.0329,52372.5
-Premier League,2027-01-02T15:00:00+00:00,Arsenal - Ipswich,Arsenal,0.8512,0.82,0.0312,9217.33
-Serie A,2027-01-03T14:00:00+00:00,Udinese - Atalanta,Atalanta,0.5008,0.47,0.0308,629.8499999999999
-Serie A,2027-01-11T17:30:00+00:00,Cagliari - Sassuolo,Cagliari,0.4103,0.38,0.0303,0.0
-La Liga,2027-01-09T13:00:00+00:00,Ath Madrid - Santander,Santander,0.1102,0.08,0.0302,253.46999999999997
-Premier League,2027-01-03T14:00:00+00:00,Chelsea - Newcastle,Empate,0.2685,0.24,0.0285,832.52
-Premier League,2026-12-30T20:15:00+00:00,Aston Villa - Liverpool,Aston Villa,0.4167,0.39,0.0267,243402.75
-Ligue 1,2027-01-02T16:00:00+00:00,Brest - Marseille,Marseille,0.4066,0.38,0.0266,1970.43
-Serie A,2027-01-02T11:30:00+00:00,Cagliari - Genoa,Cagliari,0.3864,0.36,0.0264,1747.08
-La Liga,2027-01-02T17:30:00+00:00,Sociedad - Osasuna,Empate,0.2459,0.22,0.0259,9660.19
-Premier League,2027-01-05T19:30:00+00:00,Nott'm Forest - Hull,Empate,0.2852,0.26,0.0252,137.6
-Bundesliga,2027-01-09T17:30:00+00:00,M'gladbach - Bayern Munich,Empate,0.1748,0.15,0.0248,5239.81
-Premier League,2027-01-02T15:00:00+00:00,Nott'm Forest - Fulham,Empate,0.3043,0.28,0.0243,219.37
+Premier League,2027-01-02T12:30:00+00:00,Brighton - Man United,Brighton,0.5789,0.54,0.0389,71065.64
+Bundesliga,2027-01-09T14:30:00+00:00,Hoffenheim - Elversberg,Empate,0.2371,0.2,0.0371,18.11
+Ligue 1,2027-01-03T19:45:00+00:00,Lens - Paris SG,Lens,0.2365,0.2,0.0365,10060.699999999999
+Bundesliga,2027-01-09T14:30:00+00:00,Ein Frankfurt - Schalke 04,Empate,0.2339,0.2,0.0339,37.14
+La Liga,2027-01-02T13:00:00+00:00,Vallecano - Ath Madrid,Empate,0.273,0.24,0.033,57416.71
+Premier League,2027-01-05T19:30:00+00:00,Brighton - Bournemouth,Empate,0.2628,0.23,0.0328,91.96000000000001
+Premier League,2027-01-05T20:15:00+00:00,Sunderland - Liverpool,Sunderland,0.2314,0.2,0.0314,372.02
+La Liga,2027-01-09T13:00:00+00:00,Ath Madrid - Santander,Santander,0.1101,0.08,0.0301,296.86
+Premier League,2027-01-03T14:00:00+00:00,Chelsea - Newcastle,Empate,0.2685,0.24,0.0285,7810.469999999999
+Premier League,2027-01-02T15:00:00+00:00,Liverpool - Coventry,Coventry,0.1073,0.08,0.0273,9082.5
+La Liga,2027-01-11T20:00:00+00:00,Sevilla - Celta,Empate,0.297,0.27,0.027,18.6
+Premier League,2027-01-01T20:00:00+00:00,Leeds - Everton,Leeds,0.557,0.53,0.027,39637.53
+Serie A,2027-01-02T11:30:00+00:00,Cagliari - Genoa,Cagliari,0.3868,0.36,0.0268,1841.31
+Premier League,2027-01-05T19:30:00+00:00,Arsenal - Brentford,Empate,0.2353,0.21,0.0253,487.14
+Bundesliga,2027-01-09T17:30:00+00:00,M'gladbach - Bayern Munich,Empate,0.1748,0.15,0.0248,5317.860000000001
 Serie A,2027-01-05T17:30:00+00:00,Venezia - Roma,Roma,0.6835,0.66,0.0235,67.28999999999999
-Bundesliga,2027-01-13T19:30:00+00:00,Union Berlin - Paderborn,Empate,0.2835,0.26,0.0235,0.0
-Bundesliga,2027-01-09T14:30:00+00:00,Paderborn - RB Leipzig,Paderborn,0.1928,0.17,0.0228,55.59
-Ligue 1,2027-01-03T16:15:00+00:00,Paris FC - Le Havre,Le Havre,0.1321,0.11,0.0221,157.17000000000002
-Serie A,2027-01-06T14:00:00+00:00,Frosinone - Bologna,Empate,0.2718,0.25,0.0218,0.14
-Bundesliga,2027-01-13T19:30:00+00:00,Freiburg - Hamburg,Empate,0.2117,0.19,0.0217,0.0
-La Liga,2027-01-08T20:00:00+00:00,Elche - Getafe,Elche,0.4211,0.4,0.0211,39.99
-Premier League,2027-01-02T15:00:00+00:00,Nott'm Forest - Fulham,Fulham,0.2506,0.23,0.0206,219.37
-Bundesliga,2027-01-09T14:30:00+00:00,Hoffenheim - Elversberg,Elversberg,0.2402,0.22,0.0202,0.0
-Serie A,2027-01-06T19:45:00+00:00,Lazio - Inter,Empate,0.2698,0.25,0.0198,3125.05
-Bundesliga,2027-01-09T14:30:00+00:00,FC Koln - Freiburg,Freiburg,0.4498,0.43,0.0198,13.41
-Serie A,2027-01-06T17:00:00+00:00,Atalanta - Como,Empate,0.2696,0.25,0.0196,41.88
+Premier League,2027-01-05T19:30:00+00:00,Brighton - Bournemouth,Bournemouth,0.233,0.21,0.023,91.96000000000001
+Premier League,2027-01-02T15:00:00+00:00,Nott'm Forest - Fulham,Empate,0.3029,0.28,0.0229,2953.31
+Bundesliga,2027-01-09T14:30:00+00:00,Paderborn - RB Leipzig,Paderborn,0.1925,0.17,0.0225,55.59
+Ligue 1,2027-01-03T16:15:00+00:00,Paris FC - Le Havre,Le Havre,0.1321,0.11,0.0221,215.73000000000002
+Serie A,2027-01-06T14:00:00+00:00,Frosinone - Bologna,Empate,0.272,0.25,0.022,0.14
+Bundesliga,2027-01-13T19:30:00+00:00,Freiburg - Hamburg,Empate,0.2116,0.19,0.0216,0.0
+Bundesliga,2027-01-13T19:30:00+00:00,Bayern Munich - Leverkusen,Bayern Munich,0.6016,0.58,0.0216,0.0
+Serie A,2027-01-03T14:00:00+00:00,Udinese - Atalanta,Atalanta,0.5007,0.48,0.0207,854.0999999999999
+Serie A,2027-01-06T19:45:00+00:00,Lazio - Inter,Inter,0.4206,0.4,0.0206,3126.85
+Serie A,2027-01-11T17:30:00+00:00,Cagliari - Sassuolo,Cagliari,0.4105,0.39,0.0205,0.0
+Bundesliga,2027-01-14T19:30:00+00:00,Schalke 04 - Werder Bremen,Empate,0.2902,0.27,0.0202,0.0
+Bundesliga,2027-01-09T14:30:00+00:00,Hoffenheim - Elversberg,Elversberg,0.24,0.22,0.02,18.11
+Bundesliga,2027-01-09T14:30:00+00:00,FC Koln - Freiburg,Freiburg,0.4497,0.43,0.0197,15.64
 Serie A,2027-01-07T19:45:00+00:00,Napoli - Cagliari,Cagliari,0.1491,0.13,0.0191,177.0
 Bundesliga,2027-01-13T19:30:00+00:00,Bayern Munich - Leverkusen,Empate,0.2086,0.19,0.0186,0.0
-Premier League,2026-12-30T19:30:00+00:00,Man United - Sunderland,Empate,0.2486,0.23,0.0186,154931.21
-Premier League,2027-01-07T20:00:00+00:00,Man United - Newcastle,Newcastle,0.3275,0.31,0.0175,647.64
-Premier League,2027-01-02T12:30:00+00:00,Brighton - Man United,Empate,0.237,0.22,0.017,11285.72
-La Liga,2027-01-11T20:00:00+00:00,Sevilla - Celta,Empate,0.297,0.28,0.017,0.0
-La Liga,2027-01-10T20:00:00+00:00,Osasuna - Barcelona,Osasuna,0.0965,0.08,0.0165,8713.77
+Ligue 1,2027-01-02T16:00:00+00:00,Brest - Marseille,Marseille,0.4065,0.39,0.0165,2304.9700000000003
+La Liga,2027-01-10T20:00:00+00:00,Osasuna - Barcelona,Osasuna,0.0963,0.08,0.0163,8813.99
+Premier League,2027-01-07T20:00:00+00:00,Man United - Newcastle,Empate,0.2661,0.25,0.0161,2806.16
+La Liga,2027-01-02T17:30:00+00:00,Sociedad - Osasuna,Empate,0.246,0.23,0.016,10890.46
+Premier League,2027-01-07T20:00:00+00:00,Man United - Newcastle,Newcastle,0.3059,0.29,0.0159,2806.16
 Serie A,2027-01-09T19:45:00+00:00,Bologna - Genoa,Bologna,0.5056,0.49,0.0156,0.0
-Serie A,2027-01-10T14:00:00+00:00,Fiorentina - Lecce,Empate,0.2954,0.28,0.0154,0.0
+Serie A,2027-01-10T14:00:00+00:00,Fiorentina - Lecce,Empate,0.2953,0.28,0.0153,0.0
+Ligue 1,2027-01-02T20:00:00+00:00,Toulouse - Angers,Angers,0.1652,0.15,0.0152,192.39
 La Liga,2027-01-09T15:15:00+00:00,La Coruna - Vallecano,Empate,0.2945,0.28,0.0145,17.0
-La Liga,2027-01-02T17:30:00+00:00,Sociedad - Osasuna,Osasuna,0.2038,0.19,0.0138,9660.19
-La Liga,2027-01-04T20:00:00+00:00,Betis - Alaves,Empate,0.2435,0.23,0.0135,2967.1000000000004
+Ligue 1,2027-01-02T20:00:00+00:00,Lorient - Auxerre,Auxerre,0.1939,0.18,0.0139,125.5
+Premier League,2027-01-06T19:30:00+00:00,Fulham - Tottenham,Empate,0.2839,0.27,0.0139,56.81
+La Liga,2027-01-02T17:30:00+00:00,Sociedad - Osasuna,Osasuna,0.2037,0.19,0.0137,10890.46
+La Liga,2027-01-04T20:00:00+00:00,Betis - Alaves,Empate,0.2436,0.23,0.0136,3791.12
+Premier League,2027-01-06T20:15:00+00:00,Leeds - Man City,Leeds,0.3035,0.29,0.0135,457.3
+Bundesliga,2027-01-13T19:30:00+00:00,Union Berlin - Paderborn,Empate,0.2835,0.27,0.0135,0.0
 Bundesliga,2027-01-10T14:30:00+00:00,Werder Bremen - Union Berlin,Union Berlin,0.2034,0.19,0.0134,0.0
-La Liga,2027-01-04T20:00:00+00:00,Betis - Alaves,Betis,0.5929,0.58,0.0129,2967.1000000000004
-Premier League,2026-12-30T20:15:00+00:00,Ipswich - Chelsea,Ipswich,0.2029,0.19,0.0129,89556.1
-Bundesliga,2027-01-12T19:30:00+00:00,Mainz - Hoffenheim,Empate,0.2728,0.26,0.0128,0.0
-Serie A,2027-01-09T17:00:00+00:00,Roma - Milan,Milan,0.2921,0.28,0.0121,0.0
-Serie A,2027-01-06T11:30:00+00:00,Juventus - Torino,Torino,0.152,0.14,0.012,27.619999999999997
-Bundesliga,2027-01-13T19:30:00+00:00,Bayern Munich - Leverkusen,Bayern Munich,0.6015,0.59,0.0115,0.0
-Premier League,2027-01-05T19:30:00+00:00,Brighton - Bournemouth,Brighton,0.5315,0.52,0.0115,28.02
-Premier League,2026-12-30T19:30:00+00:00,Fulham - Arsenal,Arsenal,0.6611,0.65,0.0111,279182.81
-Premier League,2026-12-30T19:30:00+00:00,Crystal Palace - Bournemouth,Crystal Palace,0.2706,0.26,0.0106,104941.39000000001
-Serie A,2027-01-06T19:45:00+00:00,Lazio - Inter,Inter,0.4202,0.41,0.0102,3125.05
-Serie A,2027-01-03T11:30:00+00:00,Inter - Sassuolo,Inter,0.8101,0.8,0.0101,6070.629999999999
-La Liga,2027-01-03T15:15:00+00:00,Real Madrid - Getafe,Getafe,0.05,0.04,0.01,158674.52
-Premier League,2027-01-02T17:30:00+00:00,Bournemouth - Aston Villa,Empate,0.2691,0.26,0.0091,838.09
-Premier League,2027-01-02T12:30:00+00:00,Brighton - Man United,Brighton,0.5888,0.58,0.0088,11285.72
-Bundesliga,2027-01-08T19:30:00+00:00,Dortmund - Mainz,Empate,0.2181,0.21,0.0081,449.61
-Premier League,2027-01-05T20:15:00+00:00,Sunderland - Liverpool,Sunderland,0.2581,0.25,0.0081,315.48
-Serie A,2027-01-07T17:30:00+00:00,Sassuolo - Udinese,Udinese,0.3181,0.31,0.0081,1515.14
-Premier League,2026-12-30T19:30:00+00:00,Coventry - Brentford,Empate,0.2475,0.24,0.0075,81262.26
-Premier League,2026-12-30T20:15:00+00:00,Aston Villa - Liverpool,Empate,0.2674,0.26,0.0074,243402.75
-Premier League,2026-12-30T19:30:00+00:00,Newcastle - Nott'm Forest,Nott'm Forest,0.2773,0.27,0.0073,65241.31
-Serie A,2027-01-10T11:30:00+00:00,Como - Lazio,Empate,0.2973,0.29,0.0073,235.0
-Serie A,2027-01-06T14:00:00+00:00,Lecce - Parma,Empate,0.2968,0.29,0.0068,0.0
-La Liga,2027-01-09T15:15:00+00:00,La Coruna - Vallecano,Vallecano,0.3359,0.33,0.0059,17.0
-Serie A,2027-01-06T11:30:00+00:00,Juventus - Torino,Empate,0.2256,0.22,0.0056,27.619999999999997
-Ligue 1,2027-01-02T20:00:00+00:00,Toulouse - Angers,Angers,0.1653,0.16,0.0053,164.61
-Premier League,2027-01-07T20:00:00+00:00,Man United - Newcastle,Empate,0.2649,0.26,0.0049,647.64
-La Liga,2027-01-09T20:00:00+00:00,Real Madrid - Levante,Levante,0.0446,0.04,0.0046,3587.65
-Ligue 1,2027-01-03T14:00:00+00:00,Le Mans - Lyon,Empate,0.2746,0.27,0.0046,75.11
-Ligue 1,2027-01-02T20:00:00+00:00,Lorient - Auxerre,Auxerre,0.194,0.19,0.004,108.75999999999999
-Ligue 1,2027-01-02T16:00:00+00:00,Brest - Marseille,Empate,0.2725,0.27,0.0025,1970.43
-Serie A,2027-01-11T19:45:00+00:00,Udinese - Napoli,Napoli,0.5322,0.53,0.0022,0.0
-La Liga,2027-01-10T15:15:00+00:00,Espanol - Betis,Empate,0.282,0.28,0.002,2.98
-Premier League,2027-01-02T15:00:00+00:00,Sunderland - Hull,Empate,0.2914,0.29,0.0014,3169.87
-Premier League,2026-12-30T19:30:00+00:00,Fulham - Arsenal,Fulham,0.1413,0.14,0.0013,279182.81
-Premier League,2027-01-06T20:15:00+00:00,Leeds - Man City,Leeds,0.2811,0.28,0.0011,242.69
-La Liga,2027-01-10T15:15:00+00:00,Valencia - Malaga,Empate,0.2505,0.25,0.0005,51.64
-Serie A,2027-01-03T14:00:00+00:00,Udinese - Atalanta,Empate,0.2602,0.26,0.0002,629.8499999999999
-La Liga,2027-01-02T15:15:00+00:00,Levante - Valencia,Levante,0.3701,0.37,0.0001,5352.44
+La Liga,2027-01-04T20:00:00+00:00,Betis - Alaves,Betis,0.5928,0.58,0.0128,3791.12
+Premier League,2027-01-06T20:15:00+00:00,Leeds - Man City,Empate,0.2722,0.26,0.0122,457.3
+Serie A,2027-01-06T11:30:00+00:00,Juventus - Torino,Torino,0.152,0.14,0.012,57.21
+La Liga,2027-01-08T20:00:00+00:00,Elche - Getafe,Elche,0.4213,0.41,0.0113,55.370000000000005
+Premier League,2027-01-02T15:00:00+00:00,Arsenal - Ipswich,Arsenal,0.8609,0.85,0.0109,16957.31
+Serie A,2027-01-03T11:30:00+00:00,Inter - Sassuolo,Inter,0.8101,0.8,0.0101,6455.36
+La Liga,2027-01-03T15:15:00+00:00,Real Madrid - Getafe,Getafe,0.0499,0.04,0.0099,166872.63
+Serie A,2027-01-06T17:00:00+00:00,Atalanta - Como,Empate,0.2697,0.26,0.0097,41.88
+Bundesliga,2027-01-13T19:30:00+00:00,Union Berlin - Paderborn,Union Berlin,0.4093,0.4,0.0093,0.0
+Premier League,2027-01-02T15:00:00+00:00,Nott'm Forest - Fulham,Fulham,0.239,0.23,0.009,2953.31
+Serie A,2027-01-07T17:30:00+00:00,Sassuolo - Udinese,Udinese,0.3182,0.31,0.0082,1515.14
+Bundesliga,2027-01-08T19:30:00+00:00,Dortmund - Mainz,Empate,0.2182,0.21,0.0082,597.14
+Serie A,2027-01-10T11:30:00+00:00,Como - Lazio,Empate,0.2973,0.29,0.0073,963.29
+Serie A,2027-01-06T14:00:00+00:00,Lecce - Parma,Empate,0.2968,0.29,0.0068,1.16
+Premier League,2027-01-02T17:30:00+00:00,Bournemouth - Aston Villa,Aston Villa,0.3366,0.33,0.0066,17043.579999999998
+La Liga,2027-01-09T15:15:00+00:00,La Coruna - Vallecano,Vallecano,0.3358,0.33,0.0058,17.0
+Serie A,2027-01-06T11:30:00+00:00,Juventus - Torino,Empate,0.2255,0.22,0.0055,57.21
+La Liga,2027-01-09T20:00:00+00:00,Real Madrid - Levante,Levante,0.0446,0.04,0.0046,4326.55
+La Liga,2027-01-10T15:15:00+00:00,Espanol - Betis,Betis,0.4244,0.42,0.0044,152.13
+Bundesliga,2027-01-13T19:30:00+00:00,Freiburg - Hamburg,Hamburg,0.1444,0.14,0.0044,0.0
+Premier League,2027-01-05T20:15:00+00:00,Sunderland - Liverpool,Empate,0.2435,0.24,0.0035,372.02
+Bundesliga,2027-01-12T19:30:00+00:00,Mainz - Hoffenheim,Empate,0.2729,0.27,0.0029,0.0
+La Liga,2027-01-10T15:15:00+00:00,Espanol - Betis,Empate,0.2821,0.28,0.0021,152.13
+Premier League,2027-01-02T17:30:00+00:00,Bournemouth - Aston Villa,Empate,0.2707,0.27,0.0007,17043.579999999998
+La Liga,2027-01-10T15:15:00+00:00,Valencia - Malaga,Empate,0.2506,0.25,0.0006,51.64
+Serie A,2027-01-03T14:00:00+00:00,Udinese - Atalanta,Empate,0.2602,0.26,0.0002,854.0999999999999
+Serie A,2027-01-06T19:45:00+00:00,Lazio - Inter,Empate,0.2701,0.27,0.0001,3126.85
