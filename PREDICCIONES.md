@@ -1,4 +1,4 @@
-# Mocha Picks — predicciones actualizadas 31 dic 2026 09:14 (hora Chicago)
+# Mocha Picks — predicciones actualizadas 31 dic 2026 12:39 (hora Chicago)
 
 📱 **Versión para el teléfono:** https://gabrielreyesu.github.io/mocha-picks/ (tarjetas, filtros por deporte y día, buscador).
 
@@ -17,15 +17,14 @@
 ## NBA
 | Fecha (hora Chicago) | Partido | Favorito del modelo | Modelo | Kalshi | Polymarket | Casas | Diferencia esperada | Total esperado | Bajas: local / visita |
 |---|---|---|---|---|---|---|---|---|---|
-| jue 31 dic 12:00 | San Antonio Spurs en Charlotte Hornets | San Antonio Spurs | 69% | 78% | 78% | 75% | 5.5 pts | 218 pts | 2 / 3 |
-| jue 31 dic 14:00 | Milwaukee Bucks en Atlanta Hawks | Atlanta Hawks | 85% | 80% | 80% | 78% | 12.7 pts | 224 pts | 5 / 4 |
-| jue 31 dic 14:00 | LA Clippers en Cleveland Cavaliers | Cleveland Cavaliers | 72% | 84% | 82% | 81% | 7.0 pts | 226 pts | 2 / 3 |
-| jue 31 dic 14:00 | Orlando Magic en Indiana Pacers | Indiana Pacers | 56% | 57% | 57% | 56% | 1.8 pts | 223 pts | 3 / 6 |
-| jue 31 dic 15:00 | Denver Nuggets en Minnesota Timberwolves | Minnesota Timberwolves | 58% | 44% | 45% | 45% | 2.5 pts | 235 pts | 6 / 4 |
-| jue 31 dic 17:00 | Brooklyn Nets en Sacramento Kings | Brooklyn Nets | 61% | 64% | 66% | 64% | 3.3 pts | 222 pts | 4 / 1 |
-| jue 31 dic 19:00 | Los Angeles Lakers en New Orleans Pelicans | Los Angeles Lakers | 77% | 86% | 86% | 83% | 8.4 pts | 224 pts | 2 / 0 |
-| jue 31 dic 19:00 | Miami Heat en Oklahoma City Thunder | Oklahoma City Thunder | 62% | 55% | 55% | 55% | 3.4 pts | 233 pts | 5 / 0 |
-| jue 31 dic 20:00 | New York Knicks en Phoenix Suns | New York Knicks | 51% | 52% | 55% | 53% | 0.2 pts | 223 pts | 3 / 2 |
+| jue 31 dic 14:00 | Milwaukee Bucks en Atlanta Hawks | Atlanta Hawks | 85% | 80% | 80% | 79% | 12.7 pts | 224 pts | 5 / 4 |
+| jue 31 dic 14:00 | LA Clippers en Cleveland Cavaliers | Cleveland Cavaliers | 72% | 82% | 82% | 81% | 7.0 pts | 226 pts | 2 / 3 |
+| jue 31 dic 14:00 | Orlando Magic en Indiana Pacers | Indiana Pacers | 56% | 52% | 52% | 54% | 1.8 pts | 223 pts | 3 / 6 |
+| jue 31 dic 15:00 | Denver Nuggets en Minnesota Timberwolves | Minnesota Timberwolves | 58% | 48% | 46% | 47% | 2.5 pts | 235 pts | 6 / 4 |
+| jue 31 dic 17:00 | Brooklyn Nets en Sacramento Kings | Brooklyn Nets | 61% | 64% | 64% | 64% | 3.3 pts | 222 pts | 4 / 1 |
+| jue 31 dic 19:00 | Los Angeles Lakers en New Orleans Pelicans | Los Angeles Lakers | 77% | 82% | 82% | 81% | 8.4 pts | 224 pts | 2 / 0 |
+| jue 31 dic 19:00 | Miami Heat en Oklahoma City Thunder | Oklahoma City Thunder | 62% | 55% | 56% | 54% | 3.4 pts | 233 pts | 5 / 0 |
+| jue 31 dic 20:00 | New York Knicks en Phoenix Suns | New York Knicks | 51% | 55% | 56% | 55% | 0.2 pts | 223 pts | 3 / 2 |
 | vie 1 ene 16:00 | San Antonio Spurs en Washington Wizards | San Antonio Spurs | 83% | 84% | 85% | — | 11.2 pts | 218 pts | 8 / 3 |
 | vie 1 ene 18:30 | Orlando Magic en Detroit Pistons | Detroit Pistons | 60% | 70% | 64% | — | 2.8 pts | 217 pts | 3 / 6 |
 | vie 1 ene 18:30 | LA Clippers en Toronto Raptors | Toronto Raptors | 68% | 75% | 75% | — | 5.5 pts | 223 pts | 4 / 3 |
@@ -212,55 +211,46 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 
 | Hora (Chicago) | Competición | Partido | Mercado | Pick | Probabilidad | Confianza | Fuente | Kalshi |
 |---|---|---|---|---|---|---|---|---|
-| jue 31 dic 11:00 | Liga Saudí | Al Ittihad vs Al Taawoun | Ganador | Al Ittihad | 70% | Media | casas + modelo | — |
-| jue 31 dic 11:00 | Liga Saudí | Al Ittihad vs Al Taawoun | Doble oportunidad | Al Ittihad o empate | 87% | Alta | casas + modelo | — |
-| jue 31 dic 11:00 | Liga Saudí | Al Ittihad vs Al Taawoun | Goles | Más de 2.5 | 54% | Baja | modelo | — |
-| jue 31 dic 11:00 | Liga Saudí | Al Ittihad vs Al Taawoun | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |
-| jue 31 dic 11:00 | Liga Saudí | Al Ittihad vs Al Taawoun | Ambos anotan | No | 52% | Baja | modelo | — |
-| jue 31 dic 12:00 | NBA | San Antonio Spurs en Charlotte Hornets | Ganador | San Antonio Spurs | 79% | Alta | Kalshi + casas + modelo | 78¢ |
-| jue 31 dic 12:00 | NBA | San Antonio Spurs en Charlotte Hornets | Hándicap | San Antonio Spurs gana por más de 8.5 | 50% | Baja | casas | 51¢ |
-| jue 31 dic 12:00 | NBA | San Antonio Spurs en Charlotte Hornets | Total de puntos | Menos de 207.5 | 52% | Baja | casas | 50¢ |
-| jue 31 dic 12:00 | NBA | San Antonio Spurs en Charlotte Hornets | Puntos (línea segura) | Más de 193.5 | 77% | Alta | casas | 78¢ |
-| jue 31 dic 14:00 | NBA | Orlando Magic en Indiana Pacers | Ganador | Indiana Pacers | 56% | Media | Kalshi + casas + modelo | 57¢ |
-| jue 31 dic 14:00 | NBA | Orlando Magic en Indiana Pacers | Hándicap | Indiana Pacers gana por más de 2.5 | 50% | Baja | casas | 52¢ |
-| jue 31 dic 14:00 | NBA | Orlando Magic en Indiana Pacers | Total de puntos | Menos de 218.5 | 52% | Baja | casas | 52¢ |
-| jue 31 dic 14:00 | NBA | Orlando Magic en Indiana Pacers | Puntos (línea segura) | Más de 204.5 | 77% | Alta | casas | 80¢ |
+| jue 31 dic 14:00 | NBA | Orlando Magic en Indiana Pacers | Ganador | Indiana Pacers | 53% | Baja | Kalshi + casas + modelo | 52¢ |
+| jue 31 dic 14:00 | NBA | Orlando Magic en Indiana Pacers | Hándicap | Indiana Pacers gana por más de 2.5 | 50% | Baja | casas | 47¢ |
+| jue 31 dic 14:00 | NBA | Orlando Magic en Indiana Pacers | Total de puntos | Menos de 218.5 | 52% | Baja | casas | 54¢ |
+| jue 31 dic 14:00 | NBA | Orlando Magic en Indiana Pacers | Puntos (línea segura) | Más de 204.5 | 77% | Alta | casas | 78¢ |
 | jue 31 dic 14:00 | NBA | Milwaukee Bucks en Atlanta Hawks | Ganador | Atlanta Hawks | 80% | Alta | Kalshi + casas + modelo | 80¢ |
 | jue 31 dic 14:00 | NBA | Milwaukee Bucks en Atlanta Hawks | Hándicap | Atlanta Hawks gana por más de 10.5 | 50% | Baja | casas | 50¢ |
-| jue 31 dic 14:00 | NBA | Milwaukee Bucks en Atlanta Hawks | Hándicap seguro | Atlanta Hawks gana por más de 1.5 | 75% | Alta | casas | 74¢ |
-| jue 31 dic 14:00 | NBA | Milwaukee Bucks en Atlanta Hawks | Total de puntos | Menos de 229.5 | 52% | Baja | casas | 52¢ |
-| jue 31 dic 14:00 | NBA | Milwaukee Bucks en Atlanta Hawks | Puntos (línea segura) | Más de 215.5 | 77% | Alta | casas | 76¢ |
-| jue 31 dic 14:00 | NBA | LA Clippers en Cleveland Cavaliers | Ganador | Cleveland Cavaliers | 83% | Alta | Kalshi + casas + modelo | 84¢ |
+| jue 31 dic 14:00 | NBA | Milwaukee Bucks en Atlanta Hawks | Hándicap seguro | Atlanta Hawks gana por más de 1.5 | 75% | Alta | casas | 78¢ |
+| jue 31 dic 14:00 | NBA | Milwaukee Bucks en Atlanta Hawks | Total de puntos | Más de 229.5 | 50% | Baja | casas | 48¢ |
+| jue 31 dic 14:00 | NBA | Milwaukee Bucks en Atlanta Hawks | Puntos (línea segura) | Más de 215.5 | 78% | Alta | casas | 78¢ |
+| jue 31 dic 14:00 | NBA | LA Clippers en Cleveland Cavaliers | Ganador | Cleveland Cavaliers | 83% | Alta | Kalshi + casas + modelo | 82¢ |
 | jue 31 dic 14:00 | NBA | LA Clippers en Cleveland Cavaliers | Hándicap | Cleveland Cavaliers gana por más de 11.5 | 50% | Baja | casas | 50¢ |
-| jue 31 dic 14:00 | NBA | LA Clippers en Cleveland Cavaliers | Hándicap seguro | Cleveland Cavaliers gana por más de 3.5 | 72% | Alta | casas | 74¢ |
+| jue 31 dic 14:00 | NBA | LA Clippers en Cleveland Cavaliers | Hándicap seguro | Cleveland Cavaliers gana por más de 3.5 | 72% | Alta | casas | 76¢ |
 | jue 31 dic 14:00 | NBA | LA Clippers en Cleveland Cavaliers | Total de puntos | Más de 229.5 | 50% | Baja | casas | 48¢ |
-| jue 31 dic 14:00 | NBA | LA Clippers en Cleveland Cavaliers | Puntos (línea segura) | Más de 215.5 | 78% | Alta | casas | 78¢ |
-| jue 31 dic 15:00 | NBA | Denver Nuggets en Minnesota Timberwolves | Ganador | Denver Nuggets | 57% | Media | Kalshi + casas + modelo | 55¢ |
-| jue 31 dic 15:00 | NBA | Denver Nuggets en Minnesota Timberwolves | Hándicap | Denver Nuggets gana por más de 2.5 | 50% | Baja | casas | 50¢ |
-| jue 31 dic 15:00 | NBA | Denver Nuggets en Minnesota Timberwolves | Total de puntos | Menos de 231.5 | 52% | Baja | casas | 52¢ |
-| jue 31 dic 15:00 | NBA | Denver Nuggets en Minnesota Timberwolves | Puntos (línea segura) | Más de 217.5 | 77% | Alta | casas | 78¢ |
+| jue 31 dic 14:00 | NBA | LA Clippers en Cleveland Cavaliers | Puntos (línea segura) | Más de 215.5 | 78% | Alta | casas | 79¢ |
+| jue 31 dic 15:00 | NBA | Denver Nuggets en Minnesota Timberwolves | Ganador | Denver Nuggets | 54% | Baja | Kalshi + casas + modelo | 52¢ |
+| jue 31 dic 15:00 | NBA | Denver Nuggets en Minnesota Timberwolves | Hándicap | Denver Nuggets gana por más de 1.5 | 50% | Baja | casas | 52¢ |
+| jue 31 dic 15:00 | NBA | Denver Nuggets en Minnesota Timberwolves | Total de puntos | Menos de 231.5 | 52% | Baja | casas | 54¢ |
+| jue 31 dic 15:00 | NBA | Denver Nuggets en Minnesota Timberwolves | Puntos (línea segura) | Más de 217.5 | 77% | Alta | casas | 77¢ |
 | jue 31 dic 17:00 | NBA | Brooklyn Nets en Sacramento Kings | Ganador | Brooklyn Nets | 65% | Media | Kalshi + casas + modelo | 64¢ |
 | jue 31 dic 17:00 | NBA | Brooklyn Nets en Sacramento Kings | Hándicap | Brooklyn Nets gana por más de 4.5 | 50% | Baja | casas | 52¢ |
-| jue 31 dic 17:00 | NBA | Brooklyn Nets en Sacramento Kings | Total de puntos | Más de 224.5 | 50% | Baja | casas | 50¢ |
+| jue 31 dic 17:00 | NBA | Brooklyn Nets en Sacramento Kings | Total de puntos | Más de 224.5 | 50% | Baja | casas | 51¢ |
 | jue 31 dic 17:00 | NBA | Brooklyn Nets en Sacramento Kings | Puntos (línea segura) | Más de 210.5 | 78% | Alta | casas | 80¢ |
-| jue 31 dic 19:00 | NBA | Los Angeles Lakers en New Orleans Pelicans | Ganador | Los Angeles Lakers | 86% | Alta | Kalshi + casas + modelo | 84¢ |
-| jue 31 dic 19:00 | NBA | Los Angeles Lakers en New Orleans Pelicans | Hándicap | Los Angeles Lakers gana por más de 12.5 | 50% | Baja | casas | 48¢ |
-| jue 31 dic 19:00 | NBA | Los Angeles Lakers en New Orleans Pelicans | Hándicap seguro | Los Angeles Lakers gana por más de 3.5 | 75% | Alta | casas | 76¢ |
-| jue 31 dic 19:00 | NBA | Los Angeles Lakers en New Orleans Pelicans | Total de puntos | Más de 226.5 | 50% | Baja | casas | 50¢ |
-| jue 31 dic 19:00 | NBA | Los Angeles Lakers en New Orleans Pelicans | Puntos (línea segura) | Más de 212.5 | 78% | Alta | casas | 82¢ |
-| jue 31 dic 19:00 | NBA | Miami Heat en Oklahoma City Thunder | Ganador | Oklahoma City Thunder | 54% | Baja | Kalshi + casas + modelo | 55¢ |
-| jue 31 dic 19:00 | NBA | Miami Heat en Oklahoma City Thunder | Hándicap | Oklahoma City Thunder gana por más de 2.5 | 50% | Baja | casas | 48¢ |
-| jue 31 dic 19:00 | NBA | Miami Heat en Oklahoma City Thunder | Total de puntos | Menos de 230.5 | 52% | Baja | casas | 53¢ |
-| jue 31 dic 19:00 | NBA | Miami Heat en Oklahoma City Thunder | Puntos (línea segura) | Más de 216.5 | 77% | Alta | casas | 76¢ |
+| jue 31 dic 19:00 | NBA | Los Angeles Lakers en New Orleans Pelicans | Ganador | Los Angeles Lakers | 83% | Alta | Kalshi + casas + modelo | 82¢ |
+| jue 31 dic 19:00 | NBA | Los Angeles Lakers en New Orleans Pelicans | Hándicap | Los Angeles Lakers gana por más de 10.5 | 50% | Baja | casas | 50¢ |
+| jue 31 dic 19:00 | NBA | Los Angeles Lakers en New Orleans Pelicans | Hándicap seguro | Los Angeles Lakers gana por más de 1.5 | 75% | Alta | casas | 80¢ |
+| jue 31 dic 19:00 | NBA | Los Angeles Lakers en New Orleans Pelicans | Total de puntos | Más de 226.5 | 50% | Baja | casas | 52¢ |
+| jue 31 dic 19:00 | NBA | Los Angeles Lakers en New Orleans Pelicans | Puntos (línea segura) | Más de 212.5 | 78% | Alta | casas | 80¢ |
+| jue 31 dic 19:00 | NBA | Miami Heat en Oklahoma City Thunder | Ganador | Oklahoma City Thunder | 53% | Baja | Kalshi + casas + modelo | 55¢ |
+| jue 31 dic 19:00 | NBA | Miami Heat en Oklahoma City Thunder | Hándicap | Oklahoma City Thunder gana por más de 2.5 | 50% | Baja | casas | 50¢ |
+| jue 31 dic 19:00 | NBA | Miami Heat en Oklahoma City Thunder | Total de puntos | Menos de 228.5 | 52% | Baja | casas | 55¢ |
+| jue 31 dic 19:00 | NBA | Miami Heat en Oklahoma City Thunder | Puntos (línea segura) | Más de 214.5 | 77% | Alta | casas | 76¢ |
 | jue 31 dic 19:15 | NFL | Baltimore Ravens en Cincinnati Bengals | Ganador | Cincinnati Bengals | 80% | Alta | Kalshi + casas + modelo | 84¢ |
 | jue 31 dic 19:15 | NFL | Baltimore Ravens en Cincinnati Bengals | Hándicap | Cincinnati Bengals gana por más de 10.5 | 53% | Baja | casas | 52¢ |
 | jue 31 dic 19:15 | NFL | Baltimore Ravens en Cincinnati Bengals | Hándicap seguro | Cincinnati Bengals gana por más de 4.5 | 71% | Alta | casas | 71¢ |
 | jue 31 dic 19:15 | NFL | Baltimore Ravens en Cincinnati Bengals | Total de puntos | Más de 51.5 | 50% | Baja | casas | 51¢ |
 | jue 31 dic 19:15 | NFL | Baltimore Ravens en Cincinnati Bengals | Puntos (línea segura) | Más de 41.5 | 78% | Alta | casas | 80¢ |
-| jue 31 dic 20:00 | NBA | New York Knicks en Phoenix Suns | Ganador | New York Knicks | 54% | Baja | Kalshi + casas + modelo | 56¢ |
-| jue 31 dic 20:00 | NBA | New York Knicks en Phoenix Suns | Hándicap | New York Knicks gana por más de 2.5 | 50% | Baja | casas | 48¢ |
-| jue 31 dic 20:00 | NBA | New York Knicks en Phoenix Suns | Total de puntos | Menos de 214.5 | 52% | Baja | casas | 51¢ |
-| jue 31 dic 20:00 | NBA | New York Knicks en Phoenix Suns | Puntos (línea segura) | Más de 200.5 | 77% | Alta | casas | 74¢ |
+| jue 31 dic 20:00 | NBA | New York Knicks en Phoenix Suns | Ganador | New York Knicks | 57% | Media | Kalshi + casas + modelo | 56¢ |
+| jue 31 dic 20:00 | NBA | New York Knicks en Phoenix Suns | Hándicap | New York Knicks gana por más de 2.5 | 50% | Baja | casas | 50¢ |
+| jue 31 dic 20:00 | NBA | New York Knicks en Phoenix Suns | Total de puntos | Menos de 214.5 | 52% | Baja | casas | 52¢ |
+| jue 31 dic 20:00 | NBA | New York Knicks en Phoenix Suns | Puntos (línea segura) | Más de 200.5 | 77% | Alta | casas | 79¢ |
 | vie 1 ene 06:30 | Championship | Millwall vs Wolverhampton Wanderers | Ganador | Wolverhampton Wanderers | 47% | Baja | casas + modelo | — |
 | vie 1 ene 06:30 | Championship | Millwall vs Wolverhampton Wanderers | Doble oportunidad | Millwall o Wolverhampton Wanderers (no empate) | 74% | Alta | casas + modelo | — |
 | vie 1 ene 06:30 | Championship | Millwall vs Wolverhampton Wanderers | Goles | Más de 2.5 | 54% | Baja | casas + modelo | — |
