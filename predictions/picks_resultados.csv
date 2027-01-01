@@ -7587,3 +7587,21 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-31,nba,401910226,Hándicap,San Antonio Spurs gana por más de 8.5,0.5,casas,1
 2026-12-31,nba,401910226,Total de puntos,Menos de 207.5,0.5223,casas,0
 2026-12-31,nba,401910226,Puntos (línea segura),Más de 193.5,0.7662,casas,1
+2026-12-31,nba,401910229,Ganador,Indiana Pacers,0.5269,Kalshi + casas + modelo,0
+2026-12-31,nba,401910229,Hándicap,Indiana Pacers gana por más de 2.5,0.5,casas,0
+2026-12-31,nba,401910229,Total de puntos,Menos de 218.5,0.5223,casas,0
+2026-12-31,nba,401910229,Puntos (línea segura),Más de 204.5,0.7662,casas,1
+2026-12-31,nba,401910227,Ganador,Atlanta Hawks,0.8046,Kalshi + casas + modelo,1
+2026-12-31,nba,401910227,Hándicap,Atlanta Hawks gana por más de 10.5,0.5,casas,1
+2026-12-31,nba,401910227,Hándicap seguro,Atlanta Hawks gana por más de 1.5,0.7491,casas,1
+2026-12-31,nba,401910227,Total de puntos,Más de 229.5,0.5,casas,1
+2026-12-31,nba,401910227,Puntos (línea segura),Más de 215.5,0.7829,casas,1
+2026-12-31,nba,401910228,Ganador,Cleveland Cavaliers,0.8257,Kalshi + casas + modelo,1
+2026-12-31,nba,401910228,Hándicap,Cleveland Cavaliers gana por más de 11.5,0.5,casas,1
+2026-12-31,nba,401910228,Hándicap seguro,Cleveland Cavaliers gana por más de 3.5,0.7248,casas,1
+2026-12-31,nba,401910228,Total de puntos,Más de 229.5,0.5,casas,1
+2026-12-31,nba,401910228,Puntos (línea segura),Más de 215.5,0.7829,casas,1
+2026-12-31,nba,401910230,Ganador,Denver Nuggets,0.5419,Kalshi + casas + modelo,1
+2026-12-31,nba,401910230,Hándicap,Denver Nuggets gana por más de 1.5,0.5,casas,1
+2026-12-31,nba,401910230,Total de puntos,Menos de 231.5,0.5223,casas,0
+2026-12-31,nba,401910230,Puntos (línea segura),Más de 217.5,0.7662,casas,1
