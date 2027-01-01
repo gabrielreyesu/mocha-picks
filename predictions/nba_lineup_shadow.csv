@@ -2897,3 +2897,19 @@ snapshot_utc,event_id,kickoff_utc,home,away,p_base,p_lineup,lineup_gs,abs_gs,out
 2027-01-01T10:17:28.270539+00:00,401910240,2027-01-02T02:30Z,Utah Jazz,Boston Celtics,0.16048,0.21586,-0.186,-0.037,Jaxson Hayes; Darryn Peterson; Jusuf Nurkic; Ace Bailey,,1,973.0
 2027-01-01T10:17:28.270539+00:00,401910241,2027-01-02T18:00Z,Charlotte Hornets,Cleveland Cavaliers,0.55902,0.43276,-0.83,-14.61,Coby White,Jaylon Tyson,2,1903.0
 2027-01-01T10:17:28.270539+00:00,401910242,2027-01-02T22:00Z,Denver Nuggets,New York Knicks,0.64106,0.68208,0.816,7.149,Trevon Brazile; Spencer Jones; Rui Hachimura,Mohamed Diawara,1,2143.0
+2027-01-01T21:50:56.450613+00:00,401910235,2027-01-01T22:00Z,Washington Wizards,San Antonio Spurs,0.17774,0.19557,0.638,-8.4,Will Riley; Kyshawn George,Stephon Castle; Julian Champagnie,9,9.0
+2027-01-01T21:50:56.450613+00:00,401910236,2027-01-02T00:30Z,Detroit Pistons,Orlando Magic,0.68597,0.70952,1.794,3.654,John Collins,Goga Bitadze,7,159.0
+2027-01-01T21:50:56.450613+00:00,401910237,2027-01-02T00:30Z,Toronto Raptors,LA Clippers,0.7807,0.77378,0.125,3.514,Scottie Barnes,Darius Garland; Baba Miller,4,159.0
+2027-01-01T21:50:56.450613+00:00,401910238,2027-01-02T01:00Z,Milwaukee Bucks,Philadelphia 76ers,0.23695,0.22526,-0.772,-9.474,Jaime Jaquez Jr.; Kyle Kuzma,,2,189.0
+2027-01-01T21:50:56.450613+00:00,401910239,2027-01-02T01:30Z,Houston Rockets,Dallas Mavericks,0.61649,0.61437,-0.155,0.889,,Kyrie Irving; Tobi Lawal; Jett Howard; P.J. Washington,1,219.0
+2027-01-01T21:50:56.450613+00:00,401910240,2027-01-02T02:30Z,Utah Jazz,Boston Celtics,0.16048,0.26258,4.297,4.446,Ace Bailey; Jusuf Nurkic; Darryn Peterson; Jaxson Hayes,Mitchell Robinson; Devin Carter; Jayson Tatum,1,279.0
+2027-01-01T21:50:56.450613+00:00,401910241,2027-01-02T18:00Z,Charlotte Hornets,Cleveland Cavaliers,0.55902,0.43276,-0.83,-14.61,Coby White,Jaylon Tyson,2,1209.0
+2027-01-01T21:50:56.450613+00:00,401910242,2027-01-02T22:00Z,Denver Nuggets,New York Knicks,0.64106,0.68208,0.816,7.149,Trevon Brazile; Spencer Jones; Rui Hachimura,Mohamed Diawara,1,1449.0
+2027-01-01T21:50:56.450613+00:00,401910243,2027-01-03T00:00Z,Indiana Pacers,Minnesota Timberwolves,0.43844,0.471,-0.639,2.044,Tyrese Haliburton,Terrence Shannon Jr.; Bones Hyland; Jaylen Clark; Jonathan Kuminga; Joan Beringer,3,1569.0
+2027-01-01T21:50:56.450613+00:00,401910244,2027-01-03T00:00Z,New Orleans Pelicans,Miami Heat,0.33254,0.31876,0.398,-7.336,,,0,1569.0
+2027-01-01T21:50:56.450613+00:00,401910245,2027-01-03T00:30Z,Atlanta Hawks,Dallas Mavericks,0.53455,0.49451,0.323,-5.953,Jalen Johnson; Aaron Wiggins,Kyrie Irving; Tobi Lawal; Jett Howard; P.J. Washington,4,1599.0
+2027-01-01T21:50:56.450613+00:00,401910246,2027-01-03T01:00Z,Chicago Bulls,Los Angeles Lakers,0.39188,0.35837,-3.662,-5.459,Jalen Smith,Walker Kessler,0,1629.0
+2027-01-01T21:50:56.450613+00:00,401910247,2027-01-03T01:00Z,Oklahoma City Thunder,Utah Jazz,0.82981,0.78056,-1.322,-1.102,Ajay Mitchell,Ace Bailey; Jusuf Nurkic; Darryn Peterson; Jaxson Hayes,5,1629.0
+2027-01-01T21:50:56.450613+00:00,401910248,2027-01-03T01:30Z,Golden State Warriors,Brooklyn Nets,0.6207,0.65376,1.095,4.396,De'Anthony Melton; Brandin Podziemski,,2,1659.0
+2027-01-01T21:50:56.450613+00:00,401910249,2027-01-03T02:00Z,Phoenix Suns,Sacramento Kings,0.84545,0.83039,-0.462,5.663,Dillon Brooks,Leaky Black; Gabe Vincent,3,1689.0
+2027-01-01T21:50:56.450613+00:00,401910250,2027-01-03T03:00Z,Portland Trail Blazers,Boston Celtics,0.25399,0.35361,5.086,2.748,,Mitchell Robinson; Devin Carter; Jayson Tatum,2,1749.0
