@@ -7637,3 +7637,68 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2027-01-01,liga,401900845,Goles,Más de 2.5,0.523,casas + modelo,0
 2027-01-01,liga,401900845,Goles (línea segura),Más de 1.5,0.702,modelo,1
 2027-01-01,liga,401900845,Ambos anotan,No,0.5019,modelo,1
+2027-01-01,liga,401900838,Ganador,Al Ahli,0.5157,casas + modelo,0
+2027-01-01,liga,401900838,Doble oportunidad,Neom SC o Al Ahli (no empate),0.7616,casas + modelo,0
+2027-01-01,liga,401900838,Goles,Más de 2.5,0.5504,casas + modelo,1
+2027-01-01,liga,401900838,Goles (línea segura),Más de 1.5,0.8278,modelo,1
+2027-01-01,liga,401900838,Ambos anotan,Sí,0.604,modelo,1
+2027-01-01,liga,401879664,Ganador,West Ham United,0.6449,casas + modelo,1
+2027-01-01,liga,401879664,Doble oportunidad,West Ham United o empate,0.854,casas + modelo,1
+2027-01-01,liga,401879664,Goles,Más de 2.5,0.5416,casas + modelo,1
+2027-01-01,liga,401879664,Goles (línea segura),Más de 1.5,0.7726,modelo,1
+2027-01-01,liga,401879664,Ambos anotan,Sí,0.524,modelo,1
+2027-01-01,liga,401879658,Ganador,Southampton,0.5069,casas + modelo,1
+2027-01-01,liga,401879658,Doble oportunidad,Southampton o Cardiff City (no empate),0.7888,casas + modelo,1
+2027-01-01,liga,401879658,Goles,Más de 2.5,0.594,modelo,1
+2027-01-01,liga,401879658,Goles (línea segura),Más de 1.5,0.8333,modelo,1
+2027-01-01,liga,401879658,Ambos anotan,Sí,0.5963,modelo,1
+2027-01-01,liga,401880562,Ganador,Queens Park Rangers,0.4301,casas + modelo,1
+2027-01-01,liga,401880562,Doble oportunidad,Watford o Queens Park Rangers (no empate),0.7385,casas + modelo,1
+2027-01-01,liga,401880562,Goles,Más de 2.5,0.5388,casas + modelo,0
+2027-01-01,liga,401880562,Goles (línea segura),Más de 1.5,0.7555,modelo,0
+2027-01-01,liga,401880562,Ambos anotan,Sí,0.546,modelo,0
+2027-01-01,liga,401880564,Ganador,Wrexham,0.4999,casas + modelo,0
+2027-01-01,liga,401880564,Doble oportunidad,Wrexham o empate,0.7622,casas + modelo,0
+2027-01-01,liga,401880564,Goles,Menos de 2.5,0.5118,casas + modelo,0
+2027-01-01,liga,401880564,Goles (línea segura),Más de 1.5,0.7463,modelo,1
+2027-01-01,liga,401880564,Ambos anotan,Sí,0.5319,modelo,1
+2027-01-01,liga,401879661,Ganador,Middlesbrough,0.7703,casas + modelo,1
+2027-01-01,liga,401879661,Doble oportunidad,Middlesbrough o empate,0.911,casas + modelo,1
+2027-01-01,liga,401879661,Goles,Más de 2.5,0.5969,modelo,1
+2027-01-01,liga,401879661,Goles (línea segura),Más de 1.5,0.7745,modelo,1
+2027-01-01,liga,401879661,Ambos anotan,Sí,0.502,modelo,1
+2027-01-01,liga,401879657,Ganador,Swansea City,0.6391,casas + modelo,1
+2027-01-01,liga,401879657,Doble oportunidad,Swansea City o empate,0.8423,casas + modelo,1
+2027-01-01,liga,401879657,Goles,Más de 2.5,0.5821,casas + modelo,1
+2027-01-01,liga,401879657,Goles (línea segura),Más de 1.5,0.7817,modelo,1
+2027-01-01,liga,401879657,Ambos anotan,Sí,0.5454,modelo,1
+2027-01-01,liga,401879665,Ganador,Birmingham City,0.5605,casas + modelo,1
+2027-01-01,liga,401879665,Doble oportunidad,Birmingham City o empate,0.8054,casas + modelo,1
+2027-01-01,liga,401879665,Goles,Menos de 2.5,0.5244,casas + modelo,0
+2027-01-01,liga,401879665,Goles (línea segura),Más de 1.5,0.7808,modelo,1
+2027-01-01,liga,401879665,Ambos anotan,Sí,0.5071,modelo,1
+2027-01-01,liga,401880563,Ganador,West Bromwich Albion,0.4332,casas + modelo,1
+2027-01-01,liga,401880563,Doble oportunidad,West Bromwich Albion o Stoke City (no empate),0.7231,casas + modelo,1
+2027-01-01,liga,401880563,Goles,Menos de 2.5,0.5323,casas + modelo,1
+2027-01-01,liga,401880563,Goles (línea segura),Más de 1.5,0.7369,modelo,0
+2027-01-01,liga,401880563,Ambos anotan,Sí,0.5013,modelo,0
+2027-01-01,liga,401879662,Ganador,Derby County,0.4014,casas + modelo,0
+2027-01-01,liga,401879662,Doble oportunidad,Derby County o Blackburn Rovers (no empate),0.7311,casas + modelo,0
+2027-01-01,liga,401879662,Goles,Más de 2.5,0.5203,casas + modelo,0
+2027-01-01,liga,401879662,Goles (línea segura),Más de 1.5,0.7369,modelo,1
+2027-01-01,liga,401879662,Ambos anotan,Sí,0.5315,modelo,1
+2027-01-01,liga,401879659,Ganador,Norwich City,0.6133,casas + modelo,1
+2027-01-01,liga,401879659,Doble oportunidad,Norwich City o empate,0.8237,casas + modelo,1
+2027-01-01,liga,401879659,Goles,Más de 2.5,0.5451,casas + modelo,1
+2027-01-01,liga,401879659,Goles (línea segura),Más de 1.5,0.7671,modelo,1
+2027-01-01,liga,401879659,Ambos anotan,Sí,0.5735,modelo,0
+2027-01-01,liga,401900840,Ganador,Al Hilal,0.5581,casas + modelo,1
+2027-01-01,liga,401900840,Doble oportunidad,Al Nassr o Al Hilal (no empate),0.7813,casas + modelo,1
+2027-01-01,liga,401900840,Goles,Más de 2.5,0.5713,modelo,0
+2027-01-01,liga,401900840,Goles (línea segura),Más de 1.5,0.8098,modelo,0
+2027-01-01,liga,401900840,Ambos anotan,Sí,0.6069,modelo,0
+2027-01-01,liga,401879663,Ganador,Sheffield United,0.4335,casas + modelo,0
+2027-01-01,liga,401879663,Doble oportunidad,Burnley o Sheffield United (no empate),0.7235,casas + modelo,1
+2027-01-01,liga,401879663,Goles,Más de 2.5,0.5269,casas + modelo,1
+2027-01-01,liga,401879663,Goles (línea segura),Más de 1.5,0.7581,modelo,1
+2027-01-01,liga,401879663,Ambos anotan,Sí,0.5489,modelo,1
