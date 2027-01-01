@@ -1,4 +1,4 @@
-# Mocha Picks — predicciones actualizadas 1 ene 2027 15:36 (hora Chicago)
+# Mocha Picks — predicciones actualizadas 1 ene 2027 16:12 (hora Chicago)
 
 📱 **Versión para el teléfono:** https://gabrielreyesu.github.io/mocha-picks/ (tarjetas, filtros por deporte y día, buscador).
 
@@ -17,13 +17,12 @@
 ## NBA
 | Fecha (hora Chicago) | Partido | Favorito del modelo | Modelo | Kalshi | Polymarket | Casas | Diferencia esperada | Total esperado | Bajas: local / visita |
 |---|---|---|---|---|---|---|---|---|---|
-| vie 1 ene 16:00 | San Antonio Spurs en Washington Wizards | San Antonio Spurs | 83% | 84% | 84% | 81% | 11.2 pts | 218 pts | 7 / 3 |
 | vie 1 ene 18:30 | Orlando Magic en Detroit Pistons | Detroit Pistons | 60% | 70% | 70% | 69% | 2.8 pts | 217 pts | 3 / 6 |
 | vie 1 ene 18:30 | LA Clippers en Toronto Raptors | Toronto Raptors | 68% | 78% | 78% | 76% | 5.5 pts | 223 pts | 3 / 2 |
-| vie 1 ene 19:00 | Philadelphia 76ers en Milwaukee Bucks | Philadelphia 76ers | 69% | 84% | 84% | 81% | 5.4 pts | 225 pts | 3 / 1 |
+| vie 1 ene 19:00 | Philadelphia 76ers en Milwaukee Bucks | Philadelphia 76ers | 69% | 82% | 82% | 81% | 5.4 pts | 225 pts | 3 / 1 |
 | vie 1 ene 19:30 | Dallas Mavericks en Houston Rockets | Houston Rockets | 72% | 84% | 84% | 84% | 6.7 pts | 230 pts | 0 / 5 |
-| vie 1 ene 20:30 | Boston Celtics en Utah Jazz | Boston Celtics | 82% | 74% | 74% | 72% | 10.9 pts | 230 pts | 4 / 0 |
-| sáb 2 ene 12:00 | Cleveland Cavaliers en Charlotte Hornets | Charlotte Hornets | 57% | 44% | 44% | — | 2.3 pts | 225 pts | 2 / 2 |
+| vie 1 ene 20:30 | Boston Celtics en Utah Jazz | Boston Celtics | 82% | 74% | 74% | 73% | 10.9 pts | 230 pts | 4 / 0 |
+| sáb 2 ene 12:00 | Cleveland Cavaliers en Charlotte Hornets | Charlotte Hornets | 57% | 44% | 46% | — | 2.3 pts | 225 pts | 2 / 2 |
 | sáb 2 ene 16:00 | New York Knicks en Denver Nuggets | Denver Nuggets | 61% | 62% | 62% | — | 3.4 pts | 229 pts | 4 / 4 |
 | sáb 2 ene 18:00 | Minnesota Timberwolves en Indiana Pacers | Indiana Pacers | 51% | 44% | 44% | — | 0.6 pts | 231 pts | 3 / 6 |
 | sáb 2 ene 18:00 | Miami Heat en New Orleans Pelicans | Miami Heat | 67% | 74% | 74% | — | 5.0 pts | 228 pts | 1 / 1 |
@@ -56,8 +55,8 @@
 | mar 5 ene 19:00 | Minnesota Timberwolves en Houston Rockets | Houston Rockets | 63% | — | 66% | — | 4.1 pts | 229 pts | 0 / 6 |
 | mar 5 ene 21:00 | Phoenix Suns en Denver Nuggets | Denver Nuggets | 68% | — | 70% | — | 5.5 pts | 228 pts | 4 / 3 |
 | mar 5 ene 21:00 | Detroit Pistons en Sacramento Kings | Detroit Pistons | 79% | — | 75% | — | 9.7 pts | 223 pts | 4 / 3 |
-| mié 6 ene 18:30 | Utah Jazz en Brooklyn Nets | Brooklyn Nets | 58% | — | 50% | — | 2.6 pts | 230 pts | 1 / 4 |
 | mié 6 ene 18:30 | Oklahoma City Thunder en Philadelphia 76ers | Oklahoma City Thunder | 56% | — | 44% | — | 1.9 pts | 222 pts | 1 / 5 |
+| mié 6 ene 18:30 | Utah Jazz en Brooklyn Nets | Brooklyn Nets | 58% | — | 50% | — | 2.6 pts | 230 pts | 1 / 4 |
 | mié 6 ene 19:00 | Indiana Pacers en San Antonio Spurs | San Antonio Spurs | 80% | — | 74% | — | 10.1 pts | 223 pts | 3 / 3 |
 | mié 6 ene 19:00 | Portland Trail Blazers en New Orleans Pelicans | Portland Trail Blazers | 66% | — | 64% | — | 4.5 pts | 222 pts | 1 / 2 |
 | mié 6 ene 21:00 | New York Knicks en Golden State Warriors | New York Knicks | 58% | 42% | 44% | — | 1.9 pts | 227 pts | 3 / 4 |
@@ -218,34 +217,29 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 
 | Hora (Chicago) | Competición | Partido | Mercado | Pick | Probabilidad | Confianza | Fuente | Kalshi |
 |---|---|---|---|---|---|---|---|---|
-| vie 1 ene 16:00 | NBA | San Antonio Spurs en Washington Wizards | Ganador | San Antonio Spurs | 85% | Alta | Kalshi + casas + modelo | 84¢ |
-| vie 1 ene 16:00 | NBA | San Antonio Spurs en Washington Wizards | Hándicap | San Antonio Spurs gana por más de 11.5 | 50% | Baja | casas | 52¢ |
-| vie 1 ene 16:00 | NBA | San Antonio Spurs en Washington Wizards | Hándicap seguro | San Antonio Spurs gana por más de 2.5 | 75% | Alta | casas | 80¢ |
-| vie 1 ene 16:00 | NBA | San Antonio Spurs en Washington Wizards | Total de puntos | Menos de 217.5 | 52% | Baja | casas | 52¢ |
-| vie 1 ene 16:00 | NBA | San Antonio Spurs en Washington Wizards | Puntos (línea segura) | Más de 203.5 | 77% | Alta | casas | 78¢ |
 | vie 1 ene 18:30 | NBA | Orlando Magic en Detroit Pistons | Ganador | Detroit Pistons | 70% | Media | Kalshi + casas + modelo | 70¢ |
-| vie 1 ene 18:30 | NBA | Orlando Magic en Detroit Pistons | Hándicap | Detroit Pistons gana por más de 6.5 | 50% | Baja | casas | 51¢ |
+| vie 1 ene 18:30 | NBA | Orlando Magic en Detroit Pistons | Hándicap | Detroit Pistons gana por más de 6.5 | 50% | Baja | casas | 50¢ |
 | vie 1 ene 18:30 | NBA | Orlando Magic en Detroit Pistons | Total de puntos | Más de 213.5 | 50% | Baja | casas | 48¢ |
 | vie 1 ene 18:30 | NBA | Orlando Magic en Detroit Pistons | Puntos (línea segura) | Más de 199.5 | 78% | Alta | casas | 78¢ |
 | vie 1 ene 18:30 | NBA | LA Clippers en Toronto Raptors | Ganador | Toronto Raptors | 77% | Alta | Kalshi + casas + modelo | 78¢ |
 | vie 1 ene 18:30 | NBA | LA Clippers en Toronto Raptors | Hándicap | Toronto Raptors gana por más de 9.5 | 50% | Baja | casas | 50¢ |
 | vie 1 ene 18:30 | NBA | LA Clippers en Toronto Raptors | Hándicap seguro | Toronto Raptors gana por más de 1.5 | 72% | Alta | casas | 76¢ |
-| vie 1 ene 18:30 | NBA | LA Clippers en Toronto Raptors | Total de puntos | Menos de 218.5 | 52% | Baja | casas | 52¢ |
+| vie 1 ene 18:30 | NBA | LA Clippers en Toronto Raptors | Total de puntos | Menos de 218.5 | 52% | Baja | casas | 50¢ |
 | vie 1 ene 18:30 | NBA | LA Clippers en Toronto Raptors | Puntos (línea segura) | Más de 204.5 | 77% | Alta | casas | 80¢ |
-| vie 1 ene 19:00 | NBA | Philadelphia 76ers en Milwaukee Bucks | Ganador | Philadelphia 76ers | 84% | Alta | Kalshi + casas + modelo | 84¢ |
-| vie 1 ene 19:00 | NBA | Philadelphia 76ers en Milwaukee Bucks | Hándicap | Philadelphia 76ers gana por más de 12.5 | 50% | Baja | casas | 48¢ |
-| vie 1 ene 19:00 | NBA | Philadelphia 76ers en Milwaukee Bucks | Hándicap seguro | Philadelphia 76ers gana por más de 4.5 | 72% | Alta | casas | 75¢ |
+| vie 1 ene 19:00 | NBA | Philadelphia 76ers en Milwaukee Bucks | Ganador | Philadelphia 76ers | 84% | Alta | Kalshi + casas + modelo | 82¢ |
+| vie 1 ene 19:00 | NBA | Philadelphia 76ers en Milwaukee Bucks | Hándicap | Philadelphia 76ers gana por más de 11.5 | 50% | Baja | casas | 50¢ |
+| vie 1 ene 19:00 | NBA | Philadelphia 76ers en Milwaukee Bucks | Hándicap seguro | Philadelphia 76ers gana por más de 2.5 | 75% | Alta | casas | 79¢ |
 | vie 1 ene 19:00 | NBA | Philadelphia 76ers en Milwaukee Bucks | Total de puntos | Más de 229.5 | 50% | Baja | casas | 50¢ |
-| vie 1 ene 19:00 | NBA | Philadelphia 76ers en Milwaukee Bucks | Puntos (línea segura) | Más de 215.5 | 78% | Alta | casas | 81¢ |
+| vie 1 ene 19:00 | NBA | Philadelphia 76ers en Milwaukee Bucks | Puntos (línea segura) | Más de 215.5 | 78% | Alta | casas | 80¢ |
 | vie 1 ene 19:30 | NBA | Dallas Mavericks en Houston Rockets | Ganador | Houston Rockets | 86% | Alta | Kalshi + casas + modelo | 84¢ |
 | vie 1 ene 19:30 | NBA | Dallas Mavericks en Houston Rockets | Hándicap | Houston Rockets gana por más de 13.5 | 50% | Baja | casas | 49¢ |
-| vie 1 ene 19:30 | NBA | Dallas Mavericks en Houston Rockets | Hándicap seguro | Houston Rockets gana por más de 5.5 | 72% | Alta | casas | 76¢ |
+| vie 1 ene 19:30 | NBA | Dallas Mavericks en Houston Rockets | Hándicap seguro | Houston Rockets gana por más de 5.5 | 72% | Alta | casas | 75¢ |
 | vie 1 ene 19:30 | NBA | Dallas Mavericks en Houston Rockets | Total de puntos | Más de 219.5 | 50% | Baja | casas | 50¢ |
 | vie 1 ene 19:30 | NBA | Dallas Mavericks en Houston Rockets | Puntos (línea segura) | Más de 205.5 | 78% | Alta | casas | 80¢ |
 | vie 1 ene 20:30 | NBA | Boston Celtics en Utah Jazz | Ganador | Boston Celtics | 74% | Alta | Kalshi + casas + modelo | 74¢ |
 | vie 1 ene 20:30 | NBA | Boston Celtics en Utah Jazz | Hándicap | Boston Celtics gana por más de 8.5 | 50% | Baja | casas | 50¢ |
 | vie 1 ene 20:30 | NBA | Boston Celtics en Utah Jazz | Total de puntos | Más de 224.5 | 50% | Baja | casas | 48¢ |
-| vie 1 ene 20:30 | NBA | Boston Celtics en Utah Jazz | Puntos (línea segura) | Más de 210.5 | 78% | Alta | casas | 79¢ |
+| vie 1 ene 20:30 | NBA | Boston Celtics en Utah Jazz | Puntos (línea segura) | Más de 210.5 | 78% | Alta | casas | 78¢ |
 | sáb 2 ene 05:30 | Serie A | Cagliari vs Genoa | Ganador | Cagliari | 34% | Baja | Kalshi + casas + modelo | 34¢ |
 | sáb 2 ene 05:30 | Serie A | Cagliari vs Genoa | Doble oportunidad | Cagliari o Genoa (no empate) | 68% | Media | Kalshi + casas + modelo | — |
 | sáb 2 ene 05:30 | Serie A | Cagliari vs Genoa | Goles | Menos de 2.5 | 60% | Media | casas + modelo | — |
@@ -373,7 +367,7 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | sáb 2 ene 11:30 | LaLiga 2 | Real Valladolid vs Burgos | Goles | Menos de 2.5 | 54% | Baja | casas + modelo | — |
 | sáb 2 ene 11:30 | LaLiga 2 | Real Valladolid vs Burgos | Goles (línea segura) | Más de 1.5 | 79% | Alta | modelo | — |
 | sáb 2 ene 11:30 | LaLiga 2 | Real Valladolid vs Burgos | Ambos anotan | Sí | 59% | Media | modelo | — |
-| sáb 2 ene 12:00 | NBA | Cleveland Cavaliers en Charlotte Hornets | Ganador | Cleveland Cavaliers | 57% | Media | Kalshi + modelo | 57¢ |
+| sáb 2 ene 12:00 | NBA | Cleveland Cavaliers en Charlotte Hornets | Ganador | Cleveland Cavaliers | 57% | Media | Kalshi + modelo | 54¢ |
 | sáb 2 ene 12:00 | Ligue 2 | Montpellier vs Guingamp | Ganador | Montpellier | 54% | Baja | casas + modelo | — |
 | sáb 2 ene 12:00 | Ligue 2 | Montpellier vs Guingamp | Doble oportunidad | Montpellier o empate | 78% | Alta | casas + modelo | — |
 | sáb 2 ene 12:00 | Ligue 2 | Montpellier vs Guingamp | Goles | Más de 2.5 | 53% | Baja | casas + modelo | — |
@@ -448,7 +442,7 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | sáb 2 ene 15:30 | NFL | Washington Commanders en Jacksonville Jaguars | Hándicap | Jacksonville Jaguars gana por más de 6.5 | 50% | Baja | casas | 51¢ |
 | sáb 2 ene 15:30 | NFL | Washington Commanders en Jacksonville Jaguars | Total de puntos | Más de 43.5 | 50% | Baja | casas | 50¢ |
 | sáb 2 ene 15:30 | NFL | Washington Commanders en Jacksonville Jaguars | Puntos (línea segura) | Más de 34.5 | 76% | Alta | casas | 77¢ |
-| sáb 2 ene 16:00 | NBA | New York Knicks en Denver Nuggets | Ganador | Denver Nuggets | 61% | Media | Kalshi + modelo | 62¢ |
+| sáb 2 ene 16:00 | NBA | New York Knicks en Denver Nuggets | Ganador | Denver Nuggets | 62% | Media | Kalshi + modelo | 62¢ |
 | sáb 2 ene 18:00 | NBA | Minnesota Timberwolves en Indiana Pacers | Ganador | Minnesota Timberwolves | 57% | Media | Kalshi + modelo | 57¢ |
 | sáb 2 ene 18:00 | NBA | Miami Heat en New Orleans Pelicans | Ganador | Miami Heat | 76% | Alta | Kalshi + modelo | 74¢ |
 | sáb 2 ene 18:30 | NBA | Dallas Mavericks en Atlanta Hawks | Ganador | Atlanta Hawks | 68% | Media | Kalshi + modelo | 68¢ |
