@@ -7605,3 +7605,16 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-31,nba,401910230,Hándicap,Denver Nuggets gana por más de 1.5,0.5,casas,1
 2026-12-31,nba,401910230,Total de puntos,Menos de 231.5,0.5223,casas,0
 2026-12-31,nba,401910230,Puntos (línea segura),Más de 217.5,0.7662,casas,1
+2026-12-31,nba,401910231,Ganador,Brooklyn Nets,0.6571,Kalshi + casas + modelo,1
+2026-12-31,nba,401910231,Hándicap,Brooklyn Nets gana por más de 5.5,0.5,casas,1
+2026-12-31,nba,401910231,Total de puntos,Más de 224.5,0.5,casas,1
+2026-12-31,nba,401910231,Puntos (línea segura),Más de 210.5,0.7829,casas,1
+2026-12-31,nba,401910233,Ganador,Oklahoma City Thunder,0.536,Kalshi + casas + modelo,1
+2026-12-31,nba,401910233,Hándicap,Oklahoma City Thunder gana por más de 2.5,0.5,casas,1
+2026-12-31,nba,401910233,Total de puntos,Más de 226.5,0.5,casas,0
+2026-12-31,nba,401910233,Puntos (línea segura),Más de 212.5,0.7829,casas,1
+2026-12-31,nba,401910232,Ganador,Los Angeles Lakers,0.8392,Kalshi + casas + modelo,1
+2026-12-31,nba,401910232,Hándicap,Los Angeles Lakers gana por más de 10.5,0.5,casas,0
+2026-12-31,nba,401910232,Hándicap seguro,Los Angeles Lakers gana por más de 1.5,0.7491,casas,1
+2026-12-31,nba,401910232,Total de puntos,Más de 226.5,0.5,casas,1
+2026-12-31,nba,401910232,Puntos (línea segura),Más de 212.5,0.7829,casas,1

@@ -11667,3 +11667,99 @@ fecha,sport,gid,player,stat,line,p,p_modelo,valor,acierto
 2026-12-31,nba,401910228,Peyton Watson,Rebotes,4,0.565,0.592,4.0,1
 2026-12-31,nba,401910228,Brandon Ingram,Asistencias,4,0.565,0.4845,2.0,0
 2026-12-31,nba,401910229,Obi Toppin,Puntos,10,0.555,0.5479,4.0,0
+2026-12-31,nba,401910231,Precious Achiuwa,Rebotes,6,0.895,0.4626,5.0,0
+2026-12-31,nba,401910231,Domantas Sabonis,Puntos,10,0.885,0.7034,8.0,0
+2026-12-31,nba,401910231,Maxime Raynaud,Rebotes,6,0.88,0.353,7.0,1
+2026-12-31,nba,401910232,Sandro Mamukelashvili,Puntos,5,0.87,0.7432,2.0,0
+2026-12-31,nba,401910231,Trey Murphy III,Rebotes,4,0.87,0.6716,4.0,1
+2026-12-31,nba,401910233,Isaiah Hartenstein,Puntos,5,0.855,0.9154,0.0,0
+2026-12-31,nba,401910231,Mikel Brown Jr.,Puntos,15,0.855,0.5541,19.0,1
+2026-12-31,nba,401910231,Mikel Brown Jr.,Asistencias,4,0.85,0.5195,4.0,1
+2026-12-31,nba,401910231,Julius Randle,Asistencias,4,0.85,0.5364,5.0,1
+2026-12-31,nba,401910231,Darius Acuff Jr.,Puntos,20,0.845,0.5539,25.0,1
+2026-12-31,nba,401910233,Pelle Larsson,Puntos,5,0.845,0.8909,11.0,1
+2026-12-31,nba,401910233,Isaiah Hartenstein,Asistencias,2,0.845,0.8446,5.0,1
+2026-12-31,nba,401910232,Collin Sexton,Puntos,5,0.84,0.8425,4.0,0
+2026-12-31,nba,401910232,Jalen Green,Rebotes,2,0.835,0.8264,2.0,1
+2026-12-31,nba,401910233,Bam Adebayo,Asistencias,2,0.835,0.8139,3.0,1
+2026-12-31,nba,401910233,Shai Gilgeous-Alexander,Asistencias,4,0.83,0.768,7.0,1
+2026-12-31,nba,401910231,Danny Wolf,Rebotes,6,0.82,0.4225,5.0,0
+2026-12-31,nba,401910233,Kenrich Williams,Puntos,5,0.815,0.8881,14.0,1
+2026-12-31,nba,401910233,Bam Adebayo,Rebotes,6,0.815,0.7246,6.0,1
+2026-12-31,nba,401910233,Giannis Antetokounmpo,Puntos,20,0.805,0.5502,27.0,1
+2026-12-31,nba,401910233,Jared McCain,Rebotes,2,0.805,0.8451,6.0,1
+2026-12-31,nba,401910232,Austin Reaves,Asistencias,4,0.805,0.7385,8.0,1
+2026-12-31,nba,401910233,Shai Gilgeous-Alexander,Puntos,25,0.8,0.5861,40.0,1
+2026-12-31,nba,401910232,Jalen Green,Asistencias,2,0.8,0.7486,0.0,0
+2026-12-31,nba,401910233,Bennett Stirtz,Puntos,5,0.795,0.9041,12.0,1
+2026-12-31,nba,401910231,Danny Wolf,Puntos,10,0.795,0.4903,15.0,1
+2026-12-31,nba,401910232,Yves Missi,Rebotes,4,0.795,0.6063,2.0,0
+2026-12-31,nba,401910231,Maxime Raynaud,Puntos,5,0.79,0.879,8.0,1
+2026-12-31,nba,401910233,Aday Mara,Rebotes,6,0.79,0.7004,7.0,1
+2026-12-31,nba,401910233,Pelle Larsson,Rebotes,2,0.785,0.8163,1.0,0
+2026-12-31,nba,401910231,Day'Ron Sharpe,Asistencias,2,0.78,0.8701,5.0,1
+2026-12-31,nba,401910232,Sandro Mamukelashvili,Rebotes,4,0.775,0.4628,2.0,0
+2026-12-31,nba,401910231,Domantas Sabonis,Rebotes,8,0.775,0.639,7.0,0
+2026-12-31,nba,401910231,Domantas Sabonis,Asistencias,4,0.775,0.4481,3.0,0
+2026-12-31,nba,401910231,Zach LaVine,Puntos,15,0.77,0.5493,29.0,1
+2026-12-31,nba,401910232,Quentin Grimes,Rebotes,2,0.765,0.8692,0.0,0
+2026-12-31,nba,401910232,Jeremiah Fears,Asistencias,4,0.765,0.6427,4.0,1
+2026-12-31,nba,401910233,Davion Mitchell,Asistencias,6,0.755,0.6265,7.0,1
+2026-12-31,nba,401910233,Giannis Antetokounmpo,Rebotes,10,0.74,0.5047,13.0,1
+2026-12-31,nba,401910233,Davion Mitchell,Rebotes,2,0.74,0.8264,3.0,1
+2026-12-31,nba,401910233,Giannis Antetokounmpo,Asistencias,4,0.735,0.5997,8.0,1
+2026-12-31,nba,401910232,Austin Reaves,Puntos,20,0.715,0.6068,33.0,1
+2026-12-31,nba,401910232,Ziaire Williams,Rebotes,2,0.715,0.7553,3.0,1
+2026-12-31,nba,401910232,Matisse Thybulle,Rebotes,2,0.71,0.769,1.0,0
+2026-12-31,nba,401910231,Zach LaVine,Asistencias,2,0.71,0.6806,1.0,0
+2026-12-31,nba,401910233,Bam Adebayo,Puntos,15,0.705,0.6172,18.0,1
+2026-12-31,nba,401910233,Aday Mara,Puntos,10,0.695,0.7304,6.0,0
+2026-12-31,nba,401910233,Klay Thompson,Puntos,10,0.695,0.6416,9.0,0
+2026-12-31,nba,401910233,Davion Mitchell,Puntos,10,0.695,0.679,12.0,1
+2026-12-31,nba,401910233,Pelle Larsson,Asistencias,2,0.695,0.6806,0.0,0
+2026-12-31,nba,401910233,Jared McCain,Puntos,15,0.69,0.6418,24.0,1
+2026-12-31,nba,401910232,Jake LaRavia,Puntos,5,0.69,0.8425,16.0,1
+2026-12-31,nba,401910232,Quentin Grimes,Asistencias,2,0.675,0.8139,3.0,1
+2026-12-31,nba,401910231,Trey Murphy III,Asistencias,2,0.67,0.7331,1.0,0
+2026-12-31,nba,401910232,Jalen Green,Puntos,15,0.665,0.4669,24.0,1
+2026-12-31,nba,401910232,Derik Queen,Rebotes,6,0.665,0.4626,10.0,1
+2026-12-31,nba,401910233,Isaiah Hartenstein,Rebotes,10,0.665,0.5047,5.0,0
+2026-12-31,nba,401910231,Day'Ron Sharpe,Rebotes,6,0.665,0.6919,9.0,1
+2026-12-31,nba,401910232,Derik Queen,Puntos,10,0.66,0.4517,20.0,1
+2026-12-31,nba,401910232,Jeremiah Fears,Puntos,15,0.66,0.4614,27.0,1
+2026-12-31,nba,401910231,Darius Acuff Jr.,Asistencias,6,0.64,0.5575,5.0,0
+2026-12-31,nba,401910232,Ziaire Williams,Puntos,5,0.635,0.8149,0.0,0
+2026-12-31,nba,401910233,Ryan Conwell,Puntos,5,0.625,0.7635,17.0,1
+2026-12-31,nba,401910233,Aday Mara,Asistencias,2,0.625,0.7486,1.0,0
+2026-12-31,nba,401910233,Bennett Stirtz,Rebotes,2,0.62,0.8055,1.0,0
+2026-12-31,nba,401910233,Kenrich Williams,Rebotes,4,0.615,0.6063,8.0,1
+2026-12-31,nba,401910231,Day'Ron Sharpe,Puntos,5,0.605,0.8964,7.0,1
+2026-12-31,nba,401910232,Jake LaRavia,Rebotes,4,0.605,0.6336,4.0,1
+2026-12-31,nba,401910233,Jared McCain,Asistencias,2,0.605,0.6991,3.0,1
+2026-12-31,nba,401910231,Keegan Murray,Puntos,10,0.6,0.6063,6.0,0
+2026-12-31,nba,401910231,Keegan Murray,Rebotes,6,0.595,0.3388,4.0,0
+2026-12-31,nba,401910233,Klay Thompson,Rebotes,2,0.595,0.7092,1.0,0
+2026-12-31,nba,401910232,Jeremiah Fears,Rebotes,4,0.585,0.6063,6.0,1
+2026-12-31,nba,401910233,Kenrich Williams,Asistencias,2,0.585,0.6404,1.0,0
+2026-12-31,nba,401910232,Austin Reaves,Rebotes,4,0.58,0.6593,3.0,0
+2026-12-31,nba,401910232,Quentin Grimes,Puntos,10,0.575,0.7469,12.0,1
+2026-12-31,nba,401910231,Julius Randle,Rebotes,6,0.575,0.6263,5.0,0
+2026-12-31,nba,401910232,Matisse Thybulle,Puntos,5,0.565,0.7361,3.0,0
+2026-12-31,nba,401910232,Collin Sexton,Asistencias,2,0.565,0.5713,0.0,0
+2026-12-31,nba,401910231,Julius Randle,Puntos,15,0.555,0.7606,19.0,1
+2026-12-31,nba,401910233,Shai Gilgeous-Alexander,Rebotes,4,0.555,0.6201,2.0,0
+2026-12-31,nba,401910232,Sandro Mamukelashvili,Asistencias,2,0.555,0.4314,2.0,1
+2026-12-31,nba,401910231,Trey Murphy III,Puntos,25,0.55,0.1811,23.0,0
+2026-12-31,nba,401910231,Domantas Sabonis,Asistencias,2,0.875,0.8247,3.0,1
+2026-12-31,nba,401910231,Keegan Murray,Rebotes,2,0.83,0.9062,4.0,1
+2026-12-31,nba,401910231,Darius Acuff Jr.,Rebotes,2,0.815,0.8536,2.0,1
+2026-12-31,nba,401910231,Keegan Murray,Puntos,5,0.81,0.9196,6.0,1
+2026-12-31,nba,401910231,Zach LaVine,Rebotes,2,0.805,0.8451,6.0,1
+2026-12-31,nba,401910231,Danny Wolf,Puntos,5,0.795,0.8758,15.0,1
+2026-12-31,nba,401910231,Danny Wolf,Rebotes,4,0.755,0.706,5.0,1
+2026-12-31,nba,401910231,Mikel Brown Jr.,Rebotes,2,0.695,0.8163,0.0,0
+2026-12-31,nba,401910231,Domantas Sabonis,Rebotes,10,0.685,0.4526,7.0,0
+2026-12-31,nba,401910231,Julius Randle,Puntos,20,0.675,0.5539,19.0,0
+2026-12-31,nba,401910231,Danny Wolf,Asistencias,2,0.62,0.6991,3.0,1
+2026-12-31,nba,401910231,Precious Achiuwa,Puntos,10,0.61,0.5812,2.0,0
+2026-12-31,nba,401910231,Trey Murphy III,Puntos,15,0.605,0.5912,23.0,1
