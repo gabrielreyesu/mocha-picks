@@ -7618,3 +7618,12 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-31,nba,401910232,Hándicap seguro,Los Angeles Lakers gana por más de 1.5,0.7491,casas,1
 2026-12-31,nba,401910232,Total de puntos,Más de 226.5,0.5,casas,1
 2026-12-31,nba,401910232,Puntos (línea segura),Más de 212.5,0.7829,casas,1
+2026-12-31,nfl,401873156,Ganador,Cincinnati Bengals,0.7992,Kalshi + casas + modelo,1
+2026-12-31,nfl,401873156,Hándicap,Cincinnati Bengals gana por más de 10.5,0.5,casas,0
+2026-12-31,nfl,401873156,Hándicap seguro,Cincinnati Bengals gana por más de 3.5,0.7092,casas,1
+2026-12-31,nfl,401873156,Total de puntos,Más de 51.5,0.5,casas,1
+2026-12-31,nfl,401873156,Puntos (línea segura),Más de 41.5,0.7791,casas,1
+2026-12-31,nba,401910234,Ganador,New York Knicks,0.5315,Kalshi + casas + modelo,0
+2026-12-31,nba,401910234,Hándicap,New York Knicks gana por más de 1.5,0.5,casas,0
+2026-12-31,nba,401910234,Total de puntos,Más de 214.5,0.5,casas,1
+2026-12-31,nba,401910234,Puntos (línea segura),Más de 200.5,0.7829,casas,1
