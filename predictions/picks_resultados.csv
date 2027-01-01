@@ -7627,3 +7627,13 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2026-12-31,nba,401910234,Hándicap,New York Knicks gana por más de 1.5,0.5,casas,0
 2026-12-31,nba,401910234,Total de puntos,Más de 214.5,0.5,casas,1
 2026-12-31,nba,401910234,Puntos (línea segura),Más de 200.5,0.7829,casas,1
+2027-01-01,liga,401879660,Ganador,Wolverhampton Wanderers,0.4703,casas + modelo,0
+2027-01-01,liga,401879660,Doble oportunidad,Millwall o Wolverhampton Wanderers (no empate),0.7446,casas + modelo,1
+2027-01-01,liga,401879660,Goles,Más de 2.5,0.5387,casas + modelo,0
+2027-01-01,liga,401879660,Goles (línea segura),Más de 1.5,0.7451,modelo,1
+2027-01-01,liga,401879660,Ambos anotan,Sí,0.528,modelo,0
+2027-01-01,liga,401900845,Ganador,Abha,0.3677,casas + modelo,1
+2027-01-01,liga,401900845,Doble oportunidad,Abha o Al Fateh (no empate),0.7254,casas + modelo,1
+2027-01-01,liga,401900845,Goles,Más de 2.5,0.523,casas + modelo,0
+2027-01-01,liga,401900845,Goles (línea segura),Más de 1.5,0.702,modelo,1
+2027-01-01,liga,401900845,Ambos anotan,No,0.5019,modelo,1
