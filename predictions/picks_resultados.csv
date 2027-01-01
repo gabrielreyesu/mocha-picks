@@ -7702,3 +7702,8 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2027-01-01,liga,401879663,Goles,Más de 2.5,0.5269,casas + modelo,1
 2027-01-01,liga,401879663,Goles (línea segura),Más de 1.5,0.7581,modelo,1
 2027-01-01,liga,401879663,Ambos anotan,Sí,0.5489,modelo,1
+2027-01-01,liga,560724,Ganador,Leeds,0.5401,Kalshi + casas + modelo,1
+2027-01-01,liga,560724,Doble oportunidad,Leeds o empate,0.8046,Kalshi + casas + modelo,1
+2027-01-01,liga,560724,Goles,Menos de 2.5,0.5618,casas + modelo,0
+2027-01-01,liga,560724,Goles (línea segura),Más de 1.5,0.7571,modelo,1
+2027-01-01,liga,560724,Ambos anotan,Sí,0.5029,modelo,1
