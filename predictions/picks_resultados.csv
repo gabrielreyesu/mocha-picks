@@ -7745,3 +7745,64 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2027-01-02,liga,401878290,Goles,Más de 2.5,0.5317,casas + modelo,1
 2027-01-02,liga,401878290,Goles (línea segura),Más de 1.5,0.7928,modelo,1
 2027-01-02,liga,401878290,Ambos anotan,Sí,0.6015,modelo,1
+2027-01-02,liga,401883077,Ganador,Eibar,0.6047,casas + modelo,0
+2027-01-02,liga,401883077,Doble oportunidad,Eibar o empate,0.8244,casas + modelo,1
+2027-01-02,liga,401883077,Goles,Más de 2.5,0.5536,casas + modelo,0
+2027-01-02,liga,401883077,Goles (línea segura),Más de 1.5,0.7653,modelo,0
+2027-01-02,liga,401883077,Ambos anotan,No,0.5053,modelo,1
+2027-01-02,liga,401900841,Ganador,Al Faisaly,0.4164,casas + modelo,1
+2027-01-02,liga,401900841,Doble oportunidad,Al Faisaly o Al Riyadh (no empate),0.7369,casas + modelo,1
+2027-01-02,liga,401900841,Goles,Más de 2.5,0.5621,casas + modelo,1
+2027-01-02,liga,401900841,Goles (línea segura),Más de 1.5,0.7611,modelo,1
+2027-01-02,liga,401900841,Ambos anotan,Sí,0.5268,modelo,1
+2027-01-02,liga,558478,Ganador,Lazio,0.5423,Kalshi + casas + modelo,0
+2027-01-02,liga,558478,Doble oportunidad,Fiorentina o Lazio (no empate),0.7713,Kalshi + casas + modelo,1
+2027-01-02,liga,558478,Goles,Menos de 2.5,0.5455,modelo,0
+2027-01-02,liga,558478,Goles (línea segura),Más de 1.5,0.7044,modelo,1
+2027-01-02,liga,558478,Ambos anotan,Sí,0.5031,modelo,1
+2027-01-02,liga,558474,Ganador,Torino,0.433,Kalshi + casas + modelo,1
+2027-01-02,liga,558474,Doble oportunidad,Torino o empate,0.7178,Kalshi + casas + modelo,1
+2027-01-02,liga,558474,Goles,Menos de 2.5,0.5134,casas + modelo,0
+2027-01-02,liga,558474,Goles (línea segura),Más de 1.5,0.7655,modelo,1
+2027-01-02,liga,558474,Ambos anotan,Sí,0.5347,modelo,1
+2027-01-02,liga,401900438,Ganador,Al Shabab,0.491,casas + modelo,0
+2027-01-02,liga,401900438,Doble oportunidad,Al Diriyah o Al Shabab (no empate),0.764,casas + modelo,0
+2027-01-02,liga,560723,Ganador,Brentford,0.6632,Kalshi + casas + modelo,0
+2027-01-02,liga,560723,Doble oportunidad,Brentford o empate,0.8661,Kalshi + casas + modelo,1
+2027-01-02,liga,560723,Goles,Más de 2.5,0.5736,casas + modelo,1
+2027-01-02,liga,560723,Goles (línea segura),Más de 1.5,0.8114,modelo,1
+2027-01-02,liga,560723,Ambos anotan,Sí,0.5196,modelo,1
+2027-01-02,liga,560725,Ganador,Arsenal,0.8724,Kalshi + casas + modelo,1
+2027-01-02,liga,560725,Doble oportunidad,Arsenal o empate,0.9673,Kalshi + casas + modelo,1
+2027-01-02,liga,560725,Goles,Más de 2.5,0.6046,modelo,0
+2027-01-02,liga,560725,Goles (línea segura),Más de 1.5,0.8279,modelo,1
+2027-01-02,liga,560725,Ambos anotan,Sí,0.5044,modelo,0
+2027-01-02,liga,560726,Ganador,Sunderland,0.4984,Kalshi + modelo,0
+2027-01-02,liga,560726,Doble oportunidad,Sunderland o empate,0.7981,Kalshi + modelo,0
+2027-01-02,liga,560726,Goles,Menos de 2.5,0.5418,modelo,1
+2027-01-02,liga,560726,Goles (línea segura),Más de 1.5,0.7181,modelo,0
+2027-01-02,liga,560726,Ambos anotan,No,0.5221,modelo,1
+2027-01-02,liga,560727,Ganador,Liverpool,0.8267,Kalshi + casas + modelo,1
+2027-01-02,liga,560727,Doble oportunidad,Liverpool o empate,0.9367,Kalshi + casas + modelo,1
+2027-01-02,liga,560727,Goles,Más de 2.5,0.5416,modelo,1
+2027-01-02,liga,560727,Goles (línea segura),Más de 1.5,0.7897,modelo,1
+2027-01-02,liga,560727,Ambos anotan,No,0.5096,modelo,0
+2027-01-02,intl,401931515,Ganador,Saudi Arabia,0.5139,modelo,0
+2027-01-02,intl,401931515,Doble oportunidad,Saudi Arabia o empate,0.7804,modelo,1
+2027-01-02,liga,401878287,Ganador,Motherwell,0.4601,casas + modelo,1
+2027-01-02,liga,401878287,Doble oportunidad,Motherwell o St Johnstone (no empate),0.7411,casas + modelo,1
+2027-01-02,liga,401878287,Goles,Más de 2.5,0.5299,casas + modelo,1
+2027-01-02,liga,401878287,Goles (línea segura),Más de 1.5,0.7815,modelo,1
+2027-01-02,liga,401878287,Ambos anotan,Sí,0.5782,modelo,0
+2027-01-02,liga,401878288,Ganador,Heart of Midlothian,0.745,casas + modelo,0
+2027-01-02,liga,401878288,Doble oportunidad,Heart of Midlothian o empate,0.8926,casas + modelo,0
+2027-01-02,liga,401878288,Goles,Más de 2.5,0.7509,modelo,1
+2027-01-02,liga,401878288,Goles (línea segura),Más de 1.5,0.8744,modelo,1
+2027-01-02,liga,401878288,Ambos anotan,Sí,0.5632,modelo,1
+2027-01-02,liga,401878289,Ganador,Hibernian,0.3744,casas + modelo,1
+2027-01-02,liga,401878289,Doble oportunidad,Falkirk o Hibernian (no empate),0.7435,casas + modelo,1
+2027-01-02,liga,401878289,Goles,Más de 2.5,0.574,casas + modelo,0
+2027-01-02,liga,401878289,Goles (línea segura),Más de 1.5,0.7465,modelo,1
+2027-01-02,liga,401878289,Ambos anotan,Sí,0.5403,modelo,0
+2027-01-02,liga,401900839,Ganador,Al Qadsiah,0.7607,casas + modelo,0
+2027-01-02,liga,401900839,Doble oportunidad,Al Qadsiah o empate,0.8961,casas + modelo,1
