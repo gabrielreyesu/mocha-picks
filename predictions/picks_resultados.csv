@@ -7806,3 +7806,38 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2027-01-02,liga,401878289,Ambos anotan,Sí,0.5403,modelo,0
 2027-01-02,liga,401900839,Ganador,Al Qadsiah,0.7607,casas + modelo,0
 2027-01-02,liga,401900839,Doble oportunidad,Al Qadsiah o empate,0.8961,casas + modelo,1
+2027-01-02,liga,564800,Ganador,Valencia,0.3663,Kalshi + casas + modelo,0
+2027-01-02,liga,564800,Doble oportunidad,Levante o Valencia (no empate),0.7049,Kalshi + casas + modelo,0
+2027-01-02,liga,564800,Goles,Menos de 2.5,0.5491,casas + modelo,1
+2027-01-02,liga,564800,Goles (línea segura),Más de 1.5,0.7574,modelo,0
+2027-01-02,liga,564800,Ambos anotan,Sí,0.5581,modelo,0
+2027-01-02,liga,401883075,Ganador,Girona,0.4896,casas + modelo,1
+2027-01-02,liga,401883075,Doble oportunidad,Girona o empate,0.7605,casas + modelo,1
+2027-01-02,liga,401883075,Goles,Menos de 2.5,0.5643,casas + modelo,0
+2027-01-02,liga,401883075,Goles (línea segura),Más de 1.5,0.7361,modelo,1
+2027-01-02,liga,401883075,Ambos anotan,Sí,0.5005,modelo,1
+2027-01-02,liga,559587,Ganador,Marseille,0.4253,Kalshi + casas + modelo,0
+2027-01-02,liga,559587,Doble oportunidad,Brest o Marseille (no empate),0.7438,Kalshi + casas + modelo,1
+2027-01-02,liga,559587,Goles,Más de 2.5,0.5839,casas + modelo,1
+2027-01-02,liga,559587,Goles (línea segura),Más de 1.5,0.768,modelo,1
+2027-01-02,liga,559587,Ambos anotan,Sí,0.5544,modelo,1
+2027-01-02,liga,558471,Ganador,Roma,0.7385,Kalshi + casas + modelo,1
+2027-01-02,liga,558471,Doble oportunidad,Roma o empate,0.8784,Kalshi + casas + modelo,1
+2027-01-02,liga,558471,Goles,Más de 2.5,0.6254,modelo,1
+2027-01-02,liga,558471,Goles (línea segura),Más de 1.5,0.8364,modelo,1
+2027-01-02,liga,558471,Ambos anotan,No,0.5044,modelo,0
+2027-01-02,liga,560722,Ganador,Bournemouth,0.4211,Kalshi + casas + modelo,0
+2027-01-02,liga,560722,Doble oportunidad,Bournemouth o Aston Villa (no empate),0.7527,Kalshi + casas + modelo,0
+2027-01-02,liga,560722,Goles,Más de 2.5,0.5548,modelo,0
+2027-01-02,liga,560722,Goles (línea segura),Más de 1.5,0.7902,modelo,1
+2027-01-02,liga,560722,Ambos anotan,Sí,0.5579,modelo,1
+2027-01-02,liga,564799,Ganador,Sociedad,0.5969,Kalshi + casas + modelo,0
+2027-01-02,liga,564799,Doble oportunidad,Sociedad o empate,0.8181,Kalshi + casas + modelo,1
+2027-01-02,liga,564799,Goles,Más de 2.5,0.5937,casas + modelo,0
+2027-01-02,liga,564799,Goles (línea segura),Más de 1.5,0.8117,modelo,1
+2027-01-02,liga,564799,Ambos anotan,Sí,0.5722,modelo,1
+2027-01-02,liga,401882284,Ganador,Real Valladolid,0.4841,casas + modelo,1
+2027-01-02,liga,401882284,Doble oportunidad,Real Valladolid o empate,0.7485,casas + modelo,1
+2027-01-02,liga,401882284,Goles,Menos de 2.5,0.5252,casas + modelo,0
+2027-01-02,liga,401882284,Goles (línea segura),Más de 1.5,0.7912,modelo,1
+2027-01-02,liga,401882284,Ambos anotan,Sí,0.5911,modelo,1
