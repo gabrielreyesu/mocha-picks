@@ -2913,3 +2913,13 @@ snapshot_utc,event_id,kickoff_utc,home,away,p_base,p_lineup,lineup_gs,abs_gs,out
 2027-01-01T21:50:56.450613+00:00,401910248,2027-01-03T01:30Z,Golden State Warriors,Brooklyn Nets,0.6207,0.65376,1.095,4.396,De'Anthony Melton; Brandin Podziemski,,2,1659.0
 2027-01-01T21:50:56.450613+00:00,401910249,2027-01-03T02:00Z,Phoenix Suns,Sacramento Kings,0.84545,0.83039,-0.462,5.663,Dillon Brooks,Leaky Black; Gabe Vincent,3,1689.0
 2027-01-01T21:50:56.450613+00:00,401910250,2027-01-03T03:00Z,Portland Trail Blazers,Boston Celtics,0.25399,0.35361,5.086,2.748,,Mitchell Robinson; Devin Carter; Jayson Tatum,2,1749.0
+2027-01-02T02:56:55.443839+00:00,401910241,2027-01-02T18:00Z,Charlotte Hornets,Cleveland Cavaliers,0.55902,0.43292,-0.828,-14.595,Coby White,Jaylon Tyson,2,903.0
+2027-01-02T02:56:55.443839+00:00,401910242,2027-01-02T22:00Z,Denver Nuggets,New York Knicks,0.64106,0.69726,2.058,8.38,Kris Dunn; Derrick Jones Jr.; Rui Hachimura; Spencer Jones,Mohamed Diawara; Jordan Clarkson,1,1143.0
+2027-01-02T02:56:55.443839+00:00,401910243,2027-01-03T00:00Z,Indiana Pacers,Minnesota Timberwolves,0.4384,0.47091,-0.638,2.037,Tyrese Haliburton,Jonathan Kuminga; Terrence Shannon Jr.; Joan Beringer; Bones Hyland; Jaylen Clark,3,1263.0
+2027-01-02T02:56:55.443839+00:00,401910244,2027-01-03T00:00Z,New Orleans Pelicans,Miami Heat,0.33249,0.3188,0.398,-7.325,,,0,1263.0
+2027-01-02T02:56:55.443839+00:00,401910245,2027-01-03T00:30Z,Atlanta Hawks,Dallas Mavericks,0.53456,0.65298,11.705,5.439,Jock Landale; Jalen Johnson; Aaron Wiggins,Tobi Lawal; P.J. Washington; Daniel Gafford; Cooper Flagg; Kyrie Irving; Caleb Martin; Jett Howard,4,1293.0
+2027-01-02T02:56:55.443839+00:00,401910246,2027-01-03T01:00Z,Chicago Bulls,Los Angeles Lakers,0.39185,0.3456,-4.631,-6.431,Jalen Smith,,0,1323.0
+2027-01-02T02:56:55.443839+00:00,401910247,2027-01-03T01:00Z,Oklahoma City Thunder,Utah Jazz,0.82985,0.7807,-1.319,-1.087,Ajay Mitchell,Jaxson Hayes; Ace Bailey; Darryn Peterson; Jusuf Nurkic,5,1323.0
+2027-01-02T02:56:55.443839+00:00,401910248,2027-01-03T01:30Z,Golden State Warriors,Brooklyn Nets,0.62072,0.65924,1.522,4.815,De'Anthony Melton; Brandin Podziemski; Gary Payton II,,2,1353.0
+2027-01-02T02:56:55.443839+00:00,401910249,2027-01-03T02:00Z,Phoenix Suns,Sacramento Kings,0.84551,0.83042,-0.461,5.657,Dillon Brooks,Gabe Vincent; Leaky Black,3,1383.0
+2027-01-02T02:56:55.443839+00:00,401910250,2027-01-03T03:00Z,Portland Trail Blazers,Boston Celtics,0.25397,0.3535,5.077,2.742,,Jayson Tatum; Mitchell Robinson; Devin Carter,2,1443.0
