@@ -1,4 +1,4 @@
-# Mocha Picks — predicciones actualizadas 1 ene 2027 22:03 (hora Chicago)
+# Mocha Picks — predicciones actualizadas 2 ene 2027 04:14 (hora Chicago)
 
 📱 **Versión para el teléfono:** https://gabrielreyesu.github.io/mocha-picks/ (tarjetas, filtros por deporte y día, buscador).
 
@@ -220,44 +220,44 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 
 | Hora (Chicago) | Competición | Partido | Mercado | Pick | Probabilidad | Confianza | Fuente | Kalshi |
 |---|---|---|---|---|---|---|---|---|
-| sáb 2 ene 05:30 | Serie A | Cagliari vs Genoa | Ganador | Cagliari | 34% | Baja | Kalshi + casas + modelo | 34¢ |
-| sáb 2 ene 05:30 | Serie A | Cagliari vs Genoa | Doble oportunidad | Cagliari o Genoa (no empate) | 68% | Media | Kalshi + casas + modelo | — |
+| sáb 2 ene 05:30 | Serie A | Cagliari vs Genoa | Ganador | Cagliari | 34% | Baja | Kalshi + casas + modelo | 36¢ |
+| sáb 2 ene 05:30 | Serie A | Cagliari vs Genoa | Doble oportunidad | Cagliari o empate | 67% | Media | Kalshi + casas + modelo | — |
 | sáb 2 ene 05:30 | Serie A | Cagliari vs Genoa | Goles | Menos de 2.5 | 60% | Media | casas + modelo | — |
 | sáb 2 ene 05:30 | Serie A | Cagliari vs Genoa | Goles (línea segura) | Más de 1.5 | 67% | Media | modelo | — |
 | sáb 2 ene 05:30 | Serie A | Cagliari vs Genoa | Ambos anotan | No | 53% | Baja | modelo | — |
-| sáb 2 ene 06:30 | Premier League | Brighton vs Man United | Ganador | Brighton | 56% | Media | Kalshi + casas + modelo | 54¢ |
-| sáb 2 ene 06:30 | Premier League | Brighton vs Man United | Doble oportunidad | Brighton o empate | 78% | Alta | Kalshi + casas + modelo | — |
+| sáb 2 ene 06:30 | Premier League | Brighton vs Man United | Ganador | Brighton | 56% | Media | Kalshi + casas + modelo | 55¢ |
+| sáb 2 ene 06:30 | Premier League | Brighton vs Man United | Doble oportunidad | Brighton o Man United (no empate) | 78% | Alta | Kalshi + casas + modelo | — |
 | sáb 2 ene 06:30 | Premier League | Brighton vs Man United | Goles | Más de 2.5 | 52% | Baja | modelo | — |
 | sáb 2 ene 06:30 | Premier League | Brighton vs Man United | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
 | sáb 2 ene 06:30 | Premier League | Brighton vs Man United | Ambos anotan | Sí | 52% | Baja | modelo | — |
 | sáb 2 ene 06:30 | Premiership de Escocia | Dundee vs Dundee United | Ganador | Dundee United | 45% | Baja | casas + modelo | — |
 | sáb 2 ene 06:30 | Premiership de Escocia | Dundee vs Dundee United | Doble oportunidad | Dundee o Dundee United (no empate) | 74% | Alta | casas + modelo | — |
-| sáb 2 ene 06:30 | Premiership de Escocia | Dundee vs Dundee United | Goles | Más de 2.5 | 56% | Media | casas + modelo | — |
+| sáb 2 ene 06:30 | Premiership de Escocia | Dundee vs Dundee United | Goles | Más de 2.5 | 53% | Baja | casas + modelo | — |
 | sáb 2 ene 06:30 | Premiership de Escocia | Dundee vs Dundee United | Goles (línea segura) | Más de 1.5 | 79% | Alta | modelo | — |
 | sáb 2 ene 06:30 | Premiership de Escocia | Dundee vs Dundee United | Ambos anotan | Sí | 60% | Media | modelo | — |
-| sáb 2 ene 07:00 | La Liga | Vallecano vs Ath Madrid | Ganador | Ath Madrid | 61% | Media | Kalshi + casas + modelo | 57¢ |
-| sáb 2 ene 07:00 | La Liga | Vallecano vs Ath Madrid | Doble oportunidad | Ath Madrid o empate | 83% | Alta | Kalshi + casas + modelo | — |
-| sáb 2 ene 07:00 | La Liga | Vallecano vs Ath Madrid | Goles | Más de 2.5 | 56% | Media | casas + modelo | — |
+| sáb 2 ene 07:00 | La Liga | Vallecano vs Ath Madrid | Ganador | Ath Madrid | 62% | Media | Kalshi + casas + modelo | 58¢ |
+| sáb 2 ene 07:00 | La Liga | Vallecano vs Ath Madrid | Doble oportunidad | Ath Madrid o empate | 84% | Alta | Kalshi + casas + modelo | — |
+| sáb 2 ene 07:00 | La Liga | Vallecano vs Ath Madrid | Goles | Más de 2.5 | 57% | Media | casas + modelo | — |
 | sáb 2 ene 07:00 | La Liga | Vallecano vs Ath Madrid | Goles (línea segura) | Más de 1.5 | 76% | Alta | modelo | — |
 | sáb 2 ene 07:00 | La Liga | Vallecano vs Ath Madrid | Ambos anotan | Sí | 56% | Media | modelo | — |
-| sáb 2 ene 07:00 | LaLiga 2 | Eibar vs Real Sociedad II | Ganador | Eibar | 62% | Media | casas + modelo | — |
-| sáb 2 ene 07:00 | LaLiga 2 | Eibar vs Real Sociedad II | Doble oportunidad | Eibar o empate | 83% | Alta | casas + modelo | — |
-| sáb 2 ene 07:00 | LaLiga 2 | Eibar vs Real Sociedad II | Goles | Más de 2.5 | 56% | Media | casas + modelo | — |
+| sáb 2 ene 07:00 | LaLiga 2 | Eibar vs Real Sociedad II | Ganador | Eibar | 60% | Media | casas + modelo | — |
+| sáb 2 ene 07:00 | LaLiga 2 | Eibar vs Real Sociedad II | Doble oportunidad | Eibar o empate | 82% | Alta | casas + modelo | — |
+| sáb 2 ene 07:00 | LaLiga 2 | Eibar vs Real Sociedad II | Goles | Más de 2.5 | 55% | Media | casas + modelo | — |
 | sáb 2 ene 07:00 | LaLiga 2 | Eibar vs Real Sociedad II | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
 | sáb 2 ene 07:00 | LaLiga 2 | Eibar vs Real Sociedad II | Ambos anotan | No | 51% | Baja | modelo | — |
-| sáb 2 ene 07:30 | Liga Saudí | Al Faisaly vs Al Riyadh | Ganador | Al Faisaly | 49% | Baja | casas + modelo | — |
-| sáb 2 ene 07:30 | Liga Saudí | Al Faisaly vs Al Riyadh | Doble oportunidad | Al Faisaly o Al Riyadh (no empate) | 75% | Alta | casas + modelo | — |
-| sáb 2 ene 07:30 | Liga Saudí | Al Faisaly vs Al Riyadh | Goles | Más de 2.5 | 57% | Media | casas + modelo | — |
+| sáb 2 ene 07:30 | Liga Saudí | Al Faisaly vs Al Riyadh | Ganador | Al Faisaly | 42% | Baja | casas + modelo | — |
+| sáb 2 ene 07:30 | Liga Saudí | Al Faisaly vs Al Riyadh | Doble oportunidad | Al Faisaly o Al Riyadh (no empate) | 74% | Alta | casas + modelo | — |
+| sáb 2 ene 07:30 | Liga Saudí | Al Faisaly vs Al Riyadh | Goles | Más de 2.5 | 56% | Media | casas + modelo | — |
 | sáb 2 ene 07:30 | Liga Saudí | Al Faisaly vs Al Riyadh | Goles (línea segura) | Más de 1.5 | 76% | Alta | modelo | — |
 | sáb 2 ene 07:30 | Liga Saudí | Al Faisaly vs Al Riyadh | Ambos anotan | Sí | 53% | Baja | modelo | — |
-| sáb 2 ene 08:00 | Serie A | Fiorentina vs Lazio | Ganador | Lazio | 53% | Baja | Kalshi + casas + modelo | 46¢ |
+| sáb 2 ene 08:00 | Serie A | Fiorentina vs Lazio | Ganador | Lazio | 54% | Baja | Kalshi + casas + modelo | 48¢ |
 | sáb 2 ene 08:00 | Serie A | Fiorentina vs Lazio | Doble oportunidad | Fiorentina o Lazio (no empate) | 77% | Alta | Kalshi + casas + modelo | — |
-| sáb 2 ene 08:00 | Serie A | Fiorentina vs Lazio | Goles | Más de 2.5 | 63% | Media | casas + modelo | — |
+| sáb 2 ene 08:00 | Serie A | Fiorentina vs Lazio | Goles | Menos de 2.5 | 55% | Baja | modelo | — |
 | sáb 2 ene 08:00 | Serie A | Fiorentina vs Lazio | Goles (línea segura) | Más de 1.5 | 70% | Alta | modelo | — |
 | sáb 2 ene 08:00 | Serie A | Fiorentina vs Lazio | Ambos anotan | Sí | 50% | Baja | modelo | — |
-| sáb 2 ene 08:00 | Serie A | Torino vs Venezia | Ganador | Torino | 44% | Baja | Kalshi + casas + modelo | 42¢ |
-| sáb 2 ene 08:00 | Serie A | Torino vs Venezia | Doble oportunidad | Torino o empate | 73% | Alta | Kalshi + casas + modelo | — |
-| sáb 2 ene 08:00 | Serie A | Torino vs Venezia | Goles | Menos de 2.5 | 53% | Baja | casas + modelo | — |
+| sáb 2 ene 08:00 | Serie A | Torino vs Venezia | Ganador | Torino | 43% | Baja | Kalshi + casas + modelo | 42¢ |
+| sáb 2 ene 08:00 | Serie A | Torino vs Venezia | Doble oportunidad | Torino o empate | 72% | Alta | Kalshi + casas + modelo | — |
+| sáb 2 ene 08:00 | Serie A | Torino vs Venezia | Goles | Menos de 2.5 | 51% | Baja | casas + modelo | — |
 | sáb 2 ene 08:00 | Serie A | Torino vs Venezia | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
 | sáb 2 ene 08:00 | Serie A | Torino vs Venezia | Ambos anotan | Sí | 53% | Baja | modelo | — |
 | sáb 2 ene 08:55 | Liga Saudí | Al Diriyah vs Al Shabab | Ganador | Al Shabab | 49% | Baja | casas + modelo | — |
@@ -265,13 +265,13 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | sáb 2 ene 08:55 | Liga Saudí | Al Diriyah vs Al Shabab | Goles | Menos de 2.5 | 50% | Baja | modelo | — |
 | sáb 2 ene 08:55 | Liga Saudí | Al Diriyah vs Al Shabab | Goles (línea segura) | Más de 1.5 | 78% | Alta | modelo | — |
 | sáb 2 ene 08:55 | Liga Saudí | Al Diriyah vs Al Shabab | Ambos anotan | Sí | 55% | Media | modelo | — |
-| sáb 2 ene 09:00 | Premier League | Liverpool vs Coventry | Ganador | Liverpool | 82% | Alta | Kalshi + casas + modelo | 78¢ |
+| sáb 2 ene 09:00 | Premier League | Liverpool vs Coventry | Ganador | Liverpool | 82% | Alta | Kalshi + casas + modelo | 80¢ |
 | sáb 2 ene 09:00 | Premier League | Liverpool vs Coventry | Doble oportunidad | Liverpool o empate | 94% | Alta | Kalshi + casas + modelo | — |
 | sáb 2 ene 09:00 | Premier League | Liverpool vs Coventry | Goles | Más de 2.5 | 54% | Baja | modelo | — |
 | sáb 2 ene 09:00 | Premier League | Liverpool vs Coventry | Goles (línea segura) | Más de 1.5 | 79% | Alta | modelo | — |
 | sáb 2 ene 09:00 | Premier League | Liverpool vs Coventry | Ambos anotan | No | 51% | Baja | modelo | — |
 | sáb 2 ene 09:00 | Premier League | Sunderland vs Hull | Ganador | Sunderland | 48% | Baja | Kalshi + modelo | 48¢ |
-| sáb 2 ene 09:00 | Premier League | Sunderland vs Hull | Doble oportunidad | Sunderland o empate | 77% | Alta | Kalshi + modelo | — |
+| sáb 2 ene 09:00 | Premier League | Sunderland vs Hull | Doble oportunidad | Sunderland o empate | 78% | Alta | Kalshi + modelo | — |
 | sáb 2 ene 09:00 | Premier League | Sunderland vs Hull | Goles | Menos de 2.5 | 54% | Baja | modelo | — |
 | sáb 2 ene 09:00 | Premier League | Sunderland vs Hull | Goles (línea segura) | Más de 1.5 | 72% | Alta | modelo | — |
 | sáb 2 ene 09:00 | Premier League | Sunderland vs Hull | Ambos anotan | No | 52% | Baja | modelo | — |
@@ -280,17 +280,17 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | sáb 2 ene 09:00 | Premier League | Arsenal vs Ipswich | Goles | Más de 2.5 | 60% | Media | modelo | — |
 | sáb 2 ene 09:00 | Premier League | Arsenal vs Ipswich | Goles (línea segura) | Más de 1.5 | 83% | Alta | modelo | — |
 | sáb 2 ene 09:00 | Premier League | Arsenal vs Ipswich | Ambos anotan | Sí | 50% | Baja | modelo | — |
-| sáb 2 ene 09:00 | Premier League | Brentford vs Crystal Palace | Ganador | Brentford | 65% | Media | Kalshi + casas + modelo | 60¢ |
-| sáb 2 ene 09:00 | Premier League | Brentford vs Crystal Palace | Doble oportunidad | Brentford o empate | 85% | Alta | Kalshi + casas + modelo | — |
-| sáb 2 ene 09:00 | Premier League | Brentford vs Crystal Palace | Goles | Más de 2.5 | 61% | Media | casas + modelo | — |
+| sáb 2 ene 09:00 | Premier League | Brentford vs Crystal Palace | Ganador | Brentford | 66% | Media | Kalshi + casas + modelo | 62¢ |
+| sáb 2 ene 09:00 | Premier League | Brentford vs Crystal Palace | Doble oportunidad | Brentford o empate | 86% | Alta | Kalshi + casas + modelo | — |
+| sáb 2 ene 09:00 | Premier League | Brentford vs Crystal Palace | Goles | Más de 2.5 | 58% | Media | casas + modelo | — |
 | sáb 2 ene 09:00 | Premier League | Brentford vs Crystal Palace | Goles (línea segura) | Más de 1.5 | 81% | Alta | modelo | — |
 | sáb 2 ene 09:00 | Premier League | Brentford vs Crystal Palace | Ambos anotan | Sí | 52% | Baja | modelo | — |
 | sáb 2 ene 09:00 | Premier League | Nott'm Forest vs Fulham | Ganador | Nott'm Forest | 51% | Baja | Kalshi + casas + modelo | 52¢ |
 | sáb 2 ene 09:00 | Premier League | Nott'm Forest vs Fulham | Doble oportunidad | Nott'm Forest o empate | 78% | Alta | Kalshi + casas + modelo | — |
-| sáb 2 ene 09:00 | Premier League | Nott'm Forest vs Fulham | Goles | Menos de 2.5 | 51% | Baja | casas + modelo | — |
+| sáb 2 ene 09:00 | Premier League | Nott'm Forest vs Fulham | Goles | Menos de 2.5 | 52% | Baja | casas + modelo | — |
 | sáb 2 ene 09:00 | Premier League | Nott'm Forest vs Fulham | Goles (línea segura) | Más de 1.5 | 68% | Media | modelo | — |
 | sáb 2 ene 09:00 | Premier League | Nott'm Forest vs Fulham | Ambos anotan | No | 54% | Baja | modelo | — |
-| sáb 2 ene 09:00 | Premiership de Escocia | Falkirk vs Hibernian | Ganador | Hibernian | 41% | Baja | casas + modelo | — |
+| sáb 2 ene 09:00 | Premiership de Escocia | Falkirk vs Hibernian | Ganador | Hibernian | 40% | Baja | casas + modelo | — |
 | sáb 2 ene 09:00 | Premiership de Escocia | Falkirk vs Hibernian | Doble oportunidad | Falkirk o Hibernian (no empate) | 73% | Alta | casas + modelo | — |
 | sáb 2 ene 09:00 | Premiership de Escocia | Falkirk vs Hibernian | Goles | Más de 2.5 | 55% | Baja | casas + modelo | — |
 | sáb 2 ene 09:00 | Premiership de Escocia | Falkirk vs Hibernian | Goles (línea segura) | Más de 1.5 | 75% | Alta | modelo | — |
@@ -302,49 +302,49 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | sáb 2 ene 09:00 | Premiership de Escocia | Heart of Midlothian vs Kilmarnock | Ambos anotan | Sí | 56% | Media | modelo | — |
 | sáb 2 ene 09:00 | Amistoso | Saudi Arabia vs Jordan | Ganador | Saudi Arabia | 51% | Baja | modelo | — |
 | sáb 2 ene 09:00 | Amistoso | Saudi Arabia vs Jordan | Doble oportunidad | Saudi Arabia o empate | 78% | Alta | modelo | — |
-| sáb 2 ene 09:00 | Premiership de Escocia | Motherwell vs St Johnstone | Ganador | Motherwell | 48% | Baja | casas + modelo | — |
-| sáb 2 ene 09:00 | Premiership de Escocia | Motherwell vs St Johnstone | Doble oportunidad | Motherwell o St Johnstone (no empate) | 75% | Alta | casas + modelo | — |
-| sáb 2 ene 09:00 | Premiership de Escocia | Motherwell vs St Johnstone | Goles | Más de 2.5 | 52% | Baja | casas + modelo | — |
+| sáb 2 ene 09:00 | Premiership de Escocia | Motherwell vs St Johnstone | Ganador | Motherwell | 45% | Baja | casas + modelo | — |
+| sáb 2 ene 09:00 | Premiership de Escocia | Motherwell vs St Johnstone | Doble oportunidad | Motherwell o St Johnstone (no empate) | 73% | Alta | casas + modelo | — |
+| sáb 2 ene 09:00 | Premiership de Escocia | Motherwell vs St Johnstone | Goles | Menos de 2.5 | 50% | Baja | casas + modelo | — |
 | sáb 2 ene 09:00 | Premiership de Escocia | Motherwell vs St Johnstone | Goles (línea segura) | Más de 1.5 | 78% | Alta | modelo | — |
 | sáb 2 ene 09:00 | Premiership de Escocia | Motherwell vs St Johnstone | Ambos anotan | Sí | 58% | Media | modelo | — |
-| sáb 2 ene 09:15 | La Liga | Levante vs Valencia | Ganador | Valencia | 36% | Baja | Kalshi + casas + modelo | 34¢ |
-| sáb 2 ene 09:15 | La Liga | Levante vs Valencia | Doble oportunidad | Levante o Valencia (no empate) | 71% | Alta | Kalshi + casas + modelo | — |
-| sáb 2 ene 09:15 | La Liga | Levante vs Valencia | Goles | Menos de 2.5 | 54% | Baja | casas + modelo | — |
+| sáb 2 ene 09:15 | La Liga | Levante vs Valencia | Ganador | Valencia | 37% | Baja | Kalshi + casas + modelo | 36¢ |
+| sáb 2 ene 09:15 | La Liga | Levante vs Valencia | Doble oportunidad | Levante o Valencia (no empate) | 70% | Alta | Kalshi + casas + modelo | — |
+| sáb 2 ene 09:15 | La Liga | Levante vs Valencia | Goles | Menos de 2.5 | 55% | Baja | casas + modelo | — |
 | sáb 2 ene 09:15 | La Liga | Levante vs Valencia | Goles (línea segura) | Más de 1.5 | 76% | Alta | modelo | — |
 | sáb 2 ene 09:15 | La Liga | Levante vs Valencia | Ambos anotan | Sí | 56% | Media | modelo | — |
-| sáb 2 ene 09:15 | LaLiga 2 | Girona vs CD Sabadell | Ganador | Girona | 52% | Baja | casas + modelo | — |
-| sáb 2 ene 09:15 | LaLiga 2 | Girona vs CD Sabadell | Doble oportunidad | Girona o empate | 78% | Alta | casas + modelo | — |
+| sáb 2 ene 09:15 | LaLiga 2 | Girona vs CD Sabadell | Ganador | Girona | 49% | Baja | casas + modelo | — |
+| sáb 2 ene 09:15 | LaLiga 2 | Girona vs CD Sabadell | Doble oportunidad | Girona o empate | 76% | Alta | casas + modelo | — |
 | sáb 2 ene 09:15 | LaLiga 2 | Girona vs CD Sabadell | Goles | Menos de 2.5 | 56% | Media | casas + modelo | — |
 | sáb 2 ene 09:15 | LaLiga 2 | Girona vs CD Sabadell | Goles (línea segura) | Más de 1.5 | 74% | Alta | modelo | — |
 | sáb 2 ene 09:15 | LaLiga 2 | Girona vs CD Sabadell | Ambos anotan | Sí | 50% | Baja | modelo | — |
-| sáb 2 ene 10:00 | Ligue 1 | Brest vs Marseille | Ganador | Marseille | 42% | Baja | Kalshi + casas + modelo | 40¢ |
+| sáb 2 ene 10:00 | Ligue 1 | Brest vs Marseille | Ganador | Marseille | 42% | Baja | Kalshi + casas + modelo | 39¢ |
 | sáb 2 ene 10:00 | Ligue 1 | Brest vs Marseille | Doble oportunidad | Brest o Marseille (no empate) | 74% | Alta | Kalshi + casas + modelo | — |
 | sáb 2 ene 10:00 | Ligue 1 | Brest vs Marseille | Goles | Más de 2.5 | 58% | Media | casas + modelo | — |
 | sáb 2 ene 10:00 | Ligue 1 | Brest vs Marseille | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
 | sáb 2 ene 10:00 | Ligue 1 | Brest vs Marseille | Ambos anotan | Sí | 55% | Media | modelo | — |
-| sáb 2 ene 10:30 | Liga Saudí | Al Qadsiah vs Al Khaleej | Ganador | Al Qadsiah | 81% | Alta | casas + modelo | — |
-| sáb 2 ene 10:30 | Liga Saudí | Al Qadsiah vs Al Khaleej | Doble oportunidad | Al Qadsiah o empate | 92% | Alta | casas + modelo | — |
+| sáb 2 ene 10:30 | Liga Saudí | Al Qadsiah vs Al Khaleej | Ganador | Al Qadsiah | 76% | Alta | casas + modelo | — |
+| sáb 2 ene 10:30 | Liga Saudí | Al Qadsiah vs Al Khaleej | Doble oportunidad | Al Qadsiah o empate | 90% | Alta | casas + modelo | — |
 | sáb 2 ene 10:30 | Liga Saudí | Al Qadsiah vs Al Khaleej | Goles | Más de 2.5 | 76% | Alta | modelo | — |
 | sáb 2 ene 10:30 | Liga Saudí | Al Qadsiah vs Al Khaleej | Goles (línea segura) | Más de 1.5 | 91% | Alta | modelo | — |
 | sáb 2 ene 10:30 | Liga Saudí | Al Qadsiah vs Al Khaleej | Ambos anotan | Sí | 53% | Baja | modelo | — |
-| sáb 2 ene 11:00 | Serie A | Roma vs Frosinone | Ganador | Roma | 72% | Alta | Kalshi + casas + modelo | 68¢ |
-| sáb 2 ene 11:00 | Serie A | Roma vs Frosinone | Doble oportunidad | Roma o empate | 86% | Alta | Kalshi + casas + modelo | — |
+| sáb 2 ene 11:00 | Serie A | Roma vs Frosinone | Ganador | Roma | 74% | Alta | Kalshi + casas + modelo | 70¢ |
+| sáb 2 ene 11:00 | Serie A | Roma vs Frosinone | Doble oportunidad | Roma o empate | 88% | Alta | Kalshi + casas + modelo | — |
 | sáb 2 ene 11:00 | Serie A | Roma vs Frosinone | Goles | Más de 2.5 | 63% | Media | modelo | — |
 | sáb 2 ene 11:00 | Serie A | Roma vs Frosinone | Goles (línea segura) | Más de 1.5 | 84% | Alta | modelo | — |
 | sáb 2 ene 11:00 | Serie A | Roma vs Frosinone | Ambos anotan | No | 50% | Baja | modelo | — |
-| sáb 2 ene 11:30 | Premier League | Bournemouth vs Aston Villa | Ganador | Bournemouth | 43% | Baja | Kalshi + casas + modelo | 44¢ |
+| sáb 2 ene 11:30 | Premier League | Bournemouth vs Aston Villa | Ganador | Bournemouth | 45% | Baja | Kalshi + casas + modelo | 46¢ |
 | sáb 2 ene 11:30 | Premier League | Bournemouth vs Aston Villa | Doble oportunidad | Bournemouth o Aston Villa (no empate) | 75% | Alta | Kalshi + casas + modelo | — |
-| sáb 2 ene 11:30 | Premier League | Bournemouth vs Aston Villa | Goles | Más de 2.5 | 62% | Media | casas + modelo | — |
+| sáb 2 ene 11:30 | Premier League | Bournemouth vs Aston Villa | Goles | Más de 2.5 | 60% | Media | casas + modelo | — |
 | sáb 2 ene 11:30 | Premier League | Bournemouth vs Aston Villa | Goles (línea segura) | Más de 1.5 | 79% | Alta | modelo | — |
 | sáb 2 ene 11:30 | Premier League | Bournemouth vs Aston Villa | Ambos anotan | Sí | 56% | Media | modelo | — |
-| sáb 2 ene 11:30 | La Liga | Sociedad vs Osasuna | Ganador | Sociedad | 61% | Media | Kalshi + casas + modelo | 57¢ |
+| sáb 2 ene 11:30 | La Liga | Sociedad vs Osasuna | Ganador | Sociedad | 61% | Media | Kalshi + casas + modelo | 58¢ |
 | sáb 2 ene 11:30 | La Liga | Sociedad vs Osasuna | Doble oportunidad | Sociedad o empate | 82% | Alta | Kalshi + casas + modelo | — |
-| sáb 2 ene 11:30 | La Liga | Sociedad vs Osasuna | Goles | Más de 2.5 | 61% | Media | casas + modelo | — |
+| sáb 2 ene 11:30 | La Liga | Sociedad vs Osasuna | Goles | Más de 2.5 | 60% | Media | casas + modelo | — |
 | sáb 2 ene 11:30 | La Liga | Sociedad vs Osasuna | Goles (línea segura) | Más de 1.5 | 81% | Alta | modelo | — |
 | sáb 2 ene 11:30 | La Liga | Sociedad vs Osasuna | Ambos anotan | Sí | 57% | Media | modelo | — |
-| sáb 2 ene 11:30 | LaLiga 2 | Real Valladolid vs Burgos | Ganador | Real Valladolid | 50% | Baja | casas + modelo | — |
-| sáb 2 ene 11:30 | LaLiga 2 | Real Valladolid vs Burgos | Doble oportunidad | Real Valladolid o empate | 76% | Alta | casas + modelo | — |
-| sáb 2 ene 11:30 | LaLiga 2 | Real Valladolid vs Burgos | Goles | Menos de 2.5 | 54% | Baja | casas + modelo | — |
+| sáb 2 ene 11:30 | LaLiga 2 | Real Valladolid vs Burgos | Ganador | Real Valladolid | 51% | Baja | casas + modelo | — |
+| sáb 2 ene 11:30 | LaLiga 2 | Real Valladolid vs Burgos | Doble oportunidad | Real Valladolid o empate | 77% | Alta | casas + modelo | — |
+| sáb 2 ene 11:30 | LaLiga 2 | Real Valladolid vs Burgos | Goles | Menos de 2.5 | 53% | Baja | casas + modelo | — |
 | sáb 2 ene 11:30 | LaLiga 2 | Real Valladolid vs Burgos | Goles (línea segura) | Más de 1.5 | 79% | Alta | modelo | — |
 | sáb 2 ene 11:30 | LaLiga 2 | Real Valladolid vs Burgos | Ambos anotan | Sí | 59% | Media | modelo | — |
 | sáb 2 ene 12:00 | NBA | Cleveland Cavaliers en Charlotte Hornets | Ganador | Cleveland Cavaliers | 59% | Media | Kalshi + casas + modelo | 57¢ |
@@ -353,71 +353,71 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | sáb 2 ene 12:00 | NBA | Cleveland Cavaliers en Charlotte Hornets | Puntos (línea segura) | Más de 203.5 | 78% | Alta | casas | 78¢ |
 | sáb 2 ene 12:00 | Ligue 2 | Montpellier vs Guingamp | Ganador | Montpellier | 54% | Baja | casas + modelo | — |
 | sáb 2 ene 12:00 | Ligue 2 | Montpellier vs Guingamp | Doble oportunidad | Montpellier o empate | 78% | Alta | casas + modelo | — |
-| sáb 2 ene 12:00 | Ligue 2 | Montpellier vs Guingamp | Goles | Más de 2.5 | 53% | Baja | casas + modelo | — |
+| sáb 2 ene 12:00 | Ligue 2 | Montpellier vs Guingamp | Goles | Más de 2.5 | 52% | Baja | casas + modelo | — |
 | sáb 2 ene 12:00 | Ligue 2 | Montpellier vs Guingamp | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |
 | sáb 2 ene 12:00 | Ligue 2 | Montpellier vs Guingamp | Ambos anotan | Sí | 51% | Baja | modelo | — |
 | sáb 2 ene 12:00 | Ligue 2 | Rodez Aveyron vs Red Star FC 93 | Ganador | Red Star FC 93 | 38% | Baja | casas + modelo | — |
-| sáb 2 ene 12:00 | Ligue 2 | Rodez Aveyron vs Red Star FC 93 | Doble oportunidad | Rodez Aveyron o Red Star FC 93 (no empate) | 72% | Alta | casas + modelo | — |
+| sáb 2 ene 12:00 | Ligue 2 | Rodez Aveyron vs Red Star FC 93 | Doble oportunidad | Rodez Aveyron o Red Star FC 93 (no empate) | 73% | Alta | casas + modelo | — |
 | sáb 2 ene 12:00 | Ligue 2 | Rodez Aveyron vs Red Star FC 93 | Goles | Más de 2.5 | 59% | Media | casas + modelo | — |
 | sáb 2 ene 12:00 | Ligue 2 | Rodez Aveyron vs Red Star FC 93 | Goles (línea segura) | Más de 1.5 | 78% | Alta | modelo | — |
 | sáb 2 ene 12:00 | Ligue 2 | Rodez Aveyron vs Red Star FC 93 | Ambos anotan | Sí | 58% | Media | modelo | — |
-| sáb 2 ene 12:00 | Ligue 2 | Dunkerque vs Boulogne | Ganador | Dunkerque | 39% | Baja | casas + modelo | — |
+| sáb 2 ene 12:00 | Ligue 2 | Dunkerque vs Boulogne | Ganador | Dunkerque | 37% | Baja | casas + modelo | — |
 | sáb 2 ene 12:00 | Ligue 2 | Dunkerque vs Boulogne | Doble oportunidad | Dunkerque o Boulogne (no empate) | 73% | Alta | casas + modelo | — |
-| sáb 2 ene 12:00 | Ligue 2 | Dunkerque vs Boulogne | Goles | Más de 2.5 | 51% | Baja | casas + modelo | — |
+| sáb 2 ene 12:00 | Ligue 2 | Dunkerque vs Boulogne | Goles | Más de 2.5 | 50% | Baja | casas + modelo | — |
 | sáb 2 ene 12:00 | Ligue 2 | Dunkerque vs Boulogne | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
 | sáb 2 ene 12:00 | Ligue 2 | Dunkerque vs Boulogne | Ambos anotan | Sí | 55% | Media | modelo | — |
-| sáb 2 ene 12:00 | Ligue 2 | Grenoble vs Sochaux | Ganador | Grenoble | 37% | Baja | casas + modelo | — |
+| sáb 2 ene 12:00 | Ligue 2 | Grenoble vs Sochaux | Ganador | Grenoble | 36% | Baja | casas + modelo | — |
 | sáb 2 ene 12:00 | Ligue 2 | Grenoble vs Sochaux | Doble oportunidad | Grenoble o Sochaux (no empate) | 70% | Media | casas + modelo | — |
-| sáb 2 ene 12:00 | Ligue 2 | Grenoble vs Sochaux | Goles | Menos de 2.5 | 59% | Media | casas + modelo | — |
+| sáb 2 ene 12:00 | Ligue 2 | Grenoble vs Sochaux | Goles | Menos de 2.5 | 58% | Media | casas + modelo | — |
 | sáb 2 ene 12:00 | Ligue 2 | Grenoble vs Sochaux | Goles (línea segura) | Más de 1.5 | 70% | Alta | modelo | — |
 | sáb 2 ene 12:00 | Ligue 2 | Grenoble vs Sochaux | Ambos anotan | No | 52% | Baja | modelo | — |
-| sáb 2 ene 12:00 | Ligue 2 | Dijon FCO vs Nantes | Ganador | Nantes | 39% | Baja | casas + modelo | — |
-| sáb 2 ene 12:00 | Ligue 2 | Dijon FCO vs Nantes | Doble oportunidad | Dijon FCO o Nantes (no empate) | 73% | Alta | casas + modelo | — |
-| sáb 2 ene 12:00 | Ligue 2 | Dijon FCO vs Nantes | Goles | Menos de 2.5 | 50% | Baja | casas + modelo | — |
+| sáb 2 ene 12:00 | Ligue 2 | Dijon FCO vs Nantes | Ganador | Dijon FCO | 36% | Baja | casas + modelo | — |
+| sáb 2 ene 12:00 | Ligue 2 | Dijon FCO vs Nantes | Doble oportunidad | Dijon FCO o Nantes (no empate) | 72% | Alta | casas + modelo | — |
+| sáb 2 ene 12:00 | Ligue 2 | Dijon FCO vs Nantes | Goles | Menos de 2.5 | 53% | Baja | casas + modelo | — |
 | sáb 2 ene 12:00 | Ligue 2 | Dijon FCO vs Nantes | Goles (línea segura) | Más de 1.5 | 78% | Alta | modelo | — |
 | sáb 2 ene 12:00 | Ligue 2 | Dijon FCO vs Nantes | Ambos anotan | Sí | 57% | Media | modelo | — |
-| sáb 2 ene 12:00 | Ligue 2 | Clermont Foot vs Pau | Ganador | Pau | 37% | Baja | casas + modelo | — |
+| sáb 2 ene 12:00 | Ligue 2 | Clermont Foot vs Pau | Ganador | Pau | 41% | Baja | casas + modelo | — |
 | sáb 2 ene 12:00 | Ligue 2 | Clermont Foot vs Pau | Doble oportunidad | Clermont Foot o Pau (no empate) | 73% | Alta | casas + modelo | — |
-| sáb 2 ene 12:00 | Ligue 2 | Clermont Foot vs Pau | Goles | Menos de 2.5 | 52% | Baja | casas + modelo | — |
+| sáb 2 ene 12:00 | Ligue 2 | Clermont Foot vs Pau | Goles | Menos de 2.5 | 55% | Baja | casas + modelo | — |
 | sáb 2 ene 12:00 | Ligue 2 | Clermont Foot vs Pau | Goles (línea segura) | Más de 1.5 | 82% | Alta | modelo | — |
 | sáb 2 ene 12:00 | Ligue 2 | Clermont Foot vs Pau | Ambos anotan | Sí | 62% | Media | modelo | — |
-| sáb 2 ene 13:45 | Serie A | Monza vs Milan | Ganador | Milan | 60% | Media | Kalshi + casas + modelo | 52¢ |
+| sáb 2 ene 13:45 | Serie A | Monza vs Milan | Ganador | Milan | 58% | Media | Kalshi + casas + modelo | 52¢ |
 | sáb 2 ene 13:45 | Serie A | Monza vs Milan | Doble oportunidad | Milan o empate | 82% | Alta | Kalshi + casas + modelo | — |
-| sáb 2 ene 13:45 | Serie A | Monza vs Milan | Goles | Más de 2.5 | 56% | Media | casas + modelo | — |
+| sáb 2 ene 13:45 | Serie A | Monza vs Milan | Goles | Más de 2.5 | 52% | Baja | casas + modelo | — |
 | sáb 2 ene 13:45 | Serie A | Monza vs Milan | Goles (línea segura) | Más de 1.5 | 72% | Alta | modelo | — |
 | sáb 2 ene 13:45 | Serie A | Monza vs Milan | Ambos anotan | Sí | 51% | Baja | modelo | — |
-| sáb 2 ene 14:00 | Ligue 1 | Monaco vs Nice | Ganador | Monaco | 52% | Baja | Kalshi + casas + modelo | 50¢ |
-| sáb 2 ene 14:00 | Ligue 1 | Monaco vs Nice | Doble oportunidad | Monaco o empate | 76% | Alta | Kalshi + casas + modelo | — |
-| sáb 2 ene 14:00 | Ligue 1 | Monaco vs Nice | Goles | Más de 2.5 | 60% | Media | casas + modelo | — |
+| sáb 2 ene 14:00 | Ligue 1 | Monaco vs Nice | Ganador | Monaco | 50% | Baja | Kalshi + casas + modelo | 48¢ |
+| sáb 2 ene 14:00 | Ligue 1 | Monaco vs Nice | Doble oportunidad | Monaco o empate | 75% | Alta | Kalshi + casas + modelo | — |
+| sáb 2 ene 14:00 | Ligue 1 | Monaco vs Nice | Goles | Más de 2.5 | 56% | Media | casas + modelo | — |
 | sáb 2 ene 14:00 | Ligue 1 | Monaco vs Nice | Goles (línea segura) | Más de 1.5 | 76% | Alta | modelo | — |
 | sáb 2 ene 14:00 | Ligue 1 | Monaco vs Nice | Ambos anotan | Sí | 53% | Baja | modelo | — |
 | sáb 2 ene 14:00 | Ligue 1 | Toulouse vs Angers | Ganador | Toulouse | 68% | Media | Kalshi + casas + modelo | 66¢ |
 | sáb 2 ene 14:00 | Ligue 1 | Toulouse vs Angers | Doble oportunidad | Toulouse o empate | 87% | Alta | Kalshi + casas + modelo | — |
-| sáb 2 ene 14:00 | Ligue 1 | Toulouse vs Angers | Goles | Más de 2.5 | 60% | Media | casas + modelo | — |
+| sáb 2 ene 14:00 | Ligue 1 | Toulouse vs Angers | Goles | Más de 2.5 | 58% | Media | casas + modelo | — |
 | sáb 2 ene 14:00 | Ligue 1 | Toulouse vs Angers | Goles (línea segura) | Más de 1.5 | 74% | Alta | modelo | — |
 | sáb 2 ene 14:00 | Ligue 1 | Toulouse vs Angers | Ambos anotan | Sí | 51% | Baja | modelo | — |
-| sáb 2 ene 14:00 | Ligue 1 | Lorient vs Auxerre | Ganador | Lorient | 63% | Media | Kalshi + casas + modelo | 60¢ |
-| sáb 2 ene 14:00 | Ligue 1 | Lorient vs Auxerre | Doble oportunidad | Lorient o empate | 86% | Alta | Kalshi + casas + modelo | — |
-| sáb 2 ene 14:00 | Ligue 1 | Lorient vs Auxerre | Goles | Menos de 2.5 | 54% | Baja | casas + modelo | — |
+| sáb 2 ene 14:00 | Ligue 1 | Lorient vs Auxerre | Ganador | Lorient | 60% | Media | Kalshi + casas + modelo | 57¢ |
+| sáb 2 ene 14:00 | Ligue 1 | Lorient vs Auxerre | Doble oportunidad | Lorient o empate | 84% | Alta | Kalshi + casas + modelo | — |
+| sáb 2 ene 14:00 | Ligue 1 | Lorient vs Auxerre | Goles | Menos de 2.5 | 56% | Media | casas + modelo | — |
 | sáb 2 ene 14:00 | Ligue 1 | Lorient vs Auxerre | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
 | sáb 2 ene 14:00 | Ligue 1 | Lorient vs Auxerre | Ambos anotan | Sí | 53% | Baja | modelo | — |
-| sáb 2 ene 14:00 | La Liga | Espanol vs Barcelona | Ganador | Barcelona | 88% | Alta | Kalshi + casas + modelo | 84¢ |
+| sáb 2 ene 14:00 | La Liga | Espanol vs Barcelona | Ganador | Barcelona | 87% | Alta | Kalshi + casas + modelo | 84¢ |
 | sáb 2 ene 14:00 | La Liga | Espanol vs Barcelona | Doble oportunidad | Barcelona o empate | 96% | Alta | Kalshi + casas + modelo | — |
 | sáb 2 ene 14:00 | La Liga | Espanol vs Barcelona | Goles | Más de 2.5 | 52% | Baja | modelo | — |
 | sáb 2 ene 14:00 | La Liga | Espanol vs Barcelona | Goles (línea segura) | Más de 1.5 | 75% | Alta | modelo | — |
 | sáb 2 ene 14:00 | La Liga | Espanol vs Barcelona | Ambos anotan | No | 50% | Baja | modelo | — |
-| sáb 2 ene 14:00 | Ligue 1 | Troyes vs Rennes | Ganador | Rennes | 54% | Baja | Kalshi + casas + modelo | 48¢ |
+| sáb 2 ene 14:00 | Ligue 1 | Troyes vs Rennes | Ganador | Rennes | 54% | Baja | Kalshi + casas + modelo | 50¢ |
 | sáb 2 ene 14:00 | Ligue 1 | Troyes vs Rennes | Doble oportunidad | Rennes o empate | 77% | Alta | Kalshi + casas + modelo | — |
 | sáb 2 ene 14:00 | Ligue 1 | Troyes vs Rennes | Goles | Más de 2.5 | 60% | Media | modelo | — |
 | sáb 2 ene 14:00 | Ligue 1 | Troyes vs Rennes | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |
 | sáb 2 ene 14:00 | Ligue 1 | Troyes vs Rennes | Ambos anotan | Sí | 58% | Media | modelo | — |
-| sáb 2 ene 14:00 | LaLiga 2 | Granada vs Almería | Ganador | Granada | 35% | Baja | casas + modelo | — |
-| sáb 2 ene 14:00 | LaLiga 2 | Granada vs Almería | Doble oportunidad | Granada o Almería (no empate) | 70% | Alta | casas + modelo | — |
+| sáb 2 ene 14:00 | LaLiga 2 | Granada vs Almería | Ganador | Almería | 36% | Baja | casas + modelo | — |
+| sáb 2 ene 14:00 | LaLiga 2 | Granada vs Almería | Doble oportunidad | Granada o Almería (no empate) | 70% | Media | casas + modelo | — |
 | sáb 2 ene 14:00 | LaLiga 2 | Granada vs Almería | Goles | Menos de 2.5 | 53% | Baja | casas + modelo | — |
 | sáb 2 ene 14:00 | LaLiga 2 | Granada vs Almería | Goles (línea segura) | Más de 1.5 | 74% | Alta | modelo | — |
 | sáb 2 ene 14:00 | LaLiga 2 | Granada vs Almería | Ambos anotan | Sí | 54% | Baja | modelo | — |
-| sáb 2 ene 14:30 | Liga Portugal | Sporting CP vs Santa Clara | Ganador | Sporting CP | 75% | Alta | casas + modelo | — |
-| sáb 2 ene 14:30 | Liga Portugal | Sporting CP vs Santa Clara | Doble oportunidad | Sporting CP o empate | 91% | Alta | casas + modelo | — |
+| sáb 2 ene 14:30 | Liga Portugal | Sporting CP vs Santa Clara | Ganador | Sporting CP | 74% | Alta | casas + modelo | — |
+| sáb 2 ene 14:30 | Liga Portugal | Sporting CP vs Santa Clara | Doble oportunidad | Sporting CP o empate | 90% | Alta | casas + modelo | — |
 | sáb 2 ene 14:30 | Liga Portugal | Sporting CP vs Santa Clara | Goles | Más de 2.5 | 58% | Media | casas + modelo | — |
 | sáb 2 ene 14:30 | Liga Portugal | Sporting CP vs Santa Clara | Goles (línea segura) | Más de 1.5 | 81% | Alta | modelo | — |
 | sáb 2 ene 14:30 | Liga Portugal | Sporting CP vs Santa Clara | Ambos anotan | No | 52% | Baja | modelo | — |
@@ -467,9 +467,9 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | dom 3 ene 06:00 | Premiership de Escocia | Rangers vs Celtic | Goles | Más de 2.5 | 59% | Media | modelo | — |
 | dom 3 ene 06:00 | Premiership de Escocia | Rangers vs Celtic | Goles (línea segura) | Más de 1.5 | 85% | Alta | modelo | — |
 | dom 3 ene 06:00 | Premiership de Escocia | Rangers vs Celtic | Ambos anotan | Sí | 62% | Media | modelo | — |
-| dom 3 ene 07:00 | La Liga | Villarreal vs Sevilla | Ganador | Villarreal | 53% | Baja | Kalshi + casas + modelo | 51¢ |
-| dom 3 ene 07:00 | La Liga | Villarreal vs Sevilla | Doble oportunidad | Villarreal o empate | 77% | Alta | Kalshi + casas + modelo | — |
-| dom 3 ene 07:00 | La Liga | Villarreal vs Sevilla | Goles | Más de 2.5 | 61% | Media | casas + modelo | — |
+| dom 3 ene 07:00 | La Liga | Villarreal vs Sevilla | Ganador | Villarreal | 53% | Baja | Kalshi + casas + modelo | 50¢ |
+| dom 3 ene 07:00 | La Liga | Villarreal vs Sevilla | Doble oportunidad | Villarreal o Sevilla (no empate) | 77% | Alta | Kalshi + casas + modelo | — |
+| dom 3 ene 07:00 | La Liga | Villarreal vs Sevilla | Goles | Más de 2.5 | 59% | Media | modelo | — |
 | dom 3 ene 07:00 | La Liga | Villarreal vs Sevilla | Goles (línea segura) | Más de 1.5 | 81% | Alta | modelo | — |
 | dom 3 ene 07:00 | La Liga | Villarreal vs Sevilla | Ambos anotan | Sí | 57% | Media | modelo | — |
 | dom 3 ene 07:00 | LaLiga 2 | Córdoba vs FC Andorra | Ganador | Córdoba | 51% | Baja | casas + modelo | — |
@@ -483,7 +483,7 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | dom 3 ene 08:00 | Premier League | Chelsea vs Newcastle | Goles (línea segura) | Más de 1.5 | 79% | Alta | modelo | — |
 | dom 3 ene 08:00 | Premier League | Chelsea vs Newcastle | Ambos anotan | Sí | 56% | Media | modelo | — |
 | dom 3 ene 08:00 | Ligue 1 | Le Mans vs Lyon | Ganador | Lyon | 52% | Baja | Kalshi + casas + modelo | 48¢ |
-| dom 3 ene 08:00 | Ligue 1 | Le Mans vs Lyon | Doble oportunidad | Lyon o empate | 77% | Alta | Kalshi + casas + modelo | — |
+| dom 3 ene 08:00 | Ligue 1 | Le Mans vs Lyon | Doble oportunidad | Lyon o empate | 78% | Alta | Kalshi + casas + modelo | — |
 | dom 3 ene 08:00 | Ligue 1 | Le Mans vs Lyon | Goles | Más de 2.5 | 50% | Baja | casas + modelo | — |
 | dom 3 ene 08:00 | Ligue 1 | Le Mans vs Lyon | Goles (línea segura) | Más de 1.5 | 75% | Alta | modelo | — |
 | dom 3 ene 08:00 | Ligue 1 | Le Mans vs Lyon | Ambos anotan | Sí | 54% | Baja | modelo | — |
@@ -492,7 +492,7 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | dom 3 ene 08:00 | Serie A | Como vs Lecce | Goles | Menos de 2.5 | 51% | Baja | modelo | — |
 | dom 3 ene 08:00 | Serie A | Como vs Lecce | Goles (línea segura) | Más de 1.5 | 75% | Alta | modelo | — |
 | dom 3 ene 08:00 | Serie A | Como vs Lecce | Ambos anotan | No | 51% | Baja | modelo | — |
-| dom 3 ene 08:00 | Serie A | Udinese vs Atalanta | Ganador | Atalanta | 51% | Baja | Kalshi + casas + modelo | 46¢ |
+| dom 3 ene 08:00 | Serie A | Udinese vs Atalanta | Ganador | Atalanta | 52% | Baja | Kalshi + casas + modelo | 48¢ |
 | dom 3 ene 08:00 | Serie A | Udinese vs Atalanta | Doble oportunidad | Atalanta o empate | 76% | Alta | Kalshi + casas + modelo | — |
 | dom 3 ene 08:00 | Serie A | Udinese vs Atalanta | Goles | Más de 2.5 | 60% | Media | casas + modelo | — |
 | dom 3 ene 08:00 | Serie A | Udinese vs Atalanta | Goles (línea segura) | Más de 1.5 | 73% | Alta | modelo | — |
@@ -517,4 +517,113 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | dom 3 ene 09:30 | Liga Portugal | Moreirense vs Académico de Viseu | Goles | Menos de 2.5 | 54% | Baja | casas + modelo | — |
 | dom 3 ene 09:30 | Liga Portugal | Moreirense vs Académico de Viseu | Goles (línea segura) | Más de 1.5 | 76% | Alta | modelo | — |
 | dom 3 ene 09:30 | Liga Portugal | Moreirense vs Académico de Viseu | Ambos anotan | Sí | 55% | Baja | modelo | — |
+| dom 3 ene 10:15 | Ligue 1 | Lille vs Strasbourg | Ganador | Lille | 53% | Baja | Kalshi + casas + modelo | 51¢ |
+| dom 3 ene 10:15 | Ligue 1 | Lille vs Strasbourg | Doble oportunidad | Lille o empate | 78% | Alta | Kalshi + casas + modelo | — |
+| dom 3 ene 10:15 | Ligue 1 | Lille vs Strasbourg | Goles | Más de 2.5 | 51% | Baja | casas + modelo | — |
+| dom 3 ene 10:15 | Ligue 1 | Lille vs Strasbourg | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
+| dom 3 ene 10:15 | Ligue 1 | Lille vs Strasbourg | Ambos anotan | Sí | 54% | Baja | modelo | — |
+| dom 3 ene 10:15 | Ligue 1 | Paris FC vs Le Havre | Ganador | Paris FC | 76% | Alta | Kalshi + casas + modelo | 72¢ |
+| dom 3 ene 10:15 | Ligue 1 | Paris FC vs Le Havre | Doble oportunidad | Paris FC o empate | 91% | Alta | Kalshi + casas + modelo | — |
+| dom 3 ene 10:15 | Ligue 1 | Paris FC vs Le Havre | Goles | Más de 2.5 | 54% | Baja | modelo | — |
+| dom 3 ene 10:15 | Ligue 1 | Paris FC vs Le Havre | Goles (línea segura) | Más de 1.5 | 78% | Alta | modelo | — |
+| dom 3 ene 10:15 | Ligue 1 | Paris FC vs Le Havre | Ambos anotan | Sí | 53% | Baja | modelo | — |
+| dom 3 ene 10:30 | Premier League | Man City vs Tottenham | Ganador | Man City | 62% | Media | Kalshi + casas + modelo | 57¢ |
+| dom 3 ene 10:30 | Premier League | Man City vs Tottenham | Doble oportunidad | Man City o empate | 83% | Alta | Kalshi + casas + modelo | — |
+| dom 3 ene 10:30 | Premier League | Man City vs Tottenham | Goles | Más de 2.5 | 61% | Media | casas + modelo | — |
+| dom 3 ene 10:30 | Premier League | Man City vs Tottenham | Goles (línea segura) | Más de 1.5 | 78% | Alta | modelo | — |
+| dom 3 ene 10:30 | Premier League | Man City vs Tottenham | Ambos anotan | Sí | 50% | Baja | modelo | — |
+| dom 3 ene 11:00 | Serie A | Parma vs Napoli | Ganador | Napoli | 73% | Alta | Kalshi + casas + modelo | 68¢ |
+| dom 3 ene 11:00 | Serie A | Parma vs Napoli | Doble oportunidad | Napoli o empate | 90% | Alta | Kalshi + casas + modelo | — |
+| dom 3 ene 11:00 | Serie A | Parma vs Napoli | Goles | Más de 2.5 | 60% | Media | casas + modelo | — |
+| dom 3 ene 11:00 | Serie A | Parma vs Napoli | Goles (línea segura) | Más de 1.5 | 70% | Alta | modelo | — |
+| dom 3 ene 11:00 | Serie A | Parma vs Napoli | Ambos anotan | No | 51% | Baja | modelo | — |
+| dom 3 ene 11:30 | La Liga | Malaga vs Elche | Ganador | Elche | 38% | Baja | Kalshi + casas + modelo | 35¢ |
+| dom 3 ene 11:30 | La Liga | Malaga vs Elche | Doble oportunidad | Malaga o Elche (no empate) | 74% | Alta | Kalshi + casas + modelo | — |
+| dom 3 ene 11:30 | La Liga | Malaga vs Elche | Goles | Más de 2.5 | 57% | Media | casas + modelo | — |
+| dom 3 ene 11:30 | La Liga | Malaga vs Elche | Goles (línea segura) | Más de 1.5 | 73% | Alta | modelo | — |
+| dom 3 ene 11:30 | La Liga | Malaga vs Elche | Ambos anotan | Sí | 52% | Baja | modelo | — |
+| dom 3 ene 11:30 | La Liga | Santander vs Ath Bilbao | Ganador | Ath Bilbao | 59% | Media | Kalshi + casas + modelo | 57¢ |
+| dom 3 ene 11:30 | La Liga | Santander vs Ath Bilbao | Doble oportunidad | Santander o Ath Bilbao (no empate) | 79% | Alta | Kalshi + casas + modelo | — |
+| dom 3 ene 11:30 | La Liga | Santander vs Ath Bilbao | Goles | Más de 2.5 | 60% | Media | modelo | — |
+| dom 3 ene 11:30 | La Liga | Santander vs Ath Bilbao | Goles (línea segura) | Más de 1.5 | 81% | Alta | modelo | — |
+| dom 3 ene 11:30 | La Liga | Santander vs Ath Bilbao | Ambos anotan | Sí | 60% | Media | modelo | — |
+| dom 3 ene 11:30 | LaLiga 2 | Las Palmas vs Tenerife | Ganador | Las Palmas | 45% | Baja | casas + modelo | — |
+| dom 3 ene 11:30 | LaLiga 2 | Las Palmas vs Tenerife | Doble oportunidad | Las Palmas o empate | 73% | Alta | casas + modelo | — |
+| dom 3 ene 11:30 | LaLiga 2 | Las Palmas vs Tenerife | Goles | Menos de 2.5 | 55% | Baja | casas + modelo | — |
+| dom 3 ene 11:30 | LaLiga 2 | Las Palmas vs Tenerife | Goles (línea segura) | Más de 1.5 | 76% | Alta | modelo | — |
+| dom 3 ene 11:30 | LaLiga 2 | Las Palmas vs Tenerife | Ambos anotan | Sí | 55% | Baja | modelo | — |
+| dom 3 ene 11:30 | LaLiga 2 | Real Oviedo vs Castellón | Ganador | Castellón | 55% | Baja | casas + modelo | — |
+| dom 3 ene 11:30 | LaLiga 2 | Real Oviedo vs Castellón | Doble oportunidad | Castellón o empate | 80% | Alta | casas + modelo | — |
+| dom 3 ene 11:30 | LaLiga 2 | Real Oviedo vs Castellón | Goles | Menos de 2.5 | 52% | Baja | casas + modelo | — |
+| dom 3 ene 11:30 | LaLiga 2 | Real Oviedo vs Castellón | Goles (línea segura) | Más de 1.5 | 79% | Alta | modelo | — |
+| dom 3 ene 11:30 | LaLiga 2 | Real Oviedo vs Castellón | Ambos anotan | Sí | 55% | Media | modelo | — |
+| dom 3 ene 12:00 | NFL | New Orleans Saints en Atlanta Falcons | Ganador | New Orleans Saints | 59% | Media | Kalshi + casas + modelo | 55¢ |
+| dom 3 ene 12:00 | NFL | New Orleans Saints en Atlanta Falcons | Hándicap | New Orleans Saints gana por más de 2.5 | 50% | Baja | casas | 48¢ |
+| dom 3 ene 12:00 | NFL | New Orleans Saints en Atlanta Falcons | Total de puntos | Más de 45.5 | 50% | Baja | casas | 49¢ |
+| dom 3 ene 12:00 | NFL | New Orleans Saints en Atlanta Falcons | Puntos (línea segura) | Más de 35.5 | 78% | Alta | casas | 78¢ |
+| dom 3 ene 12:00 | NFL | Seattle Seahawks en Carolina Panthers | Ganador | Seattle Seahawks | 67% | Media | Kalshi + casas + modelo | 66¢ |
+| dom 3 ene 12:00 | NFL | Seattle Seahawks en Carolina Panthers | Hándicap | Seattle Seahawks gana por más de 3.5 | 50% | Baja | casas | 52¢ |
+| dom 3 ene 12:00 | NFL | Seattle Seahawks en Carolina Panthers | Total de puntos | Más de 45.5 | 50% | Baja | casas | 50¢ |
+| dom 3 ene 12:00 | NFL | Seattle Seahawks en Carolina Panthers | Puntos (línea segura) | Menos de 55.5 | 78% | Alta | casas | 78¢ |
+| dom 3 ene 12:00 | NFL | Indianapolis Colts en Cleveland Browns | Ganador | Cleveland Browns | 71% | Alta | Kalshi + casas + modelo | 72¢ |
+| dom 3 ene 12:00 | NFL | Indianapolis Colts en Cleveland Browns | Hándicap | Cleveland Browns gana por más de 6.5 | 50% | Baja | casas | 50¢ |
+| dom 3 ene 12:00 | NFL | Indianapolis Colts en Cleveland Browns | Total de puntos | Más de 41.5 | 50% | Baja | casas | 50¢ |
+| dom 3 ene 12:00 | NFL | Indianapolis Colts en Cleveland Browns | Puntos (línea segura) | Más de 31.5 | 78% | Alta | casas | 80¢ |
+| dom 3 ene 12:00 | NFL | New York Giants en Dallas Cowboys | Ganador | Dallas Cowboys | 54% | Baja | Kalshi + casas + modelo | 58¢ |
+| dom 3 ene 12:00 | NFL | New York Giants en Dallas Cowboys | Hándicap | New York Giants +3.5 (gana o pierde por menos de 3.5) | 52% | Baja | casas | 56¢ |
+| dom 3 ene 12:00 | NFL | New York Giants en Dallas Cowboys | Total de puntos | Más de 53.5 | 50% | Baja | casas | 50¢ |
+| dom 3 ene 12:00 | NFL | New York Giants en Dallas Cowboys | Puntos (línea segura) | Más de 43.5 | 78% | Alta | casas | 76¢ |
+| dom 3 ene 12:00 | NFL | Buffalo Bills en Miami Dolphins | Ganador | Buffalo Bills | 93% | Alta | Kalshi + casas + modelo | 90¢ |
+| dom 3 ene 12:00 | NFL | Buffalo Bills en Miami Dolphins | Hándicap | Buffalo Bills gana por más de 15.5 | 50% | Baja | casas | 52¢ |
+| dom 3 ene 12:00 | NFL | Buffalo Bills en Miami Dolphins | Hándicap seguro | Buffalo Bills gana por más de 7.5 | 74% | Alta | casas | 74¢ |
+| dom 3 ene 12:00 | NFL | Buffalo Bills en Miami Dolphins | Total de puntos | Más de 44.5 | 50% | Baja | casas | 50¢ |
+| dom 3 ene 12:00 | NFL | Buffalo Bills en Miami Dolphins | Puntos (línea segura) | Más de 34.5 | 78% | Alta | casas | 79¢ |
+| dom 3 ene 12:00 | NFL | Minnesota Vikings en New York Jets | Ganador | Minnesota Vikings | 64% | Media | Kalshi + casas + modelo | 66¢ |
+| dom 3 ene 12:00 | NFL | Minnesota Vikings en New York Jets | Hándicap | Minnesota Vikings gana por más de 3.5 | 50% | Baja | casas | 50¢ |
+| dom 3 ene 12:00 | NFL | Minnesota Vikings en New York Jets | Total de puntos | Más de 38.5 | 50% | Baja | casas | 48¢ |
+| dom 3 ene 12:00 | NFL | Minnesota Vikings en New York Jets | Puntos (línea segura) | Menos de 48.5 | 78% | Alta | casas | 80¢ |
+| dom 3 ene 12:00 | NFL | Los Angeles Rams en Tampa Bay Buccaneers | Ganador | Los Angeles Rams | 59% | Media | modelo | — |
+| dom 3 ene 12:00 | NFL | Pittsburgh Steelers en Tennessee Titans | Ganador | Pittsburgh Steelers | 64% | Media | Kalshi + casas + modelo | 57¢ |
+| dom 3 ene 12:00 | NFL | Pittsburgh Steelers en Tennessee Titans | Hándicap | Pittsburgh Steelers gana por más de 2.5 | 50% | Baja | casas | 52¢ |
+| dom 3 ene 12:00 | NFL | Pittsburgh Steelers en Tennessee Titans | Total de puntos | Más de 38.5 | 50% | Baja | casas | 50¢ |
+| dom 3 ene 12:00 | NFL | Pittsburgh Steelers en Tennessee Titans | Puntos (línea segura) | Más de 29.5 | 76% | Alta | casas | 78¢ |
+| dom 3 ene 13:45 | Serie A | Bologna vs Juventus | Ganador | Juventus | 52% | Baja | Kalshi + casas + modelo | 48¢ |
+| dom 3 ene 13:45 | Serie A | Bologna vs Juventus | Doble oportunidad | Juventus o empate | 78% | Alta | Kalshi + casas + modelo | — |
+| dom 3 ene 13:45 | Serie A | Bologna vs Juventus | Goles | Menos de 2.5 | 55% | Baja | casas + modelo | — |
+| dom 3 ene 13:45 | Serie A | Bologna vs Juventus | Goles (línea segura) | Más de 1.5 | 72% | Alta | modelo | — |
+| dom 3 ene 13:45 | Serie A | Bologna vs Juventus | Ambos anotan | Sí | 51% | Baja | modelo | — |
+| dom 3 ene 13:45 | Ligue 1 | Lens vs Paris SG | Ganador | Paris SG | 66% | Media | Kalshi + casas + modelo | 62¢ |
+| dom 3 ene 13:45 | Ligue 1 | Lens vs Paris SG | Doble oportunidad | Paris SG o empate | 84% | Alta | Kalshi + casas + modelo | — |
+| dom 3 ene 13:45 | Ligue 1 | Lens vs Paris SG | Goles | Más de 2.5 | 53% | Baja | modelo | — |
+| dom 3 ene 13:45 | Ligue 1 | Lens vs Paris SG | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
+| dom 3 ene 13:45 | Ligue 1 | Lens vs Paris SG | Ambos anotan | Sí | 56% | Media | modelo | — |
+| dom 3 ene 14:00 | La Liga | Celta vs La Coruna | Ganador | Celta | 52% | Baja | Kalshi + casas + modelo | 50¢ |
+| dom 3 ene 14:00 | La Liga | Celta vs La Coruna | Doble oportunidad | Celta o empate | 78% | Alta | Kalshi + casas + modelo | — |
+| dom 3 ene 14:00 | La Liga | Celta vs La Coruna | Goles | Menos de 2.5 | 54% | Baja | casas + modelo | — |
+| dom 3 ene 14:00 | La Liga | Celta vs La Coruna | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
+| dom 3 ene 14:00 | La Liga | Celta vs La Coruna | Ambos anotan | Sí | 53% | Baja | modelo | — |
+| dom 3 ene 14:00 | LaLiga 2 | Mallorca vs Sporting Gijón | Ganador | Mallorca | 53% | Baja | casas + modelo | — |
+| dom 3 ene 14:00 | LaLiga 2 | Mallorca vs Sporting Gijón | Doble oportunidad | Mallorca o empate | 79% | Alta | casas + modelo | — |
+| dom 3 ene 14:00 | LaLiga 2 | Mallorca vs Sporting Gijón | Goles | Menos de 2.5 | 55% | Media | casas + modelo | — |
+| dom 3 ene 14:00 | LaLiga 2 | Mallorca vs Sporting Gijón | Goles (línea segura) | Más de 1.5 | 72% | Alta | modelo | — |
+| dom 3 ene 14:00 | LaLiga 2 | Mallorca vs Sporting Gijón | Ambos anotan | Sí | 50% | Baja | modelo | — |
+| dom 3 ene 14:30 | Liga Portugal | Vitória de Guimaraes vs Rio Ave | Ganador | Vitória de Guimaraes | 63% | Media | casas + modelo | — |
+| dom 3 ene 14:30 | Liga Portugal | Vitória de Guimaraes vs Rio Ave | Doble oportunidad | Vitória de Guimaraes o empate | 85% | Alta | casas + modelo | — |
+| dom 3 ene 14:30 | Liga Portugal | Vitória de Guimaraes vs Rio Ave | Goles | Más de 2.5 | 58% | Media | casas + modelo | — |
+| dom 3 ene 14:30 | Liga Portugal | Vitória de Guimaraes vs Rio Ave | Goles (línea segura) | Más de 1.5 | 75% | Alta | modelo | — |
+| dom 3 ene 14:30 | Liga Portugal | Vitória de Guimaraes vs Rio Ave | Ambos anotan | No | 50% | Baja | modelo | — |
+| dom 3 ene 15:05 | NFL | Las Vegas Raiders en Arizona Cardinals | Ganador | Las Vegas Raiders | 71% | Alta | Kalshi + casas + modelo | 70¢ |
+| dom 3 ene 15:05 | NFL | Las Vegas Raiders en Arizona Cardinals | Hándicap | Las Vegas Raiders gana por más de 4.5 | 50% | Baja | casas | 52¢ |
+| dom 3 ene 15:05 | NFL | Las Vegas Raiders en Arizona Cardinals | Total de puntos | Más de 46.5 | 50% | Baja | casas | 50¢ |
+| dom 3 ene 15:05 | NFL | Las Vegas Raiders en Arizona Cardinals | Puntos (línea segura) | Más de 37.5 | 76% | Alta | casas | 74¢ |
+| dom 3 ene 15:25 | NFL | Detroit Lions en Chicago Bears | Ganador | Chicago Bears | 63% | Media | Kalshi + casas + modelo | 68¢ |
+| dom 3 ene 15:25 | NFL | Detroit Lions en Chicago Bears | Hándicap | Chicago Bears gana por más de 5.5 | 50% | Baja | casas | 50¢ |
+| dom 3 ene 15:25 | NFL | Detroit Lions en Chicago Bears | Total de puntos | Más de 49.5 | 50% | Baja | casas | 50¢ |
+| dom 3 ene 15:25 | NFL | Detroit Lions en Chicago Bears | Puntos (línea segura) | Más de 39.5 | 78% | Alta | casas | 78¢ |
+| dom 3 ene 15:25 | NFL | Philadelphia Eagles en San Francisco 49ers | Ganador | San Francisco 49ers | 91% | Alta | Kalshi + casas + modelo | 92¢ |
+| dom 3 ene 15:25 | NFL | Philadelphia Eagles en San Francisco 49ers | Hándicap | Philadelphia Eagles +16.5 (gana o pierde por menos de 16.5) | 53% | Baja | casas | 50¢ |
+| dom 3 ene 15:25 | NFL | Philadelphia Eagles en San Francisco 49ers | Hándicap seguro | San Francisco 49ers gana por más de 7.5 | 74% | Alta | casas | 75¢ |
+| dom 3 ene 15:25 | NFL | Philadelphia Eagles en San Francisco 49ers | Total de puntos | Menos de 39.5 | 53% | Baja | casas | 54¢ |
+| dom 3 ene 15:25 | NFL | Philadelphia Eagles en San Francisco 49ers | Puntos (línea segura) | Menos de 47.5 | 76% | Alta | casas | 78¢ |
+| dom 3 ene 16:00 | NBA | Detroit Pistons en Denver Nuggets | Ganador | Denver Nuggets | 55% | Media | Kalshi + modelo | 56¢ |
 

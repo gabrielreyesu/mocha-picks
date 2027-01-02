@@ -7731,3 +7731,7 @@ fecha,sport,id,mercado,pick,prob,fuente,acierto
 2027-01-01,nba,401910239,Hándicap seguro,Houston Rockets gana por más de 5.5,0.7248,casas,0
 2027-01-01,nba,401910239,Total de puntos,Más de 219.5,0.5,casas,0
 2027-01-01,nba,401910239,Puntos (línea segura),Más de 205.5,0.7829,casas,1
+2027-01-01,nba,401910240,Ganador,Boston Celtics,0.7426,Kalshi + casas + modelo,1
+2027-01-01,nba,401910240,Hándicap,Boston Celtics gana por más de 8.5,0.5,casas,1
+2027-01-01,nba,401910240,Total de puntos,Más de 224.5,0.5,casas,1
+2027-01-01,nba,401910240,Puntos (línea segura),Más de 210.5,0.7829,casas,1
