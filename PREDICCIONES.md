@@ -1,4 +1,4 @@
-# Mocha Picks — predicciones actualizadas 2 ene 2027 11:07 (hora Chicago)
+# Mocha Picks — predicciones actualizadas 2 ene 2027 13:49 (hora Chicago)
 
 📱 **Versión para el teléfono:** https://gabrielreyesu.github.io/mocha-picks/ (tarjetas, filtros por deporte y día, buscador).
 
@@ -17,55 +17,54 @@
 ## NBA
 | Fecha (hora Chicago) | Partido | Favorito del modelo | Modelo | Kalshi | Polymarket | Casas | Diferencia esperada | Total esperado | Bajas: local / visita |
 |---|---|---|---|---|---|---|---|---|---|
-| sáb 2 ene 12:00 | Cleveland Cavaliers en Charlotte Hornets | Charlotte Hornets | 57% | 48% | 46% | 47% | 2.3 pts | 225 pts | 2 / 2 |
 | sáb 2 ene 16:00 | New York Knicks en Denver Nuggets | Denver Nuggets | 61% | 60% | 60% | 59% | 3.4 pts | 229 pts | 4 / 3 |
-| sáb 2 ene 18:00 | Minnesota Timberwolves en Indiana Pacers | Indiana Pacers | 51% | 42% | 43% | 44% | 0.6 pts | 231 pts | 3 / 6 |
+| sáb 2 ene 18:00 | Minnesota Timberwolves en Indiana Pacers | Indiana Pacers | 51% | 38% | 38% | 38% | 0.6 pts | 231 pts | 3 / 6 |
 | sáb 2 ene 18:00 | Miami Heat en New Orleans Pelicans | Miami Heat | 67% | 70% | 70% | 69% | 5.0 pts | 228 pts | 0 / 0 |
-| sáb 2 ene 18:30 | Dallas Mavericks en Atlanta Hawks | Atlanta Hawks | 58% | 68% | 68% | 68% | 2.3 pts | 225 pts | 6 / 8 |
-| sáb 2 ene 19:00 | Los Angeles Lakers en Chicago Bulls | Los Angeles Lakers | 58% | 72% | 72% | 71% | 2.1 pts | 228 pts | 1 / 0 |
-| sáb 2 ene 19:00 | Utah Jazz en Oklahoma City Thunder | Oklahoma City Thunder | 81% | 85% | 84% | 83% | 10.5 pts | 234 pts | 5 / 5 |
-| sáb 2 ene 19:30 | Brooklyn Nets en Golden State Warriors | Golden State Warriors | 63% | 74% | 72% | 72% | 3.9 pts | 224 pts | 4 / 1 |
+| sáb 2 ene 18:30 | Dallas Mavericks en Atlanta Hawks | Atlanta Hawks | 58% | 62% | 62% | 64% | 2.3 pts | 225 pts | 6 / 8 |
+| sáb 2 ene 19:00 | Los Angeles Lakers en Chicago Bulls | Los Angeles Lakers | 58% | 74% | 74% | 73% | 2.1 pts | 228 pts | 1 / 0 |
+| sáb 2 ene 19:00 | Utah Jazz en Oklahoma City Thunder | Oklahoma City Thunder | 81% | 82% | 82% | 81% | 10.5 pts | 234 pts | 5 / 5 |
+| sáb 2 ene 19:30 | Brooklyn Nets en Golden State Warriors | Golden State Warriors | 63% | 70% | 68% | 70% | 3.9 pts | 224 pts | 4 / 1 |
 | sáb 2 ene 20:00 | Sacramento Kings en Phoenix Suns | Phoenix Suns | 78% | 86% | 86% | 84% | 9.0 pts | 223 pts | 3 / 3 |
-| sáb 2 ene 21:00 | Boston Celtics en Portland Trail Blazers | Boston Celtics | 74% | 50% | 50% | 51% | 7.8 pts | 223 pts | 2 / 3 |
-| dom 3 ene 16:00 | Detroit Pistons en Denver Nuggets | Denver Nuggets | 58% | 56% | 56% | — | 2.3 pts | 228 pts | 4 / 3 |
-| dom 3 ene 16:30 | Charlotte Hornets en Milwaukee Bucks | Charlotte Hornets | 71% | 66% | 66% | — | 6.7 pts | 224 pts | 4 / 2 |
-| dom 3 ene 17:00 | Memphis Grizzlies en Orlando Magic | Orlando Magic | 55% | 50% | 51% | — | 1.5 pts | 215 pts | 6 / 5 |
-| dom 3 ene 18:00 | LA Clippers en Washington Wizards | Washington Wizards | 58% | 50% | 52% | — | 2.7 pts | 222 pts | 7 / 4 |
-| dom 3 ene 18:00 | Los Angeles Lakers en Toronto Raptors | Los Angeles Lakers | 59% | 59% | 59% | — | 2.7 pts | 225 pts | 4 / 0 |
-| dom 3 ene 18:00 | Cleveland Cavaliers en Houston Rockets | Houston Rockets | 72% | 72% | 72% | — | 7.0 pts | 231 pts | 1 / 2 |
-| dom 3 ene 18:00 | San Antonio Spurs en Minnesota Timberwolves | San Antonio Spurs | 61% | 76% | 76% | — | 3.0 pts | 223 pts | 6 / 3 |
-| dom 3 ene 19:00 | Sacramento Kings en Oklahoma City Thunder | Oklahoma City Thunder | 88% | 85% | 85% | — | 14.8 pts | 227 pts | 5 / 3 |
-| lun 4 ene 18:00 | Chicago Bulls en Indiana Pacers | Indiana Pacers | 62% | 62% | 63% | — | 3.6 pts | 230 pts | 3 / 1 |
-| lun 4 ene 18:00 | Atlanta Hawks en Philadelphia 76ers | Philadelphia 76ers | 51% | 63% | 61% | — | 0.1 pts | 220 pts | 3 / 6 |
-| lun 4 ene 19:00 | Dallas Mavericks en New Orleans Pelicans | Dallas Mavericks | 73% | 64% | 64% | — | 7.4 pts | 227 pts | 0 / 8 |
-| lun 4 ene 20:00 | Boston Celtics en Phoenix Suns | Boston Celtics | 73% | 69% | 68% | — | 7.3 pts | 224 pts | 3 / 3 |
-| lun 4 ene 20:00 | Brooklyn Nets en Utah Jazz | Utah Jazz | 53% | 55% | 59% | — | 0.9 pts | 229 pts | 5 / 1 |
-| lun 4 ene 21:00 | New York Knicks en Portland Trail Blazers | New York Knicks | 53% | 39% | 37% | — | 0.9 pts | 221 pts | 2 / 3 |
-| mar 5 ene 18:00 | LA Clippers en Orlando Magic | Orlando Magic | 78% | 70% | 70% | — | 9.6 pts | 218 pts | 6 / 4 |
-| mar 5 ene 18:00 | Atlanta Hawks en Charlotte Hornets | Charlotte Hornets | 56% | 53% | 50% | — | 2.3 pts | 220 pts | 2 / 6 |
-| mar 5 ene 18:00 | Toronto Raptors en Cleveland Cavaliers | Cleveland Cavaliers | 62% | 66% | 68% | — | 3.5 pts | 228 pts | 2 / 4 |
-| mar 5 ene 18:00 | Los Angeles Lakers en Washington Wizards | Los Angeles Lakers | 73% | 72% | 71% | — | 7.0 pts | 226 pts | 7 / 0 |
-| mar 5 ene 18:30 | Memphis Grizzlies en Miami Heat | Miami Heat | 50% | 56% | 56% | — | 0.0 pts | 226 pts | 0 / 5 |
-| mar 5 ene 19:00 | Milwaukee Bucks en Chicago Bulls | Chicago Bulls | 79% | 66% | 76% | — | 9.7 pts | 229 pts | 1 / 4 |
-| mar 5 ene 19:00 | Minnesota Timberwolves en Houston Rockets | Houston Rockets | 63% | 68% | 66% | — | 4.1 pts | 229 pts | 1 / 6 |
-| mar 5 ene 21:00 | Phoenix Suns en Denver Nuggets | Denver Nuggets | 68% | 70% | 70% | — | 5.5 pts | 228 pts | 4 / 3 |
-| mar 5 ene 21:00 | Detroit Pistons en Sacramento Kings | Detroit Pistons | 79% | 73% | 70% | — | 9.7 pts | 223 pts | 3 / 3 |
+| sáb 2 ene 21:00 | Boston Celtics en Portland Trail Blazers | Boston Celtics | 74% | 51% | 50% | 51% | 7.8 pts | 223 pts | 2 / 3 |
+| dom 3 ene 16:00 | Detroit Pistons en Denver Nuggets | Denver Nuggets | 58% | 53% | 52% | — | 2.3 pts | 228 pts | 4 / 3 |
+| dom 3 ene 16:30 | Charlotte Hornets en Milwaukee Bucks | Charlotte Hornets | 71% | 69% | 69% | — | 6.7 pts | 224 pts | 4 / 2 |
+| dom 3 ene 17:00 | Memphis Grizzlies en Orlando Magic | Orlando Magic | 55% | 50% | 50% | — | 1.5 pts | 215 pts | 6 / 5 |
+| dom 3 ene 18:00 | LA Clippers en Washington Wizards | Washington Wizards | 58% | 52% | 53% | — | 2.7 pts | 222 pts | 7 / 4 |
+| dom 3 ene 18:00 | Los Angeles Lakers en Toronto Raptors | Los Angeles Lakers | 59% | 55% | 55% | — | 2.7 pts | 225 pts | 4 / 0 |
+| dom 3 ene 18:00 | Cleveland Cavaliers en Houston Rockets | Houston Rockets | 72% | 72% | 74% | — | 7.0 pts | 231 pts | 1 / 2 |
+| dom 3 ene 18:00 | San Antonio Spurs en Minnesota Timberwolves | San Antonio Spurs | 61% | 74% | 74% | — | 3.0 pts | 223 pts | 6 / 3 |
+| dom 3 ene 19:00 | Sacramento Kings en Oklahoma City Thunder | Oklahoma City Thunder | 88% | 86% | 86% | — | 14.8 pts | 227 pts | 5 / 3 |
+| lun 4 ene 18:00 | Chicago Bulls en Indiana Pacers | Indiana Pacers | 62% | 63% | 63% | — | 3.6 pts | 230 pts | 3 / 1 |
+| lun 4 ene 18:00 | Atlanta Hawks en Philadelphia 76ers | Philadelphia 76ers | 51% | 65% | 64% | — | 0.1 pts | 220 pts | 3 / 6 |
+| lun 4 ene 19:00 | Dallas Mavericks en New Orleans Pelicans | Dallas Mavericks | 73% | 62% | 62% | — | 7.4 pts | 227 pts | 0 / 8 |
+| lun 4 ene 20:00 | Boston Celtics en Phoenix Suns | Boston Celtics | 73% | 69% | 69% | — | 7.3 pts | 224 pts | 3 / 3 |
+| lun 4 ene 20:00 | Brooklyn Nets en Utah Jazz | Utah Jazz | 53% | 54% | 55% | — | 0.9 pts | 229 pts | 5 / 1 |
+| lun 4 ene 21:00 | New York Knicks en Portland Trail Blazers | New York Knicks | 53% | 38% | 40% | — | 0.9 pts | 221 pts | 2 / 3 |
+| mar 5 ene 18:00 | Atlanta Hawks en Charlotte Hornets | Charlotte Hornets | 56% | 54% | 52% | — | 2.3 pts | 220 pts | 2 / 6 |
+| mar 5 ene 18:00 | Toronto Raptors en Cleveland Cavaliers | Cleveland Cavaliers | 62% | 66% | 66% | — | 3.5 pts | 228 pts | 2 / 4 |
+| mar 5 ene 18:00 | LA Clippers en Orlando Magic | Orlando Magic | 78% | 70% | 74% | — | 9.6 pts | 218 pts | 6 / 4 |
+| mar 5 ene 18:00 | Los Angeles Lakers en Washington Wizards | Los Angeles Lakers | 73% | 74% | 75% | — | 7.0 pts | 226 pts | 7 / 0 |
+| mar 5 ene 18:30 | Memphis Grizzlies en Miami Heat | Miami Heat | 50% | 57% | 57% | — | 0.0 pts | 226 pts | 0 / 5 |
+| mar 5 ene 19:00 | Minnesota Timberwolves en Houston Rockets | Houston Rockets | 63% | 68% | 67% | — | 4.1 pts | 229 pts | 1 / 6 |
+| mar 5 ene 19:00 | Milwaukee Bucks en Chicago Bulls | Chicago Bulls | 79% | 66% | 68% | — | 9.7 pts | 229 pts | 1 / 4 |
+| mar 5 ene 21:00 | Phoenix Suns en Denver Nuggets | Denver Nuggets | 68% | 70% | 71% | — | 5.5 pts | 228 pts | 4 / 3 |
+| mar 5 ene 21:00 | Detroit Pistons en Sacramento Kings | Detroit Pistons | 79% | 76% | 78% | — | 9.7 pts | 223 pts | 3 / 3 |
 | mié 6 ene 18:30 | Utah Jazz en Brooklyn Nets | Brooklyn Nets | 58% | — | 50% | — | 2.6 pts | 230 pts | 1 / 5 |
-| mié 6 ene 18:30 | Oklahoma City Thunder en Philadelphia 76ers | Oklahoma City Thunder | 56% | 40% | 43% | — | 1.9 pts | 222 pts | 3 / 5 |
+| mié 6 ene 18:30 | Oklahoma City Thunder en Philadelphia 76ers | Oklahoma City Thunder | 56% | 41% | 44% | — | 1.9 pts | 222 pts | 3 / 5 |
 | mié 6 ene 19:00 | Portland Trail Blazers en New Orleans Pelicans | Portland Trail Blazers | 66% | — | 64% | — | 4.5 pts | 222 pts | 0 / 2 |
-| mié 6 ene 19:00 | Indiana Pacers en San Antonio Spurs | San Antonio Spurs | 80% | 72% | 74% | — | 10.1 pts | 223 pts | 3 / 3 |
-| mié 6 ene 21:00 | New York Knicks en Golden State Warriors | New York Knicks | 58% | 38% | 38% | — | 1.9 pts | 227 pts | 4 / 3 |
+| mié 6 ene 19:00 | Indiana Pacers en San Antonio Spurs | San Antonio Spurs | 80% | 78% | 76% | — | 10.1 pts | 223 pts | 3 / 3 |
+| mié 6 ene 21:00 | New York Knicks en Golden State Warriors | New York Knicks | 58% | 39% | 40% | — | 1.9 pts | 227 pts | 4 / 3 |
 | jue 7 ene 18:00 | Indiana Pacers en Atlanta Hawks | Atlanta Hawks | 65% | — | 66% | — | 4.3 pts | 230 pts | 6 / 3 |
 | jue 7 ene 18:00 | Denver Nuggets en Charlotte Hornets | Denver Nuggets | 53% | — | 62% | — | 0.8 pts | 224 pts | 2 / 4 |
 | jue 7 ene 18:00 | Cleveland Cavaliers en Orlando Magic | Orlando Magic | 61% | — | 50% | — | 3.5 pts | 226 pts | 6 / 2 |
 | jue 7 ene 18:00 | Oklahoma City Thunder en Washington Wizards | Oklahoma City Thunder | 76% | — | 62% | — | 8.5 pts | 225 pts | 7 / 5 |
-| jue 7 ene 18:30 | Minnesota Timberwolves en Toronto Raptors | Minnesota Timberwolves | 56% | — | 57% | — | 1.8 pts | 225 pts | 4 / 6 |
 | jue 7 ene 18:30 | Miami Heat en Brooklyn Nets | Miami Heat | 51% | — | 70% | — | 0.0 pts | 227 pts | 1 / 0 |
-| jue 7 ene 19:00 | Portland Trail Blazers en Dallas Mavericks | Dallas Mavericks | 65% | — | 66% | — | 4.7 pts | 226 pts | 8 / 2 |
+| jue 7 ene 18:30 | Minnesota Timberwolves en Toronto Raptors | Minnesota Timberwolves | 56% | — | 57% | — | 1.8 pts | 225 pts | 4 / 6 |
 | jue 7 ene 19:00 | LA Clippers en Milwaukee Bucks | LA Clippers | 51% | — | 48% | — | 0.4 pts | 230 pts | 4 / 4 |
+| jue 7 ene 19:00 | Portland Trail Blazers en Dallas Mavericks | Dallas Mavericks | 65% | — | 69% | — | 4.7 pts | 226 pts | 8 / 2 |
 | jue 7 ene 19:30 | Memphis Grizzlies en Houston Rockets | Houston Rockets | 67% | — | 74% | — | 5.1 pts | 223 pts | 1 / 5 |
 | jue 7 ene 21:00 | Detroit Pistons en Golden State Warriors | Detroit Pistons | 61% | — | 54% | — | 2.9 pts | 226 pts | 4 / 3 |
-| jue 7 ene 21:00 | Boston Celtics en Los Angeles Lakers | Boston Celtics | 63% | — | 53% | — | 4.1 pts | 230 pts | 0 / 3 |
+| jue 7 ene 21:00 | Boston Celtics en Los Angeles Lakers | Boston Celtics | 63% | — | 57% | — | 4.1 pts | 230 pts | 0 / 3 |
 | jue 7 ene 21:00 | Chicago Bulls en Sacramento Kings | Chicago Bulls | 73% | — | 64% | — | 7.6 pts | 229 pts | 3 / 1 |
 | vie 8 ene 18:00 | Miami Heat en Philadelphia 76ers | Philadelphia 76ers | 62% | — | 64% | — | 3.4 pts | 227 pts | 3 / 0 |
 | vie 8 ene 18:00 | Minnesota Timberwolves en Washington Wizards | Minnesota Timberwolves | 74% | — | 70% | — | 7.7 pts | 226 pts | 7 / 6 |
@@ -79,28 +78,25 @@
 ## NFL
 | Fecha (hora Chicago) | Partido | Favorito del modelo | Modelo | Kalshi | Polymarket | Casas | Diferencia esperada | Total esperado | Bajas: local / visita |
 |---|---|---|---|---|---|---|---|---|---|
-| sáb 2 ene 15:30 | Washington Commanders en Jacksonville Jaguars | Jacksonville Jaguars | 75% | 72% | 74% | 73% | 8.2 pts | 46 pts | 4 / 4 |
+| sáb 2 ene 15:30 | Washington Commanders en Jacksonville Jaguars | Jacksonville Jaguars | 75% | 72% | 72% | 72% | 8.2 pts | 46 pts | 4 / 4 |
 | sáb 2 ene 19:00 | Kansas City Chiefs en Los Angeles Chargers | Kansas City Chiefs | 68% | 78% | 78% | 76% | 5.4 pts | 44 pts | 8 / 7 |
 | dom 3 ene 12:00 | New Orleans Saints en Atlanta Falcons | Atlanta Falcons | 52% | 46% | 45% | 46% | 0.7 pts | 41 pts | 3 / 2 |
 | dom 3 ene 12:00 | Seattle Seahawks en Carolina Panthers | Seattle Seahawks | 56% | 66% | 66% | 64% | 1.9 pts | 49 pts | 5 / 5 |
 | dom 3 ene 12:00 | Indianapolis Colts en Cleveland Browns | Cleveland Browns | 77% | 72% | 72% | 72% | 8.1 pts | 44 pts | 2 / 2 |
-| dom 3 ene 12:00 | New York Giants en Dallas Cowboys | New York Giants | 51% | 42% | 41% | 42% | 0.2 pts | 51 pts | 5 / 7 |
-| dom 3 ene 12:00 | Buffalo Bills en Miami Dolphins | Buffalo Bills | 85% | 90% | 92% | 91% | 13.1 pts | 43 pts | 4 / 6 |
-| dom 3 ene 12:00 | Minnesota Vikings en New York Jets | Minnesota Vikings | 54% | 64% | 66% | 62% | 1.5 pts | 45 pts | 1 / 3 |
-| dom 3 ene 12:00 | Los Angeles Rams en Tampa Bay Buccaneers | Los Angeles Rams | 59% | — | 66% | — | 2.9 pts | 45 pts | 6 / 4 |
+| dom 3 ene 12:00 | New York Giants en Dallas Cowboys | New York Giants | 51% | 42% | 41% | 41% | 0.2 pts | 51 pts | 5 / 7 |
+| dom 3 ene 12:00 | Buffalo Bills en Miami Dolphins | Buffalo Bills | 85% | 90% | 92% | 90% | 13.1 pts | 43 pts | 4 / 6 |
+| dom 3 ene 12:00 | Minnesota Vikings en New York Jets | Minnesota Vikings | 54% | 62% | 62% | 62% | 1.5 pts | 45 pts | 1 / 3 |
+| dom 3 ene 12:00 | Los Angeles Rams en Tampa Bay Buccaneers | Los Angeles Rams | 59% | — | 64% | — | 2.9 pts | 45 pts | 6 / 4 |
 | dom 3 ene 12:00 | Pittsburgh Steelers en Tennessee Titans | Pittsburgh Steelers | 71% | 57% | 57% | 57% | 5.9 pts | 45 pts | 4 / 2 |
-| dom 3 ene 15:05 | Las Vegas Raiders en Arizona Cardinals | Las Vegas Raiders | 60% | 70% | 68% | 68% | 2.7 pts | 45 pts | 5 / 7 |
-| dom 3 ene 15:25 | Detroit Lions en Chicago Bears | Detroit Lions | 52% | 31% | 32% | 33% | 0.4 pts | 48 pts | 6 / 8 |
-| dom 3 ene 15:25 | Philadelphia Eagles en San Francisco 49ers | San Francisco 49ers | 88% | 92% | 92% | 91% | 14.0 pts | 47 pts | 9 / 8 |
-| dom 3 ene 19:20 | Denver Broncos en New England Patriots | Denver Broncos | 57% | 57% | 57% | 57% | 2.3 pts | 45 pts | 4 / 5 |
+| dom 3 ene 15:05 | Las Vegas Raiders en Arizona Cardinals | Las Vegas Raiders | 60% | 68% | 68% | 68% | 2.7 pts | 45 pts | 5 / 7 |
+| dom 3 ene 15:25 | Detroit Lions en Chicago Bears | Detroit Lions | 52% | 31% | 32% | 32% | 0.4 pts | 48 pts | 6 / 8 |
+| dom 3 ene 15:25 | Philadelphia Eagles en San Francisco 49ers | San Francisco 49ers | 88% | 92% | 92% | 90% | 14.0 pts | 47 pts | 9 / 8 |
+| dom 3 ene 19:20 | Denver Broncos en New England Patriots | Denver Broncos | 57% | 56% | 57% | 57% | 2.3 pts | 45 pts | 4 / 5 |
 | lun 4 ene 19:15 | Houston Texans en Green Bay Packers | Green Bay Packers | 54% | 64% | 64% | 61% | 1.5 pts | 46 pts | 1 / 3 |
 
 ## Fútbol: ligas (Premier, La Liga, Serie A, Bundesliga, Ligue 1)
 | Fecha (hora Chicago) | Liga | Partido | Modelo: local / empate / visita | Kalshi: local / empate / visita | Goles: +1.5 / +2.5 / +3.5 | Ambos anotan | Gana por 2+: local / visita | Bajas: local / visita |
 |---|---|---|---|---|---|---|---|---|
-| sáb 2 ene 11:30 | Premier League | Bournemouth vs Aston Villa | 41% / 27% / 32% | 42% / 26% / 32% | 79% / 55% / 33% | 56% | 20% / 16% | Sin datos de bajas |
-| sáb 2 ene 11:30 | La Liga | Sociedad vs Osasuna | 54% / 25% / 21% | 55% / 24% / 21% | 81% / 59% / 36% | 57% | 32% / 7% | Sin datos de bajas |
-| sáb 2 ene 13:45 | Serie A | Monza vs Milan | 13% / 20% / 68% | 20% / 24% / 55% | 72% / 48% / 25% | 51% | 6% / 31% | Sin datos de bajas |
 | sáb 2 ene 14:00 | La Liga | Espanol vs Barcelona | 10% / 17% / 73% | 8% / 12% / 76% | 75% / 52% / 29% | 50% | 3% / 41% | Sin datos de bajas |
 | sáb 2 ene 14:00 | Ligue 1 | Troyes vs Rennes | 21% / 24% / 55% | 26% / 24% / 48% | 80% / 60% / 37% | 58% | 11% / 25% | Sin datos de bajas |
 | sáb 2 ene 14:00 | Ligue 1 | Toulouse vs Angers | 58% / 26% / 17% | 64% / 21% / 15% | 74% / 48% / 27% | 51% | 26% / 8% | Sin datos de bajas |
@@ -110,8 +106,8 @@
 | dom 3 ene 07:00 | La Liga | Villarreal vs Sevilla | 58% / 24% / 18% | 50% / 25% / 26% | 81% / 59% / 36% | 57% | 34% / 6% | Sin datos de bajas |
 | dom 3 ene 08:00 | Ligue 1 | Le Mans vs Lyon | 32% / 27% / 40% | 23% / 26% / 50% | 75% / 50% / 28% | 54% | 14% / 19% | Sin datos de bajas |
 | dom 3 ene 08:00 | Premier League | Chelsea vs Newcastle | 43% / 27% / 30% | 52% / 24% / 24% | 79% / 56% / 33% | 56% | 19% / 17% | Sin datos de bajas |
-| dom 3 ene 08:00 | Serie A | Como vs Lecce | 71% / 21% / 9% | 76% / 15% / 9% | 75% / 49% / 26% | 49% | 34% / 4% | Sin datos de bajas |
 | dom 3 ene 08:00 | Serie A | Udinese vs Atalanta | 22% / 25% / 52% | 29% / 26% / 46% | 73% / 48% / 25% | 52% | 9% / 23% | Sin datos de bajas |
+| dom 3 ene 08:00 | Serie A | Como vs Lecce | 71% / 21% / 9% | 76% / 15% / 9% | 75% / 49% / 26% | 49% | 34% / 4% | Sin datos de bajas |
 | dom 3 ene 09:15 | La Liga | Real Madrid vs Getafe | 82% / 13% / 5% | 90% / 8% / 4% | 77% / 51% / 29% | 43% | 50% / 1% | Sin datos de bajas |
 | dom 3 ene 10:15 | Ligue 1 | Lille vs Strasbourg | 55% / 26% / 19% | 49% / 27% / 24% | 77% / 52% / 30% | 54% | 25% / 11% | Sin datos de bajas |
 | dom 3 ene 10:15 | Ligue 1 | Paris FC vs Le Havre | 64% / 22% / 13% | 72% / 18% / 10% | 78% / 54% / 32% | 53% | 33% / 7% | Sin datos de bajas |
@@ -119,15 +115,15 @@
 | dom 3 ene 11:00 | Serie A | Parma vs Napoli | 21% / 24% / 55% | 11% / 18% / 71% | 70% / 46% / 23% | 49% | 6% / 27% | Sin datos de bajas |
 | dom 3 ene 11:30 | La Liga | Malaga vs Elche | 28% / 27% / 45% | 37% / 28% / 36% | 73% / 48% / 25% | 52% | 8% / 25% | Sin datos de bajas |
 | dom 3 ene 11:30 | La Liga | Santander vs Ath Bilbao | 43% / 28% / 29% | 22% / 22% / 56% | 81% / 60% / 37% | 60% | 19% / 14% | Sin datos de bajas |
-| dom 3 ene 13:45 | Ligue 1 | Lens vs Paris SG | 24% / 25% / 51% | 20% / 20% / 60% | 77% / 53% / 31% | 56% | 15% / 19% | Sin datos de bajas |
 | dom 3 ene 13:45 | Serie A | Bologna vs Juventus | 33% / 27% / 39% | 26% / 29% / 45% | 72% / 47% / 24% | 51% | 7% / 27% | Sin datos de bajas |
+| dom 3 ene 13:45 | Ligue 1 | Lens vs Paris SG | 24% / 25% / 51% | 20% / 20% / 60% | 77% / 53% / 31% | 56% | 15% / 19% | Sin datos de bajas |
 | dom 3 ene 14:00 | La Liga | Celta vs La Coruna | 54% / 25% / 20% | 53% / 28% / 20% | 77% / 52% / 29% | 53% | 32% / 6% | Sin datos de bajas |
 | lun 4 ene 14:00 | La Liga | Betis vs Alaves | 61% / 24% / 15% | 57% / 24% / 20% | 79% / 55% / 32% | 55% | 29% / 7% | Sin datos de bajas |
-| mar 5 ene 11:30 | Serie A | Genoa vs Monza | 52% / 25% / 23% | 41% / 29% / 30% | 81% / 58% / 35% | 56% | 33% / 7% | Sin datos de bajas |
 | mar 5 ene 11:30 | Serie A | Venezia vs Roma | 12% / 19% / 68% | 18% / 22% / 62% | 74% / 49% / 26% | 52% | 6% / 31% | Sin datos de bajas |
+| mar 5 ene 11:30 | Serie A | Genoa vs Monza | 52% / 25% / 23% | 41% / 29% / 30% | 81% / 58% / 35% | 56% | 33% / 7% | Sin datos de bajas |
 | mar 5 ene 13:30 | Premier League | Everton vs Aston Villa | 29% / 26% / 45% | 38% / 26% / 36% | 81% / 59% / 36% | 57% | 15% / 22% | Sin datos de bajas |
-| mar 5 ene 13:30 | Premier League | Brighton vs Bournemouth | 51% / 25% / 24% | 50% / 24% / 26% | 79% / 55% / 32% | 53% | 34% / 7% | Sin datos de bajas |
 | mar 5 ene 13:30 | Premier League | Nott'm Forest vs Hull | 45% / 28% / 26% | 62% / 22% / 15% | 72% / 46% / 24% | 46% | 29% / 7% | Sin datos de bajas |
+| mar 5 ene 13:30 | Premier League | Brighton vs Bournemouth | 51% / 25% / 24% | 50% / 24% / 26% | 79% / 55% / 32% | 53% | 34% / 7% | Sin datos de bajas |
 | mar 5 ene 13:30 | Premier League | Arsenal vs Brentford | 64% / 22% / 13% | 64% / 22% / 16% | 79% / 54% / 32% | 53% | 33% / 8% | Sin datos de bajas |
 | mar 5 ene 13:45 | Serie A | Milan vs Fiorentina | 68% / 22% / 11% | 54% / 24% / 22% | 80% / 58% / 34% | 57% | 28% / 8% | Sin datos de bajas |
 | mar 5 ene 14:15 | Premier League | Sunderland vs Liverpool | 24% / 25% / 51% | 22% / 24% / 54% | 74% / 49% / 27% | 51% | 11% / 25% | Sin datos de bajas |
@@ -148,10 +144,10 @@
 | sáb 9 ene 07:00 | La Liga | Ath Madrid vs Santander | 71% / 18% / 11% | 80% / 12% / 8% | 83% / 63% / 40% | 55% | 44% / 4% | Sin datos de bajas |
 | sáb 9 ene 08:00 | Serie A | Monza vs Frosinone | 33% / 28% / 40% | 36% / 26% / 38% | 78% / 55% / 31% | 57% | 19% / 14% | Sin datos de bajas |
 | sáb 9 ene 08:30 | Bundesliga | FC Koln vs Freiburg | 29% / 26% / 45% | 31% / 27% / 42% | 83% / 61% / 40% | 61% | 25% / 14% | Sin datos de bajas |
-| sáb 9 ene 08:30 | Bundesliga | Paderborn vs RB Leipzig | 19% / 24% / 57% | 16% / 18% / 66% | 86% / 69% / 48% | 64% | 12% / 30% | Sin datos de bajas |
+| sáb 9 ene 08:30 | Bundesliga | Hoffenheim vs Elversberg | 52% / 24% / 24% | 58% / 20% / 22% | 86% / 66% / 45% | 61% | 40% / 7% | Sin datos de bajas |
 | sáb 9 ene 08:30 | Bundesliga | Ein Frankfurt vs Schalke 04 | 60% / 23% / 17% | 61% / 20% / 19% | 83% / 60% / 38% | 58% | 36% / 8% | Sin datos de bajas |
 | sáb 9 ene 08:30 | Bundesliga | Stuttgart vs Augsburg | 50% / 25% / 25% | 52% / 20% / 28% | 85% / 65% / 44% | 62% | 32% / 10% | Sin datos de bajas |
-| sáb 9 ene 08:30 | Bundesliga | Hoffenheim vs Elversberg | 52% / 24% / 24% | 58% / 20% / 22% | 86% / 66% / 45% | 61% | 40% / 7% | Sin datos de bajas |
+| sáb 9 ene 08:30 | Bundesliga | Paderborn vs RB Leipzig | 19% / 24% / 57% | 16% / 18% / 66% | 86% / 69% / 48% | 64% | 12% / 30% | Sin datos de bajas |
 | sáb 9 ene 09:15 | La Liga | La Coruna vs Vallecano | 37% / 29% / 34% | 40% / 28% / 32% | 72% / 47% / 25% | 53% | 17% / 12% | Sin datos de bajas |
 | sáb 9 ene 11:00 | Serie A | Roma vs Milan | 41% / 29% / 29% | 47% / 28% / 26% | 74% / 48% / 25% | 52% | 23% / 9% | Sin datos de bajas |
 | sáb 9 ene 11:30 | Bundesliga | M'gladbach vs Bayern Munich | 10% / 17% / 72% | 12% / 15% / 74% | 82% / 60% / 38% | 58% | 7% / 39% | Sin datos de bajas |
@@ -231,85 +227,31 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 
 | Hora (Chicago) | Competición | Partido | Mercado | Pick | Probabilidad | Confianza | Fuente | Kalshi |
 |---|---|---|---|---|---|---|---|---|
-| sáb 2 ene 11:30 | La Liga | Sociedad vs Osasuna | Ganador | Sociedad | 60% | Media | Kalshi + casas + modelo | 57¢ |
-| sáb 2 ene 11:30 | La Liga | Sociedad vs Osasuna | Doble oportunidad | Sociedad o empate | 82% | Alta | Kalshi + casas + modelo | — |
-| sáb 2 ene 11:30 | La Liga | Sociedad vs Osasuna | Goles | Más de 2.5 | 59% | Media | casas + modelo | — |
-| sáb 2 ene 11:30 | La Liga | Sociedad vs Osasuna | Goles (línea segura) | Más de 1.5 | 81% | Alta | modelo | — |
-| sáb 2 ene 11:30 | La Liga | Sociedad vs Osasuna | Ambos anotan | Sí | 57% | Media | modelo | — |
-| sáb 2 ene 11:30 | Premier League | Bournemouth vs Aston Villa | Ganador | Bournemouth | 42% | Baja | Kalshi + casas + modelo | 42¢ |
-| sáb 2 ene 11:30 | Premier League | Bournemouth vs Aston Villa | Doble oportunidad | Bournemouth o Aston Villa (no empate) | 75% | Alta | Kalshi + casas + modelo | — |
-| sáb 2 ene 11:30 | Premier League | Bournemouth vs Aston Villa | Goles | Más de 2.5 | 55% | Media | modelo | — |
-| sáb 2 ene 11:30 | Premier League | Bournemouth vs Aston Villa | Goles (línea segura) | Más de 1.5 | 79% | Alta | modelo | — |
-| sáb 2 ene 11:30 | Premier League | Bournemouth vs Aston Villa | Ambos anotan | Sí | 56% | Media | modelo | — |
-| sáb 2 ene 11:30 | LaLiga 2 | Real Valladolid vs Burgos | Ganador | Real Valladolid | 48% | Baja | casas + modelo | — |
-| sáb 2 ene 11:30 | LaLiga 2 | Real Valladolid vs Burgos | Doble oportunidad | Real Valladolid o empate | 75% | Alta | casas + modelo | — |
-| sáb 2 ene 11:30 | LaLiga 2 | Real Valladolid vs Burgos | Goles | Menos de 2.5 | 53% | Baja | casas + modelo | — |
-| sáb 2 ene 11:30 | LaLiga 2 | Real Valladolid vs Burgos | Goles (línea segura) | Más de 1.5 | 79% | Alta | modelo | — |
-| sáb 2 ene 11:30 | LaLiga 2 | Real Valladolid vs Burgos | Ambos anotan | Sí | 59% | Media | modelo | — |
-| sáb 2 ene 12:00 | NBA | Cleveland Cavaliers en Charlotte Hornets | Ganador | Cleveland Cavaliers | 54% | Baja | Kalshi + casas + modelo | 52¢ |
-| sáb 2 ene 12:00 | NBA | Cleveland Cavaliers en Charlotte Hornets | Hándicap | Cleveland Cavaliers gana por más de 1.5 | 50% | Baja | casas | 50¢ |
-| sáb 2 ene 12:00 | NBA | Cleveland Cavaliers en Charlotte Hornets | Total de puntos | Menos de 217.5 | 52% | Baja | casas | 52¢ |
-| sáb 2 ene 12:00 | NBA | Cleveland Cavaliers en Charlotte Hornets | Puntos (línea segura) | Más de 203.5 | 77% | Alta | casas | 78¢ |
-| sáb 2 ene 12:00 | Ligue 2 | Grenoble vs Sochaux | Ganador | Sochaux | 35% | Baja | casas + modelo | — |
-| sáb 2 ene 12:00 | Ligue 2 | Grenoble vs Sochaux | Doble oportunidad | Grenoble o Sochaux (no empate) | 69% | Media | casas + modelo | — |
-| sáb 2 ene 12:00 | Ligue 2 | Grenoble vs Sochaux | Goles | Menos de 2.5 | 59% | Media | casas + modelo | — |
-| sáb 2 ene 12:00 | Ligue 2 | Grenoble vs Sochaux | Goles (línea segura) | Más de 1.5 | 70% | Alta | modelo | — |
-| sáb 2 ene 12:00 | Ligue 2 | Grenoble vs Sochaux | Ambos anotan | No | 52% | Baja | modelo | — |
-| sáb 2 ene 12:00 | Ligue 2 | Dunkerque vs Boulogne | Ganador | Boulogne | 36% | Baja | casas + modelo | — |
-| sáb 2 ene 12:00 | Ligue 2 | Dunkerque vs Boulogne | Doble oportunidad | Dunkerque o Boulogne (no empate) | 72% | Alta | casas + modelo | — |
-| sáb 2 ene 12:00 | Ligue 2 | Dunkerque vs Boulogne | Goles | Menos de 2.5 | 51% | Baja | casas + modelo | — |
-| sáb 2 ene 12:00 | Ligue 2 | Dunkerque vs Boulogne | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
-| sáb 2 ene 12:00 | Ligue 2 | Dunkerque vs Boulogne | Ambos anotan | Sí | 55% | Media | modelo | — |
-| sáb 2 ene 12:00 | Ligue 2 | Clermont Foot vs Pau | Ganador | Pau | 39% | Baja | casas + modelo | — |
-| sáb 2 ene 12:00 | Ligue 2 | Clermont Foot vs Pau | Doble oportunidad | Clermont Foot o Pau (no empate) | 72% | Alta | casas + modelo | — |
-| sáb 2 ene 12:00 | Ligue 2 | Clermont Foot vs Pau | Goles | Menos de 2.5 | 55% | Media | casas + modelo | — |
-| sáb 2 ene 12:00 | Ligue 2 | Clermont Foot vs Pau | Goles (línea segura) | Más de 1.5 | 82% | Alta | modelo | — |
-| sáb 2 ene 12:00 | Ligue 2 | Clermont Foot vs Pau | Ambos anotan | Sí | 62% | Media | modelo | — |
-| sáb 2 ene 12:00 | Ligue 2 | Montpellier vs Guingamp | Ganador | Montpellier | 54% | Baja | casas + modelo | — |
-| sáb 2 ene 12:00 | Ligue 2 | Montpellier vs Guingamp | Doble oportunidad | Montpellier o empate | 79% | Alta | casas + modelo | — |
-| sáb 2 ene 12:00 | Ligue 2 | Montpellier vs Guingamp | Goles | Más de 2.5 | 51% | Baja | casas + modelo | — |
-| sáb 2 ene 12:00 | Ligue 2 | Montpellier vs Guingamp | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |
-| sáb 2 ene 12:00 | Ligue 2 | Montpellier vs Guingamp | Ambos anotan | Sí | 51% | Baja | modelo | — |
-| sáb 2 ene 12:00 | Ligue 2 | Rodez Aveyron vs Red Star FC 93 | Ganador | Red Star FC 93 | 37% | Baja | casas + modelo | — |
-| sáb 2 ene 12:00 | Ligue 2 | Rodez Aveyron vs Red Star FC 93 | Doble oportunidad | Rodez Aveyron o Red Star FC 93 (no empate) | 73% | Alta | casas + modelo | — |
-| sáb 2 ene 12:00 | Ligue 2 | Rodez Aveyron vs Red Star FC 93 | Goles | Más de 2.5 | 59% | Media | casas + modelo | — |
-| sáb 2 ene 12:00 | Ligue 2 | Rodez Aveyron vs Red Star FC 93 | Goles (línea segura) | Más de 1.5 | 78% | Alta | modelo | — |
-| sáb 2 ene 12:00 | Ligue 2 | Rodez Aveyron vs Red Star FC 93 | Ambos anotan | Sí | 58% | Media | modelo | — |
-| sáb 2 ene 12:00 | Ligue 2 | Dijon FCO vs Nantes | Ganador | Nantes | 37% | Baja | casas + modelo | — |
-| sáb 2 ene 12:00 | Ligue 2 | Dijon FCO vs Nantes | Doble oportunidad | Dijon FCO o Nantes (no empate) | 72% | Alta | casas + modelo | — |
-| sáb 2 ene 12:00 | Ligue 2 | Dijon FCO vs Nantes | Goles | Menos de 2.5 | 52% | Baja | casas + modelo | — |
-| sáb 2 ene 12:00 | Ligue 2 | Dijon FCO vs Nantes | Goles (línea segura) | Más de 1.5 | 78% | Alta | modelo | — |
-| sáb 2 ene 12:00 | Ligue 2 | Dijon FCO vs Nantes | Ambos anotan | Sí | 57% | Media | modelo | — |
-| sáb 2 ene 13:45 | Serie A | Monza vs Milan | Ganador | Milan | 58% | Media | Kalshi + casas + modelo | 50¢ |
-| sáb 2 ene 13:45 | Serie A | Monza vs Milan | Doble oportunidad | Milan o empate | 82% | Alta | Kalshi + casas + modelo | — |
-| sáb 2 ene 13:45 | Serie A | Monza vs Milan | Goles | Más de 2.5 | 53% | Baja | casas + modelo | — |
-| sáb 2 ene 13:45 | Serie A | Monza vs Milan | Goles (línea segura) | Más de 1.5 | 72% | Alta | modelo | — |
-| sáb 2 ene 13:45 | Serie A | Monza vs Milan | Ambos anotan | Sí | 51% | Baja | modelo | — |
-| sáb 2 ene 14:00 | La Liga | Espanol vs Barcelona | Ganador | Barcelona | 87% | Alta | Kalshi + casas + modelo | 82¢ |
-| sáb 2 ene 14:00 | La Liga | Espanol vs Barcelona | Doble oportunidad | Barcelona o empate | 95% | Alta | Kalshi + casas + modelo | — |
-| sáb 2 ene 14:00 | La Liga | Espanol vs Barcelona | Goles | Más de 2.5 | 52% | Baja | modelo | — |
-| sáb 2 ene 14:00 | La Liga | Espanol vs Barcelona | Goles (línea segura) | Más de 1.5 | 75% | Alta | modelo | — |
-| sáb 2 ene 14:00 | La Liga | Espanol vs Barcelona | Ambos anotan | No | 50% | Baja | modelo | — |
-| sáb 2 ene 14:00 | Ligue 1 | Troyes vs Rennes | Ganador | Rennes | 54% | Baja | Kalshi + casas + modelo | 50¢ |
-| sáb 2 ene 14:00 | Ligue 1 | Troyes vs Rennes | Doble oportunidad | Rennes o empate | 77% | Alta | Kalshi + casas + modelo | — |
-| sáb 2 ene 14:00 | Ligue 1 | Troyes vs Rennes | Goles | Más de 2.5 | 60% | Media | modelo | — |
-| sáb 2 ene 14:00 | Ligue 1 | Troyes vs Rennes | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |
-| sáb 2 ene 14:00 | Ligue 1 | Troyes vs Rennes | Ambos anotan | Sí | 58% | Media | modelo | — |
-| sáb 2 ene 14:00 | Ligue 1 | Toulouse vs Angers | Ganador | Toulouse | 67% | Media | Kalshi + casas + modelo | 64¢ |
-| sáb 2 ene 14:00 | Ligue 1 | Toulouse vs Angers | Doble oportunidad | Toulouse o empate | 86% | Alta | Kalshi + casas + modelo | — |
-| sáb 2 ene 14:00 | Ligue 1 | Toulouse vs Angers | Goles | Más de 2.5 | 62% | Media | casas + modelo | — |
-| sáb 2 ene 14:00 | Ligue 1 | Toulouse vs Angers | Goles (línea segura) | Más de 1.5 | 74% | Alta | modelo | — |
-| sáb 2 ene 14:00 | Ligue 1 | Toulouse vs Angers | Ambos anotan | Sí | 51% | Baja | modelo | — |
-| sáb 2 ene 14:00 | Ligue 1 | Monaco vs Nice | Ganador | Monaco | 50% | Baja | Kalshi + casas + modelo | 48¢ |
+| sáb 2 ene 14:00 | Ligue 1 | Lorient vs Auxerre | Ganador | Lorient | 62% | Media | Kalshi + casas + modelo | 58¢ |
+| sáb 2 ene 14:00 | Ligue 1 | Lorient vs Auxerre | Doble oportunidad | Lorient o empate | 85% | Alta | Kalshi + casas + modelo | — |
+| sáb 2 ene 14:00 | Ligue 1 | Lorient vs Auxerre | Goles | Más de 2.5 | 52% | Baja | casas + modelo | — |
+| sáb 2 ene 14:00 | Ligue 1 | Lorient vs Auxerre | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
+| sáb 2 ene 14:00 | Ligue 1 | Lorient vs Auxerre | Ambos anotan | Sí | 53% | Baja | modelo | — |
+| sáb 2 ene 14:00 | Ligue 1 | Monaco vs Nice | Ganador | Monaco | 49% | Baja | Kalshi + casas + modelo | 48¢ |
 | sáb 2 ene 14:00 | Ligue 1 | Monaco vs Nice | Doble oportunidad | Monaco o empate | 75% | Alta | Kalshi + casas + modelo | — |
 | sáb 2 ene 14:00 | Ligue 1 | Monaco vs Nice | Goles | Más de 2.5 | 56% | Media | casas + modelo | — |
 | sáb 2 ene 14:00 | Ligue 1 | Monaco vs Nice | Goles (línea segura) | Más de 1.5 | 76% | Alta | modelo | — |
 | sáb 2 ene 14:00 | Ligue 1 | Monaco vs Nice | Ambos anotan | Sí | 53% | Baja | modelo | — |
-| sáb 2 ene 14:00 | Ligue 1 | Lorient vs Auxerre | Ganador | Lorient | 61% | Media | Kalshi + casas + modelo | 58¢ |
-| sáb 2 ene 14:00 | Ligue 1 | Lorient vs Auxerre | Doble oportunidad | Lorient o empate | 85% | Alta | Kalshi + casas + modelo | — |
-| sáb 2 ene 14:00 | Ligue 1 | Lorient vs Auxerre | Goles | Menos de 2.5 | 53% | Baja | casas + modelo | — |
-| sáb 2 ene 14:00 | Ligue 1 | Lorient vs Auxerre | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
-| sáb 2 ene 14:00 | Ligue 1 | Lorient vs Auxerre | Ambos anotan | Sí | 53% | Baja | modelo | — |
+| sáb 2 ene 14:00 | Ligue 1 | Troyes vs Rennes | Ganador | Rennes | 55% | Media | Kalshi + casas + modelo | 50¢ |
+| sáb 2 ene 14:00 | Ligue 1 | Troyes vs Rennes | Doble oportunidad | Rennes o empate | 78% | Alta | Kalshi + casas + modelo | — |
+| sáb 2 ene 14:00 | Ligue 1 | Troyes vs Rennes | Goles | Más de 2.5 | 60% | Media | modelo | — |
+| sáb 2 ene 14:00 | Ligue 1 | Troyes vs Rennes | Goles (línea segura) | Más de 1.5 | 80% | Alta | modelo | — |
+| sáb 2 ene 14:00 | Ligue 1 | Troyes vs Rennes | Ambos anotan | Sí | 58% | Media | modelo | — |
+| sáb 2 ene 14:00 | La Liga | Espanol vs Barcelona | Ganador | Barcelona | 87% | Alta | Kalshi + casas + modelo | 82¢ |
+| sáb 2 ene 14:00 | La Liga | Espanol vs Barcelona | Doble oportunidad | Barcelona o empate | 96% | Alta | Kalshi + casas + modelo | — |
+| sáb 2 ene 14:00 | La Liga | Espanol vs Barcelona | Goles | Más de 2.5 | 52% | Baja | modelo | — |
+| sáb 2 ene 14:00 | La Liga | Espanol vs Barcelona | Goles (línea segura) | Más de 1.5 | 75% | Alta | modelo | — |
+| sáb 2 ene 14:00 | La Liga | Espanol vs Barcelona | Ambos anotan | No | 50% | Baja | modelo | — |
+| sáb 2 ene 14:00 | Ligue 1 | Toulouse vs Angers | Ganador | Toulouse | 65% | Media | Kalshi + casas + modelo | 64¢ |
+| sáb 2 ene 14:00 | Ligue 1 | Toulouse vs Angers | Doble oportunidad | Toulouse o empate | 85% | Alta | Kalshi + casas + modelo | — |
+| sáb 2 ene 14:00 | Ligue 1 | Toulouse vs Angers | Goles | Más de 2.5 | 60% | Media | casas + modelo | — |
+| sáb 2 ene 14:00 | Ligue 1 | Toulouse vs Angers | Goles (línea segura) | Más de 1.5 | 74% | Alta | modelo | — |
+| sáb 2 ene 14:00 | Ligue 1 | Toulouse vs Angers | Ambos anotan | Sí | 51% | Baja | modelo | — |
 | sáb 2 ene 14:00 | LaLiga 2 | Granada vs Almería | Ganador | Granada | 36% | Baja | casas + modelo | — |
 | sáb 2 ene 14:00 | LaLiga 2 | Granada vs Almería | Doble oportunidad | Granada o Almería (no empate) | 71% | Alta | casas + modelo | — |
 | sáb 2 ene 14:00 | LaLiga 2 | Granada vs Almería | Goles | Más de 2.5 | 53% | Baja | casas + modelo | — |
@@ -322,50 +264,50 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | sáb 2 ene 14:30 | Liga Portugal | Sporting CP vs Santa Clara | Ambos anotan | No | 52% | Baja | modelo | — |
 | sáb 2 ene 15:30 | NFL | Washington Commanders en Jacksonville Jaguars | Ganador | Jacksonville Jaguars | 71% | Alta | Kalshi + casas + modelo | 72¢ |
 | sáb 2 ene 15:30 | NFL | Washington Commanders en Jacksonville Jaguars | Hándicap | Jacksonville Jaguars gana por más de 6.5 | 50% | Baja | casas | 50¢ |
-| sáb 2 ene 15:30 | NFL | Washington Commanders en Jacksonville Jaguars | Total de puntos | Más de 43.5 | 50% | Baja | casas | 50¢ |
+| sáb 2 ene 15:30 | NFL | Washington Commanders en Jacksonville Jaguars | Total de puntos | Más de 43.5 | 50% | Baja | casas | 48¢ |
 | sáb 2 ene 15:30 | NFL | Washington Commanders en Jacksonville Jaguars | Puntos (línea segura) | Más de 34.5 | 76% | Alta | casas | 78¢ |
 | sáb 2 ene 16:00 | NBA | New York Knicks en Denver Nuggets | Ganador | Denver Nuggets | 60% | Media | Kalshi + casas + modelo | 60¢ |
 | sáb 2 ene 16:00 | NBA | New York Knicks en Denver Nuggets | Hándicap | Denver Nuggets gana por más de 3.5 | 50% | Baja | casas | 50¢ |
 | sáb 2 ene 16:00 | NBA | New York Knicks en Denver Nuggets | Total de puntos | Más de 225.5 | 50% | Baja | casas | 52¢ |
 | sáb 2 ene 16:00 | NBA | New York Knicks en Denver Nuggets | Puntos (línea segura) | Más de 211.5 | 78% | Alta | casas | 81¢ |
-| sáb 2 ene 18:00 | NBA | Minnesota Timberwolves en Indiana Pacers | Ganador | Minnesota Timberwolves | 58% | Media | Kalshi + casas + modelo | 57¢ |
-| sáb 2 ene 18:00 | NBA | Minnesota Timberwolves en Indiana Pacers | Hándicap | Minnesota Timberwolves gana por más de 2.5 | 50% | Baja | casas | 52¢ |
-| sáb 2 ene 18:00 | NBA | Minnesota Timberwolves en Indiana Pacers | Total de puntos | Menos de 228.5 | 52% | Baja | casas | 52¢ |
-| sáb 2 ene 18:00 | NBA | Minnesota Timberwolves en Indiana Pacers | Puntos (línea segura) | Más de 214.5 | 77% | Alta | casas | 78¢ |
+| sáb 2 ene 18:00 | NBA | Minnesota Timberwolves en Indiana Pacers | Ganador | Minnesota Timberwolves | 63% | Media | Kalshi + casas + modelo | 62¢ |
+| sáb 2 ene 18:00 | NBA | Minnesota Timberwolves en Indiana Pacers | Hándicap | Minnesota Timberwolves gana por más de 4.5 | 50% | Baja | casas | 48¢ |
+| sáb 2 ene 18:00 | NBA | Minnesota Timberwolves en Indiana Pacers | Total de puntos | Más de 226.5 | 50% | Baja | casas | 48¢ |
+| sáb 2 ene 18:00 | NBA | Minnesota Timberwolves en Indiana Pacers | Puntos (línea segura) | Más de 212.5 | 78% | Alta | casas | 80¢ |
 | sáb 2 ene 18:00 | NBA | Miami Heat en New Orleans Pelicans | Ganador | Miami Heat | 71% | Alta | Kalshi + casas + modelo | 70¢ |
-| sáb 2 ene 18:00 | NBA | Miami Heat en New Orleans Pelicans | Hándicap | Miami Heat gana por más de 6.5 | 50% | Baja | casas | 52¢ |
+| sáb 2 ene 18:00 | NBA | Miami Heat en New Orleans Pelicans | Hándicap | Miami Heat gana por más de 6.5 | 50% | Baja | casas | 50¢ |
 | sáb 2 ene 18:00 | NBA | Miami Heat en New Orleans Pelicans | Total de puntos | Menos de 232.5 | 52% | Baja | casas | 52¢ |
 | sáb 2 ene 18:00 | NBA | Miami Heat en New Orleans Pelicans | Puntos (línea segura) | Más de 218.5 | 77% | Alta | casas | 78¢ |
-| sáb 2 ene 18:30 | NBA | Dallas Mavericks en Atlanta Hawks | Ganador | Atlanta Hawks | 68% | Media | Kalshi + casas + modelo | 68¢ |
-| sáb 2 ene 18:30 | NBA | Dallas Mavericks en Atlanta Hawks | Hándicap | Atlanta Hawks gana por más de 6.5 | 50% | Baja | casas | 51¢ |
-| sáb 2 ene 18:30 | NBA | Dallas Mavericks en Atlanta Hawks | Total de puntos | Menos de 225.5 | 52% | Baja | casas | 52¢ |
+| sáb 2 ene 18:30 | NBA | Dallas Mavericks en Atlanta Hawks | Ganador | Atlanta Hawks | 63% | Media | Kalshi + casas + modelo | 62¢ |
+| sáb 2 ene 18:30 | NBA | Dallas Mavericks en Atlanta Hawks | Hándicap | Atlanta Hawks gana por más de 5.5 | 50% | Baja | casas | 50¢ |
+| sáb 2 ene 18:30 | NBA | Dallas Mavericks en Atlanta Hawks | Total de puntos | Menos de 225.5 | 52% | Baja | casas | 53¢ |
 | sáb 2 ene 18:30 | NBA | Dallas Mavericks en Atlanta Hawks | Puntos (línea segura) | Más de 211.5 | 77% | Alta | casas | 78¢ |
-| sáb 2 ene 19:00 | NBA | Los Angeles Lakers en Chicago Bulls | Ganador | Los Angeles Lakers | 74% | Alta | Kalshi + casas + modelo | 72¢ |
-| sáb 2 ene 19:00 | NBA | Los Angeles Lakers en Chicago Bulls | Hándicap | Los Angeles Lakers gana por más de 7.5 | 50% | Baja | casas | 48¢ |
-| sáb 2 ene 19:00 | NBA | Los Angeles Lakers en Chicago Bulls | Total de puntos | Menos de 232.5 | 52% | Baja | casas | 52¢ |
-| sáb 2 ene 19:00 | NBA | Los Angeles Lakers en Chicago Bulls | Puntos (línea segura) | Más de 218.5 | 77% | Alta | casas | 78¢ |
-| sáb 2 ene 19:00 | NBA | Utah Jazz en Oklahoma City Thunder | Ganador | Oklahoma City Thunder | 85% | Alta | Kalshi + casas + modelo | 85¢ |
-| sáb 2 ene 19:00 | NBA | Utah Jazz en Oklahoma City Thunder | Hándicap | Oklahoma City Thunder gana por más de 12.5 | 50% | Baja | casas | 48¢ |
-| sáb 2 ene 19:00 | NBA | Utah Jazz en Oklahoma City Thunder | Hándicap seguro | Oklahoma City Thunder gana por más de 3.5 | 75% | Alta | casas | 78¢ |
+| sáb 2 ene 19:00 | NBA | Los Angeles Lakers en Chicago Bulls | Ganador | Los Angeles Lakers | 76% | Alta | Kalshi + casas + modelo | 74¢ |
+| sáb 2 ene 19:00 | NBA | Los Angeles Lakers en Chicago Bulls | Hándicap | Los Angeles Lakers gana por más de 8.5 | 50% | Baja | casas | 49¢ |
+| sáb 2 ene 19:00 | NBA | Los Angeles Lakers en Chicago Bulls | Total de puntos | Más de 230.5 | 50% | Baja | casas | 52¢ |
+| sáb 2 ene 19:00 | NBA | Los Angeles Lakers en Chicago Bulls | Puntos (línea segura) | Más de 216.5 | 78% | Alta | casas | 81¢ |
+| sáb 2 ene 19:00 | NBA | Utah Jazz en Oklahoma City Thunder | Ganador | Oklahoma City Thunder | 82% | Alta | Kalshi + casas + modelo | 82¢ |
+| sáb 2 ene 19:00 | NBA | Utah Jazz en Oklahoma City Thunder | Hándicap | Oklahoma City Thunder gana por más de 11.5 | 50% | Baja | casas | 50¢ |
+| sáb 2 ene 19:00 | NBA | Utah Jazz en Oklahoma City Thunder | Hándicap seguro | Oklahoma City Thunder gana por más de 3.5 | 72% | Alta | casas | 75¢ |
 | sáb 2 ene 19:00 | NBA | Utah Jazz en Oklahoma City Thunder | Total de puntos | Menos de 228.5 | 52% | Baja | casas | 52¢ |
 | sáb 2 ene 19:00 | NBA | Utah Jazz en Oklahoma City Thunder | Puntos (línea segura) | Más de 214.5 | 77% | Alta | casas | 78¢ |
 | sáb 2 ene 19:00 | NFL | Kansas City Chiefs en Los Angeles Chargers | Ganador | Kansas City Chiefs | 80% | Alta | Kalshi + casas + modelo | 78¢ |
 | sáb 2 ene 19:00 | NFL | Kansas City Chiefs en Los Angeles Chargers | Hándicap | Los Angeles Chargers +7.5 (gana o pierde por menos de 7.5) | 52% | Baja | casas | 52¢ |
 | sáb 2 ene 19:00 | NFL | Kansas City Chiefs en Los Angeles Chargers | Total de puntos | Más de 43.5 | 50% | Baja | casas | 52¢ |
 | sáb 2 ene 19:00 | NFL | Kansas City Chiefs en Los Angeles Chargers | Puntos (línea segura) | Más de 33.5 | 78% | Alta | casas | 80¢ |
-| sáb 2 ene 19:30 | NBA | Brooklyn Nets en Golden State Warriors | Ganador | Golden State Warriors | 74% | Alta | Kalshi + casas + modelo | 74¢ |
-| sáb 2 ene 19:30 | NBA | Brooklyn Nets en Golden State Warriors | Hándicap | Golden State Warriors gana por más de 7.5 | 50% | Baja | casas | 50¢ |
+| sáb 2 ene 19:30 | NBA | Brooklyn Nets en Golden State Warriors | Ganador | Golden State Warriors | 70% | Alta | Kalshi + casas + modelo | 70¢ |
+| sáb 2 ene 19:30 | NBA | Brooklyn Nets en Golden State Warriors | Hándicap | Golden State Warriors gana por más de 6.5 | 50% | Baja | casas | 50¢ |
 | sáb 2 ene 19:30 | NBA | Brooklyn Nets en Golden State Warriors | Total de puntos | Menos de 228.5 | 52% | Baja | casas | 52¢ |
-| sáb 2 ene 19:30 | NBA | Brooklyn Nets en Golden State Warriors | Puntos (línea segura) | Más de 214.5 | 77% | Alta | casas | 76¢ |
+| sáb 2 ene 19:30 | NBA | Brooklyn Nets en Golden State Warriors | Puntos (línea segura) | Más de 214.5 | 77% | Alta | casas | 78¢ |
 | sáb 2 ene 20:00 | NBA | Sacramento Kings en Phoenix Suns | Ganador | Phoenix Suns | 85% | Alta | Kalshi + casas + modelo | 86¢ |
-| sáb 2 ene 20:00 | NBA | Sacramento Kings en Phoenix Suns | Hándicap | Phoenix Suns gana por más de 13.5 | 50% | Baja | casas | 47¢ |
-| sáb 2 ene 20:00 | NBA | Sacramento Kings en Phoenix Suns | Hándicap seguro | Phoenix Suns gana por más de 4.5 | 75% | Alta | casas | 77¢ |
-| sáb 2 ene 20:00 | NBA | Sacramento Kings en Phoenix Suns | Total de puntos | Más de 225.5 | 50% | Baja | casas | 48¢ |
+| sáb 2 ene 20:00 | NBA | Sacramento Kings en Phoenix Suns | Hándicap | Phoenix Suns gana por más de 12.5 | 50% | Baja | casas | 52¢ |
+| sáb 2 ene 20:00 | NBA | Sacramento Kings en Phoenix Suns | Hándicap seguro | Phoenix Suns gana por más de 4.5 | 72% | Alta | casas | 77¢ |
+| sáb 2 ene 20:00 | NBA | Sacramento Kings en Phoenix Suns | Total de puntos | Más de 225.5 | 50% | Baja | casas | 49¢ |
 | sáb 2 ene 20:00 | NBA | Sacramento Kings en Phoenix Suns | Puntos (línea segura) | Más de 211.5 | 78% | Alta | casas | 78¢ |
 | sáb 2 ene 21:00 | NBA | Boston Celtics en Portland Trail Blazers | Ganador | Boston Celtics | 51% | Baja | Kalshi + casas + modelo | 50¢ |
 | sáb 2 ene 21:00 | NBA | Boston Celtics en Portland Trail Blazers | Hándicap | Boston Celtics gana por más de 1.5 | 50% | Baja | casas | 48¢ |
-| sáb 2 ene 21:00 | NBA | Boston Celtics en Portland Trail Blazers | Total de puntos | Menos de 223.5 | 52% | Baja | casas | 52¢ |
-| sáb 2 ene 21:00 | NBA | Boston Celtics en Portland Trail Blazers | Puntos (línea segura) | Más de 209.5 | 77% | Alta | casas | 78¢ |
+| sáb 2 ene 21:00 | NBA | Boston Celtics en Portland Trail Blazers | Total de puntos | Más de 223.5 | 50% | Baja | casas | 48¢ |
+| sáb 2 ene 21:00 | NBA | Boston Celtics en Portland Trail Blazers | Puntos (línea segura) | Más de 209.5 | 78% | Alta | casas | 79¢ |
 | dom 3 ene 05:30 | Serie A | Inter vs Sassuolo | Ganador | Inter | 83% | Alta | Kalshi + casas + modelo | 80¢ |
 | dom 3 ene 05:30 | Serie A | Inter vs Sassuolo | Doble oportunidad | Inter o empate | 94% | Alta | Kalshi + casas + modelo | — |
 | dom 3 ene 05:30 | Serie A | Inter vs Sassuolo | Goles | Más de 2.5 | 65% | Media | modelo | — |
@@ -377,8 +319,8 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | dom 3 ene 06:00 | Premiership de Escocia | Rangers vs Celtic | Goles (línea segura) | Más de 1.5 | 85% | Alta | modelo | — |
 | dom 3 ene 06:00 | Premiership de Escocia | Rangers vs Celtic | Ambos anotan | Sí | 62% | Media | modelo | — |
 | dom 3 ene 07:00 | La Liga | Villarreal vs Sevilla | Ganador | Villarreal | 53% | Baja | Kalshi + casas + modelo | 50¢ |
-| dom 3 ene 07:00 | La Liga | Villarreal vs Sevilla | Doble oportunidad | Villarreal o Sevilla (no empate) | 77% | Alta | Kalshi + casas + modelo | — |
-| dom 3 ene 07:00 | La Liga | Villarreal vs Sevilla | Goles | Más de 2.5 | 59% | Media | modelo | — |
+| dom 3 ene 07:00 | La Liga | Villarreal vs Sevilla | Doble oportunidad | Villarreal o empate | 76% | Alta | Kalshi + casas + modelo | — |
+| dom 3 ene 07:00 | La Liga | Villarreal vs Sevilla | Goles | Más de 2.5 | 61% | Media | casas + modelo | — |
 | dom 3 ene 07:00 | La Liga | Villarreal vs Sevilla | Goles (línea segura) | Más de 1.5 | 81% | Alta | modelo | — |
 | dom 3 ene 07:00 | La Liga | Villarreal vs Sevilla | Ambos anotan | Sí | 57% | Media | modelo | — |
 | dom 3 ene 07:00 | LaLiga 2 | Córdoba vs FC Andorra | Ganador | Córdoba | 51% | Baja | casas + modelo | — |
@@ -391,16 +333,16 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | dom 3 ene 08:00 | Serie A | Udinese vs Atalanta | Goles | Más de 2.5 | 60% | Media | casas + modelo | — |
 | dom 3 ene 08:00 | Serie A | Udinese vs Atalanta | Goles (línea segura) | Más de 1.5 | 73% | Alta | modelo | — |
 | dom 3 ene 08:00 | Serie A | Udinese vs Atalanta | Ambos anotan | Sí | 52% | Baja | modelo | — |
-| dom 3 ene 08:00 | Ligue 1 | Le Mans vs Lyon | Ganador | Lyon | 52% | Baja | Kalshi + casas + modelo | 48¢ |
-| dom 3 ene 08:00 | Ligue 1 | Le Mans vs Lyon | Doble oportunidad | Lyon o empate | 77% | Alta | Kalshi + casas + modelo | — |
-| dom 3 ene 08:00 | Ligue 1 | Le Mans vs Lyon | Goles | Más de 2.5 | 50% | Baja | casas + modelo | — |
-| dom 3 ene 08:00 | Ligue 1 | Le Mans vs Lyon | Goles (línea segura) | Más de 1.5 | 75% | Alta | modelo | — |
-| dom 3 ene 08:00 | Ligue 1 | Le Mans vs Lyon | Ambos anotan | Sí | 54% | Baja | modelo | — |
 | dom 3 ene 08:00 | Premier League | Chelsea vs Newcastle | Ganador | Chelsea | 55% | Baja | Kalshi + casas + modelo | 55¢ |
 | dom 3 ene 08:00 | Premier League | Chelsea vs Newcastle | Doble oportunidad | Chelsea o empate | 78% | Alta | Kalshi + casas + modelo | — |
 | dom 3 ene 08:00 | Premier League | Chelsea vs Newcastle | Goles | Más de 2.5 | 56% | Media | modelo | — |
 | dom 3 ene 08:00 | Premier League | Chelsea vs Newcastle | Goles (línea segura) | Más de 1.5 | 79% | Alta | modelo | — |
 | dom 3 ene 08:00 | Premier League | Chelsea vs Newcastle | Ambos anotan | Sí | 56% | Media | modelo | — |
+| dom 3 ene 08:00 | Ligue 1 | Le Mans vs Lyon | Ganador | Lyon | 52% | Baja | Kalshi + casas + modelo | 48¢ |
+| dom 3 ene 08:00 | Ligue 1 | Le Mans vs Lyon | Doble oportunidad | Lyon o empate | 77% | Alta | Kalshi + casas + modelo | — |
+| dom 3 ene 08:00 | Ligue 1 | Le Mans vs Lyon | Goles | Más de 2.5 | 50% | Baja | casas + modelo | — |
+| dom 3 ene 08:00 | Ligue 1 | Le Mans vs Lyon | Goles (línea segura) | Más de 1.5 | 75% | Alta | modelo | — |
+| dom 3 ene 08:00 | Ligue 1 | Le Mans vs Lyon | Ambos anotan | Sí | 54% | Baja | modelo | — |
 | dom 3 ene 08:00 | Serie A | Como vs Lecce | Ganador | Como | 80% | Alta | Kalshi + casas + modelo | 78¢ |
 | dom 3 ene 08:00 | Serie A | Como vs Lecce | Doble oportunidad | Como o empate | 93% | Alta | Kalshi + casas + modelo | — |
 | dom 3 ene 08:00 | Serie A | Como vs Lecce | Goles | Menos de 2.5 | 51% | Baja | modelo | — |
@@ -426,16 +368,16 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | dom 3 ene 09:30 | Liga Portugal | Moreirense vs Académico de Viseu | Goles | Menos de 2.5 | 53% | Baja | casas + modelo | — |
 | dom 3 ene 09:30 | Liga Portugal | Moreirense vs Académico de Viseu | Goles (línea segura) | Más de 1.5 | 76% | Alta | modelo | — |
 | dom 3 ene 09:30 | Liga Portugal | Moreirense vs Académico de Viseu | Ambos anotan | Sí | 55% | Baja | modelo | — |
-| dom 3 ene 10:15 | Ligue 1 | Paris FC vs Le Havre | Ganador | Paris FC | 76% | Alta | Kalshi + casas + modelo | 72¢ |
-| dom 3 ene 10:15 | Ligue 1 | Paris FC vs Le Havre | Doble oportunidad | Paris FC o empate | 91% | Alta | Kalshi + casas + modelo | — |
-| dom 3 ene 10:15 | Ligue 1 | Paris FC vs Le Havre | Goles | Más de 2.5 | 54% | Baja | modelo | — |
-| dom 3 ene 10:15 | Ligue 1 | Paris FC vs Le Havre | Goles (línea segura) | Más de 1.5 | 78% | Alta | modelo | — |
-| dom 3 ene 10:15 | Ligue 1 | Paris FC vs Le Havre | Ambos anotan | Sí | 53% | Baja | modelo | — |
 | dom 3 ene 10:15 | Ligue 1 | Lille vs Strasbourg | Ganador | Lille | 53% | Baja | Kalshi + casas + modelo | 52¢ |
 | dom 3 ene 10:15 | Ligue 1 | Lille vs Strasbourg | Doble oportunidad | Lille o empate | 78% | Alta | Kalshi + casas + modelo | — |
 | dom 3 ene 10:15 | Ligue 1 | Lille vs Strasbourg | Goles | Más de 2.5 | 51% | Baja | casas + modelo | — |
 | dom 3 ene 10:15 | Ligue 1 | Lille vs Strasbourg | Goles (línea segura) | Más de 1.5 | 77% | Alta | modelo | — |
 | dom 3 ene 10:15 | Ligue 1 | Lille vs Strasbourg | Ambos anotan | Sí | 54% | Baja | modelo | — |
+| dom 3 ene 10:15 | Ligue 1 | Paris FC vs Le Havre | Ganador | Paris FC | 76% | Alta | Kalshi + casas + modelo | 72¢ |
+| dom 3 ene 10:15 | Ligue 1 | Paris FC vs Le Havre | Doble oportunidad | Paris FC o empate | 91% | Alta | Kalshi + casas + modelo | — |
+| dom 3 ene 10:15 | Ligue 1 | Paris FC vs Le Havre | Goles | Más de 2.5 | 54% | Baja | modelo | — |
+| dom 3 ene 10:15 | Ligue 1 | Paris FC vs Le Havre | Goles (línea segura) | Más de 1.5 | 78% | Alta | modelo | — |
+| dom 3 ene 10:15 | Ligue 1 | Paris FC vs Le Havre | Ambos anotan | Sí | 53% | Baja | modelo | — |
 | dom 3 ene 10:30 | Premier League | Man City vs Tottenham | Ganador | Man City | 62% | Media | Kalshi + casas + modelo | 57¢ |
 | dom 3 ene 10:30 | Premier League | Man City vs Tottenham | Doble oportunidad | Man City o empate | 83% | Alta | Kalshi + casas + modelo | — |
 | dom 3 ene 10:30 | Premier League | Man City vs Tottenham | Goles | Más de 2.5 | 60% | Media | casas + modelo | — |
@@ -446,51 +388,51 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | dom 3 ene 11:00 | Serie A | Parma vs Napoli | Goles | Más de 2.5 | 60% | Media | casas + modelo | — |
 | dom 3 ene 11:00 | Serie A | Parma vs Napoli | Goles (línea segura) | Más de 1.5 | 70% | Alta | modelo | — |
 | dom 3 ene 11:00 | Serie A | Parma vs Napoli | Ambos anotan | No | 51% | Baja | modelo | — |
-| dom 3 ene 11:30 | La Liga | Santander vs Ath Bilbao | Ganador | Ath Bilbao | 57% | Media | Kalshi + casas + modelo | 56¢ |
-| dom 3 ene 11:30 | La Liga | Santander vs Ath Bilbao | Doble oportunidad | Santander o Ath Bilbao (no empate) | 79% | Alta | Kalshi + casas + modelo | — |
+| dom 3 ene 11:30 | La Liga | Malaga vs Elche | Ganador | Elche | 38% | Baja | Kalshi + casas + modelo | 34¢ |
+| dom 3 ene 11:30 | La Liga | Malaga vs Elche | Doble oportunidad | Malaga o Elche (no empate) | 74% | Alta | Kalshi + casas + modelo | — |
+| dom 3 ene 11:30 | La Liga | Malaga vs Elche | Goles | Más de 2.5 | 58% | Media | casas + modelo | — |
+| dom 3 ene 11:30 | La Liga | Malaga vs Elche | Goles (línea segura) | Más de 1.5 | 73% | Alta | modelo | — |
+| dom 3 ene 11:30 | La Liga | Malaga vs Elche | Ambos anotan | Sí | 52% | Baja | modelo | — |
+| dom 3 ene 11:30 | La Liga | Santander vs Ath Bilbao | Ganador | Ath Bilbao | 58% | Media | Kalshi + casas + modelo | 56¢ |
+| dom 3 ene 11:30 | La Liga | Santander vs Ath Bilbao | Doble oportunidad | Santander o Ath Bilbao (no empate) | 80% | Alta | Kalshi + casas + modelo | — |
 | dom 3 ene 11:30 | La Liga | Santander vs Ath Bilbao | Goles | Más de 2.5 | 60% | Media | modelo | — |
 | dom 3 ene 11:30 | La Liga | Santander vs Ath Bilbao | Goles (línea segura) | Más de 1.5 | 81% | Alta | modelo | — |
 | dom 3 ene 11:30 | La Liga | Santander vs Ath Bilbao | Ambos anotan | Sí | 60% | Media | modelo | — |
-| dom 3 ene 11:30 | La Liga | Malaga vs Elche | Ganador | Elche | 38% | Baja | Kalshi + casas + modelo | 34¢ |
-| dom 3 ene 11:30 | La Liga | Malaga vs Elche | Doble oportunidad | Malaga o Elche (no empate) | 74% | Alta | Kalshi + casas + modelo | — |
-| dom 3 ene 11:30 | La Liga | Malaga vs Elche | Goles | Más de 2.5 | 57% | Media | casas + modelo | — |
-| dom 3 ene 11:30 | La Liga | Malaga vs Elche | Goles (línea segura) | Más de 1.5 | 73% | Alta | modelo | — |
-| dom 3 ene 11:30 | La Liga | Malaga vs Elche | Ambos anotan | Sí | 52% | Baja | modelo | — |
-| dom 3 ene 11:30 | LaLiga 2 | Las Palmas vs Tenerife | Ganador | Las Palmas | 45% | Baja | casas + modelo | — |
-| dom 3 ene 11:30 | LaLiga 2 | Las Palmas vs Tenerife | Doble oportunidad | Las Palmas o empate | 73% | Alta | casas + modelo | — |
-| dom 3 ene 11:30 | LaLiga 2 | Las Palmas vs Tenerife | Goles | Menos de 2.5 | 55% | Baja | casas + modelo | — |
-| dom 3 ene 11:30 | LaLiga 2 | Las Palmas vs Tenerife | Goles (línea segura) | Más de 1.5 | 76% | Alta | modelo | — |
-| dom 3 ene 11:30 | LaLiga 2 | Las Palmas vs Tenerife | Ambos anotan | Sí | 55% | Baja | modelo | — |
 | dom 3 ene 11:30 | LaLiga 2 | Real Oviedo vs Castellón | Ganador | Castellón | 55% | Baja | casas + modelo | — |
 | dom 3 ene 11:30 | LaLiga 2 | Real Oviedo vs Castellón | Doble oportunidad | Castellón o empate | 80% | Alta | casas + modelo | — |
 | dom 3 ene 11:30 | LaLiga 2 | Real Oviedo vs Castellón | Goles | Más de 2.5 | 52% | Baja | casas + modelo | — |
 | dom 3 ene 11:30 | LaLiga 2 | Real Oviedo vs Castellón | Goles (línea segura) | Más de 1.5 | 79% | Alta | modelo | — |
 | dom 3 ene 11:30 | LaLiga 2 | Real Oviedo vs Castellón | Ambos anotan | Sí | 55% | Media | modelo | — |
-| dom 3 ene 12:00 | NFL | New Orleans Saints en Atlanta Falcons | Ganador | New Orleans Saints | 59% | Media | Kalshi + casas + modelo | 55¢ |
-| dom 3 ene 12:00 | NFL | New Orleans Saints en Atlanta Falcons | Hándicap | New Orleans Saints gana por más de 2.5 | 50% | Baja | casas | 48¢ |
-| dom 3 ene 12:00 | NFL | New Orleans Saints en Atlanta Falcons | Total de puntos | Más de 45.5 | 50% | Baja | casas | 49¢ |
+| dom 3 ene 11:30 | LaLiga 2 | Las Palmas vs Tenerife | Ganador | Las Palmas | 45% | Baja | casas + modelo | — |
+| dom 3 ene 11:30 | LaLiga 2 | Las Palmas vs Tenerife | Doble oportunidad | Las Palmas o empate | 73% | Alta | casas + modelo | — |
+| dom 3 ene 11:30 | LaLiga 2 | Las Palmas vs Tenerife | Goles | Menos de 2.5 | 55% | Baja | casas + modelo | — |
+| dom 3 ene 11:30 | LaLiga 2 | Las Palmas vs Tenerife | Goles (línea segura) | Más de 1.5 | 76% | Alta | modelo | — |
+| dom 3 ene 11:30 | LaLiga 2 | Las Palmas vs Tenerife | Ambos anotan | Sí | 55% | Baja | modelo | — |
+| dom 3 ene 12:00 | NFL | New Orleans Saints en Atlanta Falcons | Ganador | New Orleans Saints | 59% | Media | Kalshi + casas + modelo | 54¢ |
+| dom 3 ene 12:00 | NFL | New Orleans Saints en Atlanta Falcons | Hándicap | New Orleans Saints gana por más de 2.5 | 50% | Baja | casas | 49¢ |
+| dom 3 ene 12:00 | NFL | New Orleans Saints en Atlanta Falcons | Total de puntos | Más de 45.5 | 50% | Baja | casas | 48¢ |
 | dom 3 ene 12:00 | NFL | New Orleans Saints en Atlanta Falcons | Puntos (línea segura) | Más de 35.5 | 78% | Alta | casas | 78¢ |
 | dom 3 ene 12:00 | NFL | Seattle Seahawks en Carolina Panthers | Ganador | Seattle Seahawks | 67% | Media | Kalshi + casas + modelo | 66¢ |
 | dom 3 ene 12:00 | NFL | Seattle Seahawks en Carolina Panthers | Hándicap | Seattle Seahawks gana por más de 3.5 | 50% | Baja | casas | 52¢ |
 | dom 3 ene 12:00 | NFL | Seattle Seahawks en Carolina Panthers | Total de puntos | Más de 45.5 | 50% | Baja | casas | 50¢ |
-| dom 3 ene 12:00 | NFL | Seattle Seahawks en Carolina Panthers | Puntos (línea segura) | Menos de 55.5 | 78% | Alta | casas | 78¢ |
+| dom 3 ene 12:00 | NFL | Seattle Seahawks en Carolina Panthers | Puntos (línea segura) | Menos de 55.5 | 78% | Alta | casas | 77¢ |
 | dom 3 ene 12:00 | NFL | Indianapolis Colts en Cleveland Browns | Ganador | Cleveland Browns | 71% | Alta | Kalshi + casas + modelo | 72¢ |
 | dom 3 ene 12:00 | NFL | Indianapolis Colts en Cleveland Browns | Hándicap | Cleveland Browns gana por más de 6.5 | 50% | Baja | casas | 50¢ |
 | dom 3 ene 12:00 | NFL | Indianapolis Colts en Cleveland Browns | Total de puntos | Más de 41.5 | 50% | Baja | casas | 50¢ |
 | dom 3 ene 12:00 | NFL | Indianapolis Colts en Cleveland Browns | Puntos (línea segura) | Más de 31.5 | 78% | Alta | casas | 80¢ |
 | dom 3 ene 12:00 | NFL | New York Giants en Dallas Cowboys | Ganador | Dallas Cowboys | 54% | Baja | Kalshi + casas + modelo | 58¢ |
 | dom 3 ene 12:00 | NFL | New York Giants en Dallas Cowboys | Hándicap | New York Giants +3.5 (gana o pierde por menos de 3.5) | 52% | Baja | casas | 56¢ |
-| dom 3 ene 12:00 | NFL | New York Giants en Dallas Cowboys | Total de puntos | Más de 53.5 | 50% | Baja | casas | 50¢ |
+| dom 3 ene 12:00 | NFL | New York Giants en Dallas Cowboys | Total de puntos | Más de 53.5 | 50% | Baja | casas | 49¢ |
 | dom 3 ene 12:00 | NFL | New York Giants en Dallas Cowboys | Puntos (línea segura) | Más de 43.5 | 78% | Alta | casas | 76¢ |
 | dom 3 ene 12:00 | NFL | Buffalo Bills en Miami Dolphins | Ganador | Buffalo Bills | 93% | Alta | Kalshi + casas + modelo | 90¢ |
 | dom 3 ene 12:00 | NFL | Buffalo Bills en Miami Dolphins | Hándicap | Buffalo Bills gana por más de 15.5 | 50% | Baja | casas | 52¢ |
 | dom 3 ene 12:00 | NFL | Buffalo Bills en Miami Dolphins | Hándicap seguro | Buffalo Bills gana por más de 7.5 | 74% | Alta | casas | 74¢ |
 | dom 3 ene 12:00 | NFL | Buffalo Bills en Miami Dolphins | Total de puntos | Más de 44.5 | 50% | Baja | casas | 50¢ |
 | dom 3 ene 12:00 | NFL | Buffalo Bills en Miami Dolphins | Puntos (línea segura) | Más de 34.5 | 78% | Alta | casas | 79¢ |
-| dom 3 ene 12:00 | NFL | Minnesota Vikings en New York Jets | Ganador | Minnesota Vikings | 64% | Media | Kalshi + casas + modelo | 66¢ |
-| dom 3 ene 12:00 | NFL | Minnesota Vikings en New York Jets | Hándicap | Minnesota Vikings gana por más de 3.5 | 50% | Baja | casas | 50¢ |
-| dom 3 ene 12:00 | NFL | Minnesota Vikings en New York Jets | Total de puntos | Más de 38.5 | 50% | Baja | casas | 48¢ |
-| dom 3 ene 12:00 | NFL | Minnesota Vikings en New York Jets | Puntos (línea segura) | Menos de 48.5 | 78% | Alta | casas | 80¢ |
+| dom 3 ene 12:00 | NFL | Minnesota Vikings en New York Jets | Ganador | Minnesota Vikings | 63% | Media | Kalshi + casas + modelo | 64¢ |
+| dom 3 ene 12:00 | NFL | Minnesota Vikings en New York Jets | Hándicap | Minnesota Vikings gana por más de 3.5 | 50% | Baja | casas | 48¢ |
+| dom 3 ene 12:00 | NFL | Minnesota Vikings en New York Jets | Total de puntos | Más de 37.5 | 50% | Baja | casas | 50¢ |
+| dom 3 ene 12:00 | NFL | Minnesota Vikings en New York Jets | Puntos (línea segura) | Más de 27.5 | 78% | Alta | casas | 80¢ |
 | dom 3 ene 12:00 | NFL | Los Angeles Rams en Tampa Bay Buccaneers | Ganador | Los Angeles Rams | 59% | Media | modelo | — |
 | dom 3 ene 12:00 | NFL | Pittsburgh Steelers en Tennessee Titans | Ganador | Pittsburgh Steelers | 64% | Media | Kalshi + casas + modelo | 57¢ |
 | dom 3 ene 12:00 | NFL | Pittsburgh Steelers en Tennessee Titans | Hándicap | Pittsburgh Steelers gana por más de 2.5 | 50% | Baja | casas | 52¢ |
@@ -521,29 +463,29 @@ frente a las casas, por eso ahí se usa su probabilidad. No es una recomendació
 | dom 3 ene 14:30 | Liga Portugal | Vitória de Guimaraes vs Rio Ave | Goles | Más de 2.5 | 58% | Media | casas + modelo | — |
 | dom 3 ene 14:30 | Liga Portugal | Vitória de Guimaraes vs Rio Ave | Goles (línea segura) | Más de 1.5 | 75% | Alta | modelo | — |
 | dom 3 ene 14:30 | Liga Portugal | Vitória de Guimaraes vs Rio Ave | Ambos anotan | No | 50% | Baja | modelo | — |
-| dom 3 ene 15:05 | NFL | Las Vegas Raiders en Arizona Cardinals | Ganador | Las Vegas Raiders | 71% | Alta | Kalshi + casas + modelo | 70¢ |
+| dom 3 ene 15:05 | NFL | Las Vegas Raiders en Arizona Cardinals | Ganador | Las Vegas Raiders | 70% | Alta | Kalshi + casas + modelo | 70¢ |
 | dom 3 ene 15:05 | NFL | Las Vegas Raiders en Arizona Cardinals | Hándicap | Las Vegas Raiders gana por más de 4.5 | 50% | Baja | casas | 52¢ |
-| dom 3 ene 15:05 | NFL | Las Vegas Raiders en Arizona Cardinals | Total de puntos | Más de 46.5 | 50% | Baja | casas | 50¢ |
-| dom 3 ene 15:05 | NFL | Las Vegas Raiders en Arizona Cardinals | Puntos (línea segura) | Más de 37.5 | 76% | Alta | casas | 74¢ |
-| dom 3 ene 15:25 | NFL | Detroit Lions en Chicago Bears | Ganador | Chicago Bears | 63% | Media | Kalshi + casas + modelo | 68¢ |
-| dom 3 ene 15:25 | NFL | Detroit Lions en Chicago Bears | Hándicap | Chicago Bears gana por más de 5.5 | 50% | Baja | casas | 50¢ |
-| dom 3 ene 15:25 | NFL | Detroit Lions en Chicago Bears | Total de puntos | Más de 49.5 | 50% | Baja | casas | 50¢ |
-| dom 3 ene 15:25 | NFL | Detroit Lions en Chicago Bears | Puntos (línea segura) | Más de 39.5 | 78% | Alta | casas | 78¢ |
+| dom 3 ene 15:05 | NFL | Las Vegas Raiders en Arizona Cardinals | Total de puntos | Más de 45.5 | 50% | Baja | casas | 51¢ |
+| dom 3 ene 15:05 | NFL | Las Vegas Raiders en Arizona Cardinals | Puntos (línea segura) | Menos de 55.5 | 78% | Alta | casas | 76¢ |
+| dom 3 ene 15:25 | NFL | Detroit Lions en Chicago Bears | Ganador | Chicago Bears | 64% | Media | Kalshi + casas + modelo | 68¢ |
+| dom 3 ene 15:25 | NFL | Detroit Lions en Chicago Bears | Hándicap | Detroit Lions +6.5 (gana o pierde por menos de 6.5) | 52% | Baja | casas | 54¢ |
+| dom 3 ene 15:25 | NFL | Detroit Lions en Chicago Bears | Total de puntos | Más de 48.5 | 50% | Baja | casas | 52¢ |
+| dom 3 ene 15:25 | NFL | Detroit Lions en Chicago Bears | Puntos (línea segura) | Más de 39.5 | 76% | Alta | casas | 77¢ |
 | dom 3 ene 15:25 | NFL | Philadelphia Eagles en San Francisco 49ers | Ganador | San Francisco 49ers | 91% | Alta | Kalshi + casas + modelo | 92¢ |
 | dom 3 ene 15:25 | NFL | Philadelphia Eagles en San Francisco 49ers | Hándicap | Philadelphia Eagles +16.5 (gana o pierde por menos de 16.5) | 53% | Baja | casas | 50¢ |
 | dom 3 ene 15:25 | NFL | Philadelphia Eagles en San Francisco 49ers | Hándicap seguro | San Francisco 49ers gana por más de 7.5 | 74% | Alta | casas | 75¢ |
-| dom 3 ene 15:25 | NFL | Philadelphia Eagles en San Francisco 49ers | Total de puntos | Menos de 39.5 | 53% | Baja | casas | 54¢ |
-| dom 3 ene 15:25 | NFL | Philadelphia Eagles en San Francisco 49ers | Puntos (línea segura) | Menos de 47.5 | 76% | Alta | casas | 78¢ |
-| dom 3 ene 16:00 | NBA | Detroit Pistons en Denver Nuggets | Ganador | Denver Nuggets | 55% | Media | Kalshi + modelo | 56¢ |
-| dom 3 ene 16:30 | NBA | Charlotte Hornets en Milwaukee Bucks | Ganador | Charlotte Hornets | 66% | Media | Kalshi + modelo | 68¢ |
+| dom 3 ene 15:25 | NFL | Philadelphia Eagles en San Francisco 49ers | Total de puntos | Más de 36.5 | 53% | Baja | casas | 56¢ |
+| dom 3 ene 15:25 | NFL | Philadelphia Eagles en San Francisco 49ers | Puntos (línea segura) | Menos de 46.5 | 76% | Alta | casas | 75¢ |
+| dom 3 ene 16:00 | NBA | Detroit Pistons en Denver Nuggets | Ganador | Denver Nuggets | 52% | Baja | Kalshi + modelo | 53¢ |
+| dom 3 ene 16:30 | NBA | Charlotte Hornets en Milwaukee Bucks | Ganador | Charlotte Hornets | 70% | Media | Kalshi + modelo | 70¢ |
 | dom 3 ene 17:00 | NBA | Memphis Grizzlies en Orlando Magic | Ganador | Memphis Grizzlies | 50% | Baja | Kalshi + modelo | 50¢ |
 | dom 3 ene 18:00 | NBA | Cleveland Cavaliers en Houston Rockets | Ganador | Houston Rockets | 73% | Alta | Kalshi + modelo | 72¢ |
-| dom 3 ene 18:00 | NBA | San Antonio Spurs en Minnesota Timberwolves | Ganador | San Antonio Spurs | 77% | Alta | Kalshi + modelo | 78¢ |
-| dom 3 ene 18:00 | NBA | Los Angeles Lakers en Toronto Raptors | Ganador | Los Angeles Lakers | 60% | Media | Kalshi + modelo | 60¢ |
-| dom 3 ene 18:00 | NBA | LA Clippers en Washington Wizards | Ganador | LA Clippers | 51% | Baja | Kalshi + modelo | 48¢ |
-| dom 3 ene 19:00 | NBA | Sacramento Kings en Oklahoma City Thunder | Ganador | Oklahoma City Thunder | 85% | Alta | Kalshi + modelo | 85¢ |
+| dom 3 ene 18:00 | NBA | San Antonio Spurs en Minnesota Timberwolves | Ganador | San Antonio Spurs | 76% | Alta | Kalshi + modelo | 76¢ |
+| dom 3 ene 18:00 | NBA | Los Angeles Lakers en Toronto Raptors | Ganador | Los Angeles Lakers | 56% | Media | Kalshi + modelo | 56¢ |
+| dom 3 ene 18:00 | NBA | LA Clippers en Washington Wizards | Ganador | Washington Wizards | 51% | Baja | Kalshi + modelo | 52¢ |
+| dom 3 ene 19:00 | NBA | Sacramento Kings en Oklahoma City Thunder | Ganador | Oklahoma City Thunder | 87% | Alta | Kalshi + modelo | 86¢ |
 | dom 3 ene 19:20 | NFL | Denver Broncos en New England Patriots | Ganador | Denver Broncos | 61% | Media | Kalshi + casas + modelo | 56¢ |
 | dom 3 ene 19:20 | NFL | Denver Broncos en New England Patriots | Hándicap | Denver Broncos gana por más de 2.5 | 50% | Baja | casas | 50¢ |
-| dom 3 ene 19:20 | NFL | Denver Broncos en New England Patriots | Total de puntos | Más de 38.5 | 50% | Baja | casas | 52¢ |
+| dom 3 ene 19:20 | NFL | Denver Broncos en New England Patriots | Total de puntos | Más de 38.5 | 50% | Baja | casas | 50¢ |
 | dom 3 ene 19:20 | NFL | Denver Broncos en New England Patriots | Puntos (línea segura) | Más de 29.5 | 76% | Alta | casas | 79¢ |
 
